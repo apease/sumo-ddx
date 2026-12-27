@@ -9,7 +9,7 @@ fn corpus_cases_validate() {
     let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../corpus");
     let mut failures = Vec::new();
     let mut count = 0;
-    for dir in ["pmc", "dpdx", "synthetic"] {
+    for dir in ["pmc", "synthetic"] {
         let Ok(entries) = std::fs::read_dir(root.join(dir)) else {
             continue;
         };

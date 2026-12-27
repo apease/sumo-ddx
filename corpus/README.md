@@ -26,11 +26,11 @@ has been changed.
 | Directory | Source |
 |---|---|
 | `pmc/` | PubMed Central open-access case reports, collected by `tools/collect_pmc.py`. `index.tsv` lists the cases kept; `rejected.tsv` lists the articles examined and why each was left out |
-| `dpdx/` | CDC DPDx monthly case studies (not yet collected) |
+| `synthetic/` | Our own cases, such as reasoning-pitfall tests (none yet) |
 
 ## Case fields that matter for evaluation
 
-- `presentation`: the case text before the first paragraph that names the
+- `presentation`: the case text before the first sentence that names the
   diagnosis, its MeSH major topic or its pathogen. This is all the encoder
   sees.
 - `reveal`: the rest of the case section.

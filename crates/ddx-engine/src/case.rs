@@ -65,7 +65,6 @@ pub struct Source {
 #[serde(rename_all = "lowercase")]
 pub enum SourceKind {
     Pmc,
-    Dpdx,
     Synthetic,
 }
 
@@ -74,7 +73,6 @@ impl SourceKind {
     pub fn prefix(self) -> &'static str {
         match self {
             SourceKind::Pmc => "pmc",
-            SourceKind::Dpdx => "dpdx",
             SourceKind::Synthetic => "synthetic",
         }
     }
@@ -328,7 +326,7 @@ mod tests {
         case.final_diagnosis.sumo.clear();
         assert!(matches!(case.validate(), Err(CaseError::NoDiagnosis)));
         let mut case = sample();
-        case.id = "dpdx:1".into();
+        case.id = "synthetic:1".into();
         assert!(matches!(case.validate(), Err(CaseError::IdPrefix { .. })));
     }
 

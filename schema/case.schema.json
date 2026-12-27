@@ -8,13 +8,13 @@
   "required": ["schema_version", "id", "source", "license", "retrieved", "presentation", "final_diagnosis"],
   "properties": {
     "schema_version": { "const": 1 },
-    "id": { "type": "string", "pattern": "^(pmc|dpdx|synthetic):.+$" },
+    "id": { "type": "string", "pattern": "^(pmc|synthetic):.+$" },
     "source": {
       "type": "object",
       "additionalProperties": false,
       "required": ["kind", "url", "title"],
       "properties": {
-        "kind": { "enum": ["pmc", "dpdx", "synthetic"] },
+        "kind": { "enum": ["pmc", "synthetic"] },
         "url": { "type": "string" },
         "title": { "type": "string" },
         "authors": { "type": "array", "items": { "type": "string" } },
