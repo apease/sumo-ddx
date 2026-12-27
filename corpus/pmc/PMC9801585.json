@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9801585",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9801585/",
+    "title": "Congenital syphilis in a preterm newborn with gastrointestinal disorders and postnatal growth restriction.",
+    "authors": [
+      "Serra G",
+      "Carta M",
+      "Di Pace MR",
+      "La Sala E",
+      "Piro E",
+      "Salerno S",
+      "Schierz IAM",
+      "Vassallo A",
+      "Giuffrè M",
+      "Corsello G"
+    ],
+    "journal": "Italian journal of pediatrics",
+    "year": 2022,
+    "doi": "10.1186/s13052-022-01404-5",
+    "pmid": "36581899",
+    "pmcid": "PMC9801585"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Serra G, Carta M, Di Pace MR et al. Congenital syphilis in a preterm newborn with gastrointestinal disorders and postnatal growth restriction. Italian journal of pediatrics. 2022. doi:10.1186/s13052-022-01404-5. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A female preterm newborn, second child of Italian non-consanguineous parents, was delivered at 32+6 weeks of gestation (WG) by caesarean section. The mother resulted positive at the screening test for syphilis (TPHA and VDRL) during the first trimester of pregnancy, but she did not undergo any treatment due to miscommunication by the couple of anamnestic data and misinterpretation by obstetricians of laboratory results. The other serological tests for TORCH agents were negative. Current pregnancy was also marked by gestational diabetes, requiring diet treatment. At birth, anthropometric measurements were as follows: weight 1590 g (24th centile, -0.71 standard deviations, SD), length 41 cm (24th centile, -0.71 SD) and occipitofrontal circumference (OFC) 29 cm (24th centile, -0.7 SD). Apgar scores were 1 and 7, at 1 and 5 min respectively. Postnatally, she was intubated and mechanically ventilated for about 72 h."
+  ],
+  "reveal": [
+    "Microbiological examinations documented positive nontreponemal test for syphilis (1:256, four times higher compared to 1:64 of the mother, tested again two and five months after birth, and showing a progressive decrease of the antibody titer till 1:4; Table 1), Immunoblotting IgM, IgG, IgA antibodies against TP, and PCR real time of T. pallidum DNA performed on peripheral blood.",
+    "Therefore, an intramuscular single dose of benzathine penicillin G (BPG) 50,000 IU/Kg was administered. During the first two weeks of life the clinical course was marked by anemia and thrombocytopenia, which required red blood cell and platelet transfusions respectively. Due to poor tolerance to enteral feeding, with the onset of gastrointestinal manifestations including globose abdomen, increased gastric secretions and cholestatic jaundice, she was referred on day 14 of life from the birthing center to our Neonatal Intensive Care Unit. At admission, physical examination showed pale skin, frontal bossing, depressed nasal bridge with rounded tip, “snuffles” (i.e., syphilitic rhinitis), thin upper lip, small chin, hepatosplenomegaly, abdominal distension (Fig. 1). Ophtalmological evaluation disclosed bilateral keratitis, for which a local treatment with desametasone and atropin eye drops was started. Moreover, a therapy with intravenous (iv) BPG (50,000 IU/Kg three times per day) was administered for 10 days. Abdominal X-Rays ruled out intestinal malrotation and/or acute abdomen, and a conservative approach continuing total parenteral nutrition was undertaken. Head ultrasound (US) showed lateral ventricles dilation, diffuse periventricular hyperchogenicity with millimetric cavitated lesions, also within choroid plexuses and the germinative matrix, and increased resistive index (RI 0.90). Heart US disclosed hypertrophic cardiomyopathy and interventricular septum. Abdominal US revealed hepatosplenomegaly (longitudinal diameter of the spleen 5 cm). Skeletal X-ray did not evidence abnormalities of bones or joints. Laboratory tests documented increased levels of transaminases, gamma-glutamyl transferase (GGT) and direct bilirubin according to hepatopathy, and low values of serum albumin and total proteins compatible with malabsorption, which progressively normalized within the following weeks (Table 2).",
+    "Subsequently, after the reintroduction of enteral nutrition, a new worsening of the abdominal picture with the appearance of bile-stained vomiting and constipation occurred. Further instrumental investigations were, then, carried out. X-ray study of the digestive tract showed good gastric filling and opacification of duodenum and first jejunal loops, while the double-contrast barium enema examination documented dolichosigma with regular contrast progression until a colic stenosis, spanning approximatively 2.7 cm within the distal descending tract (Fig. 2).",
+    "The concomitant occurrence of a fungal sepsis, sustained by Candida parapsilosis, did not allow the patient to undergo any surgical procedure. However, after iv antimycotic therapy with liposomal amphotericin B and micafungin and continuation of parenteral nutrition (performed for about 3 months) a clinical improvement was noted, and enteral feeding was introduced again. Nonetheless, minor gastrointestinal disorders persisted with frequent regurgitation and prolonged inconsolable crying during feedings, but without further episodes of relevant abdominal distention and/or constipation. In addition, actually, at age 3 months and 28 days (corresponding to 2 months and 6 days of corrected age) neurological findings were axial hypotonia and extensor hypertonia of the limbs, poor spontaneous movements characterized by sturtles with crampiform features, along with decreased coordination between sucking and deglutition. Moreover, the mother was not available to visit the baby for the first three months of hospitalization. A psychological assessment highlighted a problematic familiar background with conflicting relationships, also due to the sense of guilt for infecting the baby and not being treated during pregnancy.",
+    "At age 5 months (the last month of the hospital stay), after the introduction of a free synthetic amino acid-based formula (Neocate LCP Nutricia ®), an improvement of feeding tolerance was noted, with decrease of the vomiting episodes and regular stool emission. Furthermore, the enrollment into an habilitation plan including logopedic treatment and a psychological support offered to the mother permitted the creation of a more stable and efficient bond with the daughter, providing thus an additional significant benefit to the gastrointestinal disorders and finally also to the growth rate. Multiorgan US follow-up evaluations evidenced a gradual and complete resolution of the abnormalities previously described, including encephalic lesions, hypertrophic cardiomyopathy and hepatosplenomegaly. Ophthalmic lesions disappeared as well, and topical treatment was stopped (already at age 2 months). Hip US identified normal ripening of the joints (1A Graf stage), and abdominal US ruled out a hypertrophic pyloric stenosis (thickness of 2 mm) . Hearing screening through transient-evoked otoacoustic emissions (TEOAEs) revealed normal results, as well as the hearing auditory brainstem response (ABR). Visual evoked potentials were also performed, and detected latency of the main components within the normal values for post-menstrual age, with less amplitude in the right hemisphere. The last days of the hospital stay were finally characterized by a bowel infection by Clostridium difficile, for which a treatment with oral vancomycin was administered for two weeks .",
+    "She was discharged at 5 months and 20 days, and included in a multidisciplinary (auxological, gastroenterological/surgical, neurodevelopmental, ophthalmological, audiological) follow-up. Currently, she is 6 months and 12 days old (4 months and 21 days of corrected age) and has, according to World Health Organization growth chart for neonatal and infant close monitoring , a severe global growth failure: weight 4230 g (< 0.4th centile, -3.86 SD), length 57 cm (< 0.4th centile, -2.96 SD), OFC 38 cm (< 0.4th centile, -2.52 SD). Physical examination at present still shows signs of malabsorption (Fig. 1), despite a decrease of abdominal protrusion, the regularity of stool emission and the absence of other abnormalities or symptoms attributable to intestinal obstruction, allowing thus further instrumental investigations not to be performed. Neurodevelopmental assessment is presently normal in relational, behavioral and motor areas with normal righting reactions, apart a mild delay due to an increased passive tone of the lower limbs."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "CongenitalSyphilis"
+    ],
+    "icd10": [
+      "A50"
+    ],
+    "stated": "treponema",
+    "mesh_major": [
+      "Syphilis, Congenital",
+      "Infant, Newborn, Diseases",
+      "Gastrointestinal Diseases",
+      "Sepsis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12178950",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12178950/",
+    "title": "Tularemia: A Unique Presentation for a Rare Disease.",
+    "authors": [
+      "Allison J",
+      "Williamson J",
+      "Young H",
+      "Alamarat Z"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.84503",
+    "pmid": "40546494",
+    "pmcid": "PMC12178950"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Allison J, Williamson J, Young H et al. Tularemia: A Unique Presentation for a Rare Disease. Cureus. 2025. doi:10.7759/cureus.84503. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A previously healthy eight-year-old female presented to the ED with fever, vomiting, and body aches, preceded by left eye pain and irritation. She was initially diagnosed with a corneal abrasion and prescribed erythromycin eye ointment to be applied four times daily for seven days with amoxicillin-clavulanic acid 45 mg/kg orally for 10 days. Two days later, she returned to the ED with worsening pain and redness around the left eye and was diagnosed with preseptal cellulitis. Her antibiotic was switched to clindamycin 10 mg/kg three times daily for 10 days, yet she returned the next day due to worsening left eye swelling and development of left neck swelling, at which time she was diagnosed with lymphadenitis and instructed to continue current treatment. Five days later, she again presented with continued worsening of her eye swelling that was becoming more localized. She was diagnosed with dacryocystitis and discharged without any change in management. Three days later, she was seen by her primary care physician due to persistence of symptoms, given one dose of intramuscular ceftriaxone, and sent to the ED for anticipated inpatient admission.",
+    "At the time of admission, she was ill-appearing, febrile to 38.2°Celsius, with left periorbital erythema and swelling plus overlying ecchymosis of the left nasolacrimal duct and limitation of left eye extraorbital motion. She was noted to have bilateral oropharyngeal exudate and posterior oropharyngeal erythema with multiple, large, mobile, tender submandibular and cervical lymph nodes on the left side (several with overlying erythema). She also had a diffuse, faint, macular rash across the body that spared the palms and soles.",
+    "Initial workup on admission to the hospital revealed leukocytosis, mild anemia, mild thrombocytosis, and an elevated C-reactive protein level (Table 1).",
+    "CT scan of the orbits with contrast revealed persistent findings of left dacryocystitis and no signs of post-septal extension or abscess (Figure 1).",
+    "CT of soft tissue neck with contrast revealed adenoid and palatine tonsillar enlargement and left cervical adenopathy with signs of suppuration in several cervical nodes, and no signs of abscess (Figure 2).",
+    "She was started on vancomycin and doxycycline on admission. The infectious disease service was consulted and elicited further exposure history: she lived on a farm with cattle, sheep, cows, pigs, horses, dogs, and cats, her family made their own unpasteurized cheese and milk, she had a tick removed from her left ear on day eight of illness, and the family was notified that their new puppy had been playing with a dead rabbit just prior to the family picking them up from the breeder.",
+    "By hospital day 3, she had been afebrile with minimal improvement of swelling but down-trending inflammatory markers and was discharged on doxycycline 2.2 mg/kg twice daily to complete a 10-day course."
+  ],
+  "reveal": [
+    "Two days later, her tularemia testing returned positive with the values listed in Table 2.",
+    "The family was contacted. They noted no new fevers but no improvement in the neck swelling, and she developed new oral ulcers. She was re-admitted, and her antibiotics were switched to intravenous gentamicin 9 mg/kg daily (titrated to this dosage based on trough levels obtained while inpatient).",
+    "Due to a good clinical response to the daily dosing of intravenous gentamicin, a peripherally inserted central catheter (PICC) line was placed, and she was discharged after a few days on gentamicin to complete a 10-day course of therapy. Follow-up visit with infectious disease four days after antibiotic completion and PICC line removal revealed resolution of disease. The family was called approximately 6 and 12 months after completion of therapy, who confirmed continued resolution of disease without recurrence."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Tularemia"
+    ],
+    "icd10": [
+      "A21"
+    ],
+    "stated": "tularemia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

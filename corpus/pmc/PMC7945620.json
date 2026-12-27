@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7945620",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7945620/",
+    "title": "Hepatosplenic Bartonellosis in an Immunocompetent Teenager: An Atypical Presentation of Cat-Scratch Disease.",
+    "authors": [
+      "Sharma R",
+      "Arshad AM",
+      "Sardar S",
+      "Zafar A"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.13219",
+    "pmid": "33717753",
+    "pmcid": "PMC7945620"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Sharma R, Arshad AM, Sardar S et al. Hepatosplenic Bartonellosis in an Immunocompetent Teenager: An Atypical Presentation of Cat-Scratch Disease. Cureus. 2021. doi:10.7759/cureus.13219. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "Clinical findings",
+    "We present the case of a 15-year-old female, with a past medical history of asthma, who presented with a six-week history of high-grade fever and left flank pain. She reported being febrile mostly every night, with temperature readings reaching up to 40ºC as recorded at home. Her fever responded to antipyretics and was associated with malaise, fatigue, and generalized body ache. She denied any history of chills, sweating, or significant weight loss. She was noted to have dull, intermittent, left-sided non-radiating flank pain of moderate intensity with no specific aggravating or relieving factors and not associated with vomiting or any changes in bowel habits. She had recently returned from Jordan and also complained of dry cough for one month. She denied lymphadenopathy, history of sick contact, rashes, shortness of breath, joint pain, or swelling. Family history was significant for pancreatic malignancy in the father but not for any rheumatological disorder. On detailed history taking, the patient mentioned exposure to a cat one week prior to the onset of symptoms. The cat was owned by a friend and subsequently became ill to a point that the animal was treated by a veterinary doctor. The outcomes of the cat are unknown. The initial assessment revealed a temperature of 38.7ºC, pulse of 124 beats per minute, blood pressure of 119/73 mmHg, respiratory rate of 18/min, and oxygen saturation of 99% on room air. Physical examination was significant for hepatomegaly with liver edge palpable 2 cm below the coastal margin and no lymphadenopathy. The rest of the examination and review of systems were all unremarkable.",
+    "Diagnostic assessment",
+    "Initial laboratory investigations revealed microcytic anemia, high erythrocyte sedimentation rate (56 mm/hr), high C-reactive protein (CRP) and normal procalcitonin, mild hypercomplementemia (C3 1.96 g/L and C4 0.44 g/L), and negative antinuclear antibodies (ANA), and anti-neutrophil cytoplasmic antibodies (ANCA) (Table 1).",
+    "Further investigations for tuberculosis including acid-fast bacilli smear and polymerase chain reaction (PCR) were negative from sputum and bone marrow. Culture from blood, sputum, bone marrow, and urine yielded no growth. A total of seven sets of blood culture (aerobic and anaerobic) were negative starting from the day of admission through day 5. Serum immunoglobulin G (IgG), IgM, and IgA values were within normal limits. Flow cytometry and bone marrow biopsy were negative for hematological malignancy. Kidney function, liver functions, electrolytes, lipid profile, and HbA1c were normal.",
+    "Radiology",
+    "The chest x-ray was unremarkable. Ultrasound of the abdomen confirmed mild hepatomegaly and splenomegaly with multiple ill-defined hypoechoic lesions in the spleen. Computed tomography (CT) of the abdomen revealed hepatomegaly measuring 19.5 cm and splenomegaly measuring 10 x 13.5 cm with multiple variable-size hypodense lesions with no wall enhancement (Figure 1). Results from magnetic resonance imaging (MRI) of the abdomen showed hepatosplenomegaly, multiple splenic and small ill-defined hepatic lesions, and a right renal lesion (Figure 2). Whole-body positron emission tomography (PET) revealed intense hypermetabolism in multiple splenic and liver lesions (Figure 3). A transesophageal echocardiogram was negative for any masses or vegetation. Biopsy of the identifed lesions was not obtained.",
+    "Therapeutic intervention",
+    "The patient was initially started on ceftriaxone, vancomycin, and meropenem upon admission."
+  ],
+  "reveal": [
+    "Upon presumptive diagnosis of bartonellosis, 10 days after admission, the antimicrobial coverage was changed to amikacin for a duration of two weeks and doxycycline for six weeks.",
+    "Follow-up and outcome",
+    "After initiation of amikacin and doxycycline therapy directed against visceral bartonellosis, the patient showed significant clinical improvement in terms of fever and abdominal pain. CRP values continued to improve with treatment (Figure 4). A follow-up MRI of the abdomen two weeks after starting treatment demonstrated hepatosplenomegaly with multiple splenic lesions, which were regressing in size. The previously noted small ill-defined hepatic lesions and the right renal lesion had resolved completely. Findings were impressive for the regression of the disease, thereby supporting our diagnosis of visceral bartonellosis."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bartonellosis"
+    ],
+    "icd10": [
+      "A44"
+    ],
+    "stated": "bartonellosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

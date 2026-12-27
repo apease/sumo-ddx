@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5037093",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5037093/",
+    "title": "Diagnosis of colonic amebiasis and coexisting signet-ring cell carcinoma in intestinal biopsy.",
+    "authors": [
+      "Grosse A"
+    ],
+    "journal": "World journal of gastroenterology",
+    "year": 2016,
+    "doi": "10.3748/wjg.v22.i36.8234",
+    "pmid": "27688666",
+    "pmcid": "PMC5037093"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Grosse A. Diagnosis of colonic amebiasis and coexisting signet-ring cell carcinoma in intestinal biopsy. World journal of gastroenterology. 2016. doi:10.3748/wjg.v22.i36.8234. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 35-year-old woman presented to our hospital with diarrhea, right-lower-quadrant abdominal pain and cramps of two months’ duration. The patient gave a travel history to Nepal where she had studied for one year prior to presentation. Her medical history was otherwise unremarkable; in particular, she had no family history of chronic idiopathic inflammatory bowel disease.",
+    "Laboratory tests revealed normocytic anemia (hemoglobin 105 g/L, hematocrit 0.34 L/L, and erythrocytes 3.70 T/L), with low vitamin B-12 (130 ng/L), high serum iron (35.3 μmol/L), significantly increased serum ferritin (1042 μg/L) and normal transferrin, as well as neutrophilic leukocytosis (leukocytes 11.52 G/L and neutrophils 9.30 G/L). Magnetic resonance imaging (MRI) showed mural thickening of the ileocecum and the appendix, which was interpreted as being inflammatory in nature (Figure 1); there was no evidence of an abscess. MRI also disclosed a nonhomogeneous, cystic mass of the left ovary that measured 7.9 cm in diameter. Gastroscopy and proctoscopy including anorectal examination were inconspicuous. Colonoscopy revealed multiple ulcerations and up to 10 well-circumscribed, ulcerated, tumor-like masses, separated by normal mucosa, in the ascending colon (Figure 2A and B). The masses were livid-colored at the periphery and necrotic at the center, and these masses ranged in size from 8 mm to 33 mm in diameter. A similar, but larger (4.5 cm in diameter) and more solid lesion was found at the ileocecal valve involving the adjacent cecum and the appendix (Figure 2C and D). These endoscopic manifestations were considered to be inconclusive. While the ulcerated lesions were found to be atypical of Crohn’s disease, differential diagnoses included tuberculosis, lymphoma and carcinoma.",
+    "Microscopically, the masses in the ascending colon consisted of necrosis with large amounts of cell debris, desquamated epithelial cells and neutrophils, and extensive inflammatory tissue reaction in the absence of malignancy. Both in the debris and in the submucosal tissues there was evidence of periodic acid-Schiff (PAS)-positive amebas that displayed characteristic features of the invasive pathogen with ingested erythrocytes (Figure 3A-D). Because of the absence of malignancy, the masses in the ascending colon were considered to be amebomas, a complication of chronic amebic disease. Microscopic examination (hematoxylin-eosin and immunohistochemical stains) of biopsy specimens from the ileocecal valve showed amebas intermixed with signet-ring cells infiltrating the submucosa (Figure 3E-J). The CK 7, CK 20 and CDX-2 positive tumor cells, which stained negative with neuroendocrine markers, demonstrated preserved expression of the mismatch-repair proteins MLH1, PMS2, MSH2 and MSH6, indicating a microsatellite stable phenotype of carcinoma."
+  ],
+  "reveal": [
+    "The pre-operative patient work-up included computed tomographic imaging of the chest and upper abdominal region, which revealed no extraintestinal manifestations of amebiasis, and explorative laparoscopy (Figure 4A and B) along with cytological examination of and biopsies from the peritoneum, which showed peritoneal carcinomatosis. After treatment with metronidazole, the patient underwent chemotherapy. Four months after diagnosis, right-sided hemicolectomy, omentectomy and Douglas-resection with hysterectomy and bilateral salpingo-oophorectomy were performed. Gross pathology of the surgical specimens showed tumor involvement of the cecum, the appendix and the ileocecal valve (Figure 5A). Metastases were found in the regional lymph nodes, the ovaries (Figure 5B), the fallopian tubes, the peritoneum, the omentum and the diaphragm. The biopsy-based diagnosis of signet-ring cell adenocarcinoma was confirmed by histology of the resected specimens (Figure 6A-F)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Amebiasis"
+    ],
+    "icd10": [
+      "A06",
+      "A064",
+      "A065"
+    ],
+    "stated": "amebiasis",
+    "mesh_major": [
+      "Carcinoma, Signet Ring Cell",
+      "Dysentery, Amebic",
+      "Intestines"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6634949",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6634949/",
+    "title": "Secondary lymphedema of limbs and chikungunya fever.",
+    "authors": [
+      "Marques MA",
+      "Milhomens ALM",
+      "Vieira JM",
+      "Cardoso FR",
+      "Guedes HJ"
+    ],
+    "journal": "Jornal vascular brasileiro",
+    "year": 2019,
+    "doi": "10.1590/1677-5449.190015",
+    "pmid": "31320883",
+    "pmcid": "PMC6634949"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Marques MA, Milhomens ALM, Vieira JM et al. Secondary lymphedema of limbs and chikungunya fever. Jornal vascular brasileiro. 2019. doi:10.1590/1677-5449.190015. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The patient was a 33-year-old, brown-skinned female, who sought care at a walk-in health center (HC) with a history of fever (> 39 °C), shivering, asthenia, nausea, vomiting, rash affecting the face and trunk, headaches, a stiff neck in the morning, and symmetrical polyarthritis of small and large joints (hips, shoulder, knees, elbows, fingers and toes). A blood test revealed leukopenia (2,190 leukocytes/µL) and elevated hematocrit (56%), probably caused by hemoconcentration secondary to dehydration. The patient was discharged from the HC with instructions to rest and take analgesics (paracetamol) and anti-inflammatories (naproxen), if needed for joint pain. Fifteen days later, she presented at the Rheumatology Service run by the Hospital Universitário Pedro Ernesto, Universidade do Estado do Rio de Janeiro (UERJ), complaining of exacerbation of the arthralgia and edema involving upper and lower limbs, despite regularly taking the medication prescribed, preventing her from working and practicing sport (muay thai). At this point, the patient no longer had fever or rash and was medicated with a combination of paracetamol-codeine and nimesulide. Around 7 days later, she returned to the Rheumatology Service, complaining of worsened edema in the upper limbs, especially on the right, and persistent arthralgia."
+  ],
+  "reveal": [
+    "At this consultation, laboratory tests were ordered to investigate her acute symmetrical polyarthritis and a hypothesis of CF was ventured and confirmed by reactive serology (Chikungunya antivirus ELISA IgG - Euroimmun®, > 22 UR/mL). Since the patient’s upper limb edema continued to worsen, she was referred to the Angiology Service at the Hospital Universitário Pedro Ernesto, Universidade do Estado do Rio de Janeiro (UERJ) for assessment. Physical examination found progressive edema involving all four limbs, with no improvement in response to rest, a positive Stemmer sign, and right upper and lower limbs with greater volume than the contralateral limbs (Figure 1). After discussing the case in a team meeting, color Doppler ultrasonography of the deep venous system of the upper and lower limbs was requested, to rule out deep venous thrombosis, and semiquantitative lymphoscintigraphy of the upper and lower limbs was performed to guide physiotherapy. Lymphoscintigraphy (Figure 2) demonstrated slow lymph flow in upper and lower limbs, and collateral lymph flow in the left leg and popliteal lymph node. The patient was referred to the Physiotherapy Service for complex physiotherapy."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Chikungunya"
+    ],
+    "icd10": [
+      "A920"
+    ],
+    "stated": "chikungunya",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

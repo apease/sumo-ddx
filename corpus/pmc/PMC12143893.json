@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12143893",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12143893/",
+    "title": "Povidone-Iodine as an Adjuvant Therapy for Refractory Gonorrhea Keratoconjunctivitis: A Case Report.",
+    "authors": [
+      "Albear S",
+      "LoBue S",
+      "Cooley A",
+      "Brandenburg T",
+      "Friedes R",
+      "Park J"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.83676",
+    "pmid": "40486383",
+    "pmcid": "PMC12143893"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Albear S, LoBue S, Cooley A et al. Povidone-Iodine as an Adjuvant Therapy for Refractory Gonorrhea Keratoconjunctivitis: A Case Report. Cureus. 2025. doi:10.7759/cureus.83676. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 47-year-old man with a medical history of coronary artery disease, hypertension, and hyperlipidemia presented to the emergency department with bilateral (OU) eye discharge and hyperemia for three days. The patient went to an urgent care center three days prior and was started on polymyxin B sulfate and trimethoprim (polytrim) eye drops with no improvement.",
+    "The patient denied any contact with individuals with eye redness or discharge. He denied a history of sexually transmitted illnesses (STI). However, the patient had multiple sexual encounters with women and reported using barrier protection inconsistently. He denied smoking, alcohol, or illicit drug use.",
+    "On day one of our examination, Snellen visual acuity was 20/200 in the right eye (OD) and 20/400 in the left eye (OS). Intraocular pressure was 16 mmHg OD and 17 mmHg OS. On external exam, copious purulent discharge and non-tender palpable preauricular lymph nodes were noted bilaterally (Figure 1).",
+    "An external eye exam was notable for mild swelling and hyperemic lid margins bilaterally. Slit-lamp examination was remarkable for 4+ bulbar and palpebral injection OU, tarsal conjunctival papillae OU, diffuse superficial punctate keratitis (SPK) OD, and a large epithelial defect OS (Figure 2).",
+    "No anterior chamber inflammation was noted. Both eyes had a normal fundus exam without vitritis or macular lesions (Figure 3).",
+    "His vital signs were within normal limits. The patient was hospitalized and started on intravenous (IV) ceftriaxone 1 g every 12 hours, 1 g azithromycin po, moxifloxacin drops every hour, and erythromycin ointment three times a day. On day three of presentation, his epithelial defect OS remained unchanged, and 30% peripheral corneal thinning developed OS. The patient continued to exhibit mucopurulent discharge OU."
+  ],
+  "reveal": [
+    "A bacterial culture of the purulent conjunctival discharge subsequently returned positive for gonococcal gonorrhea. Additional testing for HIV and syphilis was negative.",
+    "Five percent ophthalmic povidone-iodine drops were instilled into both eyes, including the conjunctival fornices. His eyelashes were scrubbed with cotton swabs soaked in 5% ophthalmic povidone-iodine. The solution was left in place for one minute, and a saline lavage was subsequently used to thoroughly flush the eye. The next day, his ocular discharge resolved bilaterally, and his corneal defect and thinning had improved by roughly 10% (Figure 4A).",
+    "Two days after povidone-iodine treatment, the corneal defect and thinning improved by 60% (Figure 4B). By day seven of the presentation, the epithelial defect completely healed, corneal thinning resolved, and visual acuity improved to 20/30 OD and 20/50 OS (Figure 4D). IV ceftriaxone, po azithromycin, and topical moxifloxacin and erythromycin were stopped after seven days of treatment.",
+    "The patient was educated on safe sexual behavior. The patient was also asked to discuss his STI status with his partners so they could receive appropriate treatment."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Gonorrhea"
+    ],
+    "icd10": [
+      "A54"
+    ],
+    "stated": "gonorrhea",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

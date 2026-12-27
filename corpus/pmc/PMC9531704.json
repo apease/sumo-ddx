@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9531704",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9531704/",
+    "title": "Bullous Pemphigoid Complicated by Sepsis.",
+    "authors": [
+      "Shah D",
+      "Shah A",
+      "Nguyen VS",
+      "Falgiani M",
+      "Ganti L"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.28765",
+    "pmid": "36211099",
+    "pmcid": "PMC9531704"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Shah D, Shah A, Nguyen VS et al. Bullous Pemphigoid Complicated by Sepsis. Cureus. 2022. doi:10.7759/cureus.28765. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The patient is a 38-year-old female with a past medical history of BP, lupus, epilepsy, asthma, granulomatosis with polyangiitis, and chronic obstructive pulmonary disease who presented to the emergency department via emergency medical services (EMS) with complaints of nausea and vomiting. She reported that nausea and vomiting started two days ago and have been gradually worsening since, with eight episodes of vomiting on the date of presentation. She was given ondansetron by EMS en route with minimal improvement. She also reported fever, diffuse abdominal pain, generalized weakness, and blisters on her left forearm. She denied urinary symptoms, diarrhea, chest pain, shortness of breath, cough, numbness, tingling, or other associated symptoms. She reported that her current symptoms were similar to the prior exacerbations of BP, which typically require admission for intravenous antibiotics due to her inability to tolerate oral intake. She reported being seen the day before for similar symptoms and being discharged on oral antibiotics. However, she had been unable to tolerate eating or drinking, or taking her antibiotics by mouth. She stated that she does not take steroids at home due to concern for avascular necrosis.",
+    "On examination, her vital signs were notable for tachycardia to 108 beats per minute but otherwise were within normal limits. Her examination was remarkable for a 5 cm × 4 cm bullous lesion on her left forearm with some surrounding erythema but no streaking. There were several smaller bullae surrounding the larger lesion (Figure 1).",
+    "The remainder of her physical examination was notable for some diffuse abdominal tenderness without rebound or guarding. Her workup was remarkable for an elevated white blood cell count of 17.2 × 103cells/uL, elevated erythrocyte sedimentation rate of 46 mL/h, and an elevated C-reactive protein of 2.6 mg/L. Computed tomography of the abdomen and pelvis with contrast was remarkable for an incidental hypodensity seen within the left adnexal/ovarian region which may be reflective of a cyst. Pelvic ultrasound was negative for ovarian pathology."
+  ],
+  "reveal": [
+    "Due to concern for sepsis, blood cultures were obtained and the patient was started on vancomycin, clindamycin, and intravenous fluids and was admitted to the hospitalist service for further management of sepsis and failure of outpatient therapy. In the hospital, the patient's bullae drained spontaneously and she was started on methylprednisone and clobetasol for her BP flare. She was also given ondansetron and acetaminophen-hydrocodone for her nausea, vomiting, and pain. Through the duration of her hospitalization, the patient reported improvement of her symptoms and two days later was discharged to home on doxycycline, prednisone, and clobetasol. She was given outpatient follow-up with her primary care physician and rheumatology."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Sepsis"
+    ],
+    "icd10": [
+      "A40",
+      "A41"
+    ],
+    "stated": "sepsis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

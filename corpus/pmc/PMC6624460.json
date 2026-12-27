@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6624460",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6624460/",
+    "title": "A Rare Complication of Oropharyngeal Tularemia: Dacryocystitis.",
+    "authors": [
+      "Köse HC",
+      "Hoşal MB"
+    ],
+    "journal": "Turkish journal of ophthalmology",
+    "year": 2019,
+    "doi": "10.4274/tjo.galenos.2018.96337",
+    "pmid": "31245979",
+    "pmcid": "PMC6624460"
+  },
+  "license": {
+    "spdx": "CC-BY-2.5",
+    "url": "https://creativecommons.org/licenses/by/2.5/",
+    "attribution": "Köse HC, Hoşal MB. A Rare Complication of Oropharyngeal Tularemia: Dacryocystitis. Turkish journal of ophthalmology. 2019. doi:10.4274/tjo.galenos.2018.96337. Licensed under CC-BY-2.5. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 33-year-old man presented to our clinic with complaints of watering, redness, and purulent discharge in the right eye. The patient reported seeing a physician a year earlier in Georgia due to fatigue, nausea, vomiting, and diarrhea. After his diarrhea and vomiting had resolved, he had swelling of the lymph nodes on the right side of the neck."
+  ],
+  "reveal": [
+    "After returning to Turkey for treatment, he had received cephalosporin and penicillin for suspected pharyngitis. When night sweating and weight loss were added to his complaints, he had presented to another hospital where his treatment was changed to amoxicillin-clavulanic acid 1 g 3 times a day and ciprofloxacin 750 mg twice a day, and incisional drainage was performed on the lymph nodes of his neck. When his symptoms failed to resolve completely, he had presented to the department of infectious diseases of a different university hospital. Serum agglutination test was positive for F. tularensis at a titer of 1/1280 and he was prescribed streptomycin 1 g per day for 9 days followed by 1 g twice a day for 5 days for a total of 14 days, followed by doxycycline 100 mg twice a day for 1 week. Ultrasound examination of the neck had revealed multiple abscesses in the right submandibular region and pathological lymph nodes including multiple calcifications in the right cervical chain, while magnetic resonance imaging of the neck showed retropharyngeal abscess narrowing right nasopharynx and oropharynx and submandibular lymphadenopathies (LAP) including cystic and necrotic areas (Figure 1). He reported that the LAPs had resolved after a few months with no recurrence, but complaints of watering, swelling in the lacrimal sac area, hyperemia, and pain in the right eye developed a few weeks later. The patient presented to our clinic with recurrent swelling around the lacrimal sac, hyperemia, and purulent discharge.",
+    "On examination his best corrected visual acuity was 20/20 in both eyes. Intraocular pressure measured by automatic tono-pneumometry was 15 mmHg in each eye. On slit-lamp examination, epiphora was noted in the right eye and the left eye was normal. There was swelling in the area of the right lacrimal sac (Figure 2). Fundus examination was normal in both eyes. In nasolacrimal lavage, the patient’s right nasolacrimal duct was occluded and the common canaliculus was patent. Discharge of purulent material from the right lower punctum was noted after lavage. A sample of the purulent discharge was collected and sent to the microbiology laboratory for culturing and the patient was started on oral amoxicillin-clavulanic acid 1 g twice a day and topical ciprofloxacin drops 4 times a day. Antibiotherapy was discontinued because the culture was negative. Consultation from the otorhinolaryngology (ENT) department was requested to rule out any intranasal pathology. The patient underwent ENT examination, followed by nasal endoscopic examination. In addition, to rule out intranasal pathologies that may present an obstacle to surgery, the paranasal sinuses were examined using computed tomography. No intranasal pathologies were detected in ENT evaluation. Dacryocystorhinostomy surgery was recommended to the patient, but he refused the procedure."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Tularemia"
+    ],
+    "icd10": [
+      "A21"
+    ],
+    "stated": "pharyngitis",
+    "mesh_major": [
+      "Dacryocystitis",
+      "Eye Infections, Bacterial",
+      "Francisella tularensis",
+      "Lacrimal Duct Obstruction",
+      "Oropharynx",
+      "Pharyngitis",
+      "Tularemia"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

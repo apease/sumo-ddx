@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12712784",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12712784/",
+    "title": "NXP-2-positive polymyositis associated with scrub typhus.",
+    "authors": [
+      "Raman R",
+      "Nagaraju S",
+      "Prabhu MM",
+      "Rao S"
+    ],
+    "journal": "BMJ case reports",
+    "year": 2025,
+    "doi": "10.1136/bcr-2024-263782",
+    "pmid": "40659376",
+    "pmcid": "PMC12712784"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Raman R, Nagaraju S, Prabhu MM et al. NXP-2-positive polymyositis associated with scrub typhus. BMJ case reports. 2025. doi:10.1136/bcr-2024-263782. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A woman in her 30s presented to a tertiary care hospital with a 20-day history of progressively worsening proximal muscle weakness and pain, predominantly affecting her lower limbs, along with fever. The weakness initially began in her lower limbs, making it difficult for her to rise from a squatting position or climb stairs. Subsequently, the weakness involved her upper limbs, causing difficulty with performing overhead activities. She had no distal muscle weakness or cranial nerve involvement. Additionally, she complained of dysphagia for 4 days."
+  ],
+  "reveal": [
+    "A month prior, she had high-grade fever with chills, for which she was diagnosed and treated for scrub typhus at another tertiary care facility. She had no history of gastrointestinal complaints, joint pain, rash, cough or breathlessness. General examination revealed tachycardia, non-pitting oedema in both lower limbs and oral candidiasis. There was no evidence of eschar. Neurological assessment showed reduced muscle power (Grade 2/5) in the arms, thighs and neck muscles, while distal muscle strength remained intact. Higher mental function was normal and cranial nerve examination revealed no abnormalities. Motor system evaluation showed normal muscle bulk and tone, with preserved deep tendon reflexes. Sensory system examination showed no deficits. The rest of the systemic examination was unremarkable."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Typhus"
+    ],
+    "icd10": [
+      "A75"
+    ],
+    "stated": "scrub typhus",
+    "mesh_major": [
+      "Polymyositis",
+      "Scrub Typhus"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

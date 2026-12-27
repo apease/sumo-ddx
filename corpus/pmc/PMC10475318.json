@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10475318",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10475318/",
+    "title": "A Case Report of Enteric Fever Caused by Consumption of Lettuce.",
+    "authors": [
+      "Salih N",
+      "Ullah I",
+      "Ullah H",
+      "Ghani N",
+      "Ihtisham M"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.42948",
+    "pmid": "37667726",
+    "pmcid": "PMC10475318"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Salih N, Ullah I, Ullah H et al. A Case Report of Enteric Fever Caused by Consumption of Lettuce. Cureus. 2023. doi:10.7759/cureus.42948. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 29-year-old male farmer was admitted to the hospital with abdominal pain, appetite loss, and diarrhea as his main complaints for the last 2 weeks. The patient was hospitalized after presenting with heat, abdominal pain, loss of appetite, watery diarrhea, back pain, and generalized body aches over the previous 2 weeks. The patient has been farming in an area where manure has been used as fertilizer for the past 12 years. In the past, he had grown vegetables and crops in animal manure. After eating lunch at roughly 3 p.m., the patient started experiencing diarrhea at midnight. The symptoms did not improve after treatment with antidiarrheal and antipyretics for a few days."
+  ],
+  "reveal": [
+    "After worsening symptoms, he was transported to the hospital and was diagnosed with probable enteric fever based on his medical history, which revealed poor hygiene, fever, gastrointestinal pain, and lettuce consumption. His financial situation makes it clear that he must utilize animal manure to grow vegetables and other crops more quickly because he cannot purchase artificial fertilizers.",
+    "The patient grew lettuce this season since he loved it so much. The vegetables had recently become ripe enough to be sliced, eaten, or sold. He brought home some of the lettuce from work one day. He ate it for dinner, but after it had been left out in an open space within the house for a few days. Within 12 hours of consumption, the farmer exhibited the aforementioned clinical signs. We decided to identify the disease type through laboratory investigations and diagnostic criteria after the patient stated, \"I had reason to believe typhoid fever because the lettuce I ate was grown on animal manure and not washed with fresh water after keeping it at home for some days.\"",
+    "Physical examination revealed a high-grade fever (105.4°F) (reference range: 98.6°F), a coated tongue, mild dehydration, heart palpitations, a heart rate of 112 beats per minute (reference range: 60-100 beats per minute), a breath rate of 14 breaths per minute (reference range: 12-16 breaths every minute), and a blood pressure reading of 118/78 mmHg (reference range: 120/80 mmHg). The results of the remaining tests were uneventful. Blood cultures were obtained and other laboratory investigations were performed. Table 1 lists the results of the laboratory investigations.",
+    "No malaria parasites were found in the thick and thin peripheral blood smear examination. An ultrasonographic examination of the abdomen and pelvis was done to rule out any local complication which was unremarkable. Laboratory investigations revealed lymphopenia and a decreased white blood cell count. The patient received paracetamol for fever and metronidazole for diarrhea and prevention of pseudomembranous colitis. The patient recovered within 7 days, and none of his relatives had the same symptoms.",
+    "On admission, ciprofloxacin 500 mg was started twice daily for 7 days to treat typhoid by suppressing the growth of S. Typhi DNA topoisomerase and DNA gyrase. Paracetamol 500 mg was administered three times daily for 7 days starting on the same day to reduce the temperature by preventing prostaglandin E2 secretion, which increases heat secretion and decreases heat loss. Most of the patient's symptoms disappeared after 6 to 7 days, except for a low-grade fever that was still present. Seven days after the order for blood culture, a blood culture report was also obtained. The culture report showed S. Typhi isolation after 7 days, which was sensitive to azithromycin, amikacin, imipenem, and ciprofloxacin. The culture report also reported resistance to cefoperazone/sulbactam, co-trimoxazole, cefixime, cefotaxime, and amoxicillin. The patient was hospitalized, treated for typhoid fever, and sent home with the necessary medication. On follow-up after 2 weeks, the patient was doing fine."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "EntericFever"
+    ],
+    "icd10": [
+      "A01"
+    ],
+    "stated": "enteric fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

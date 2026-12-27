@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8749146",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8749146/",
+    "title": "Dengue 2 serotype and yellow fever coinfection.",
+    "authors": [
+      "Gehrke F",
+      "Cardoso Gois K",
+      "da Costa Alves Aguiar Reis B",
+      "Zorello Laporta G",
+      "Affonso Fonseca FL"
+    ],
+    "journal": "Access microbiology",
+    "year": 2021,
+    "doi": "10.1099/acmi.0.000300",
+    "pmid": "35024560",
+    "pmcid": "PMC8749146"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Gehrke F, Cardoso Gois K, da Costa Alves Aguiar Reis B et al. Dengue 2 serotype and yellow fever coinfection. Access microbiology. 2021. doi:10.1099/acmi.0.000300. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The patient is from the municipality of São Bernardo do Campo and was admitted to a public hospital of the same city in July 2018, showing clinical symptomatology compatible with an arbovirus: fever, myalgia and headache.",
+    "Biochemical, serological and molecular tests were requested to detect arboviruses."
+  ],
+  "reveal": [
+    "Serum RNA was extracted using the QIAamp Viral RNA Mini kit (Qiagen, Hilden, Germany), and the RNA was then converted into cDNA using the QuantiNova Reverse Transcription kit (Qiagen, Hilden, Germany) and multiplex qRT-PCR composed of two platforms to determine the virus (platform A: four viral serotypes of dengue, yellow fever, Zika, chikungunya; and platform B: Mayaro, Rocio, St Louis and West Nile) was performed in an ABI 7500 thermal cycler. Primers and probes were designed with the assistance of the IDT First Design program (PrimerQuest program, IDT, Coralville, IA, USA).",
+    "Laboratory tests revealed a leukocytosis of 20.9 103 mm−3, an increase in direct bilirubin of 0.9 mg dl−1, alanine aminotransferase (ALT) of 68 μ l−1, aspartate transaminase (AST) of 60 μ l−1, gamma-glutamyl transferase (GGT) of 301 μ l−1 and C-reactive protein (C-PR) of 240.59 mg dl−1 (Table 1). Haemoculture and urine cultures were both negative. Serology for hepatitis B, C and HIV I and II were all negative, while IgG was positive for toxoplasmosis, cytomegalovirus and Epstein–Barr virus. Rapid antibody tests for dengue (IgM and IgG) and viral protein NS1 were negative, while the test for YFV IgM was inconclusive. In multiplex qRT-PCR, genetic material from DENV2 and YFV was detected.",
+    "The patient was hospitalized for 15 days, during which time he was given 0.9 % saline and 1.0 g of novalgine; hepatic enzyme stabilization occurred and clinical recovery was observed; there was no sequel."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "YellowFever"
+    ],
+    "icd10": [
+      "A95"
+    ],
+    "stated": "yellow fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

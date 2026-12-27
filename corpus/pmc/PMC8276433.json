@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8276433",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8276433/",
+    "title": "Erysipelas of the right arm due to Bordetella trematum: a case report.",
+    "authors": [
+      "Lacasse M",
+      "Inyambo K",
+      "Lemaignen A",
+      "Mennecart M",
+      "Gensburger S",
+      "Valentin AS",
+      "Bernard L",
+      "Fougère B"
+    ],
+    "journal": "Journal of medical case reports",
+    "year": 2021,
+    "doi": "10.1186/s13256-021-02896-1",
+    "pmid": "34253232",
+    "pmcid": "PMC8276433"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Lacasse M, Inyambo K, Lemaignen A et al. Erysipelas of the right arm due to Bordetella trematum: a case report. Journal of medical case reports. 2021. doi:10.1186/s13256-021-02896-1. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "An 88-year-old Caucasian male patient had a history of chronic kidney failure, stress angina with quadruple coronary bypass surgeries, removal of multiple skin carcinomas, and chronic lymphocytic leukemia treated for a year by chloraminophene in 2012."
+  ],
+  "reveal": [
+    "This former carpenter, who normally lived alone, presented himself to emergency unit for repeated falls and erythematous edema of the right arm since 3 days suggesting erysipelas (Fig. 1). On admission, his temperature was 39.7 °C, his pulse was at 107 beats per minute, and blood pressure was 131/54 mmHg. He presented erysipelas of the right arm with edema and without any adenopathy. There was no other clinical sign at admission. The blood test found leukocytes at 156 × 109/L consisting of 12.8 × 109/L neutrophils and 140 × 109/L lymphocytes, serum biochemical analysis with creatinine level at 160 µmol/L, hyperkalemia at 5.3 mmol/L, and elevated C-reactive protein (CRP) at 271 mg/L. One set of blood culture was collected from a peripheral access prior to administration of amoxicillin, and the patient was transferred to the geriatric unit. Aerobic blood culture grew with small, gray, shiny, rounded colonies in polyvitex and blood agar plate (Fig. 2a, b), which were Gram-negative coccobacilli (Fig. 2c) after 18 h at 35° CO2 on conventional medium. B. trematum was identified using matrix-assisted laser desorption ionization time-of-flight mass spectrometry (MALDI-TOF MS) and confirmed by 16S ribosomal RNA sequencing (Additional file 1). Another blood culture was performed 2 days after the first one and while taking antibiotic therapy and was negative. No additional tests were carried out. Diagnosis of thrombosis was eliminated by venous ultrasonography and Doppler of his right arm.",
+    "After a multidisciplinary meeting involving geriatricians, infectious diseases specialists, and microbiologists, antibiotic therapy was changed to ceftazidime 1 g per day for 10 days after a charging dose of 2 g, slow intravenous, according to susceptibility testing (Table 2) and renal function at that time. The clinicobiological evolution was rapidly favorable. The patient was discharged from hospital and referred to hematologists on the basis of white blood cell count, and finally, the chemotherapy by chloraminophene was resumed. He was rehospitalized for depression the next month, at which point his arm was totally healed. At the last follow-up, 6 months after the first symptoms, the patient was in good health and has not had any recurrence of infection."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Erysipelas"
+    ],
+    "icd10": [
+      "A46"
+    ],
+    "stated": "erysipelas",
+    "mesh_major": [
+      "Bacteremia",
+      "Bordetella",
+      "Erysipelas"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

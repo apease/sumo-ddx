@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9946370",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9946370/",
+    "title": "Acute Kidney Injury Associated With Cholera.",
+    "authors": [
+      "Qasem A",
+      "Rabbani SA"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.34101",
+    "pmid": "36843768",
+    "pmcid": "PMC9946370"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Qasem A, Rabbani SA. Acute Kidney Injury Associated With Cholera. Cureus. 2023. doi:10.7759/cureus.34101. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 20-year-old Asian male presented to Ibrahim Bin Hamad Obaidallah Hospital, Ras Al Khaimah, United Arab Emirates, on 24th March 2022 with abdominal pain and multiple watery diarrhea episodes for the last 24 hours. The patient had nausea and multiple episodes of vomiting and denied blood in stools or any drug or antibiotic intake. He had no history of smoking or alcohol. However, the patient recently traveled to Bangladesh. On examination, the patient was alert and oriented but looked dehydrated. His blood pressure was 85/56 mmHg with tachycardia. The lungs were clear, with an oxygen saturation of 98% and a respiratory rate of 17 breaths/minute. The abdomen was soft and distended with normal bowel sounds.",
+    "Initial laboratory investigations revealed neutrophilic leukocytosis (neutrophil count 40 x 103/mcL), hemoconcentration (hemoglobin 18.8 g/dL, hematocrit level 54.3%), metabolic acidosis (pH of 7.1), low bicarbonate (8.9 mmol/L), hyponatremia (sodium 124 mmol/L), hypokalemia (potassium 2.9 mmol/L), elevated serum creatinine (438 µmol/L) and urea (16.2 mmol/L), reduced eGFR (15.6 mL/min), and rhabdomyolysis (creatinine kinase 6,094 IU/L, alanine transaminase (ALT) 83 IU/L and aspartate aminotransferase (AST) 153 IU/L). Furthermore, other biomarkers, C - reactive protein (174.5 mg/L) and procalcitonin (20.5 µg/L), were elevated. Urinalysis revealed proteinuria (urine protein of 4+) and hematuria (red blood cells of 8-10/high power field and hemoglobin of 3+). Chest radiograph and ultrasound abdomen were unremarkable (Figure 1). Ultrasound revealed that both left and right kidneys were of normal shapes and sizes with no calculi or back-pressure changes.",
+    "Aggressive intravenous hydration was initiated with normal saline along with potassium chloride. Sodium chloride 0.9% was given at a variable rate according to the patient's response. Intravenous fluid rates ranged from 500 ml/h at first presentation with severe dehydration status to 83 ml/h during recovery. Intravenous potassium chloride supplementation was added to sodium chloride to correct mild hypokalemia. Additionally, the patient was given ceftriaxone and doxycycline. A urinary catheter was inserted, but no urine output was obtained. Renal function deteriorated further with worsening azotemia and persistent metabolic acidosis. Pre-renal acute kidney injury secondary to severe volume depletion was suspected. On day 3 of admission (26th March 2022), a femoral catheter was inserted, and the patient was initiated on intermittent hemodialysis with no ultrafiltration using K2 dialysate fluid and a dialyzer size of 1.8 m2.",
+    "Consequently, the patient received five dialysis sessions, and laboratory investigations showed a decrease in serum creatinine and urea levels with normal electrolytes. The patient was stable after each session of hemodialysis."
+  ],
+  "reveal": [
+    "In the meantime, stool culture was positive for Vibrio cholerae on 28th March 2022. On 9th April 2022, after 17 days of hospitalization, the patient's symptoms were entirely resolved, and he was discharged."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Cholera"
+    ],
+    "icd10": [
+      "A00"
+    ],
+    "stated": "vibrio cholera",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

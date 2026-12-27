@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7310367",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7310367/",
+    "title": "Clinical repercussions of Glanders (Burkholderia mallei infection) in a Brazilian child: a case report.",
+    "authors": [
+      "Santos Júnior ELD",
+      "Moura JCR",
+      "Protásio BKPF",
+      "Parente VAS",
+      "Veiga MHND"
+    ],
+    "journal": "Revista da Sociedade Brasileira de Medicina Tropical",
+    "year": 2020,
+    "doi": "10.1590/0037-8682-0054-2020",
+    "pmid": "32578712",
+    "pmcid": "PMC7310367"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Santos Júnior ELD, Moura JCR, Protásio BKPF et al. Clinical repercussions of Glanders (Burkholderia mallei infection) in a Brazilian child: a case report. Revista da Sociedade Brasileira de Medicina Tropical. 2020. doi:10.1590/0037-8682-0054-2020. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "An 11-year-old boy from the outskirts of Aracaju, previously healthy, complained of strong chest pain that had started four days before his admission to the hospital. He was in constant close contact with families who owned horses.",
+    "At his first visit, chest radiography was performed but nothing was identified. The patient received bronchodilators and was sent home. Because his chest pain worsened, associated with the onset of dyspnea and fever, he sought emergency care again and was promptly admitted. An abrasion was observed in his left knee. Chest radiography was performed again and a mediastinal widening was observed (Figure 1). This suggested the hypothesis of increased cardiac area due to infectious pericarditis. Oxacilin and gentamicina were prescribed as initial treatment.",
+    "The patient underwent significant clinical worsening; in addition to shock (was given vasoactive drugs), he experienced pericardial effusion and pneumonia with bilateral pleural effusion, (observed using chest computed tomography) (Figure 2).",
+    "Staphylococcus haemolyticus with multisensitive pattern on antibiotic susceptibility testing was found in the blood of the patient; therefore, treatment with oxacillin and gentamicin was continued. However, because the fever persisted and multiple abscesses appeared on his trunk, drainage was performed in the operating room, and the exudate was collected to prepare the bacterial culture."
+  ],
+  "reveal": [
+    "Subsequently, Burkholderia mallei was identified. Therefore, an intensive phase of the treatment was initiated with intravenously (IV) meropenem for 21 days, along with an eradication phase treatment with trimethoprim/sulfamethoxazole (TMP-SMX) IV for 21 days. Besides, TMP-SMX was given orally for an additional 9 weeks. At the end of the 12 weeks of treatment, the patient showed significant clinical improvement."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Glanders"
+    ],
+    "icd10": [
+      "A240"
+    ],
+    "stated": "burkholderia mallei",
+    "mesh_major": [
+      "Burkholderia mallei",
+      "Glanders"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

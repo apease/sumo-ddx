@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12783932",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12783932/",
+    "title": "Erythema Nodosum Leprosum Triggered by Herpes Simplex Infection: A Case Report.",
+    "authors": [
+      "Al-Anbagi U",
+      "Nashwan AJ",
+      "Al Hyassat S",
+      "Assaf FJ",
+      "Abdulmajeed HA",
+      "Mohamed AH"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.98854",
+    "pmid": "41523489",
+    "pmcid": "PMC12783932"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Al-Anbagi U, Nashwan AJ, Al Hyassat S et al. Erythema Nodosum Leprosum Triggered by Herpes Simplex Infection: A Case Report. Cureus. 2025. doi:10.7759/cureus.98854. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "History",
+    "A 44-year-old man with no chronic illnesses presented with a five-day history of sore throat and fever. He denies a history of cough, rhinorrhea, or shortness of breath. Three days later, he developed a facial rash, initially appearing on the left forehead, spreading to the right forehead, and subsequently involving the periorbital and maxillary regions. The lesions were raised, erythematous, painless, and non-pruritic, with the genital area and limbs spared. He denied mucosal involvement, visual disturbances, headache, back pain, joint pain, numbness, tingling, abdominal pain, diarrhea, or weight loss. He reported no prior history of similar eruptions, psoriasis, autoimmune disease, or leprosy, and no history of chronic skin lesions or limb numbness. There was no recent travel or sick contacts. He had no new medications or herbal use and no known allergies.",
+    "Examination",
+    "On presentation, the patient was alert and comfortable, not in distress. Vital signs were temperature 37°C, heart rate 89 beats per minute, respiratory rate 17 breaths per minute, blood pressure 117/60 mmHg, and SpO₂ 97% on room air. Dermatologic examination showed scattered erythematous papules and nodules of varying sizes, some with central necrosis, predominantly involving the face, including the forehead and cheeks. A notable lesion was present on the right cheek below the eye, with central necrosis and surrounding swelling, but without orbital pain (Figure 1).",
+    "Similar, though less prominent, lesions were scattered on the arms, chest, and legs, with the genital area spared. All lesions were painless and non-pruritic. Chest auscultation was clear bilaterally with no crackles, and cardiovascular examination revealed normal S1 and S2 and no murmurs. Abdominal examination was soft, non-tender, and no organomegaly; neurological examination was unremarkable, with no thickened or palpable peripheral nerves.",
+    "Management and hospital course",
+    "Initial laboratory investigations revealed leukocytosis with neutrophilia, mild anemia, transaminitis, and elevated CRP, while initial viral antigen tests were negative (Table 1). The patient was admitted as a possible case of neutrophilic dermatosis, monkeypox (MPOX), drug eruption, or ENL, and placed in an isolation room. Full viral serologies were sent. Empirical antibiotic therapy with ceftriaxone 2 g daily was initiated. Initial radiological evaluation, including chest X-ray and abdominal ultrasound, was unremarkable except for fatty liver changes (Figures 2, 3)."
+  ],
+  "reveal": [
+    "The following day, viral serology showed positive IgM for herpes simplex virus, indicating an acute infection. Based on infectious disease team advice, antibiotics were escalated to piperacillin-tazobactam 4.5 g every 8 h, along with vancomycin 1 g every 8 h. The dermatology team recommended a biopsy of the lesion to confirm the diagnosis. Subsequent imaging included CT of the face, which demonstrated right periorbital (pre-septal) soft tissue thickening without abscess or infraorbital extension, and multiple bilateral subcentimeter cervical and left parotid enhancing lymph nodes (Figure 4).",
+    "MRI of the neck and salivary glands revealed multilevel bilateral prominent lymph nodes (Figure 5), primarily in the parotid, submandibular, supraclavicular, and left jugulodigastric regions, with central cystic necrosis in some nodes (Figure 6).",
+    "An excisional biopsy of the facial nodule was performed. Microscopically, the punch biopsy showed dermal non-necrotizing granulomas with periadnexal and perineural distribution. Wade-Fite and Ziehl-Neelsen special stains are positive for leprosy, lepromatous type (Figures 7, 8).",
+    "The final diagnosis was lepromatous leprosy with erythema nodosum leprosum, likely triggered by acute herpes simplex virus infection and complicated by secondary facial cellulitis. Herpes simplex virus IgM serology was positive, alternative ENL triggers were excluded, and the temporal overlap between acute HSV infection and ENL onset supports a causal association (Table 2) .",
+    "The patient completed a 10-day course of intravenous antibiotics. Anti-leprosy therapy was delayed until discharge due to deranged liver function tests. At discharge, inflammatory markers had normalized, AST was normal, and ALT was near normal. He was prescribed dapsone 100 mg daily, clofazimine 50 mg daily, rifampicin 600 mg monthly, clofazimine 300 mg monthly, along with prednisolone 60 mg daily on a tapering protocol. At the six-day follow-up, the patient reported significant symptom resolution and no further lepra reactions. Regular follow-up has been scheduled to monitor treatment response and potential complications."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "HerpesSimplexInfection"
+    ],
+    "icd10": [
+      "B00"
+    ],
+    "stated": "herpes simplex virus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

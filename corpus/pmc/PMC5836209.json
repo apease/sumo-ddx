@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5836209",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5836209/",
+    "title": "Sevelamer-Induced Gastrointestinal Injury Presenting as Gastroenteritis.",
+    "authors": [
+      "Magee J",
+      "Robles M",
+      "Dunaway P"
+    ],
+    "journal": "Case reports in gastroenterology",
+    "year": 2018,
+    "doi": "10.1159/000486192",
+    "pmid": "29515344",
+    "pmcid": "PMC5836209"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Magee J, Robles M, Dunaway P. Sevelamer-Induced Gastrointestinal Injury Presenting as Gastroenteritis. Case reports in gastroenterology. 2018. doi:10.1159/000486192. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "An 81-year-old man with a history of ESRD and hypertension presented to our hospital for profuse watery diarrhea, non-bloody emesis, abdominal pain, and subjective fever to 104.3°F of 1 day duration. At the time of admission, his physical exam was absence of pain or distention. Stool culture and polymerase chain reaction (PCR) for Clostridium difficile were collected, computed topography (CT) of abdomen/pelvis was performed, and rehydration with 2 L normal saline was given. Stool cultures and PCR were negative for C. difficile. CT revealed bowel wall thickening involving the duodenum and proximal jejunum consistent with duodenitis and enteritis. He improved after 4 days of conservative management of rehydration with a total of 5 L normal saline and antiemetic therapy with Zofran."
+  ],
+  "reveal": [
+    "He was discharged home with presumed viral gastroenteritis.",
+    "He returned to our hospital 4 days later for continued watery diarrhea and non-bloody emesis since time of discharge. An extended workup to include serum B12 (789 pg/mL), folate (>20.0 ng/mL), serum iron (36 μg/dL), transferrin (147 mg/dL), iron-binding capacity (210 μg/dL), iron saturation (17%), ferritin (497 ng/mL), serum gliadin Ab IgA (0.2 ELISA units/mL), tissue transglutaminase Ab IgA (0.2 ELISA units/mL), erythrocyte sedimentation rate (55 mm/h), C-reactive protein (9.1 mg/dL), and stool culture (heavy normal fecal flora; negative for Campylobacter, Salmonella, Shigella, Escherichia coli 0157, EHEC, Aeromonas, Vibrio, Yersinia, and Plesiomonas), ova and parasites (negative), leukocytes (positive), and fat (slightly increased) was performed to rule out malabsorption syndrome, inflammatory condition, or infectious etiology. With the exception of fecal leukocytes, all studies were within normal limits or at the patient's baseline values compared to 1 year prior. An upper endoscopy was performed showing multiple non-obstructing duodenal ulcers oozing blood located from the bulb to the 3rd/4th portion of the duodenum. Tissue samples of ulcers were taken and sent for pathologic evaluation. Of note, the patient had not been prescribed NSAIDs and denied taking over-the-counter products prior to admission. He was started on Nexium 40 mg twice daily and Carafate 1 mg four times daily. He improved with these interventions and was discharged home after a 5-day hospital stay.",
+    "The patient returned to our hospital for the third time, within 3 days of discharge, with similar complaints of nausea, vomiting, fever, and excessive diarrhea that had worsened since time of discharge. However, at this time, he endorsed some bright red blood in his stool. Fecal occult blood test was performed and positive. He was started on empiric antibiotics of Levofloxacin and Flagyl 500 mg for 5 days and received 2 units of packed red blood cells for an acute drop in his hemocrit from 31.6 at previous admission to 21.3 at current admission. Repeat upper endoscopy and colonoscopy were performed. Upper endoscopy was not significantly changed from prior, showing similar ulcers as above that had improved when compared to previous admission. Colonoscopy demonstrated patchy erythematous mucosa in the distal and terminal ileum. At this time, our initial pathology reports from the duodenal biopsies obtained during his previous stay resulted. Unfortunately, they were inconclusive but suggested an underlying inflammation of the intestinal mucosa. The samples were then sent to the Joint Pathology Center (JPC) for a second option. The patient was started on Prednisone 40 mg taken once daily to address his idiopathic colitis. He improved after steroid administration and was discharged from the hospital with a 2-week supply of Prednisone 40 mg. He was instructed to follow up in our gastroenterology clinic in 1 month.",
+    "After discharge, the JPC contacted our hospital with their findings. Review of his duodenal biopsies showed basophilic coral-like nonbirefringent material with an internal “fish-scale” pattern suggestive of sevelamer deposition (Fig. 1). Given the patient was actively taking sevelamer carbonate for his ESRD, we concluded the patient most likely had sevelamer-induced duodenal ulceration. The patient's sevelamer prescription was discontinued and symptoms did not return after discontinuation. He continues to receive care at our facility. Repeat EGDs and colonoscopies since discharge have demonstrated complete resolution of all findings without new areas of inflammation."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Gastroenteritis"
+    ],
+    "icd10": [
+      "A09"
+    ],
+    "stated": "gastroenteritis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

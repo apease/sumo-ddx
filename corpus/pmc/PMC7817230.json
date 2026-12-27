@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7817230",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7817230/",
+    "title": "Diagnosis of Neonatal Herpes Simplex Infection from the Placenta.",
+    "authors": [
+      "Smith AE",
+      "McKenney A",
+      "Rabinowitz L",
+      "Das A"
+    ],
+    "journal": "Case reports in pediatrics",
+    "year": 2020,
+    "doi": "10.1155/2020/8898612",
+    "pmid": "33520322",
+    "pmcid": "PMC7817230"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Smith AE, McKenney A, Rabinowitz L et al. Diagnosis of Neonatal Herpes Simplex Infection from the Placenta. Case reports in pediatrics. 2020. doi:10.1155/2020/8898612. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The case was a female preterm infant with a gestational age of 25 1/7 weeks delivered by cesarean section (weight, 703 grams; length, 31 centimeter; and head circumference, 22 centimeters, appropriate for gestational age) for placental abruption. Membranes were ruptured for 5 days and 20 hours before delivery. The infant was admitted to the neonatal intensive care unit (NICU) and treated for respiratory distress via mechanical ventilation. The infant was initially intubated and received a dose of surfactant and extubated on day of life (DOL) 3 to continuous positive airway pressure (CPAP). The infant received antibiotics for the first 36 hours per protocol, for prolonged premature rupture of membrane (PPROM) of 6 days. Umbilical venous and arterial catheters were placed for vascular access. Maternal prenatal labs were negative, except for group B streptococcus testing, which was unknown, and the mother had no history of HSV.",
+    "The placenta was sent for pathological examination due to prematurity of the infant on DOL 1. The presence of subacute necrotizing inflammation with stromal cell necrosis on the placental pathological examination suggested the possibility of HSV infection. Besides, rare plasma cells were seen in the fetal inflammatory response, which included mononuclear cells. These changes indicated the ascending pattern of HSV infection with changes primarily within the umbilical cord and chorionic plate of the placenta (Figure 1)."
+  ],
+  "reveal": [
+    "Immunohistochemical staining for HSV 1 and 2 (Cell Marque rabbit polyclonal antibody) confirmed the presence of herpes simplex virus type 2 in the amniocytes and stromal cells of the cord and chorionic plate (Figure 2).",
+    "The pathologist notified the neonatologist regarding the positive result on DOL 5. At that time, the infant was stable on noninvasive ventilation, tolerating feeds well. Immediately, blood HSV polymerase chain reaction (PCR), HSV surface cultures, and HSV PCR of cerebrospinal fluid were sent on the baby, and the infant was started on intravenous (IV) acyclovir at 20 milligram/kilogram/dose every 12 hours. The HSV surface culture (from rectum swab) and blood HSV PCR was positive without any other symptomatic or laboratory abnormalities suggestive of any organ involvement. HSV PCR from the cerebrospinal fluid was negative. The infant was diagnosed with skin, eye, mucosa (SEM) neonatal HSV disease. The infant was treated with IV acyclovir for 14 days and then started on oral suppressive acyclovir therapy. The oral suppressive acyclovir was continued for seven and a half months since birth at a dose of 20 milligrams (mg) per kilogram (kg) twice daily. The acyclovir was then switched to valacyclovir (20 mg/kg) once daily and continued at 20 months of age. The dose was increased to twice daily when there was a skin breakout of lesions and lowered to once daily after the lesions were resolved.",
+    "Subsequently, the infant developed unrelated renal vein thrombosis complications and renal atrophy, which were managed accordingly. The infant developed cutaneous HSV lesions whenever valacyclovir was discontinued, even for a few days. The vesicles were mostly present over the lower abdomen, back, and lower extremities. Breakout lesions occurred at least 3 times over the last 6 months. When writing this report, the child was 20 months old, on valacyclovir, and had normal developmental milestones for corrected age. The growth pattern of the child is illustrated in Figure 3."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "HerpesSimplexInfection"
+    ],
+    "icd10": [
+      "B00"
+    ],
+    "stated": "herpes simplex virus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

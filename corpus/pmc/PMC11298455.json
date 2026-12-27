@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11298455",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11298455/",
+    "title": "Severe community-acquired pneumonia caused by Chlamydia abortus in China: a case report.",
+    "authors": [
+      "Yang QF",
+      "Shu CM"
+    ],
+    "journal": "Frontiers in medicine",
+    "year": 2024,
+    "doi": "10.3389/fmed.2024.1426577",
+    "pmid": "39104862",
+    "pmcid": "PMC11298455"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Yang QF, Shu CM. Severe community-acquired pneumonia caused by Chlamydia abortus in China: a case report. Frontiers in medicine. 2024. doi:10.3389/fmed.2024.1426577. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 72-year-old woman was admitted to our emergency department on December 1, 2023, with complaints of fever as well as cough, phlegm in the throat, and shortness of breath, all of which had been present for 10 days. She had had a cerebral infarction a year earlier as well as an aneurysm of the left internal carotid artery but did not take medication regularly. Nevertheless, she said that she was able to take care of herself. Ten days earlier, she had developed a cold and a fever with a temperature of about 38.0°C along with a cough, phlegm in her throat, dyspnea, generalized muscle aches and pains, and intermittent diarrhea. Her symptoms were not relieved by cold medicine. Thus, after 5 days of illness, she went to her local hospital. There, after computed tomography (CT) of the chest, she was diagnosed with community-acquired pneumonia. The CT pointed to an infection in the upper lobe of the left lung (Figure 1: 1A–C), and she was given piperacillin–tazobactam (4.5 g q8h as an intravenous infusion) for 4 days. However, her condition did not improve. She was then admitted to the emergency department of our hospital.",
+    "On the patient’s arrival at our emergency department, physical examination showed the following: temperature, 38.9°C; respirations, 26/min; pulse, 102/min; blood pressure, 130/75 mmHg; oxygen saturation, 72% (under mask oxygen of 4 L/min); clear consciousness; tachypnea; rhythmic dry and wet rales audible in both lungs; abdominal tenderness; and no swelling of the limbs. Laboratory tests showed the following: calcitonin, 9.0 ng/mL; C-reactive protein, 299 mg/L; leukocyte count, 11.12 × 109/L; neutrophil ratio, 96.4% (which was significantly higher than normal). Arterial blood gas analysis showed type I respiratory failure and an oxygenation index of 108 mmHg. Blood biochemistry suggested hyponatremia and hypochlorhydria. Blood creatinine, liver enzymes, and lactate dehydrogenase were significantly higher than normal. The levels of plasma pro-brain natriuretic peptide (pro-BNP) were 1150 pg/mL (Table 1). A repeat CT scan of the chest suggested infectious lesions in both lungs and a small pleural effusion on each side (Figure 1: 2A–C). Color Doppler ultrasound of the vasculature of both lower extremities revealed atherosclerosis and intermuscular venous thrombosis of both lower legs. Color Doppler ultrasound of the heart showed aortic arteriosclerosis. Tricuspid valve regurgitation was mild; the ejection fraction was 65%. The patient was diagnosed with severe community-acquired pneumonia and was ventilated by a high-flow nasal cannula (oxygen concentration, 80%; flow rate, 55 L/min) with the oxygen saturation maintained at about 95%; she was also medicated with meropenem (0.5 g q8h by intravenous infusion) and methylprednisolone (40 mg q12h by intravenous infusion). At one point during this procedure, her blood pressure dropped to 90/52 mmHg; however, it returned to the normal level after active fluid replacement.",
+    "The next day the patient was admitted to the respiratory ward, and ventilation by high-flow nasal cannula (oxygen concentration 75%, flow rate 50 L/min) was continued to maintain oxygen saturation at about 95%. The retest of her blood inflammation index was still significantly higher than normal (Table 1), and it was felt that the atypical pathogen infection had to be covered. The treatment was therefore adjusted to omadacycline (0.1 g qd by intravenous infusion with 0.2 g being given on the first day), methylprednisolone (40 mg q12h by intravenous infusion), ambroxol hydrochloride (30 mg bid by intravenous infusion) for phlegm, and nadroparin calcium (4100 U qd by hypodermic injection) for anticoagulant and symptom-supportive therapy.",
+    "To detect the etiology of her pneumonia, the patient underwent a series of microbiologic diagnostic tests for bacteria, fungi, and viruses, and including staining and culture, serologic testing, and others. However, all of the tests were negative (Table 2). Thus the patient’s clinical symptoms continued to deteriorate, with oxygen saturation maintained between 89 and 95%. She experienced shortness of breath and—after being given an emergency tracheal intubation for mechanical ventilation 24 h after admission—was transferred to the ICU.",
+    "At the ICU, her treatment was adjusted to meropenem (1.0 g q8h by intravenous infusion) with continuing methylprednisolone, ambroxol hydrochloride, and nadroparin calcium plus the addition of thymopeptide (1.6 mg qd by hypodermic injection) and immunoglobulin (10 g qd by intravenous infusion) to improve the immunity. On the next day, bedside bronchoscopy showed that there was more white mucous sputum in both bronchi, and the lumen was clear after aspiration. The bronchoalveolar lavage fluid was then sent for mNGS examination. Two days later, the result suggested C. abortus, with 5072 sequence numbers and a relative abundance of 95.03%. A repeat bedside radiograph of the chest showed infection in both lungs, with greater infection in the right lung and partial absorption of infection in the left lung by comparison with the previous (December 1, 2023) CT localization film of the chest (Figure 1: 3B). Therefore the patient was given moxifloxacin (0.4 g qd by intravenous infusion) combined with doxycycline (0.1 g bid PO), and the meropenem was stopped. The patient’s condition gradually stabilized under these treatments; methylprednisolone was reduced; and eventually—after 8 days of mechanical ventilation—the tracheal tube was removed to be replaced by a nasal cannula for the administration of oxygen. The bedside chest radiograph was then reviewed again; it pointed to infections in both lungs, similar to the previous one (December 6, 2023), with a small pleural effusion on the left side (Figure 1: 3C). After extubation, the patient appeared to have blood in her sputum. A review of the color Doppler ultrasound of her lower extremity vessels suggested that there was no increase in thrombus, so the nadroparin calcium was stopped. Three days after extubation, the patient was stable and transferred back to respiratory medicine.",
+    "In the respiratory medicine department, moxifloxacin and doxycycline were continued up to 14 days. During this period, CT pulmonary angiography did not indicate a thrombus. A repeat CT scan of the chest suggested partial resorption of the lesions whereas others had increased, as had the bilateral pleural effusions (Figure 1: 4A–C)."
+  ],
+  "reveal": [
+    "After 14 days of antichlamydial treatment, the patient’s blood inflammatory index had returned to normal; therefore, the antibiotics were stopped. Because the serum D-dimer level increased to 12.79 μg/mL, after communicating with the patient’s family members, the patient was discharged with a prescription for rivaroxaban 10 mg qd PO. A month after discharge, the patient was reexamined by CT of the chest, indicating significant absorption of both lung lesions and pleural effusions (Figure 1: 5A–C). The full timeline of hospitalization and clinical treatment is shown in Figure 2."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ChlamydialInfection"
+    ],
+    "icd10": [
+      "A56"
+    ],
+    "stated": "chlamydia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

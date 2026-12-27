@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10150835",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10150835/",
+    "title": "Checkpoint Inhibitor Colitis With Superimposed Clostridioides difficile Infection.",
+    "authors": [
+      "Mohammad AW",
+      "Kusnik A",
+      "Mostafa MR",
+      "Tan J",
+      "Strapko A"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.37006",
+    "pmid": "37139037",
+    "pmcid": "PMC10150835"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Mohammad AW, Kusnik A, Mostafa MR et al. Checkpoint Inhibitor Colitis With Superimposed Clostridioides difficile Infection. Cureus. 2023. doi:10.7759/cureus.37006. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 76-year-old female with nonmetastatic NSCLC treated with radiotherapy and pembrolizumab presented to the emergency department (ED) for abdominal cramping and diarrhea persistent for six weeks. She received pembrolizumab every six weeks as a 400 mg infusion and finished three cycles when she started having increasingly loose bowel movements. She reported increased bowel movements to 8-12 watery bowel movements per day, associated with tenesmus, stool incontinence, and post-defecation hematochezia. She denied recent travel, sick contacts, or use of nonsteroidal anti-inflammatory drugs, proton pump inhibitors, or antibiotics.",
+    "Computed tomography (CT) of the abdomen and pelvis indicated pancolitis; the reading radiologist raised suspicion for checkpoint inhibitor-induced inflammatory colitis. No stool studies were collected during the ED visit as the patient had no bowel movements and was eager to be discharged. The patient received one dose of 60mg intravenous methylprednisolone and was subsequently discharged with 60mg oral prednisone to taper with a close follow-up with her gastroenterologist as she was unwilling to stay in the hospital. Additionally, a close follow-up with her oncologist was arranged in the outpatient setting. The frequency of her diarrhea improved within the following days to only three to five bowel movements daily. Her pembrolizumab was held for the time being until further workup was conducted. A colonoscopy was discussed but ultimately declined by the patient as her symptoms had already improved. Eight days later, she developed worsening diarrhea and abdominal pain and presented to the ED. Blood work indicated mild leukocytosis of 10.3/mm3 and mild elevation in CRP and ESR. Colonoscopy showed pancolitis with adherent mucus and exudates (Figures 1A-1C), and no ulcers were visualized. Macroscopically, diffuse moderate active colitis was demonstrated."
+  ],
+  "reveal": [
+    "Stool studies were obtained and resulted only positive for C. difficile. She was started on oral vancomycin 250 mg four times daily, and oral steroids were discontinued.",
+    "Histologically, active colitis was illustrated in the form of epithelitis, cryptitis, and frequent crypt abscesses. Focal crypt architectural distortion was noted with the expansion of the lamina propria by chronic lymphoplasmacytic inflammation and neutrophilic infiltration without granulomas (Figures 2A-2C).",
+    "Furthermore, focal crypt atrophy was present with rare foci showing apoptotic bodies. The findings favored immunotherapy-related colitis, but an inflammatory or infectious condition could not be entirely ruled out, given the overlapping histologic features. As she still had significant diarrhea with up to eight bowel movements daily on vancomycin, an extended methylprednisolone tapering dose was added for a suspected contributory checkpoint inhibitor colitis. On subsequent follow-up, her symptoms improved."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ClostridioidesDifficileInfection"
+    ],
+    "icd10": [
+      "A047"
+    ],
+    "stated": "c. difficile",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

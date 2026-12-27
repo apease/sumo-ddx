@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5775773",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5775773/",
+    "title": "An adult case with shigellosis-associated encephalopathy.",
+    "authors": [
+      "Schuster HJ",
+      "Gompelman M",
+      "Ang W",
+      "Kooter AJ"
+    ],
+    "journal": "BMJ case reports",
+    "year": 2018,
+    "doi": "10.1136/bcr-2017-222372",
+    "pmid": "29351935",
+    "pmcid": "PMC5775773"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Schuster HJ, Gompelman M, Ang W et al. An adult case with shigellosis-associated encephalopathy. BMJ case reports. 2018. doi:10.1136/bcr-2017-222372. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 45-year-old man was presented at the emergency department of our hospital with altered neurological status and a 1-day history of diarrhoea and fever. He had no relevant medical history. His male partner had found him earlier that day with fever, diarrhoea and diminished ability to speak. Heteroanamnesis revealed recent unprotected sexual contact with multiple men and no history of travel. Physical examination showed a lethargic patient with a temperature of 39.5°C, blood pressure of 100/50 mm Hg and a pulse of 104/min. He was confused and disorientated, unable to speak nor to perform any assignments. His abdomen was soft and non-tender with normal bowel sounds. Other physical examination revealed no abnormalities."
+  ],
+  "reveal": [
+    "Bacterial meningitis or viral encephalitis were suspected and antibiotic and antiviral therapy was started according to our local protocol;ceftriaxone, amoxicillin and acyclovir intravenously."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Shigellosis"
+    ],
+    "icd10": [
+      "A03"
+    ],
+    "stated": "encephalitis",
+    "mesh_major": [
+      "Anti-Bacterial Agents",
+      "Diarrhea",
+      "Dysentery, Bacillary",
+      "Encephalitis",
+      "Feces",
+      "Shigella flexneri",
+      "Unsafe Sex"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

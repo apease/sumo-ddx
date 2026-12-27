@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11139006",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11139006/",
+    "title": "Myocarditis Secondary to Human Monocytotrophic Ehrlichiosis.",
+    "authors": [
+      "Kariyawasam V",
+      "Shah K"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.59369",
+    "pmid": "38817458",
+    "pmcid": "PMC11139006"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kariyawasam V, Shah K. Myocarditis Secondary to Human Monocytotrophic Ehrlichiosis. Cureus. 2024. doi:10.7759/cureus.59369. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 63 year-old-female with hypothyroidism, carpal tunnel syndrome, and seasonal allergies presented to an urgent care clinic with fevers, dysuria, right-sided flank pain, and abdominal pain. She was given trimethoprim-sulfamethoxazole (TMP-SMX) for a presumed urinary tract infection. However, with no improvement after three days of antibiotic use and worsening fevers along with nausea and vomiting, she presented to the hospital. Three weeks prior, she had returned from a nine-month stay in Tajikistan, Central Asia. She denied any mosquito or tick bites. Her home in Central Florida was in a wooded area. She was a retired nurse and denied high-risk sexual behavior.",
+    "On physical exam, she was hypotensive and febrile to 39oCelsius. Other vital signs were normal. She appeared lethargic and drowsy, and an abdominal exam was pertinent for tenderness in the right upper quadrant without peritoneal signs. She had no meningeal signs and had a normal cardiopulmonary examination.",
+    "On laboratory evaluation, the complete blood count showed mild leukopenia, mild anemia, and thrombocytopenia; the chemistry panel showed hyponatremia, acute kidney injury, and transaminitis. She was also noted to have indirect hyperbilirubinemia and low haptoglobin. Initial urine analysis showed no pyuria, and urine culture was negative. Blood cultures were also negative.",
+    "Chest X-ray showed mild basilar atelectasis and small left-sided pleural effusion. Computed tomography (CT) of the abdomen and pelvis without contrast did not identify acute abdominal pathology or urolithiasis. Ultrasound (US) of the abdomen showed splenomegaly measuring up to 15.6 cm and cholelithiasis without acute cholecystitis. The patient was admitted for further work-up of fevers and lab abnormalities.",
+    "Three days after admission, she developed typical chest pain with a pressure-like sensation in the chest. Cardiac enzymes were elevated with troponin I at 2.37 (normal: <0.04 ng/mL) and creatine kinase-myoglobin binding (CK-MB) at 9.6 ηg/mL). The electrocardiogram showed low voltage in all leads and T wave flattening in inferior leads. Echocardiography of the heart showed a normal ejection fraction of 60%, mildly dilated left atrium, and mild to moderate mitral regurgitation. She underwent left heart catheterization, which showed normal coronary arteries. She subsequently underwent a cardiac MRI to rule out myocarditis. The cardiac MRI done in the outpatient setting after discharge was suggestive but not conclusive for myocarditis, given suboptimal lead gadolinium enhancement."
+  ],
+  "reveal": [
+    "Given that the patient had chest pain with elevated troponin with cardiac catheterization showing no blockage in the coronary arteries and subsequent Cardiac MRI findings along with the complete resolution of symptoms with doxycycline alone, a diagnosis of Ehrlichia-induced myocarditis was made. Epstein-Barr virus (EBV Viral Capsid antigen IgM",
+    "With multi-organ involvement and travel history, malaria was ruled out by negative malaria antigen (Binax ®) and negative thick and thin peripheral smears. Acute cytomegalovirus (CMV) and Epstein-Barr virus (EBV) infections were also ruled out with negative EBV viral capsid antigen (VCA) IgM and undetectable EBV and CMV DNA PCR. Lyme disease antibody, Rocky Mountain spotted fever (RMSF) IgG and IgM, Brucella antibody, and Leishmania IgG were all negative. Acute hepatitis panel (including hepatitis A, B, and C) was negative. A peripheral smear of blood showed intracytoplasmic granules in monocytes, leading to high suspicion of diagnosis of Ehrlichiosis (Figure 1). Ehrlichia antibody panel was also initially negative but turned positive on hospital day nine.",
+    "Given the pattern of laboratory involvement, including hematological abnormalities (leukopenia, thrombocytopenia) and evidence of end-organ injury (transaminitis and renal failure), despite the absence of a history of tick bite, empiric doxycycline was initiated on hospital day one which was continued to complete a three-week course and resulted in resolution of her symptoms. Post-hospital follow-up at four weeks in the clinic showed complete resolution of transaminitis, creatinine, and hematologic abnormalities."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Ehrlichiosis"
+    ],
+    "icd10": [
+      "A7982"
+    ],
+    "stated": "ehrlichia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6248865",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6248865/",
+    "title": "Management of Diabetic Ketoacidosis with Dengue Hemorrhagic Fever.",
+    "authors": [
+      "Lertdetkajorn K",
+      "Sriphrapradang C"
+    ],
+    "journal": "Cureus",
+    "year": 2018,
+    "doi": "10.7759/cureus.3336",
+    "pmid": "30473969",
+    "pmcid": "PMC6248865"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Lertdetkajorn K, Sriphrapradang C. Management of Diabetic Ketoacidosis with Dengue Hemorrhagic Fever. Cureus. 2018. doi:10.7759/cureus.3336. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 51-year-old woman with no prior underlying disease, presented with four days of fever, myalgia, and vomiting. Previously, she had a history of polydipsia, polyuria, nocturia, and weight loss for one month. She denied tobacco, alcohol, or illicit drug use. There was no family history of diabetes mellitus. On examination, her blood pressure was 115/78 mm Hg, the temperature was 36.6oC, and pulse rate was 96 beats per min. Volume status was mildly dehydrated. Venous plasma glucose was recorded at 467 mg/dL. Wide anion gap metabolic acidosis and high levels of serum beta-hydroxybutyrate were present. A diagnosis of DKA was made based on the above findings. Clinical features and laboratory investigations are summarized in Table 1. An electrocardiogram showed sinus tachycardia and a chest X-ray showed no abnormalities. She was initially treated with isotonic saline of 1 liter (L) in one hour. Subsequently, intravenous isotonic saline was continuously administered at the rate of 500 mL/hr, along with the repletion of potassium. A bolus of insulin, followed by continuous insulin infusion, was administered."
+  ],
+  "reveal": [
+    "In addition, the etiology of her acute fever was revealed as dengue infection (laboratory results in Table 1). A systemic review found that she currently had vaginal bleeding. DHF was evidenced by hemoconcentration, thrombocytopenia, and hemorrhagic manifestation. After six hours of treatment, she complained of chest discomfort and developed puffy eyelids and mild pitting edema in both legs. Lung examination revealed fine crepitation in both lungs. A chest x-ray revealed bilateral hilar congestion (Figure 1A). These abnormalities occurred after the administration of 3 L of isotonic saline. After the detection of leakage syndrome, the rate of intravenous fluid was decreased from 140 to 60 mL/hr. Urine output was closely monitored every hour. The fluid management was aimed at a negative balance. The patient’s clinical status gradually improved and repeated chest x-ray demonstrated no sign of fluid leakage (Figure 1B). Eight hours after being admitted, there was finally a resolution of the DKA in the patient without additional complications. The patient was discharged the fifth day of admission with a premixed insulin injection. At her eight-month follow-up, she was able to discontinue insulin therapy and received a triple combination of oral hypoglycemic agents as long-term therapy."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "DengueHemorrhagicFever"
+    ],
+    "icd10": [
+      "A91"
+    ],
+    "stated": "dengue",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

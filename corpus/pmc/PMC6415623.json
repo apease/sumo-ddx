@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6415623",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6415623/",
+    "title": "Amebiasis, a rare cause of acute appendicitis.",
+    "authors": [
+      "Herrera GC",
+      "Herrera AC",
+      "Pontón P",
+      "Molina GA",
+      "Constante JE",
+      "Delgado JA"
+    ],
+    "journal": "Journal of surgical case reports",
+    "year": 2019,
+    "doi": "10.1093/jscr/rjz076",
+    "pmid": "30891179",
+    "pmcid": "PMC6415623"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Herrera GC, Herrera AC, Pontón P et al. Amebiasis, a rare cause of acute appendicitis. Journal of surgical case reports. 2019. doi:10.1093/jscr/rjz076. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "Patient is a 29-year-old woman without any past medical history, she presented to the emergency room with a 2-day history of abdominal pain and nausea, the pain first appeared on the epigastric region but in the last 12 hours the pain became more severe and migrated to the right lower quadrant. There were no accompanying symptoms such as dysuria or diarrhea. On clinical examination, a dehydrated and febrile patient was encountered, her abdomen was sensitive to gentle pressure and diffuse pain was discovered in her lower abdomen. Laboratory exams revealed mild leukocytosis with neutrophilia. Due to her condition and to rule out other surgical causes, a contrast-enhanced computed tomography (CT) revealed a distended cecum, a slight amount of free liquid in her abdomen and an inflamed appendix. The proximal third of the appendix measured more than 6 mm (Fig. 1A and B).",
+    "Acute appendicitis was the suspected and a surgical assessment was required. After antibiotics were initiated, surgery was decided. At laparoscopy, the appendix was seen distended and had multiple inflammatory patches on its wall. Also, about 15cc of inflammatory liquid was seen in the pelvic cavity. An appendectomy was performed and the rest of the procedure was completed without any complications."
+  ],
+  "reveal": [
+    "Pathology reported acute appendicitis due to amebiasis, scarce polymorphonuclear inflammatory infiltrate was seen in the mucosa accompanied by edema and congestion, also the presence of grown trophozoites of E. histolytica were seen in the appendicular lumen and wall. (Fig. 2A and B)",
+    "The postoperative course of this patient was uneventful, sips of liquids were initiated in the early postoperative period and after a course of metronidazole, she was discharged without complications. On follow-up controls, the patient is doing well."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Amebiasis"
+    ],
+    "icd10": [
+      "A06",
+      "A064",
+      "A065"
+    ],
+    "stated": "amebiasis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

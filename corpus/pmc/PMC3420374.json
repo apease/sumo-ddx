@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC3420374",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3420374/",
+    "title": "Nasopharyngeal actinomycosis.",
+    "authors": [
+      "Ouertatani L",
+      "Jeblaoui Y",
+      "Kharrat S",
+      "Sahtout S",
+      "Besbes G"
+    ],
+    "journal": "Case reports in otolaryngology",
+    "year": 2011,
+    "doi": "10.1155/2011/367364",
+    "pmid": "22937364",
+    "pmcid": "PMC3420374"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Ouertatani L, Jeblaoui Y, Kharrat S et al. Nasopharyngeal actinomycosis. Case reports in otolaryngology. 2011. doi:10.1155/2011/367364. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 16-year-old man was referred with a 6-month history of worsening hyponasality and a seropurulent otorrhoea. He had an unremarkable past medical history. He denied weight loss, dyspnea, epistaxis, or fever. The clinical evaluation revealed significant thickening of the posterior wall of the nasopharynx. There was no lymphadenopathy present. A CT scan showed thickening of the left nasopharynx (Figure 1). A biopsy was performed."
+  ],
+  "reveal": [
+    "The histopathology revealed chronic inflammation and the presence of actinomyces. Gram stains of the tissue revealed gram+ with filamentous organisms oriented radially around sulphur granules.",
+    "The patient was diagnosed with actinomycosis and successfully treated with a prolonged course of penicillin (45 days). He subsequently improved and recovered after 34 months. The evaluation of the treatment outcome was made by nasopharyngoscopy. No further biopsy or CT scan was made."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Actinomycosis"
+    ],
+    "icd10": [
+      "A42"
+    ],
+    "stated": "actinomyces",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

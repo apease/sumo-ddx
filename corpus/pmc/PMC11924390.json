@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11924390",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11924390/",
+    "title": "Erysipeloid cutaneous Leishmaniasis treated with the combination of metronidazole and clarithromycin.",
+    "authors": [
+      "Khallouki M",
+      "Jaatar K",
+      "Bendaoud L",
+      "Aboudourib M",
+      "Amal S",
+      "Hocar O"
+    ],
+    "journal": "Oxford medical case reports",
+    "year": 2025,
+    "doi": "10.1093/omcr/omae194",
+    "pmid": "40124688",
+    "pmcid": "PMC11924390"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Khallouki M, Jaatar K, Bendaoud L et al. Erysipeloid cutaneous Leishmaniasis treated with the combination of metronidazole and clarithromycin. Oxford medical case reports. 2025. doi:10.1093/omcr/omae194. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 67-year-old woman from the region of Chichaoua which is an endemic area of Leishmania Tropica in Morocco. The patient presented with swelling in the centrofacial region that had been evolving for 2 months. She had a grandson treated for leishmaniasis. Clinical examination revealed erythematous and edematous plaque covering the centrofacial region and reaching the eyelids, associated with the presence of hemorrhagic crusts on the tip of the nose (Fig. 1a); the episode was treated as facial erysipelas with antibiotics (Amoxicillin-Clavulanic acid, ciprofloxacin) for 15 days without improvement."
+  ],
+  "reveal": [
+    "In front of anamnestic data and clinical examination, the diagnosis of CL in its erysipeloid form was strongly suspected and then confirmed by skin smear which had shown the presence of leishmania amastigotes. The identification of the Leishmania species is not available at our institution. The patient had left bundle branch block on the electrocardiogram, so we opted for the metronidazole-clarithromycin combination as an alternative to pentavalent antimonials. Our patient was treated with metronidazole 1,5 g daily and clarithromycin 15 mg/kg for 30 days with good progression (Fig. 1b)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Erysipeloid"
+    ],
+    "icd10": [
+      "A26"
+    ],
+    "stated": "erysipeloid",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

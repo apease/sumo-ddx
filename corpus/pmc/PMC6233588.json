@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6233588",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6233588/",
+    "title": "Paralytic rabies in a goat.",
+    "authors": [
+      "Moreira IL",
+      "de Sousa DER",
+      "Ferreira-Junior JA",
+      "de Castro MB",
+      "Fino TCM",
+      "Borges JRJ",
+      "Soto-Blanco B",
+      "Câmara ACL"
+    ],
+    "journal": "BMC veterinary research",
+    "year": 2018,
+    "doi": "10.1186/s12917-018-1681-z",
+    "pmid": "30419906",
+    "pmcid": "PMC6233588"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Moreira IL, de Sousa DER, Ferreira-Junior JA et al. Paralytic rabies in a goat. BMC veterinary research. 2018. doi:10.1186/s12917-018-1681-z. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "Forty-seven Saanen goats of different ages were raised semi-extensively on a ranch in the municipality of Formosa, Goiás, Midwestern Brazil. During the day, the goats were released on a paddock for grazing native pasture; and at night, the animals were housed indoors. Flock management included free access to mineral supplementation and semiannual deworming. Animals did not receive any vaccines, and no vaccination protocols were implemented on the farm. The owner also stated the history of bat bites on the livestock on his ranch and surrounding farms. Six goats (mean age of two years) died within 15-days. Prior to spontaneous death, the goats presented apathy, isolation from the herd, sternal recumbence with self-auscultation position evolving to lateral recumbence with pedaling movements. Clinical evolution ranged from 3 to 5 days. These goats were buried by the owner; therefore, no laboratorial tests were performed.",
+    "According to the owner, a 1-year-old Saanen buck was isolated from the herd, characterizing the onset of clinical signs. At clinical evaluation the goat was alert, tachycardic (110 beats per minute), feverish (40.7 °C, 105.2 °F), dehydrated, and with discrete proprioceptive ataxia. No apparent skin lesions were present. Hematology parameters were within reference values . Serum biochemistry profile showed slight hypoproteinemia (6 g/dL; normal range: 6.4–7 g/dL) by hypoalbuminemia (2.4 g/dL; normal range: 2.7–3.9 g/dL) , probably as consequence of anorexia. Due to the non-specific clinical signs, the goat received palliative treatment with intravenous fluids, dipyrone (Febrax™, Lemainjex, MG, Brazil: 20 mg.kg− 1, twice daily, intravenously) and oral vitamin supplementation.",
+    "After 12-h evolution, the goat presented nervous signs that include depression, somnolence (Fig. 1), auricular hyperesthesia, opisthotonus episodes, and severe ataxia. Due to the onset of these signs, CSF analysis was performed; and presented mononuclear (69% lymphocytes, 25% monocytes, 5% neutrophils and 1% atypical lymphocytes) pleocytosis (29 nucleated cells/μL, normal range: 0-7 cells/μL), hyperproteinemia (46.7 mg/dL, normal range: 24–40 mg/dL) and high glucose levels (146 mg/dL, normal range: 45–87 mg/dL) . On the CSF slide there was neither bacteria nor erythrophagocytosis or leukophagocytosis. A CSF sample was submitted to microbiological assays and resulted negative. Clinical evolution to lateral recumbence with pedaling movements and vocalization occurred within 8-h, totalizing 20-h of nervous evolution prior to euthanasia in extremis."
+  ],
+  "reveal": [
+    "Based on the association of epidemiological (bats bites and no rabies vaccination), clinical (brainstem, forebrain and medullary signs) and CSF analysis (mononuclear pleocytosis) findings, the presumptive diagnosis was rabies.",
+    "No gross lesions were observed at necropsy. Tissues samples were collected, fixed in 10% buffered formalin, embedded in paraffin and stained with hematoxylin and eosin (H&E). Central nervous system (CNS) fixed samples were submitted to immunohistochemistry (IHC) by the immunoperoxidase technique , and fresh samples sent for direct fluorescent antibody test (dFAT) and mouse intracerebral inoculation test (MIT) for the detection of rabies virus. Microscopically, main lesions were located in the brainstem and cervical spinal cord, consisting of discrete to moderate perivascular lymphoplasmacytic cuffing and multifocal hemorrhage areas in gray and white matter (Fig. 2a), and meninges. From the midbrain (rostral and caudal colliculus) to pons, small random multifocal glial nodules (Babès’ nodules) and necrotic neurons (Fig. 2b) were observed, surrounded by discrete astrocytosis. Gasser’s ganglia also showed small foci of neuronal necrosis, neuronophagia and mild mononuclear ganglioneuritis (Fig. 2c). Telencephalon, diencephalon and cerebellum presented discrete multifocal lymphoplasmacytic meningitis. Negri inclusion bodies (NI) were not observed in any of the evaluated regions of the CNS in H&E sections. Cerebellum, brainstem and cervical spinal cord demonstrated strong anti-rabies virus immunostaining of numerous small corpuscular intracytoplasmic structures in neurons (Fig. 2d). Fresh CNS samples were positive for the rabies virus in dFAT and MIT. CNS samples from a healthy goat was used as negative control for IHC, dFAT and MIT procedures.",
+    "After laboratorial rabies confirmation, all non-vaccinated person that handle the goat were submitted to post-exposure prophylaxis (PEP) composed of five vaccinations on days 0, 3, 7, 14, and 28 according to World Health Organization . Recommendations for the exposed livestock consisted of immediate vaccination, a strict isolation period of 90 days, and booster vaccinations during the third and eighth weeks of the isolation period . During these period, no other death was registered in the flock."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Rabies"
+    ],
+    "icd10": [
+      "A82"
+    ],
+    "stated": "rabies",
+    "mesh_major": [
+      "Goat Diseases",
+      "Paralysis",
+      "Rabies"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

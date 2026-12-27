@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8712209",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8712209/",
+    "title": "Vibrio cholera Bacteremia Secondary to Ascending Cholangitis in a Patient Not on Chemotherapy or Immunosuppressants.",
+    "authors": [
+      "Bogari AA",
+      "Alsolami BM",
+      "Al-Husayni F",
+      "Munshi A",
+      "Alharbi M"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.19853",
+    "pmid": "34976485",
+    "pmcid": "PMC8712209"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Bogari AA, Alsolami BM, Al-Husayni F et al. Vibrio cholera Bacteremia Secondary to Ascending Cholangitis in a Patient Not on Chemotherapy or Immunosuppressants. Cureus. 2021. doi:10.7759/cureus.19853. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "We present the case of an 80-year-old female patient known to have ischemic heart disease, heart failure with reduced ejection fraction, and atrial fibrillation. Almost 20 years before her current presentation, the patient had a history of ascending cholangitis post endoscopic retrograde cholangiopancreatography, complicated by an iatrogenic esophageal perforation requiring surgical repair and cholecystectomy. In 2015, the patient had another abdominal perforation secondary to an ischemic bowel due to arterial emboli.",
+    "The patient presented with a one-week history of abdominal pain, dysuria, and fever. Her vitals showed a blood pressure of 86/55 mmHg and a heart rate of 127 beats per minute, which recovered after 500 mL of normal saline. Her urine dipstick revealed 100 leukoestrase and positive nitrites. Basic blood investigations were normal, and cultures were sent. She was started on Ceftriaxone 1 g once a day to treat her urinary tract infection."
+  ],
+  "reveal": [
+    "The cultures came back negative apart from blood cultures which grew V. cholera within a day of incubation (Table 1 shows the antibiotics' sensitivity).",
+    "The patient was clinically improving but to identify the bacteremia source, a stool culture was sent, and abdominal computed tomography (CT) was arranged. The stool culture was negative, and the CT showed a common bile duct dilatation with a heterogeneous enhancement of the liver, representing cholangitis, but no obstruction was observed (Figure 1).",
+    "Since the patient was improving and her CT findings were related to her previous surgeries, no intervention was done.",
+    "She completed a seven-day course of Ceftriaxone, and repeated blood culture did not grow any organism. She was discharged home, but a few days later, she returned with severe sepsis without a clear focus. Cultures were sent, and the results showed Clostridium perfringens bacteremia. She was started on an intravenous metronidazole loading dose of 750 mg, and then she was kept on 375 mg every 6 hours as a maintenance dose. The patient's condition worsened as her level of consciousness and blood pressure dropped, requiring norepinephrine infusion and intubation. Her intensive care unit stay was complicated with ventilator-associated pneumonia. After two days, the patient's condition deteriorated, and she passed away."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Cholera"
+    ],
+    "icd10": [
+      "A00"
+    ],
+    "stated": "cholera",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11745189",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11745189/",
+    "title": "Neuropsychiatric Manifestations of Syphilis.",
+    "authors": [
+      "Ojaimi N",
+      "Metri A",
+      "Haas CJ"
+    ],
+    "journal": "Journal of community hospital internal medicine perspectives",
+    "year": 2024,
+    "doi": "10.55729/2000-9666.1416",
+    "pmid": "39839177",
+    "pmcid": "PMC11745189"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Ojaimi N, Metri A, Haas CJ. Neuropsychiatric Manifestations of Syphilis. Journal of community hospital internal medicine perspectives. 2024. doi:10.55729/2000-9666.1416. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 71-year-old male with ischemic cardiomyopathy, chronic obstructive pulmonary disease (COPD), undifferentiated arthritis and alcohol use disorder was brought to the emergency department after he was found altered, confused, and paranoid. On presentation, he was hemodynamically stable with a temperature of 36.7 °C, a pulse rate of 62 bpm, an oxygen saturation of 99% on room air, but had a mildly elevated blood pressure of 189/76 mmHg. The physical exam was unremarkable except for a shuffling gait, without any focal deficits on a complete neurological exam. A mini mental state exam (MMSE) was done and was found to be 25 (above 24 is normal). His laboratory diagnostics demonstrated an elevated BUN 63 (normal range is <23), creatinine 1.61 (normal range is <1.2 mg/dL), elevated AST of 113 (normal range 20–40) with a normal ALT of 42, and an elevated creatinine kinase level of 1852 (normal range <100). He was also found to have a low platelet count of 124,000 (normal range is 145–400) and a borderline low Vitamin B12 level of 292 (normal range 211–911). His urinalysis was significant for ketones. His ammonia level, ethanol level and blood sugars were unremarkable along with urine toxicology. His TSH level was 1.01 (normal range 0.4–4). HIV screening was found to be negative. Initial diagnostic imaging tests included a chest radiograph and unenhanced Computed Tomography (CT) of the head were both found to be normal. Additional imaging, including a magnetic resonance imaging (MRI) of the brain was also done and was found to be equally unremarkable (see Figs. 1 and 2). Given the concerns of subclinical seizures, an EEG was done and showed slowing rhythm without any epileptic activity, which was suggestive of nonspecific encephalopathy. During his hospital stay his revised Clinical Institute Withdrawal Assessment of Alcohol Scale (CIWA-Ar) scores remained unremarkable, yet his course was notable for multiple episodes of agitation, visual hallucinations, and multiple attempted elopements, for which he received intermittent high doses of lorazepam and haloperidol.",
+    "He was started on thiamine for suspicion of Wernicke’s encephalopathy, multivitamin and folic acid for nutritional deficiencies, and B12 supplementation due to his borderline low level on testing. However, despite resolving azotemia and administering treatment, there was no improvement in his altered mental status after 3 days."
+  ],
+  "reveal": [
+    "For further evaluation, a serum Treponemal antibody was sent and came back positive. His non-treponemal antibody was positive with an elevated titer of 1:32. Upon questioning, the patient reported no prior history of syphilis, rashes or chancre. Lumbar puncture was subsequently performed (Table 1) and confirmed a positive CSF venereal disease research laboratory (VDRL) test screening test with a positive titer of 1:1, therefore, he was started on IV Penicillin G every 4 h for a total of a two-week course. After just a few doses, a significant improvement in his mentation was noted. The patient was subsequently discharged on IV Penicillin through a Peripherally Inserted Central Catheter (PICC) line to complete his therapeutic course of two weeks with instructions to follow up in the Infectious Disease clinic for reevaluation of his titers in three to six months."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Syphilis"
+    ],
+    "icd10": [
+      "A53"
+    ],
+    "stated": "treponema",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

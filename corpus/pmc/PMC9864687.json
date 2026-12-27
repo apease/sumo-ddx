@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9864687",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9864687/",
+    "title": "Vaccine-Associated Rubella Caused by the RA 27/3 Strain.",
+    "authors": [
+      "Paz M",
+      "Padilla M",
+      "Perez E",
+      "Sauceda J",
+      "Camacho A"
+    ],
+    "journal": "Vaccines",
+    "year": 2022,
+    "doi": "10.3390/vaccines11010065",
+    "pmid": "36679910",
+    "pmcid": "PMC9864687"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Paz M, Padilla M, Perez E et al. Vaccine-Associated Rubella Caused by the RA 27/3 Strain. Vaccines. 2022. doi:10.3390/vaccines11010065. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 40-year-old woman with a fever and rash was referred to the infection control unit at the University Hospital “Dr. José Eleuterio González” in Monterrey, Mexico. She had no history of recent travel or contact with sick persons or children under 5 years of age. She lived with a healthy 48-year-old man and an 82-year-old woman with no history of disease. She had a history of type 2 diabetes, hypertension, and obesity without pharmacological treatment."
+  ],
+  "reveal": [
+    "Fourteen days before the onset of symptoms she received vaccines against measles/rubella (the Edmonston–Zagreb strain for measles and the Wistar RA 27/3 strain for rubella), influenza, and tetanus/diphtheria at the same time during a community vaccination campaign.",
+    "Two days before our evaluation she began to have a maculo-papular rash on her face that progressed over the next 48 h to her chest, abdomen, and extremities (Figure 1). On the second day, a fever, headache, pharyngeal pain, and arthralgia in the elbows, wrists, and knees were noted. On physical examination, her body temperature was 38.7 °C; her blood pressure was 140/80 mm/Hg; her pulse rate was 96 beats/min; and her respiratory rate was14 resp/min. Submandibular adenopathy of 1 cm and a whiteish lesion with perilesional erythema in the oral cavity were noted. The rash was absent on the palms and soles.",
+    "Laboratory analysis showed a hemoglobin level of 13 g/dL, leucocytes of 4000 cells/μL, neutrophile of 2400 cells/μL, platelets of 196,000 cells/μL, aspartate aminotransferase of 27 U/L, alanine aminotransferase of 28 U/L, and negative heterophile antibodies. PCR-RT for zika, dengue, and chikungunya showed that they were not detected. The measles IgM was negative, the measles IgG was positive, the IgM Rubella was indeterminate, and the IgG was negative. The pharyngeal swab RT-PCR showed that measles was not detected, and that rubella was detected (CT = 38.4). The rubella virus sequence obtained from the patient corresponded to the region of the E1 gene of the Wistar RA 27/3 strain of the vaccine, so the case was determined as vaccine-associated rubella and isolation was indicated. During the next 3 days, she presented with arthralgia and a fever, after which her clinical symptoms dissipated without complications and the rash disappeared within a week.",
+    "The patient and two contacts remained in isolation and under surveillance for 10 days without complications or symptoms. Once the suspicion of feverish exanthematic disease began, the first measure was to isolate the patient and find her contacts to place them in quarantine while they were monitored for the appearance of symptoms that could raise suspicions that they were also infected. In addition, the batch of vaccines that were used during the vaccination campaign was monitored in a search for any abnormalities and we monitored any other suspected cases in the region.",
+    "First, based on the current epidemiology, knowing that the last case of rubella in Mexico was reported in 2018, the probability of this case being caused by a wild rubella virus is very low. Because of the history of recent immunization with three different vaccines in which the rubella vaccine was included, the development of a fever and rash 2 weeks after vaccination made us consider either measles or rubella. After the PCR for measles was negative, this disease was excluded; the positive measles IgG inferred previous exposure. The negative serology for rubella and the identification of the E1 gene of the RA 27/3 strain in the pharyngeal swab confirmed the presence of the virus. The fact that no new cases occurred during the follow-up of the patient made us think that this was vaccine-associated rubella."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Rubella"
+    ],
+    "icd10": [
+      "B06"
+    ],
+    "stated": "rubella",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

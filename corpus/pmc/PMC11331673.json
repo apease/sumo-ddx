@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11331673",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11331673/",
+    "title": "Various Presentations of Scrub Typhus: A Case Series.",
+    "authors": [
+      "Saini V",
+      "Irfan Khan S",
+      "Vincent A",
+      "Singh N",
+      "Kuniabdullah S"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.64981",
+    "pmid": "39161486",
+    "pmcid": "PMC11331673"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Saini V, Irfan Khan S, Vincent A et al. Various Presentations of Scrub Typhus: A Case Series. Cureus. 2024. doi:10.7759/cureus.64981. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "Case I",
+    "The district hospital in Pithoragarh referred an 8-year-old female child with complaints of blackening of the bilateral forearm, hands, feet, face, and upper trunk for one day to the department of surgery at GMC Haldwani (Figure 1). After assessment, the patient was sent to the pediatric department for a second opinion. According to the patient's father, the condition had started nine days ago with an itching in the right forearm while the child had been engaged in field sports. It had escalated to swelling across the bilateral forearms and face two hours after the itching began. After four to five days, there had been numerous blisters all over the forearms and face, and then the forearms, hands, feet, face, and upper trunk had turned black. There were no prior instances of rash, bleeding from any place, joint pain, jaundice, or hematuria.",
+    "On examining the patient, her heart rate was 102 beats per minute, respiratory rate was 18 breaths per minute, blood pressure was 108/70 mmHg, and temperature was 101 °F. Bilateral submandibular and inguinal lymphadenopathy were noted, along with gangrene over the malar region of the face, upper trunk, forearms, and digits of the hands and feet. All peripheral pulses were normal. All infectious causes of fever, such as dengue, malaria, chikungunya, and typhoid, were negative. Hepatitis B surface antigen (HBsAg), hepatitis C virus (HCV), human immunodeficiency virus (HIV), antinuclear antibody (ANA), and double-stranded DNA (dsDNA) were also negative (to rule out other causes of vasculitis). Color Doppler findings for all four limbs were normal. The 2D echocardiogram was also normal. After a positive scrub serology, doxycycline at 4 mg/kg per day in two divided doses (for five days), aspirin at 5 mg/kg per day orally, and pentoxifylline at 20 mg/kg per day orally in three divided doses (for seven days), along with further supportive care, were administered as a supplemental treatment. On follow-up after seven days, the gangrenous lesions had disappeared, and the patient became asymptomatic.",
+    "Case II",
+    "A 12-year-old male presented to GMC Haldwani with a fever persisting for eight days, a headache for seven days, abnormal body movements for two days, and altered sensorium for two days. There was no history of convulsions, jaundice, joint pain, bleeding manifestations, or abdominal pain. The patient's heart rate was 110 beats per minute, respiratory rate was 22 breaths per minute, blood pressure was 110/72 mmHg, and temperature was 101.2 °F. The Glasgow Coma Scale score was E2V1M3, and meningeal signs were present throughout the examination. However, the rest of the systemic examination yielded normal results. He was put on a ventilator due to poor general condition.",
+    "Despite receiving treatment (supportive and antiepileptic), his condition did not improve."
+  ],
+  "reveal": [
+    "Scrub typhus serology returned positive, and hence intravenous azithromycin at 10 mg/kg per day single dose was started and given for five days, to which the patient responded well. His sensorium improved, and weaning from the ventilator was successful. A follow-up exam after two weeks showed a normal electroencephalogram (EEG), and no routine antiepileptics were given. CT and lumbar puncture (LP) were not performed due to the patient's poor general condition. All other infectious causes of fever were ruled out, similar to Case I.",
+    "Case III",
+    "A 10-year-old boy presented to GMC Haldwani complaining of fever for five days, yellowing of the eyes (Figure 2) for five days, breathing difficulty for two days, and abdominal pain for two days. There was no history of joint pain, rashes, bleeding manifestations, headaches, or irregular sleep patterns. Upon evaluation, there were pallor and icterus present but no lymphadenopathy or edema. The patient had a temperature of 102 °F, a respiratory rate of 48 breaths per minute, blood pressure of 106/70 mmHg, and a heart rate of 120 beats per minute.",
+    "The following findings were noted: CNS - within normal limits; respiratory - tachypnea, nasal flaring, and subcostal retractions with bilateral equal air entry; abdomen - soft with tenderness in the right hypochondrium, liver span measuring 13 cm; cardiovascular - S1 and S2 present, with a hemic murmur noted across the lower left sternal border. All infectious causes of fever were ruled out as in Case I. The general blood picture showed microcytic hypochromic anemia. Additionally, HBsAg, HCV, and hepatitis A tests were negative, and APTT and INR were normal. An ultrasound of the whole abdomen suggested hepatomegaly. Scrub immunoglobulin M (IgM) serology came out positive, and the patient was treated with doxycycline at 4 mg/kg per day 12 hourly for five days. Packed red blood cells (pRBCs) were transfused. The patient responded well to the treatment and became asymptomatic after five days. Follow-up liver function tests came back normal after five days, and oral iron was started for anemia.",
+    "Case IV",
+    "A 13-year-old boy was brought to GMC Haldwani from the district hospital with complaints of fever for 10 days, rashes over the body for five days, and red discoloration of urine for two days. There was no previous history of sore throat, abdominal pain, frequent urination, joint pain, or other bleeding symptoms. Upon examination, the patient had a temperature of 101.8 °F, a respiratory rate of 22 breaths per minute, a heart rate of 110 beats per minute, and a blood pressure of 110/80 mmHg. General examination revealed no pallor, icterus, edema, or lymphadenopathy. The CNS examination was within normal limits, whereas the respiratory system revealed tachypnea. Local examination identified non-blanchable petechial rashes over the abdomen and on both the upper and lower limbs.",
+    "Initially, the most likely provisional diagnosis, in this case, was acute glomerulonephritis/ dengue; however, the blood pressure was normal, complement levels were normal, and other infectious causes were also negative. Then, scrub typhus serology was sent and came back positive. Hematuria and other symptoms disappeared after three days of treatment. The patient was discharged after five days and did not return for a follow-up examination. Urine examination showed no RBC casts, with RBCs numbering 50-55 per high power field (HPF), and no WBCs, bacteria, or pus cells were detected.",
+    "Doxycycline (4 mg/kg per day twice a day) was given to all patients except Case 2, and all patients responded well to the treatment within a few days.",
+    "Investigations",
+    "The results of hemogram, total leukocyte count (TLC), differential leukocyte count (DLC), serum bilirubin, serum glutamic-oxaloacetic transaminase (SGOT), serum glutamic-pyruvic transaminase (SGPT), blood urea nitrogen (BUN), and serum creatinine levels for all patients are presented in Table 1. Serology for scrub typhus IgM was positive (by ELISA) in all four cases."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ScrubTyphus"
+    ],
+    "icd10": [
+      "A753"
+    ],
+    "stated": "scrub typhus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC3639802",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3639802/",
+    "title": "Lassa fever presenting as acute abdomen: a case series.",
+    "authors": [
+      "Dongo AE",
+      "Kesieme EB",
+      "Iyamu CE",
+      "Okokhere PO",
+      "Akhuemokhan OC",
+      "Akpede GO"
+    ],
+    "journal": "Virology journal",
+    "year": 2013,
+    "doi": "10.1186/1743-422X-10-123",
+    "pmid": "23597024",
+    "pmcid": "PMC3639802"
+  },
+  "license": {
+    "spdx": "CC-BY-2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0/",
+    "attribution": "Dongo AE, Kesieme EB, Iyamu CE et al. Lassa fever presenting as acute abdomen: a case series. Virology journal. 2013. doi:10.1186/1743-422X-10-123. Licensed under CC-BY-2.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 28-year old undergraduate of Lagos State University presented to Irrua Specialist Teaching Hospital, Irrua, Nigeria in January 2009 with a 2 week history of fever and abdominal pain. He had self medicated with anti-malarial drugs. When he did not get better, he visited a private hospital in Lagos, Nigeria, and was admitted for 1 week and treated for malaria. He had antibiotics also for suspected typhoid fever. When he did not improve, he requested for discharge and came back home to Ekpoma in Edo State. High grade fever, with chills and rigors, continued. The abdominal pain which was initially periumbilical, soon became generalized. He developed 2-3 episodes daily of non-projectile vomiting for 2 days prior to presentation at Irrua Specialist Teaching Hospital.",
+    "At presentation, he was found to be acutely ill looking and dehydrated with a temperature of 38.9°C. He had generalized abdominal tenderness which was worse in the right iliac fossa. He also had rebound tenderness and guarding. Bowel sounds were normoactive. A diagnosis of perforated appendicitis and a differential diagnosis of perforated typhoid ileitis were made. The investigations done at presentation (see Table 1) included packed cell volume (PCV) which was 34%, white blood cell count was (WBC) 2,700/mm3 with lymphocytosis of 84%, ESR was 90 mm/hr; the serum urea was elevated (77 mg/dl). At laparotomy, we found hyperaemia involving the appendix and terminal ileum, ascites of about 500 mls, multiple enlarged mesenteric lymph nodes and multiple pale patches in the anti-mesenteric border of the ileum. He had appendicectomy and lavage of peritoneum. His clinical course deteriorated over the next 72 hours after surgery with persisting pyrexia and respiratory difficulty."
+  ],
+  "reveal": [
+    "Persistent pyrexia which was non-responsive to antimalarials and antibiotics post surgery in a Lassa fever endemic area led to the suspicion of Lassa fever. It was subsequently confirmed with Lassa virus R-T PCR test done on the 3rd post operative day (POD). He was commenced on a 10 day course of intravenous ribavirin on the 4th day post surgery, and made a dramatic and uneventful recovery. The dose of ribavirin was 100 mg/kg in day 1, followed by 25 mg/kg daily (days 2–6) and 12.5 mg/kg daily (days 7–10). This regimen is adapted from Davidson Principles and Practice of Medicine . He was discharged 2 weeks after surgery."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LassaFever"
+    ],
+    "icd10": [
+      "A962"
+    ],
+    "stated": "lassa fever",
+    "mesh_major": [
+      "Abdomen, Acute",
+      "Lassa Fever"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4584670",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4584670/",
+    "title": "Pertussis: the resurgence of a public health threat.",
+    "authors": [
+      "Torre JA",
+      "Benevides GN",
+      "de Melo AM",
+      "Ferreira CR"
+    ],
+    "journal": "Autopsy & case reports",
+    "year": 2015,
+    "doi": "10.4322/acr.2015.006",
+    "pmid": "26484329",
+    "pmcid": "PMC4584670"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "attribution": "Torre JA, Benevides GN, de Melo AM et al. Pertussis: the resurgence of a public health threat. Autopsy & case reports. 2015. doi:10.4322/acr.2015.006. Licensed under CC-BY-NC-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 16-day-old male newborn was brought to the emergency facility with a 3-day history of respiratory distress and cough without fever. He was born at 38 weeks of gestational age, through vaginal delivery with an Apgar score of 9,10,10 at 1,5 and 10 minutes, respectively, weighing 2700 g and 47 cm long. The mother was gesta 4 and para 4, aged 23 years and went through an uneventful prenatal period, which comprised seven medical consultations. The newborn was discharged 2 days after birth and was healthy and exclusively breastfed.",
+    "On physical examination, the patient presented signs of respiratory insufficiency with room air oximetry of 86% and the presence of bilateral pulmonary rales. His initial chest radiography showed superior right lobe atelectasis (Figure 1).",
+    "Bronchiolitis was diagnosed at first glance, and therefore he was hospitalized in the neonatal intensive care unit (NICU) to receive oxygen and enteral feeding.",
+    "The clinical outcome was troublesome initially requiring non-invasive respiratory support and subsequently orotracheal intubation, and mechanical ventilation coupled with intravenous fentanyl infusion. Pulmonary imaging sequences showed atelectasis of the left upper lobe and signs of bilateral hyperinflation."
+  ],
+  "reveal": [
+    "At this time, nasopharyngeal secretion was collected for Bordetella pertussis research, and azithromycin was started, since the patient had begun paroxysmal coughing.",
+    "On the seventh day of hospitalization, a marked leukocytosis (leukocytes = 92,200/mm3 with 1% promyelocytes, 1% myelocytes, 1% metamyelocytes, 8% band cells, 36% neutrophils, 40% lymphocytes, 12% monocytes, 14% eosinophils, with normal platelets and red blood cell count) and C-reactive protein = 73 mg/L (reference value [RV]: < 5 mg/dL) were observed. The chest radiography was repeated and showed bilateral cardiac silhouette blurring besides opacities in the upper two-thirds of the right lung and in the medial third of the left lung, which motivated the association of amikacin and oxacillin to the previous antibiotic regimen (Figure 2). The outcome was unfavorable and hemodynamic instability ensued requiring dobutamine and nitric oxide administration. Unfortunately all efforts were insufficient and the patient died on the seventh day of hospitalization. The polymerase chain reaction (PCR) and nasopharynx culture for B. pertussis were both positive, which were available post mortem."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pertussis"
+    ],
+    "icd10": [
+      "A37"
+    ],
+    "stated": "bordetella pertussis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8524677",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8524677/",
+    "title": "Cerebral spinal fluid positive pertussis encephalopathy in infants: Case reports.",
+    "authors": [
+      "Anh Tuan T",
+      "Xoay TD",
+      "Thuy PTB",
+      "Ouellette Y"
+    ],
+    "journal": "SAGE open medical case reports",
+    "year": 2021,
+    "doi": "10.1177/2050313X211052446",
+    "pmid": "34676077",
+    "pmcid": "PMC8524677"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Anh Tuan T, Xoay TD, Thuy PTB et al. Cerebral spinal fluid positive pertussis encephalopathy in infants: Case reports. SAGE open medical case reports. 2021. doi:10.1177/2050313X211052446. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A non-immunized 50-day-old male presented to the emergency department with paroxysmal cough, cyanosis, fever, and seizures."
+  ],
+  "reveal": [
+    "In Vietnam, the first pertussis vaccination is scheduled at the 2 months of age. The parents were never vaccinated against pertussis as children and the mother did not receive antennal pertussis vaccination. He had a non-eventful perinatal period and had no known risk factors for seizures. Eleven days prior to this hospitalization, he was admitted to a local hospital with a temperature of 39°C and paroxysmal coughing. He was diagnosed with pneumonia and treated with non-invasive ventilation. He had a seizure on days 8 and 11 of that admission. Because of a suspicion of meningitis, he was transferred to the emergency department of the National Children’s Hospital in Hanoi. Of note, the parents were not vaccinated against pertussis. Of note, at 39 weeks gestation, the mother had a cough but did not receive antibiotics. She was later was found to have a positive nasopharyngeal swab PCR for B. pertussis during her child’s admission to the PICU. On admission to the PICU, the child was also found to have a positive nasopharyngeal swab PCR for B. pertussis. Additional hematological investigations found a leukocytosis 36.5 × 109/L and lymphocytosis 13.8 × 109/L. The patient’s condition deteriorated with respiratory failure, pulmonary hypertension, and status epilepticus. A lumbar puncture was performed and CSF was found to be PCR positive for B. pertussis. CSF tested negative by PCR for Streptococcus pneumoniae, Haemophilus influenzae type B, Enterovirus, and Herpes simplex virus. Further analysis of the CSF was not possible due to the small sample collected. Diffusion-weighted magnetic resonance imaging (MRI) demonstrated enhancement suggesting cytotoxic edema (Figure 2). Treatments included azithromycin, mechanical ventilation, and sildenafil for pulmonary hypertension. Seizures were controlled with midazolam and valproic acid. The patient was discharged home on day 50 of hospitalization. On follow-up, he was found to be healthy with normal mental development at 22 months of age."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pertussis"
+    ],
+    "icd10": [
+      "A37"
+    ],
+    "stated": "pertussis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

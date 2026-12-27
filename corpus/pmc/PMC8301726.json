@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8301726",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8301726/",
+    "title": "Fidaxomicin as a Salvage Therapy for Fulminant Clostridioides difficile Infection.",
+    "authors": [
+      "Heleno CT",
+      "Tagintsev A",
+      "Lasley K",
+      "Summerfield D"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.16559",
+    "pmid": "34327111",
+    "pmcid": "PMC8301726"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Heleno CT, Tagintsev A, Lasley K et al. Fidaxomicin as a Salvage Therapy for Fulminant Clostridioides difficile Infection. Cureus. 2021. doi:10.7759/cureus.16559. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "Here, we report the case of a 60-year-old Caucasian male patient with a past medical history of diabetes mellitus type 2, coronary artery disease, atrial fibrillation, hypertension, obstructive sleep apnea, chronic kidney disease stage 3, and nonalcoholic steatohepatitis. The patient had a recent hospital admission due to a surgical C2-C3 epidural abscess which was treated with drainage and spinal C2-C5 laminectomy and fusion, initially manifesting as quadriparesis. Abscess cultures were positive for methicillin-sensitive Staphylococcus aureus, and he was completing his six-week treatment of intravenous (IV) cefazolin in a skilled nursing facility after hospitalization. Nearly 10 days after hospital discharge, the patient started developing diffuse abdominal pain, decreased appetite, poor oral intake, and diarrhea."
+  ],
+  "reveal": [
+    "He tested positive for C. difficile and was started on oral vancomycin. Two days after starting the antibiotic, his clinical status rapidly declined with worsening diarrhea, oliguria, and hypotension. Although he was initially transferred to a regular floor in another hospital, he was admitted to our ICU two days later with septic shock, respiratory failure, and acute kidney injury.",
+    "In the ICU, his workup at admission showed pH 7.061, PCO2 28 mmHg, PO2 127 mmHg, HCO3 7.9 mEq/L, creatinine 4.54 mg/dL, blood urea nitrogen 152 mg/dL, potassium 4.4 mEq/L, lactate 9.0 mmol/L, WBC 14.35 × 109/L with a neutrophil count of 88%. C. difficile stool antigen and toxin genes were positive confirming the results of the external facility. Admission CT of the abdomen and pelvis showed a marked diffuse colonic wall thickening with adjacent fat stranding, suggestive of colitis without dilated bowel (maximum right colon dilation of 4 cm) and nodular contour of the liver, suggestive of hepatic cirrhosis (Figures 1-3). Upon arrival to our facility, the patient required immediate intubation and use of vasopressors; he was started on IV fluids, norepinephrine, and later on vasopressin. The antibiotic coverage for the septic shock was empiric use of IV vancomycin and piperacillin/tazobactam. CDI treatment was done with oral vancomycin 500 mg QID and IV metronidazole 500 mg TID. Nephrology was consulted for acute renal failure and the patient was dialyzed on the same day. General surgery was consulted; however, due his to critical condition and associated comorbidities, the patient was deemed to be a poor surgical candidate. Two days after admission to the ICU, the patient presented with worsening diarrhea with watery bloody stools. Another CT of the abdomen and pelvis (Figures 4-7) showed a worsening of colitis inflammation/infection besides an improvement in the WBC count (8.42 × 109/L with a neutrophil count of 87.9%). Fidaxomicin was started, and within 24 hours of treatment, the patient had a rapid clinical stabilization with a reduction in diarrhea volume and a significant reduction in the use of vasopressors. The patient was extubated and transferred to the regular floor in four days. He completed a total of seven days of IV vancomycin and piperacillin/tazobactam and 15 days of IV metronidazole; fidaxomicin was continued for 10 days."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ClostridioidesDifficileInfection"
+    ],
+    "icd10": [
+      "A047"
+    ],
+    "stated": "c. difficile",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

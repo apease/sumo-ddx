@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5787977",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5787977/",
+    "title": "Hansen's disease: An unusual presentation.",
+    "authors": [
+      "George T",
+      "Venkataraman M",
+      "Mukhopadhyay S",
+      "Ramya I"
+    ],
+    "journal": "Journal of family medicine and primary care",
+    "year": 2017,
+    "doi": "10.4103/2249-4863.222041",
+    "pmid": "29417030",
+    "pmcid": "PMC5787977"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "George T, Venkataraman M, Mukhopadhyay S et al. Hansen's disease: An unusual presentation. Journal of family medicine and primary care. 2017. doi:10.4103/2249-4863.222041. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 52-year-old manual laborer from a village in South India with no known comorbidities presented with complaints of sudden onset swelling of his face and hands over 10 days. He had no history of swelling of any other areas of his body or swelling of the tongue. There was no breathlessness, wheeze, decreased urine output or history of having consumed any drugs, or food to which he was allergic. He had received anti histaminincs, however, had no improvement. On examination, he had thickened skin and induration of the skin over his fingers [Figure 1]. The possibilities considered at that time were, a sudden anaphylactic reaction or a disease infiltrating the skin such as sarcoidosis, amyloidosis, or granulomatous infections of the skin. Further examination revealed injuries on his fingertips that he had not noticed and Charcot's joints in the left hand. He also had bilateral partial ulnar clawing of his hands. Examination of the rest of his skin revealed two hypopigmented patches on his gluteal region and knees [Figure 2]. Sensory examination revealed that the patches were hypoesthetic, and his nerves were thickened. Other systems were normal."
+  ],
+  "reveal": [
+    "Thus, a clinical diagnosis of Hansen's disease in lepra reaction was made. However, he denied any contact with any person with Hansen's. He underwent slit skin smears which were negative for Hansen's disease. Due to a high index of suspicion, he underwent a skin biopsy which showed features suggestive of borderline tuberculoid leprosy [Figures 3 and 4]. He was hence started on multidrug therapy with steroids and showed dramatic improvement."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Leprosy"
+    ],
+    "icd10": [
+      "A30"
+    ],
+    "stated": "hansen's disease",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

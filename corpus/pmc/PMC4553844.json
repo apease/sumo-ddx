@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4553844",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4553844/",
+    "title": "Congenital syphilis: The continuing scourge.",
+    "authors": [
+      "Agrawal PG",
+      "Joshi R",
+      "Kharkar VD",
+      "Bhaskar MV"
+    ],
+    "journal": "Indian journal of sexually transmitted diseases and AIDS",
+    "year": 2014,
+    "doi": "10.4103/0253-7184.142411",
+    "pmid": "26396451",
+    "pmcid": "PMC4553844"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Agrawal PG, Joshi R, Kharkar VD et al. Congenital syphilis: The continuing scourge. Indian journal of sexually transmitted diseases and AIDS. 2014. doi:10.4103/0253-7184.142411. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 2-month-old full-term female infant, born by elective lower section caesarean section, second by birth order, presented with complaints of restricted movements of her upper extremities along with swelling of the wrist joints and knee joints and mild fever since 20 days. She had an unremarkable neonatal course with no history of trauma, bleeding, seizures or altered sensorium. Examination revealed a swelling with no warmth or erythema of the bilateral wrist and knee joints along with marked paucity of spontaneous movements [Figure 1a and b]. The infant cried on passive movement of the joints. There was mild pallor and hepatosplenomegaly, with no icterus, lymphadenopathy, snuffles, feeding difficulty, rash, bulging anterior fontanel or cranial nerve palsy. The mother had an uneventful pregnancy with negative VDRL test and enzyme-linked immunosorbent assay (ELISA) for HIV at 20 weeks of gestation. Her examination was noncontributory and her previous child was healthy."
+  ],
+  "reveal": [
+    "Based on the clinical presentation, a differential diagnosis of pseudoparalysis secondary to septic arthritis, scurvy or congenital syphilis was considered. The child was administered intravenous Ceftriaxone empirically along with multivitamins, but showed only mild improvement in her condition.",
+    "Laboratory evaluation revealed normocytic, normochromic anemia with hemoglobin of 5.7 g/dL, raised ESR (157 mm/h), raised C-reactive protein (132 mg/L), elevated lactate dehydrogenase levels (1607 U/L) and raised alkaline phosphatase (1472 U/L). Other blood cell counts, serum chemistry studies, coagulation studies, HIV ELISA and X-ray chest were within normal limits. Blood culture showed no growth. Ultrasonography of the abdomen revealed hepatosplenomegaly. Radiographs revealed metaphyseal erosions of the distal ends of the ulna and tibia along with periosteal reaction [Figure 2b]. The proximal tibial metaphyses revealed loss of density on the medial aspect along with periosteal reaction, suggestive of osteochondritis (Wimberger's sign). Distal metaphyses of the humerus also showed periosteal reaction [Figure 2a].",
+    "VDRL tests were positive in the baby (1:128), mother (1:32) and father (1:32). Cerebrospinal fluid (CSF) VDRL test of the child was positive (1:4). CSF analysis showed elevated total protein levels (64 mg/dL) and lymphocytosis (5/mm3). The Treponema pallidum hemagglutination (TPHA) test was positive in the baby (1:5120), mother (1:5120) and father.",
+    "Based on the clinical manifestations along with pseudoparalysis, typical radiological findings of osteochondritis, positive VDRL and TPHA tests, a diagnosis of early congenital syphilis was made. The infant was managed with intravenous aqueous Crystalline Penicillin G 50,000 units/kg every 4 hours a day for a total of 10 days. The condition of the child started improving after 5-6 days of infusion. Both the parents were diagnosed as latent syphilis of unknown duration and were administered Benzathine Penicillin G 7.2 million units total, administered as three doses of 2.4 million units IM each at 1-week intervals. Repeat VDRL titers of the child 3 months after penicillin infusion showed a four-fold decrease and repeat radiographs of the child showed completed resolution of erosions and periosteal reaction [Figure 3a and b]."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "CongenitalSyphilis"
+    ],
+    "icd10": [
+      "A50"
+    ],
+    "stated": "congenital syphilis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

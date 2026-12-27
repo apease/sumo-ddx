@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11740158",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11740158/",
+    "title": "Apalutamide: A Cause of Neutropenic Sepsis.",
+    "authors": [
+      "Ali U",
+      "Khan O",
+      "Vengadasalam V"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.75915",
+    "pmid": "39830537",
+    "pmcid": "PMC11740158"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Ali U, Khan O, Vengadasalam V. Apalutamide: A Cause of Neutropenic Sepsis. Cureus. 2024. doi:10.7759/cureus.75915. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 65-year-old man with no medical history underwent radical prostatectomy in June 2021 for a pT3Nx Gleason 4+3=7 adenocarcinoma with tertiary pattern 5 and positive margins (extra-prostatic and apex). Preoperative symptoms included erectile dysfunction and perineal pain, with a prostate-specific antigen (PSA) level of 1.58 µg/L (<4.5 ug/L).",
+    "He developed biochemical progression with rising PSA in 2022 up to 4.5 µg/L. Prostate-specific membrane antigen (PSMA) PET scan showed local residual disease, and he later underwent salvage prostate bed radiotherapy (66 Gy in 33 fractions completed 24.03.22). He was also commenced on androgen deprivation therapy (ADT) with goserelin (trade name Zoladex) but experienced knee pain, pedal edema, and nipple tenderness, and ADT had to be stopped. On surveillance, PSA increased again to 2.23 µg/L; repeat PSMA PET showed a small area of nodal recurrence with no other distant disease.",
+    "He then commenced bicalutamide 50 mg once daily, and PSA fell to 0.41 µg/L. His oncologist recommended that he start ADT. As he had problems with goserelin in the past, he was started on Prostap 11.25 mg once every 12 weeks, along with a second-generation ARTA apalutamide. He was started on apalutamide 240 mg once a day, at which stage he stayed well with a performance status of zero. Full blood count at this time was normal with the following results: Hemoglobin (Hb) 141 g/L (130-180 g/L), white cell count (WCC) 4.3 x 109/L (3.6-11.0 x 109/L), absolute neutrophil count (ANC) 2.6 x 109/L (1.8-7.5 x 109/L) and platelets 298 x 109/L (140-400 x 109/L). He tolerated this regime well with a drop in PSA to 0.16 ug/L, and testosterone remained adequately suppressed.",
+    "About 62 days after starting apalutamide, he developed otalgia and elevated temperature (39.0°C) and attended the emergency department (ED)."
+  ],
+  "reveal": [
+    "Broad-spectrum IV antibiotics (piperacillin/tazobactam) were commenced, and he was evaluated for neutropenic sepsis. Blood test at admission revealed the following: Hb 107 g/L, WCC 0.4 x 109/L, ANC 0.03 x 109/L, and platelets 298 x 109/L. The trend of blood cell count is shown in Figures 1-2 and Tables 1-2. Apalutamide was held during admission, and he was administered granulocyte colony-stimulating factor (GCSF).",
+    "Blood cultures taken showed no source of infection. Urine culture and microscopy, chest X-ray, and viral screen all were unremarkable. MRI head and neck showed high signal and soft tissue thickening in the left external auditory canal; there was also evidence of surrounding edema. This was possibly causing pain in his left ear, leading to his admission. The biopsy of the left anterior ear canal wall lesion revealed keratotic material with inflammatory exudate and foreign body-type giant cells. No malignancy was seen on the biopsy, and the ultrasound of the neck revealed a benign reactive left submandibular lymph node with no suspicious features.",
+    "Along with neutropenia, due to the low Hb and modest thrombocytopenia, a hematology consult was requested. Bone marrow biopsy was conducted to rule out myelodysplastic syndrome. Bone marrow biopsy revealed features consistent with dysplasia. Next-generation sequencing (NGS) panel was negative for trephine findings in keeping with dysplasia.",
+    "After completion of 20 days of intravenous antibiotics, his cell count recovered. He was discharged after an inpatient stay of 30 days; the recovery of cell count rendered the diagnosis of myelodysplasia unlikely. He became afebrile after almost 15 days of hospital admission, and his cell count recovered. PSA remains well suppressed at 0.02 ug/L, and he continues ADT alone. He remains on surveillance."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Sepsis"
+    ],
+    "icd10": [
+      "A40",
+      "A41"
+    ],
+    "stated": "sepsis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

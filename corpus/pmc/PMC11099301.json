@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11099301",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11099301/",
+    "title": "Chlamydia psittaci-related pleuro-myocarditis.",
+    "authors": [
+      "Sreiri N",
+      "Ben Abdallah Y",
+      "Belfeki N",
+      "Klopfenstein T",
+      "Zayet S"
+    ],
+    "journal": "The Brazilian journal of infectious diseases : an official publication of the Brazilian Society of Infectious Diseases",
+    "year": 2024,
+    "doi": "10.1016/j.bjid.2024.103739",
+    "pmid": "38679059",
+    "pmcid": "PMC11099301"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Sreiri N, Ben Abdallah Y, Belfeki N et al. Chlamydia psittaci-related pleuro-myocarditis. The Brazilian journal of infectious diseases : an official publication of the Brazilian Society of Infectious Diseases. 2024. doi:10.1016/j.bjid.2024.103739. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 30-year-old man, with no past medical history, presented initially to the emergency room for a three-day history of chest constrictive pain with productive cough, headaches and diarrhea associated with fever at 39 °C. He had not travelled abroad during the last months. He was a non-smoker and a non-drug user but did drink alcohol occasionally. He also has dogs, a rabbit, and a guinea pig at home. At admission, physical examination confirmed a high temperature of 39 °C, revealed a normal blood pressure of 135/80 mmHg, normal pulse rate of 90 bpm and right basal sibilants on pulmonary auscultation. The respiratory rate was normal, and the oxygen saturation was 96 % on ambient air. Laboratory tests showed mild leukolymphopenia (leukocytes 3240 µL [normal range 4000–10,000 µL]), lymphocytes 780 µL (normal range 1500–4000 µL), with a normal platelet count (280 000 µL [normal range 150,000–400,000 µL]). We also noted an increased high-sensitivity Troponin-T (hsTnT) level at 2442 ng/L (normal range < 34 ng/L) and a high level of C-Reactive-Protein (CRP) at 177 mg/L (normal range < 5 mg/L). Serum electrolytes, renal and liver parameters were in normal range. The electrocardiogram showed early repolarisation (Fig. 1). Thoracic Computed Tomography (CT) scan showed alveolar consolidations in the left lower lobe associated with subpleural ground‐glass opacities with a basal distribution (Fig. 2). Transthoracic echocardiography revealed a preserved ejection fraction of 65 %, with normal wall motions with no valvular dysfunction, normal pulmonary pressure and no pericardial effusion, however the right ventricle was echogenic."
+  ],
+  "reveal": [
+    "Clinical, biological and imaging findings (thoracic CT scan and echocardiographic presentations) summed the hypothesis of Community-Acquired Pneumonia (CAP) associated with an acute myocarditis. The patient underwent bronchoscopy with Bronchoalveolar Lavage (BAL) which collected an inflammatory sterile fluid (240 white cells count, 54 % alveolar macrophages). The BAL microscopic examination for Acid-Fast-Bacilli (AFB) was negative, as well as culture. BAL cytology did not show malignant cells.",
+    "Antimicrobial empiric treatment was started Simultaneous Intravenous (IV) administration of amoxicillin (1 g t.i.d) and spiramyci 1.5 MUI t.i.d associated to colchicine 0.5 mg q.i.d and oral acetylsalicylic acid 1 g t.i.d as the myocarditis treatment. Legionella and pneumococcal urinary antigen tests were negative. Repeated peripheral blood cultures were also negative. Further investigations including QuantiFERON-TB Gold test and human immunodeficiency virus serology were negative. Mycoplasma pneumoniae, C. pneumoniae, Coxiella burnetti and first C. psittaci serology's (performed seven days after symptoms onset) were negative. Detection of respiratory viruses such as SARS-CoV-2, Influenza A/B and syncytial respiratory virus were negative in nasopharyngeal swabs. Biomolecular detection in the respiratory fluid (BAL) was positive for C. psittaci (using real time Polymerase Chain Reaction [r-t-PCR] TaqMan probe, LightCycler and rDNA 23 s) confirming the diagnosis of psittacosis with pulmonary and cardiac features. Anamnestic investigations concluded that our patient works as a carpenter and was manipulating a bird's nest frame six hours before the onset of the symptoms. The patient started to improve after two days of starting antimicrobial drugs; he no longer had fever or chest pain. Laboratory tests showed normal blood cell count (leukocytes 5480 µL, lymphocytes 1430 µL), and decreased CRP at 23 mg/L (day 5); hsTnT levels also decreased to 12.9 ng/L. Amoxicillin was stopped and spiramycin was conducted for a total of 14 days without adverse effects. Follow-up C. psittaci serology 21 days after onset of symptoms was positive (on immunoglobulin IgM and IgG). Follow-up chest CT scan, performed two months later, showed a disappearance of pulmonary consolidations with no other abnormalities. Colchicine and oral acetylsalicylic acid were continued for three months. Electrocardiogram following treatment course was normal. Two years after the patient has never had relapse."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ChlamydialInfection"
+    ],
+    "icd10": [
+      "A56"
+    ],
+    "stated": "myocarditis",
+    "mesh_major": [
+      "Myocarditis",
+      "Psittacosis",
+      "Chlamydophila psittaci"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

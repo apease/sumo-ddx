@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5748105",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5748105/",
+    "title": "Emergence of Lassa Fever Disease in Northern Togo: Report of Two Cases in Oti District in 2016.",
+    "authors": [
+      "Patassi AA",
+      "Landoh DE",
+      "Mebiny-Essoh Tchalla A",
+      "Halatoko WA",
+      "Assane H",
+      "Saka B",
+      "Naba MA",
+      "Yaya I",
+      "Edou KA",
+      "Tamekloe TA",
+      "Banla AK",
+      "Davi KM",
+      "Manga M",
+      "Kassankogno Y",
+      "Salmon-Ceron D"
+    ],
+    "journal": "Case reports in infectious diseases",
+    "year": 2017,
+    "doi": "10.1155/2017/8242313",
+    "pmid": "29391958",
+    "pmcid": "PMC5748105"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Patassi AA, Landoh DE, Mebiny-Essoh Tchalla A et al. Emergence of Lassa Fever Disease in Northern Togo: Report of Two Cases in Oti District in 2016. Case reports in infectious diseases. 2017. doi:10.1155/2017/8242313. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 47-year-old man, surgeon in “Hôpital de l'Espérance,” a private hospital in the north of Togo about 550 km from Lomé, the capital , consulted in the same hospital on February 12, 2016, for fever. He was vaccinated against yellow fever. The thick smear performed was positive for malaria and received artemether/lumefantrine without any favorable clinical course after six days. Due to the persistence of high-grade fever and a generalized weakness, he was hospitalized in a private room and a nurse was designated for his care. On day 6 after consultation, he complained of fever, chills, malaise, headaches, pharyngitis hypoacusis, and diffuse abdominal pain. Laboratory tests showed leukopenia (1,100 cells/mm3) and thrombocytopenia (65,000/mm3). His epigastric pain gradually exacerbated. Based on syndromic abdominal pain with febrile illness, an exploratory laparotomy was conducted, which was followed by a bleeding on the operative wound. He was thus air-lifted using an air ambulance from Togo to Cologne, Germany, on day 13. Before the evacuation, the patient was transfused with two units of packaged red blood cells in the airport as his hemoglobin dropped to 6.8 g/dL with evidence of hemolysis symptoms. Despite intensive medical care in Germany, the patient's condition deteriorated rapidly on the second day of admission, and he died on day 14."
+  ],
+  "reveal": [
+    "A postmortem diagnosis of Lassa fever was confirmed by polymerase chain reaction (PCR) in Germany .",
+    "On March 5, 2016, the 33-year-old health care professional who took care of the surgeon presented with fever, headaches, chills, and body aches. He then had abdominal pain, generalized fatigue and myalgia, and diarrhea. The rest of the clinical status was normal. He was vaccinated against yellow fever. A thick smear was performed, and the patient received antimalarial treatment (artemether/lumefantrine) without success. Laboratory results showed a hemoglobin level of 7 g/d, a white cell count of 3300 × 109/L, and a platelet count of 30 × 109/L. The sedimentation rate was 17 mm at the 1st hour. The patient's renal function was impaired with urea increase to 27.5 mmol/L and creatinine increase to 637 mmol/L. The liver function tests were also impaired with a total bilirubin level of 50 μmol/L and aspartate aminotransferase (AST) and alanine transaminase (ALT) levels of 1321 IU/L and 1060 IU/L, respectively.",
+    "Based on the clinical presentation, and the fact that both were health workers in the same hospital, the hypothesis of a viral hemorrhagic fever (Lassa fever) was suggested, and the blood sample of this second patient was taken and sent to Accra at Noguchi Memorial Institute for Medical Research (Ghana) and at “Centre National de Recherche des Fièvres hémorragiques de l'Institut Pasteur” of Lyon (France). A reverse transcriptase polymerase chain reaction (RT-PCR) assay was performed on the blood sample on day 5 after onset, which confirmed the presence of Lassa fever virus. The same day, intravenous (IV) ribavirin regimen was initiated with a loading dose of 30 mg/kg IV (maximum, 2 g) followed by 17 mg/kg IV (maximum, 1 g/dose) every 6 hours for 4 days, and then 8 mg/kg IV (maximum, 500 mg/dose) every 8 hours for 6 days in addition to other supportive treatment. On day 7, the patient was evacuated to Atlanta aboard an air ambulance. The patient gradually regained his strength and completed 10 days of ribavirin with supportive treatment and appropriate nutrition. He was discharged in May 2016 with hearing disorders. These disorders persisted during the first six months after leaving the hospital.",
+    "This tracing was done on two axes: (i) the tracing of the so-called primary cases and (ii) the follow-up of the contacts around the two cases described above.",
+    "Primary cases were suspected to be the source of the contamination of these two cases. The search of these primary cases was done through the review of the medical records of all patients who consulted in the health facilities of the region from January 1 to April 4, 2016. Death tracing in the villages of the area was performed from December 1, 2015 to March 23, 2016.",
+    "Among patients who went through the operating room from January 14 to February 2, 2016, three patients were suspected to be primary cases from a total of 78 patients operated on by the same surgeon. Case 1. A 7-month-old child, who resided in Sadori (north Togo, Oti district), presented with a persistent fever and a cervical tumefaction. He was operated on February 8; he presented with bleeding of operative wounds and died 3 days later. Case 2. An 8-year-old child residing in Kankandou, Oti district, presented with a fever, swelling of the face, and hematuria. Case 3. A 31-year-old woman residing in Gando, Oti district, presented with a suspicion of abortion; but after analyzing her history, the case of abortion due to Lassa fever was rejected.",
+    "Blood samples for confirmation were taken from the 8-year-old child. Samples were taken also from the mother of the 7-month-old child because of the close contact between them. The search for anti-Lassa IgM and IgG using an enzyme-linked immunosorbent assay (ELISA) technique was negative for this 8-year-old child residing in Kankandou. For the mother of Case 1, the IgG was positive. These tests were performed at Noguchi Memorial Institute for Medical Research (Ghana). The surgeon was consulted for medical advice in outpatient clinics and hospitalizations. Of the 2,051 files reviewed, 36 cases with febrile diseases were selected. Five (05) of the 36 files were cases with arguments in favor of suspect cases.",
+    "In public health centers of the region, 19,074 patients were seen of whom 7319 cases were consulted for fever. None of the 7319 cases met the case definition of Lassa fever. There were 21 cases of spontaneous abortions recorded without any context of fever.",
+    "After the occurrence of the two Lassa fever cases, 110 contacts were identified and followed up for 21 days. There were 81 contacts among health workers: 80 from Hôpital de l'Espérance and one ambulance driver from Mango military camp. In the community, 29 contacts were followed up by the nurses in health facilities and community health workers. None of the 110 contacts developed symptoms."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LassaFever"
+    ],
+    "icd10": [
+      "A962"
+    ],
+    "stated": "lassa fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

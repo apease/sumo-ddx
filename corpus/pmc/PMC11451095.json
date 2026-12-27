@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11451095",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11451095/",
+    "title": "Manic Episode Following Dengue Fever: A Case Report.",
+    "authors": [
+      "Bokhari SA",
+      "Alabrach N",
+      "Al Mansour A",
+      "Abulmagd M"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.68630",
+    "pmid": "39371727",
+    "pmcid": "PMC11451095"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bokhari SA, Alabrach N, Al Mansour A et al. Manic Episode Following Dengue Fever: A Case Report. Cureus. 2024. doi:10.7759/cureus.68630. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 22-year-old single male, from South Asia, employed in his family business, previously healthy, presented to the Emergency Department of a general medical facility in the United Arab Emirates (UAE) escorted by his family with a five-day history of fever, nausea, non-bilious vomiting, diffuse abdominal pain, headache, body aches, and hemoptysis for the past four days. He denied any epistaxis, diarrhea, or melena. The patient occasionally smokes cigarettes and consumes alcohol. However, he last drank alcohol three months prior to his presentation to the Emergency Department. He denied any recent travel history. Both the patient and his family confirmed that he does not have any past psychiatric history, nor is there any family history of psychiatric disorders. He is not suffering from any chronic medical illnesses and is not on any regular medications.",
+    "His initial vitals at triage were as follows: heart rate of 103 beats per minute, blood pressure of 114/70 mmHg, respiratory rate of 18 breaths per minute, oxygen saturation of 99% on room air, temperature of 38.8°C, and weight of 50 kilograms. On physical examination, the patient's Glasgow Coma Scale was 15/15. He did not have any pallor, jaundice, or lymphadenopathy but had mild signs of dehydration. His chest was clear with equal bilateral air entry and normal S1 and S2 heart sounds. His abdomen was soft with minimal diffuse tenderness, no organomegaly was noted, and no lower limb edema was present. Neurological examination was unremarkable with no focal neurological deficits. No petechial rash was noted."
+  ],
+  "reveal": [
+    "Blood laboratory investigations showed a positive dengue virus IgM result. He had a white blood count of 4.99 x103/mcL and thrombocytopenia with a platelet count of 40.00 x103/mcL. He was thereafter transferred to a field hospital (specifically constructed for dengue fever cases) to be managed as a case of dengue fever. The patient received symptomatic treatment including intravenous (IV) fluids and acetaminophen 1 gram once daily, pantoprazole 40 mg once daily, and ondansetron 4 mg pro re nata (PRN) (Table 1). He was discharged after six days, afebrile, with a platelet count of 104 x103/mcL.",
+    "The patient presented again to the Emergency Department of the same general medical hospital within a week after discharge from the dengue fever field hospital, however this time with the chief complaint of a marked change in his behavior, which was significantly different from his usual self. His escorts reported that the patient, a day after his discharge (that is, around seven days prior to this presentation), began suffering from severe insomnia and an irritable mood with verbal aggression toward his family and roommates. These symptoms quickly escalated, manifesting as profound social disinhibition, decreased appetite, talkativeness, pressured and increased rate of speech, inflated self-esteem, and increased cigarette smoking. The patient also demonstrated impulsive behavior, such as excessive spending beyond his usual pattern. His Mental Status Examination (MSE) on presentation was significant for highly intense euphoric affect, incongruent with reported low mood, and grandiose attitude as well as ideations. He exhibited poor judgment and insight, as demonstrated by his expression of homicidal ideations, specifically mentioning the intention to use a knife against an unspecified individual.",
+    "These symptoms were particularly concerning due to the patient's absence of prior psychiatric history and their rapid onset following recovery from dengue fever. As a result, a non-contrast CT scan of the brain was conducted in the Emergency Department to rule out potential acute brain conditions such as encephalitis, encephalopathy, or stroke, especially in the context of dengue fever; the results were unremarkable for any intracranial pathology.",
+    "He denied physical complaints. His general examination and basic investigations (complete blood count, liver function tests, renal function tests, C-reactive protein, urea, and electrolytes) came back within normal limits. He was then transferred to a tertiary psychiatric facility, where he was admitted to an acute general psychiatry inpatient unit due to uncontrolled symptoms as well as high risk to himself and others. He required rapid tranquilization with intramuscular (IM) haloperidol 5 mg and IV diazepam 10 mg to sedate him prior to transfer.",
+    "To highlight suitability for his manic symptoms, he was started on olanzapine, a second-generation antipsychotic, at a dose of 5 mg once daily at bedtime (Table 1). His Young Mania Rating Scale (YMRS) at admission was 54. His total score on the Positive and Negative Syndrome Scale (PANSS) was 95 (PANSS Positive Subscale score: 37; PANSS Negative Subscale score: 12; PANSS General Psychopathology Subscale score: 46). He was diagnosed with bipolar and related disorder due to another medical condition, as per the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR) .",
+    "While in the inpatient unit, he reported commanding auditory hallucinations. He also expressed persecutory delusions, fearing that he was being watched, he was being plotted against, and his safety was at risk. In addition, he exhibited grandiose delusions, claiming possession of immense wealth and the ability to purchase significant assets, such as entire buildings. He was observed to be overfamiliar with hospital staff and other co-patients. He was observed to be restless, talkative, and euphoric. Consequently, olanzapine was increased to 10 mg at bedtime and bromazepam to 1.5 mg twice a day (Table 1).",
+    "After 10 days of the inpatient stay, his symptoms completely subsided. His sleep pattern normalized, his appetite returned, both his manic and psychotic symptoms resolved, and he was no longer having any homicidal thoughts. He was subsequently discharged to his family on olanzapine 10 mg once daily at bedtime. His Young Mania Rating Scale (YMRS) at discharge was 2. During a follow-up appointment within one week of discharge, he was reported to be doing well, with no evidence of manic or psychotic symptoms. He was eating and sleeping well with no abnormal behavior noted. He was back at work and had returned to normal baseline functioning."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "DengueFever"
+    ],
+    "icd10": [
+      "A90"
+    ],
+    "stated": "dengue",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

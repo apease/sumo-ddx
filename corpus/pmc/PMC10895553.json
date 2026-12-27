@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10895553",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10895553/",
+    "title": "Toxic Megacolon: A Sequelae of Clostridioides difficile Infection in a Case of Necrotizing Fasciitis.",
+    "authors": [
+      "Bhargava A",
+      "Mahakalkar C",
+      "Kshirsagar S",
+      "Yachmaneni A"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.53034",
+    "pmid": "38410289",
+    "pmcid": "PMC10895553"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bhargava A, Mahakalkar C, Kshirsagar S et al. Toxic Megacolon: A Sequelae of Clostridioides difficile Infection in a Case of Necrotizing Fasciitis. Cureus. 2024. doi:10.7759/cureus.53034. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 56-year-old male came to the hospital with complaints of pain with swelling of the left lower limb for 20 days with an ulcer over the dorsum of the left lower limb for 15 days. The patient had a known case of diabetes mellitus and initially presented with cellulitic changes over the left lower limb to the knee which eventually gave way to an ulcer formation over the foot. The ulcer was insidious in onset and gradually progressed to its current size of 8 x 7 cm (Figure 1).",
+    "On general examination, the patient was febrile, normotensive, tachycardic, and tachypneic. On admission, his leukocytic count was 15,000 cumm, pertaining to sepsis. As per protocol of necrotizing fasciitis management, the patient was started on higher antibiotics such as meropenem injection 500 mg IV BD, metronidazole injection 500 mg TDS, and clindamycin injection 600 mg IV BD. He was taken for emergency debridement of wound over the left lower limb with subsequent release incisions over cellulitic regions to save the rest of the limb (Figure 2).",
+    "The patient was subjected to strict ICU monitoring with daily magnesium sulfate dressing of the left lower limb along with limb elevation. After two subsequent wound debridements, his wound was healthy with granulation tissue with minimal slough (Figure 3).",
+    "Postoperatively as per wound swab culture sensitivity test, he was started on tab linezolid 600 mg PO BD. On postoperative day 8, the patient started complaining of pain in abdomen, loss of appetite with distension, and multiple episodes of passing liquid consistency stools. He was started on Lactobacillus supplements, but his condition did not improve. His Ryle’s tube collection was of 500-700 ml bilious everyday."
+  ],
+  "reveal": [
+    "A stool test by chemiluminescence immunoassay was sent for the patient, which was positive for toxigenic C. difficile glutamate dehydrogenase (GDH) with toxin A/B positive. The patient was diagnosed as pseudomembranous colitis and was thereby started on tab vancomycin 250 mg QID. As per blood reports, his counts were in the increasing trend along with deranged liver and kidney function test results, which were not a promising sign. The patient was gradually inclining toward multiple organ failure with deranged liver and kidney function tests. As per blood culture sensitivity report, the patient was started on colistin injection 150 mg BD. On erect abdomen radiograph, we could appreciate the distended bowel loops giving an impression of toxic megacolon (Figure 4).",
+    "The patient deteriorated into septicemia again, having terminal hypoxia which worsened the healthy wound over the left limb post debridement (Figure 5).",
+    "All these factors culminated to cardiorespiratory arrest secondary to sepsis with septic shock and lead to mortality of the patient."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ClostridioidesDifficileInfection"
+    ],
+    "icd10": [
+      "A047"
+    ],
+    "stated": "c. difficile",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

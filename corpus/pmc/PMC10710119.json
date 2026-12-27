@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10710119",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10710119/",
+    "title": "Unconventional Rocky Mountain Spotted Fever Presentation From Kentucky: A Compelling Case Report and Literature Review.",
+    "authors": [
+      "Hussain A",
+      "Gray C",
+      "Marlowe S",
+      "Ahmed N",
+      "Khater F",
+      "Vangara A"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.48558",
+    "pmid": "38074000",
+    "pmcid": "PMC10710119"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Hussain A, Gray C, Marlowe S et al. Unconventional Rocky Mountain Spotted Fever Presentation From Kentucky: A Compelling Case Report and Literature Review. Cureus. 2023. doi:10.7759/cureus.48558. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "We present the case of a 71-year-old male who arrived at the emergency department with complaints of subjective fevers, generalized weakness with myalgia, and persistent hiccups over the last two days. Notably, upon arrival, the patient displayed increasing confusion and agitation. His medical history included bladder cancer in remission, hypertension, peripheral artery disease, a history of smoking, and moderate alcohol consumption.",
+    "During the physical examination, the patient exhibited tachycardia (heart rate: 110/min), tachypnea (respiratory rate: 20/min), elevated blood pressure (150/90 mmHg), and a high fever, peaking at 103.3°F. Additionally, he experienced intractable hiccups. Urinalysis revealed trace leukocyte esterase, 6-10 white blood cells, and trace bacteria. Initially, his sodium level was low (Na 124) but later improved with guideline-directed therapy, remaining at 127, as shown in Table 1. The patient also presented with elevated creatinine kinase (CK) levels, although the electrocardiogram did not reveal ischemic changes or findings suggestive of myocarditis. Chest x-ray results showed emphysematous changes, and a CT scan of the abdomen and pelvis indicated diverticulosis as shown in Figures 1A, 1B. Additionally, in our case, it is worth noting that this is associated with mildly elevated liver function tests (LFTs), which adds to the complexity of the clinical presentation as shown in Table 1.",
+    "The patient's condition showed improvement following the initiation of the sepsis protocol for urinary tract infection or pneumonia, which included the administration of normal saline and IV ceftriaxone, as well as pending blood and urine cultures. Hyponatremia was closely monitored with intravenous normal saline and scheduled repeat BMPs to assess sodium levels. Fever management with Tylenol was effective, and the patient's altered mental status, attributed to hyponatremia and urosepsis, improved. Intractable hiccups were addressed through osteopathic manual manipulation and myofascial release. Hypertension management continued with bisoprolol, and thiazides were temporarily discontinued due to hyponatremia, with plans to resume once resolved. The patient was transferred from the intensive care unit (ICU) to the floor with a fever under control and improved urine output, and no new concerning symptoms were reported.",
+    "Later on, he developed a fever of 106.5 F. He was transferred to the intensive care unit for further management. Piperacillin tazobactam and vancomycin were added for broad-spectrum coverage in addition to obtaining blood cultures and a respiratory viral panel, which all returned negative. The patient was transferred to the floor after stabilizing his fever. Upon further history-taking to determine the source of a fever of unknown origin, the patient revealed a potential exposure to ticks and a cat suspected of having lice one week prior."
+  ],
+  "reveal": [
+    "Subsequently, the patient was tested for Bartonella, Borrelia burgdorferi, and Rickettsia. Despite experiencing intermittent fevers, the patient requested discharge due to an improvement in symptoms. As a precautionary measure given the exposure history, empirical doxycycline was prescribed. The patient was then scheduled for a follow-up with an infectious disease specialist.",
+    "During the follow-up, the patient, who initially presented with symptoms such as fever, headache, muscle pain, and fatigue but did not exhibit the typical RMSF rash, underwent further testing. The initial serology results were inconclusive. However, during the follow-up, the patient tested positive for Rickettsia with IgG and IgM antibody levels of 1.8 U/mL and 2.5 U/mL against RMSF, respectively. This atypical presentation raised concerns, and considering RMSF as part of the differential diagnosis was crucial. Empiric treatment with doxycycline was initiated, which played a pivotal role in preventing potential complications. Furthermore, it's noteworthy that repeat RMSF serology showed an IgG titer of 1:16 by EIA. Importantly, despite these findings, Ehrlichia (anaplasmosis) PCR testing returned negative results.",
+    "These collective findings ultimately confirm a diagnosis of RMSF, underscoring the importance of immediate medical attention and the need for appropriate antibiotic treatment to effectively manage the infection and mitigate potential complications. The patient's healthcare provider should be consulted for further evaluation and tailored treatment planning."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RockyMountainSpottedFever"
+    ],
+    "icd10": [
+      "A770"
+    ],
+    "stated": "rickettsia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

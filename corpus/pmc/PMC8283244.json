@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8283244",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8283244/",
+    "title": "Brucellosis-Induced Hemophagocytic Lymphohistiocytosis.",
+    "authors": [
+      "Al Noumani J",
+      "Al Busaidi I",
+      "Al Hajri M"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.15677",
+    "pmid": "34277268",
+    "pmcid": "PMC8283244"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Al Noumani J, Al Busaidi I, Al Hajri M. Brucellosis-Induced Hemophagocytic Lymphohistiocytosis. Cureus. 2021. doi:10.7759/cureus.15677. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 50-year-old Omani woman presented to the emergency department at Sultan Qaboos University Hospital (Oman) with fever, chills, drenching night sweats, and malaise for two months associated with unintentional weight loss of 11 kilograms over the past few months. The patient reported no respiratory or gastrointestinal symptoms. She had no history of symptoms suggestive of connective tissue diseases and she had no skin rash. She has a significant history of close contact with goats, and she provided regular care to them, but she denied consumption of unpasteurized dairy products or insect bite. There was no travel history or significant sick contact. The patient was previously healthy except for mild iron deficiency anemia for which she received oral iron therapy.",
+    "At triaging in the emergency department, she was alert and oriented but looked unwell and diaphoretic. She was febrile (39.6°C) and tachycardic (105 beats per min). Blood pressure 140/74 mmHg, respiratory rate 22 breaths/min, and oxygen saturation was 97% on room air.",
+    "General examination showed pallor, but no icterus. She had palpable bilateral anterior cervical lymph nodes, which were non-tender, firm, mobile, and measuring 2 by 3 cm. Abdominal examination revealed soft, non-tender hepatomegaly of 4 cm below the costal margin and palpable spleen tip. The remainder of the physical examinations was normal.",
+    "Initial investigations revealed normocytic-normochromic anemia, thrombocytopenia, and leukopenia with moderate lymphopenia. Blood film showed no malignant cells. The coagulation screen was normal. The hepatic function panel showed twofold rise in alanine aminotransferase and sevenfold rise in aspartate aminotransferase with normal alkaline phosphatase albumin and bilirubin. Lactate dehydrogenase was elevated. Ferritin level was very high. Triglyceride level was also elevated (Table 1). Chest x-ray was normal. Cardiac electrocardiography was normal. A full body computerized tomography (CT) scan showed hepatosplenomegaly (Figures 1 and 2) and mildly enlarged right axillary lymph nodes (Figure 3)."
+  ],
+  "reveal": [
+    "Blood cultures grew Brucella species after two days of incubation. Transthoracic echocardiography showed no signs of infective endocarditis. In the view of her cytopenia, a bone marrow biopsy was done, and it showed a few histiocytes without any hemophagocytes or malignant cells seen.",
+    "The patient met five components of the diagnostic criteria for HLH and hence a diagnosis of brucellosis-induced HLH was made. The patient was managed with anti-Brucella therapy including intravenous gentamicin (5 mg/kg) for seven days, doxycycline 100 mg twice a day and oral ciprofloxacin 750 mg twice a day replacing rifampicin, which was avoided due to elevated liver enzymes. A few days after starting antibiotic therapy patient defervesced and her constitutional symptoms and oral intake have remarkably improved. Her blood counts completely normalized after three weeks of therapy. She received combined oral anti-Brucella therapy for a total duration of six weeks with a complete clinical recovery."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Brucellosis"
+    ],
+    "icd10": [
+      "A23"
+    ],
+    "stated": "brucella",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8707348",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8707348/",
+    "title": "Myocarditis in a Pediatric Patient with Campylobacter Enteritis: A Case Report and Literature Review.",
+    "authors": [
+      "Chantzaras AP",
+      "Karageorgos S",
+      "Panagiotou P",
+      "Georgiadou E",
+      "Chousou T",
+      "Spyridopoulou K",
+      "Paradeisis G",
+      "Kanaka-Gantenbein C",
+      "Botsa E"
+    ],
+    "journal": "Tropical medicine and infectious disease",
+    "year": 2021,
+    "doi": "10.3390/tropicalmed6040212",
+    "pmid": "34941668",
+    "pmcid": "PMC8707348"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Chantzaras AP, Karageorgos S, Panagiotou P et al. Myocarditis in a Pediatric Patient with Campylobacter Enteritis: A Case Report and Literature Review. Tropical medicine and infectious disease. 2021. doi:10.3390/tropicalmed6040212. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 13-year-old previously healthy and fully vaccinated female was admitted to the Emergency Department (ED) of “Aghia Sophia” Children’s Hospital of Athens in July. She complained of fever (Tmax = 38.5 °C), intermittent diffuse abdominal pain, and non-bloody diarrhea for the last two days. She also reported headaches and nuchal ache during active movement. A few days before the onset of diarrhea, she had eaten poultry in a local restaurant. There were no other family members with gastrointestinal symptoms. On examination, the patient was in good general condition, afebrile (T = 37.2 °C), with BP = 118/62 mmHg, HR = 123 bpm, RR = 18/min, and SpO2 = 98% on room air. There were no signs of nuchal rigidity, photophobia, and pupils were equal and reactive. Lungs were clear to auscultation, cardiac auscultation revealed normal S1, S2 with no murmurs, gallops, or pericardial friction rub, and distal pulses were symmetrical and equal. Abdominal examination revealed diffuse tenderness upon deep palpation with no signs of guarding. The review of the other systems was grossly normal. The patient was admitted to the General Pediatric Ward with the working differential diagnosis of infectious enteritis and acute appendicitis; patient’s neurological examination was normal, Kernig’s and Brudzinski’s signs were negative, and therefore meningitis was low in our differential diagnosis list. Surgical consultation was requested, which did not show any signs of acute abdomen, no evident signs of appendicitis, with McBurney’s sign being negative.",
+    "Initial laboratory investigations revealed normal complete blood count, electrolytes, renal, and liver function tests, whereas serum C-reactive protein value was elevated at 25 mg/dL (reference <0.5 mg/dL). Urinalysis was normal whereas blood, urine, and stool cultures were sent.",
+    "Upon admission, the patient received intravenous maintenance fluids and remained in good general condition. During the second day of hospitalization, she had three episodes of fever (Tmax = 38.2 °C) and started to complain about stabbing, intermittent pain at the anterior chest, without radiation. There were no alleviating or aggravating factors. Her physical examination was unremarkable. Laboratory investigation including cardiac biomarkers were sent and showed elevated total Creatine Kinase (CK) (307 IU/L; reference range <140), CK-MB (25.3 ng/mL; reference <3), and Τroponin-T (456.4 pg/mL; reference< 14) levels (Table 1). An electrocardiogram (ECG) was performed that showed sinus rhythm, normal ST-segments, and normal T waves (Figure 1). Due to persisting chest pain and due to the abnormal cardiac biomarkers, a cardiological consultation was requested. Cardiac echocardiography was performed that showed normal left ventricular (LV) function, with a >65% ejection fraction and no pericardial effusion (Figure 2).",
+    "An extensive laboratory and microbiological evaluation on a working diagnosis of acute myocarditis were performed."
+  ],
+  "reveal": [
+    "A rapid multiplex PCR stool analysis using the BioFire® FilmArray® Gastrointestinal (GI) panel was sent identifying Campylobacter spp. Subsequently, further laboratory evaluation for common cardiotropic infectious causes was negative (Table 2). Therefore, with the diagnosis of suspected/potential acute myocarditis associated with Campylobacter spp. enterocolitis the patient was treated with a five-day antibiotic course of azithromycin (initial dose of 10 mg/kg followed by 5 mg/kg once daily for 4 days), and antiarrhythmic medication of carvedilol (0.05 mg/kg BD) and captopril (6.25 mg BD). Immunomodulatory or immunosuppressive therapies, including corticosteroids, intravenous immunoglobulin (IVIG), azathioprine, and cyclosporine reported in the literature were not part of our therapeutic approach for our patient. Later on during hospitalization, fecal cultures were negative for common bacterial and viral agents, whereas Campylobacter jejuni was isolated which was resistant to fluoroquinolones and sensitive to macrolides and tetracyclines. Blood cultures were negative.",
+    "During hospitalization, the patient remained in good general condition and was hemodynamically stable. In order to closely monitor her cardiovascular status, repeated electrocardiographic and echocardiographic evaluations, as well as a continuous 24 h cardiac rhythm Holter monitoring, were performed (all of which were normal). She remained afebrile and diarrhea stopped during the third day of hospitalization. Chest pain resolved by the fourth in-hospital day. Regarding her laboratory tests, CK value peaked at 643 IU/L, CK-MB to 51.6 ng/mL, Troponin-T to 872.2 ng/mL, N-terminal-proBNP to 715 pg/mL, AST to 64 IU/L and C-reactive protein to 48 mg/L. The patient was discharged in a good clinical condition after eight days of hospitalization with a follow-up appointment in order to have cardiac magnetic resonance imaging (CMR) and cardiologic evaluation.",
+    "On the follow-up appointment, one month after discharge, patient’s electrocardiographic and echocardiographic evaluations as well as serum cardiac biomarkers were normal. Additionally, the CMR findings did not demonstrate any markers of myocardial inflammation and necrosis (Figure 3). The Luise Lake Criteria for acute myocarditis were not fulfilled by that time as no high signal intensity on T2-weighted imaging, increased T2 and T1 times, myocardial thickening, or rapid uptake (early gadolinium enhancement) of contrast were revealed . Subsequently, antiarrythmic medication was discontinued."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "CampylobacterEnteritis"
+    ],
+    "icd10": [
+      "A045"
+    ],
+    "stated": "campylobacter",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

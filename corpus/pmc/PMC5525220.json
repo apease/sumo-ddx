@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5525220",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5525220/",
+    "title": "Tertiary syphilis in the lumbar spine: a case report.",
+    "authors": [
+      "Bai Y",
+      "Niu F",
+      "Liu L",
+      "Sha H",
+      "Wang Y",
+      "Zhao S"
+    ],
+    "journal": "BMC infectious diseases",
+    "year": 2017,
+    "doi": "10.1186/s12879-017-2620-5",
+    "pmid": "28738852",
+    "pmcid": "PMC5525220"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bai Y, Niu F, Liu L et al. Tertiary syphilis in the lumbar spine: a case report. BMC infectious diseases. 2017. doi:10.1186/s12879-017-2620-5. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 44-year-old man was hospitalized because of low back pain for 6 months and progressive radiating pain at lower extremity for 1 week. He had numbness below the knees, with two ankle progressively weakening and inability to walk. There was no fever, chills, cough, dyspnea, nausea and vomiting in the course of the disease. He had suffered “arthritis” in the right ankle for 6 years. Glans penis lesions were found about 8 years ago but self-healed. He has no history of tuberculosis. His vital signs were normal. The physical signs were severe limitation of all spinal movements in the lumbar region; pain on percussion over the lumbosacral area, which also produced radicular pain to lower extremity; there was partial sensory loss in the feet and distal parts of the legs; the ankle tendon reflexes were absent; the left ankle dorsiflexors power was weak; the right ankle was fixed in 90° of flexion. The straight leg raising test was bilaterally positive. The patient’s pupils, cardiovascular, pulmonary and abdominal examination were normal.",
+    "Laboratory examination showed that the white blood count, erythrocyte sedimentation rate, and C-reactive protein were normal."
+  ],
+  "reveal": [
+    "Serum treponema pallidum hemagglutination (TPHA) test was positive. The quantitative rapid plasma reagin (RPR) reaction of serum was positive (1:16). Cerebrospinal fluid (CSF) pressure was not elevated during lumbar puncture. The CSF had an increased protein level of 0.93 g/L, normal WBCs (5 × 106/L) and normal glucose level (4.04 mmol/L). The RPR reaction of CSF was positive (1:2). The serum brucella agglutination test was negative.",
+    "X-ray of the lumbar spine revealed narrowing of intervertebral space between L4 and L5 (Fig. 1a). X-ray of left ankle showed severe destruction and disorganization in a Charcot joint (Fig. 1b) CT scan showed osteolytic lesion and new bone formation in the parts of the bodies of L4 and L5 (Fig. 2a). Magnetic resonance imaging (MRI) displayed that bone destruction and external skeletal soft tissue formation at the L4 vertebral body level corresponding with the stenotic area (Fig. 2b).",
+    "The patient went through a posterior debridement, interbody and posterolateral allograft bone fusion with instrumentation from L3 to S1 (Fig. 1c). During operation, an organized collection was found around the dura sac and sent for histopathological examination. Histology examination showed chronic inflamed granulation tissue, degenerate bone and fibrocartilage tissue, and necrotic tissue but indistinguishable from tuberculosis (Fig. 3).",
+    "After operation, low back pain and lower extremity numbness abated immediately. The patient was diagnosed as neurosyphillis, resulting in tabetic arthropathy affecting spine and left ankle. Following the European guideline, he was treated with penicillin G benzathine 2.4 mU, intramusculary once a week, for 3 weeks after discharge . During 3 months follow-up, the patient complained about low back pain and the numbness below the knees worsened again. Radiologic findings showed the screws were loosed, parts of bone grafts were absorbed and L4 and L5 were nonunion. After 6 months follow-up, the quantitative RPR reaction of serum was positive (1:4). But radiologic findings showed bone grafts were more absorbed. After 9 months and 12 months follow-up, radiologic findings showed bone grafts were absorbed totally and L4 move forward progressively (Fig. 4). Unfortunately, the patient died of acute hemorrhage caused by duodenal ulcer one and half year post-operation."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LateSyphilis"
+    ],
+    "icd10": [
+      "A52"
+    ],
+    "stated": "treponema pallidum",
+    "mesh_major": [
+      "Lumbar Vertebrae",
+      "Spinal Diseases",
+      "Syphilis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

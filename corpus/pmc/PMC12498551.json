@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12498551",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12498551/",
+    "title": "Rotavirus gastroenteritis complicating meningitis caused by Bacteroides uniformis detected using mNGS: a case report and literature review.",
+    "authors": [
+      "Cai ZZ",
+      "Zeng DM",
+      "Lei LW",
+      "Xiao S"
+    ],
+    "journal": "Frontiers in medicine",
+    "year": 2025,
+    "doi": "10.3389/fmed.2025.1601953",
+    "pmid": "41058622",
+    "pmcid": "PMC12498551"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Cai ZZ, Zeng DM, Lei LW et al. Rotavirus gastroenteritis complicating meningitis caused by Bacteroides uniformis detected using mNGS: a case report and literature review. Frontiers in medicine. 2025. doi:10.3389/fmed.2025.1601953. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 1-year-4-months-old boy was admitted to the hospital on January 12, 2025, due to vomiting and diarrhea for 2 days, associated with convulsions and one episode of syncope. The patient developed symptoms after exposure to his brother, who was experiencing vomiting and diarrhea. The illness course lasted 2 days, with the main manifestations being vomiting and diarrhea. The patient vomited 10 times a day and passed yellow, watery stools 5–6 times a day. Before admission, the patient experienced a seizure following vomiting, characterized by cyanosis of the lips, fixed gaze, and unresponsiveness, lasting about 10 s. After the seizure, the patient became drowsy. Upon admission, the patient had another seizure with similar manifestations, but the duration prolonged to about 1–2 min. The seizure was alleviated after intravenous administration of midazolam, after which the patient remained in a drowsy state. Physical examination was as follows: skin and mucous, normal; heart, lung, and abdomen, normal; neck stiffness, negative; Kernig’s sign, negative. But, based on the child’s clinical presentation, the initial diagnosis was acute gastroenteritis and meningitis (etiology pending). Subsequently, a lumbar puncture was performed, and the cerebrospinal fluid (CSF) and blood was sent for biochemical analysis, routine examination, microbiological culture, and second-generation metagenomic sequencing. Empirical treatment was then initiated with ceftriaxone (0.55 g IV every 8 h), mannitol, Bacillus subtilis and Enterococcus faecalis granules, smectite powder, oral rehydration salts (type III), and intravenous fluid therapy."
+  ],
+  "reveal": [
+    "Subsequently, imaging, and laboratory testing after admission were as follows: head and chest CT, No abnormalities found; CSF pressure, 80 mmH2O; CSF color, milky white; Pandy’s test, positive; CSF white blood cell (WBC) count, 1 × 106/L; protein, 0.36 g/L; CSF glucose, 3.56 mmol/L; random blood glucose, 4.6 mmol/L; blood WBC count, 9.22 × 109/L; neutrophil percentage, 53.4%; neutrophil count, 4.93 × 109/L; C reactive protein (CRP): 1.0 mg/L; procalcitonin, 0.757 ng/mL; electrolytes Na+ 132.11 mmol/L, Cl− 94.7 mmol/L; Human rotavirus (colloidal gold method) antigen, positive; liver and kidney function, normal.",
+    "On January 13, the child vomited 4 times, had one convulsion, and had diarrhea 8 times. On January 14, the child vomited once and had diarrhea 4 times, but the electroencephalogram (EEG) examination showed no significant abnormalities. During this period, the child’s mental state and appetite were poor, and the child was somnolent. On January 15, the CSF bacterial culture was negative, but CSF mNGS (WY309199234, Hangzhou Euroimmun Ivy Medical Laboratory Co., Ltd., Hangzhou, China) results showed that B. uniformis was detected (Sequence count 10,810, Relative abundance 2.35%, Coverage 6.6381%, Mean depth 1.2704×), and the fungi and mycobacterium tuberculosis were not detected. Based on the child’s clinical response to treatment and CSF mNGS report, the child was diagnosed with meningitis caused by B. uniformis. In the absence of drug sensitivity testing, the clinical pharmacist deemed that B. uniformis might be susceptible to meropenem. Therefore, the child was switched to meropenem (0.45 g intravenous infusion every 8 h) starting from January 16. On the second day of meropenem treatment, the child’s mental state improved, appetite returned, and there was no vomiting or diarrhea. On the 11th day of meropenem treatment, a follow-up lumbar puncture was performed. The CSF was colorless and transparent, with a negative Pandy’s test, a white blood cell (WBC) count of 0.001 × 109/L, and all other results were normal. The CSF was also sent for mNGS, but no bacteria, fungi, or mycobacterium tuberculosis were detected. After completing 14 days of meropenem treatment, the child was discharged from the hospital when stable and in good condition. During the one-month follow-up, the child remained in good condition (The diagnostic and therapeutic process is shown in Figure 1)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RotavirusGastroenteritis"
+    ],
+    "icd10": [
+      "A080"
+    ],
+    "stated": "rotavirus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

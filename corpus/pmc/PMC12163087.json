@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12163087",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12163087/",
+    "title": "Scrofuloderma and Miliary Tuberculosis in a 27-Year-Old Nurse.",
+    "authors": [
+      "Lugo Rincón-Gallardo FJ",
+      "Rodríguez Trujillo ND",
+      "Altamirano De La Cruz AG",
+      "Castillo Gómez AP",
+      "Arrazola KS"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.84061",
+    "pmid": "40519446",
+    "pmcid": "PMC12163087"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Lugo Rincón-Gallardo FJ, Rodríguez Trujillo ND, Altamirano De La Cruz AG et al. Scrofuloderma and Miliary Tuberculosis in a 27-Year-Old Nurse. Cureus. 2025. doi:10.7759/cureus.84061. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 26-year-old Mexican female nurse with no prior medical history suddenly developed insidious evening fevers up to 39°C, profuse diaphoresis, occasional white sputum-producing cough, asthenia, adynamia, arthralgias, and weight loss of about 2 kg over the last two months. Despite multiple antibiotic treatments and visits to numerous emergency departments, no improvement was accomplished. She was eventually admitted to the ISSSTE General Hospital in Querétaro in the Internal Medicine department.",
+    "On clinical examination, a well-defined, indurated, non-painful, and non-mobile nodule, approximately 6 mm in diameter, with two central ulcers and discrete seropurulent discharge when applying pressure, was seen on the left side of the neck (Figure 1). The surrounding skin had erythematous-violaceous discoloration. Initial laboratory findings are shown in Table 1.",
+    "Due to suspicion of M. tuberculosis infection, a chest X-ray was requested, which revealed small nodular radiopacities distributed diffusely and uniformly in both lungs (Figure 2). The radiopacities were located predominantly in the lower lobes."
+  ],
+  "reveal": [
+    "Concerns about miliary tuberculosis led to a thoracoabdominal CT scan, showing a diffuse, bilateral micronodular lung pattern with a budding tree sign, along with para-aortic lymph node clusters (Figure 3).",
+    "At the same time, a cervical ultrasound was requested, revealing an ovoid, hypoechoic, lobulated morphology in the left dorsal neck region, measuring 10.9 × 7.0 cm, located 5.0 mm deep from the epidermis. There was minimal vascularity upon Doppler examination. Consequently, an excisional biopsy of the left cervical lymph node was performed, indicating chronic granulomatous lymphadenopathy, with well-circumscribed granulomas containing multinucleated giant cells and caseous necrosis, with caseous necrosis and dense granulomatous inflammatory infiltrate in the reticular dermis, consistent with tuberculosis (Figures 4, 5).",
+    "Ziehl-Neelsen staining for acid-fast bacilli was not available in the hospital. Later, a QuantiFERON test was positive, and a polymerase chain reaction (PCR) confirmed the presence of M. tuberculosis, leading to the diagnosis of peripheral ganglionar tuberculosis with contiguous scrofuloderma and miliary tuberculosis.",
+    "Antituberculosis treatment was initiated (rifampicin 600 mg, pyrazinamide 1500 mg, ethambutol 1,200 mg, and isoniazid 300 mg; intensive phase; four tablets of the combination from Monday to Saturday) for two months with a favorable response. Subsequently, isoniazid 800 mg and rifampicin 600 mg (continuation phase; two tablets of the combination on Monday, Wednesday, and Friday) were continued until the completion of 12 months of treatment. At the sixth-month follow-up, reassessment showed a favorable response with the presence of hypertrophic scarring in the left supraclavicular area secondary to the cutaneous process.",
+    "A one-year radiological follow-up revealed a significant decrease in nodular radiopacities on chest X-ray, despite remaining diffusely and uniformly distributed in both lungs. The chest CT control exhibited a notable reduction compared to the initial scan in the diffuse, bilateral, random micronodular lung pattern."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MiliaryTuberculosis"
+    ],
+    "icd10": [
+      "A19"
+    ],
+    "stated": "miliary tuberculosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

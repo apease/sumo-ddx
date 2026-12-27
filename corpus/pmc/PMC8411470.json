@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8411470",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8411470/",
+    "title": "Hansen's disease - a forgotten disease?",
+    "authors": [
+      "Ferreira PM",
+      "Rato IR",
+      "Rigor J",
+      "Mota M"
+    ],
+    "journal": "JRSM open",
+    "year": 2021,
+    "doi": "10.1177/20542704211035995",
+    "pmid": "34484802",
+    "pmcid": "PMC8411470"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Ferreira PM, Rato IR, Rigor J et al. Hansen's disease - a forgotten disease?. JRSM open. 2021. doi:10.1177/20542704211035995. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The authors describe the case of a 52-year-old man, a plumber, married, with no relevant pathological history and no drug habits. He lived in a rural environment with his wife, in a house with all habitability conditions, with 3 domestic animals (one dog and two cats). The clinical picture began in April 2017, when the patient presented some erythematous macular lesions (Figures 1 and 2) in the lower limbs, with no other associated symptoms such as fever, pruritus, pain or other complaints. After a few days, due to progression of cutaneous lesions to the remaining body surface, without reaching the mucous membranes, and due to complaints of pruritus, it was medicated with topical glucocorticoids and antihistamines without any improvement.",
+    "Over a few months, the condition was aggravated, with the presence of a greater number of lesions and lack of improvement with the different treatments (antibiotics, antifungal, systemic glucocorticoids), and the patient was guided to observation in an external consultation of Dermatology. It should be noted that the patient never presented fever, weight loss, complaints of asthenia, adenopathy or other changes."
+  ],
+  "reveal": [
+    "He performed a skin biopsy in May 2018 that revealed the diagnosis of lepromatous leprosy, the most severe form of the disease. After mandatory notification of the disease, the patient started treatment with dapsone, rifampicin and clofazimine with clear improvement of the lesions.",
+    "The patient was also observed in an outpatient clinic for infectious diseases, in which the hypothesis of some immunosuppressive disease such as Acquired Human Immunodeficiency or Immunoglobulin deficiency was excluded, and in the outpatient clinic of Neurology, due to the possibility of peripheral neuropathy, which was not confirmed."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Leprosy"
+    ],
+    "icd10": [
+      "A30"
+    ],
+    "stated": "leprosy",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

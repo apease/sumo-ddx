@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9199561",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9199561/",
+    "title": "Systemic Melioidosis Presenting as Septic Arthritis.",
+    "authors": [
+      "Arunpriyandan V",
+      "Pakkiyaretnam M",
+      "Umakanth M"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.25029",
+    "pmid": "35719777",
+    "pmcid": "PMC9199561"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Arunpriyandan V, Pakkiyaretnam M, Umakanth M. Systemic Melioidosis Presenting as Septic Arthritis. Cureus. 2022. doi:10.7759/cureus.25029. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 55-year-old patient with well-controlled diabetes mellitus for seven years presented with intermittent high spiking fever, associated right knee joint pain, and swelling for 10 days duration. The fever was intermittent in nature, which was associated with chills and rigors. He also complained of right hypochondriac pain, which was continuous and dull in nature, and continuous pain without radiation. He had significant myalgia, headache, and arthralgia. He developed severe pain, redness, and swelling with restricted movement of the right knee joint after two days of admission. Occupational history included a recent exposure to working in muddy water. No redness or swelling of any other joints, yellowish discoloration of the eyes, pale stools, or dark urine were noted. He did not complain of any intractable pruritus, lower urinary tract symptoms, or urethral discharge. There was no difficulty in breathing, productive cough, or any alteration in bowel habits.",
+    "He had no history of valvular heart disease and exertional dyspnea or any contact history with COVID-19. He denied any recent travel or history of blood transfusion. He was unable to perform his daily activities due to intractable pain. There was no significant medical history or known allergies. The patient was monogamous and denied any sexual promiscuity, smoking, alcohol consumption, or recreational drug use. On examination, he was ill-looking and febrile without conjunctival suffusion or palpable lymph nodes. The right knee joint was swollen with tenderness and warmth. Other system examinations revealed no abnormalities. His blood investigations are presented in Table 1.",
+    "Following the aspiration of right knee joint fluid and imaging (Figure 1), he was managed as septic arthritis with empirical antibiotics and arthrotomy for pus drainage (Figure 2).",
+    "On the second day of admission, the patient developed jaundice and was also found to have mild hepatomegaly. Blood workup showed a doubling of initially normal serum bilirubin and an increased direct fraction of bilirubin. Urgent ultrasound of the abdomen revealed a hepatic abscess (Figures 3, 4)."
+  ],
+  "reveal": [
+    "The patient was started on intravenous ceftazidime under high index suspicion of melioidosis since the definitive investigations require a longer time to confirm the diagnosis. The antibiotic regime was continued for 14 days. Later, the serum antibody and blood culture both became positive for melioidosis, and the patient also improved with targeted therapy. We discharged him on oral cotrimoxazole for three months and noted complete recovery at his subsequent follow-up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Melioidosis"
+    ],
+    "icd10": [
+      "A241"
+    ],
+    "stated": "melioidosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

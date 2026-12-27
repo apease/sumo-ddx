@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4978951",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4978951/",
+    "title": "Narcolepsy Following Yellow Fever Vaccination: A Case Report.",
+    "authors": [
+      "Rosch RE",
+      "Farquhar M",
+      "Gringras P",
+      "Pal DK"
+    ],
+    "journal": "Frontiers in neurology",
+    "year": 2016,
+    "doi": "10.3389/fneur.2016.00130",
+    "pmid": "27559330",
+    "pmcid": "PMC4978951"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Rosch RE, Farquhar M, Gringras P et al. Narcolepsy Following Yellow Fever Vaccination: A Case Report. Frontiers in neurology. 2016. doi:10.3389/fneur.2016.00130. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 13-year-old boy attended pediatric neurology clinic with a 2-year history of repeated paroxysmal muscle tone loss, in order to be assessed for possible atonic seizures. Having been previously neurologically intact, symptoms started with an episode in a restaurant where he abruptly lost axial tone and his head hit the table. He subsequently experienced frequent similar episodes, especially when experiencing positive emotions, during laughter or while playing games with excitement. Episodes were varied as follows: they ranged from subtle involuntary head nods, which he could conceal and were not always noticed by others, to complete postural collapse. They were consistently symmetrical, involving both the left and right side of his body. All instances were described as short-lived, lasting no longer than a few seconds.",
+    "During the same period, he would drift off to sleep several times a day without warning, and not wake up until roused. At night, his sleep was interrupted, waking up frightened while feeling unable to move. In addition, his mother also noticed a marked weight gain associated with a significant increase in his appetite. He was previously well, with an unremarkable birth and family history."
+  ],
+  "reveal": [
+    "He never received the Pandemrix influenza vaccine, but ~2 weeks prior to symptom onset had been vaccinated with the Stamaril live, attenuated yellow fever vaccine for a family trip to Africa.",
+    "Neurological clinical examination was unremarkable and initial investigations, including electrocardiography (ECG), brain magnetic resonance imaging (MRI), and routine blood tests were within normal limits. Polysomnography (PSG) showed rapid sleep onset with rapid eye movement (REM) latency of 47 min (normal 70–110, full results given in Table 1, hypnogram of overnight sleep and multiple sleep latency is shown in Figure 1). He had significant sleep fragmentation, with frequent REM intrusions interrupting the usual consolidation of non-REM periods but no evidence of sleep disordered breathing. Multiple sleep latency test (MSLT) performed the following day was significantly abnormal with a mean sleep latency of 1.6 min (normal >8 min) and sleep onset REM evident in four out of four nap periods.",
+    "The clinical history of weight gain, hypnagogic hallucinations, sleep paralysis, and clear episodes of loss of muscle tone (cataplexy) is strongly suggestive of narcolepsy. With that clinical context, the fragmented sleep without sleep disordered breathing on PSG together with significantly shortened sleep latency and sleep onset REM on MSLT confirmed the diagnosis of narcolepsy. Periods of non-REM sleep were interrupted by REM intrusions, resulting in a proportional increase in REM sleep compared to non-REM sleep phases (as indicated in Table 1). While sleep fragmentation does occur for other reasons, this pattern shown on PSG is typical of young patients with untreated narcolepsy. These findings taken together meet level 2 evidence for narcolepsy according to the criteria laid out by the Brighton Collaboration Narcolepsy Working Group , as well as fulfilling the diagnostic criteria for narcolepsy type 1 defined in the International Classification of Sleep Disorders, third edition .",
+    "He was found to have the strongly associated HLA-type DQB1*0602. MRI brain, including T1 and T2 weighted scan and FLAIR imaging was normal, with normal hypothalamic appearances. Because of the clear clinical history of cataplexy and the invasiveness of the procedure in a pediatric patient, CSF levels of hypocretin (orexin) were not measured. Treatment was mainly directed at managing daytime sleepiness through improved sleep hygiene and daytime naps, in addition to stimulant medication (slow release methylphenidate, 18 mg once a day increased in two steps to 45 mg once a day) and anti-cataplectic medication (venlafaxine, 37.5 mg once a day)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "YellowFever"
+    ],
+    "icd10": [
+      "A95"
+    ],
+    "stated": "yellow fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

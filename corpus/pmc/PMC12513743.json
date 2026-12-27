@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12513743",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12513743/",
+    "title": "Severe Early-Onset Neonatal Listeriosis: An Unusual Diagnosis.",
+    "authors": [
+      "Rodrigues Amaral M",
+      "Strecht Guimarães F",
+      "Ribeiro M",
+      "Maia C",
+      "Menezes F",
+      "Quaresma L"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.92005",
+    "pmid": "41080244",
+    "pmcid": "PMC12513743"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Rodrigues Amaral M, Strecht Guimarães F, Ribeiro M et al. Severe Early-Onset Neonatal Listeriosis: An Unusual Diagnosis. Cureus. 2025. doi:10.7759/cureus.92005. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "We report a case of a preterm neonate born via emergency cesarean section at 31 weeks and 3 days of gestational age due to spontaneous labour with fetal distress. The 35-year-old mother, G2P1A1 (second pregnancy, with one prior live birth and one miscarriage), had a history of a first-trimester spontaneous abortion in a previous pregnancy. The current pregnancy had been regularly monitored and was uneventful until the day prior to delivery, when she presented with uterine contractions, decreased fetal movements, and fever. She was transferred in utero from a level II hospital to our center in anticipation of preterm labor. Tocolysis and an incomplete course of antenatal corticosteroids were initiated. Group B Streptococcus colonization status was unknown.",
+    "Intraoperatively, rupture of membranes occurred with meconium-stained amniotic fluid. A male newborn weighing 1545g (P10-50, Fenton chart) was delivered in apparent stillbirth and received advanced neonatal resuscitation, with endotracheal intubation, chest compressions, and administration of endotracheal epinephrine. Apgar scores were 0, 4, and 6 at 1, 5, and 10 minutes, respectively.",
+    "The infant was admitted to the Neonatal Intensive Care Unit. On admission, he was pale, hypotonic, and hypoactive. Initial chest radiograph showed a diffuse granular pattern consistent with congenital pneumonia (Figure 1). He required invasive mechanical ventilation and received surfactant replacement therapy. The patient remained hemodynamically unstable and required inotropic support with dopamine for three days, at a maximum dose of 7 mcg/kg/min.",
+    "Laboratory investigations revealed leukopenia, elevated C-reactive protein and markedly elevated procalcitonin. Blood gas analysis indicated metabolic acidosis requiring administration of two boluses of normal saline (Table 1).",
+    "Blood culture was collected, and empiric triple antibiotic therapy with ampicillin (100 mg/kg/dose every 8 hours), gentamicin (4.5 mg/kg/dose every 36 hours), and cefotaxime (50 mg/kg/dose every 8 hours) was initiated. Due to clinical instability, lumbar puncture could not be performed.",
+    "The newborn was extubated after 36 hours, then was placed on nasal continuous positive pressure for 36 hours, showing favorable clinical progression."
+  ],
+  "reveal": [
+    "Blood culture became positive after 15 hours of incubation, with subsequent isolation of Listeria monocytogenes, sensitive to penicillin and ampicillin. In the further course, cefotaxime was discontinued after eight days of treatment, and antibiotic treatment was continued with ampicillin and gentamicin for 14 days, followed by ampicillin monotherapy to complete a 21-day course. C-reactive protein (CRP) levels were monitored and decreased to normal value by day 9 of life.",
+    "Furthermore, placental pathology examination revealed acute placentitis associated with acute chorioamnionitis, along with acute villitis and parenchymal abscess formation. Molecular testing using PCR confirmed the presence of Listeria monocytogenes.",
+    "The mother denied ingestion of unpasteurized dairy products, undercooked meat or fish, or unwashed produce. Serologic testing for Listeria monocytogenes (performed on maternal serum obtained at the time of delivery) was positive for serogroups 1/2a and 4b. Maternal blood culture collected 21 days after delivery was negative.",
+    "Throughout the clinical course, the newborn remained in good condition. Serial cranial ultrasounds revealed persistent hyperechogenicity in the frontal, periventricular, and occipital lobes, which resulted in the formation of bilateral parieto-temporo-occipital porencephalic cysts. These findings are illustrated in Figure 2A-2C. Cranial magnetic resonance imaging at term-equivalent age confirmed multicystic bilateral parieto-temporo-occipital leukoencephalomalacia, grade III periventricular leukomalacia, ventricular dilatation, and diffuse thinning of the brainstem.",
+    "On the 43rd day of life, the patient was discharged healthy and remained under follow-up in neonatology consultation, physiotherapy and occupational therapy sessions. At seven months of age, cranial ultrasound showed indirect signs suggestive of cerebral atrophy. Clinically, the infant demonstrated adequate weight gain and normal psychomotor development. Neurological assessment revealed mild axial and limb hypertonia, more evident in the upper limbs, but otherwise normal findings."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Listeriosis"
+    ],
+    "icd10": [
+      "A32"
+    ],
+    "stated": "listeria monocytogenes",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

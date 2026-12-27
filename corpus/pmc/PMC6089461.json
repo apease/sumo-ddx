@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6089461",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6089461/",
+    "title": "Disseminated mycosis in a patient with yellow fever.",
+    "authors": [
+      "Maciel GVR",
+      "Tavares MCF",
+      "Pereira LS",
+      "Silva GLC",
+      "de Oliveira NR",
+      "Paulino E",
+      "Pascoal-Xavier MA"
+    ],
+    "journal": "Autopsy & case reports",
+    "year": 2018,
+    "doi": "10.4322/acr.2018.038",
+    "pmid": "30123781",
+    "pmcid": "PMC6089461"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Maciel GVR, Tavares MCF, Pereira LS et al. Disseminated mycosis in a patient with yellow fever. Autopsy & case reports. 2018. doi:10.4322/acr.2018.038. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A male farmer patient of 53 years old, previously healthy, from the interior of Minas Gerais, Brazil, was admitted to the emergency room with a 6-day history of fever, myalgia, headache, and low back pain that progressively worsened over this period. On admission, he presented jaundice, fever (38 °C), heart rate of 98 bpm and blood pressure 120 x 70 mmHg. On an initial laboratory workup drew attention the total bilirubin of 13.6 mg/dL (reference range [RR], 0.2-1.4 mg/dL) with direct bilirubin of 6.11 mg/dL (RR; 0.0-0.3) and indirect bilirubin of 7.55 mg/dL, RR; 0.2-1.2 mg/dL), aspartate transaminase [AST] of 10,740 UI/L (RR; 15-37 UI/L) and alanine transaminase [ALT] of 3,120 UI/L (RR; 30-65 UI/L); renal failure (serum creatinine level of 3.21 mg/dL, [RR; 0.7-1.2 mg/dL] and urea of 77 mg/dL, [RR; 0.2-1.4 mg/dL]) and thrombocytopenia (platelet count 33,000/mm3, [RR; 13-400x103/mm3])."
+  ],
+  "reveal": [
+    "On the day 7 after admission, a positive molecular test for yellow fever was available. The patient was referred to the intensive care unit (ICU) of an Infectious Disease Referral Hospital because of the worsening clinical status characterized by mental confusion, which progressed to hepatic encephalopathy, ascites, respiratory failure, and bleeding at the puncture sites. An antimicrobial regimen was empirically started with piperacillin/tazobactam, and transfusion of fresh frozen plasma (800 mL), lactulose and glycerin enema were administered. The abdominal ultrasound revealed the presence of moderate ascites and signs of nephropathy, but the absence of bile ducts’ dilation and signs of chronic fibrosing liver disease. As the clinical course demanded, the patient was started on hemodialysis. Although no microorganism was isolated on cultures, the antibiotics were also empirically changed for meropenem, vancomycin, and polymyxin B due to the suspicion of peritonitis, ascending leukocytosis and severe hypotension requiring vasoactive drugs administration. Despite a normal echocardiography, on the D9 after the ICU admission, the patient unexpectedly presented a Mobitz II second degree AV followed by a total atrioventricular block, cardiogenic shock, and death."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "YellowFever"
+    ],
+    "icd10": [
+      "A95"
+    ],
+    "stated": "yellow fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

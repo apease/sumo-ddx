@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5366369",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5366369/",
+    "title": "Botulism Outbreak in a Family after Ingestion of Locally Produced Cheese.",
+    "authors": [
+      "Rafie S",
+      "Salmanzadeh S",
+      "Mehramiri A",
+      "Nejati A"
+    ],
+    "journal": "Iranian journal of medical sciences",
+    "year": 2017,
+    "doi": null,
+    "pmid": "28360447",
+    "pmcid": "PMC5366369"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Rafie S, Salmanzadeh S, Mehramiri A et al. Botulism Outbreak in a Family after Ingestion of Locally Produced Cheese. Iranian journal of medical sciences. 2017. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "On September 23, 2013, a 21-year-old lady (patient 1) from Shushtar referred to Ahvaz Golestan Hospital due to progressive and unremitting blurred vision and dizziness of 5 days’ duration. Bilateral ptosis and horizontal diplopia forced her to go to a general practitioner, who administered some medications to no avail. After 1–2 days, she became dysphagic to solid food, and muscle weakness started from the upper to lower extremities with proximal preference, rendering her unable to walk alone. She had no history of gastrointestinal symptoms such as abdominal pain, vomiting, diarrhea or constipation, fever, excessive sweating, and fluctuation in symptoms, and nor did she have a history of the consumption of any canned food or seafood.",
+    "On physical examination, the patient was afebrile and had blood pressure of 120/80 mm Hg with orthostatic change, respiratory rate of 28/min, and pulse rate of 100/min. The pupils were normal sized and reactive to light and had normal accommodation. Eye movements were full in all directions, gag reflex was reduced bilaterally, and the other cranial nerves were intact. Muscle forces were 4/5 in the upper extremities, 3/5 in the lower extremities, and neck flexor force was 2/5. The patient was dysphagic to solids and liquids and had shortness of breath; accordingly, she was immediately intubated and admitted to the intensive care unit (ICU). Because of her spared pupils and normal accommodation reflex, bulbar sign, and progressive quadriparesis, we started treatment with the impression of myasthenic crisis. She received 1 session of plasma exchange (1 plasma volume). The next day, the 2nd member of the family, a 32-year-old lady, was admitted to the emergency room. Her manifestations were the same as the 1st patient but with less severity."
+  ],
+  "reveal": [
+    "Given the appearance of similar symptoms in her family members, our suspicions about botulism grew stronger, so we stopped the plasma exchange. On scrutiny, we found that the patients had consumed contaminated locally made cheese in the preceding week. Stool, blood, and suspected cheese samples were sent for toxicological evaluation to Pasteur Laboratory in Tehran without delay. Two other patients (a 29-year-old man and a 12-year-old boy) referred during the next 48 hours with identical complaints. Their vital signs on admission were normal, and the main clinical findings were also general muscle weakness and impaired gag reflex with less severity compared to the 1st patient. All of them were admitted to the ICU and treated with polyvalent botulinum antitoxin and conservative management. The result of the toxicological test was positive for botulinum toxin type A. Seven days after admission to the ICU, the family members of our 1st patient were discharged with good general condition, while she herself was discharged 34 days after admission to the ICU with mild weakness, which resolved at follow-ups."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Botulism"
+    ],
+    "icd10": [
+      "A051"
+    ],
+    "stated": "botulism",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

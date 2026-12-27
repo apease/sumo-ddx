@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12605314",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12605314/",
+    "title": "Dual Challenge: Managing Complicated Diphtheria in a Child With Acute Myeloid Leukemia.",
+    "authors": [
+      "Bhattacharya S",
+      "Gaire H",
+      "Tulsiyan A",
+      "Singh A",
+      "Gupta A",
+      "Dash S",
+      "Nandwani S",
+      "Sharma A",
+      "Singh DK",
+      "Girhotra M",
+      "Radhakrishnan N"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.94440",
+    "pmid": "41235000",
+    "pmcid": "PMC12605314"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bhattacharya S, Gaire H, Tulsiyan A et al. Dual Challenge: Managing Complicated Diphtheria in a Child With Acute Myeloid Leukemia. Cureus. 2025. doi:10.7759/cureus.94440. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 10-year-old boy presented to us with complaints of fever, sore throat for seven to 10 days, fatigue, gum swelling, and pallor. His sore throat was insidious, with difficulty in swallowing food. This was associated with the paleness of the body reported by parents, for which they sought medical consultation."
+  ],
+  "reveal": [
+    "He has had no prior hospitalizations; he was vaccinated for age till five years; however, his 10-year booster for tetanus-diphtheria-acellular pertussis (Tdap) vaccine was missed. He was evaluated at the primary center, where blood counts were shown to be low, and hence, he was referred to us for further evaluation for leukemia. At admission, he was febrile and tachycardic, with a blood pressure of 110/70 mm Hg. He had gingival hyperplasia, congested pharynx, and levels 1 and 2 cervical lymphadenopathy and hepatosplenomegaly at admission. Cardiac and neurological clinical examination was normal at admission. He was maintaining saturation in room air, with no airway obstruction. Anthropometry showed low weight for age. There was no evidence of cardiac dysfunction or neurological abnormality at admission. Complete blood count revealed pancytopenia with circulating blasts. Flow cytometry done from peripheral blood revealed blasts positive for CD13, CD33, CD64, CD117, CD34, CD38, and CD45, while myeloperoxidase was negative. Based on the diagnosis, he was started on AML induction, with Cytarabine (AraC) + Daunorubicin + Etoposide (ADE) regimen: cytarabine (3 days), daunorubicin (5 days), and etoposide (10 days) under antibiotics cover. Baseline cardiac evaluation was normal.",
+    "During induction, he continued to be febrile. By day 8, there was persistence of fever with hypotension requiring fluid boluses, escalation of antibiotics and antifungals and inotropes. Standard infection screen for febrile neutropenia including blood culture and sensitivity (CS) and chest CT was negative. Dengue serology (IgM) was positive. He developed membranous tonsillitis, which on attempted removal during otolaryngology consult showed bleeding spots. The membrane was partially removed and on microbiological examination noted to have Gram-positive rods with metachromatic granules, consistent with Corynebacterium diphtheriae (Figure 1).",
+    "There was no history of contact with an active case of diphtheria, either prior to hospital presentation or during admission. The diagnosis was confirmed by culture. Anti-diphtheritic serum (ADS) was administered promptly, along with supportive measures at a dose of 90,000 IU as a single infusion after sensitivity testing . The details of all investigations have been compiled in Table 1.",
+    "During this week, he also developed a diffuse maculopapular rash appeared on the trunk, likely diphtheria related (Figure 2).",
+    "In view of severe thrombocytopenia, skin biopsy was not attempted. He improved with the administration of ADS with defervescence and improvement in blood pressure records. Repeat echocardiogram was done to rule out cardiac involvement due to diphtheria; this evaluation done after 14 days from the baseline showed systolic dysfunction with an ejection fraction of 45%. He also developed nasal regurgitation requiring nasogastric feeding by the third week of admission. He was managed with supportive care for both diphtheritic myocarditis with carvedilol, enalapril and carnitine, with aggressive nutritional support and airway protection. Dose titration of carvedilol was done with cardiac evaluation with ECG daily and echocardiogram once weekly. ECG showed normal sinus rhythm with normal p wave and QRS axis, without any evidence of heart blocks (Figure 3).",
+    "He remained neutropenic till fourth week of induction, which was managed with antimicrobials, platelet, and granulocyte support. The skin rash coalesced after ADS administration and resolved after three to four weeks. Close contacts of this patient including parents, nurses, and doctors were advised chemoprophylaxis with erythromycin or azithromycin . There was no spread to any patient or healthcare professional in the ward. Partially vaccinated healthcare professionals were advised to complete booster dose of diphtheria. The child was managed in a separate room with no contact to other patients during the entire period.",
+    "Once counts recovered, he underwent disease response assessment; bone marrow was in morphological remission; however, measurable residual disease (MRD) was positive (0.45%, negative <0.1%). Over the next two months, he had a complete neurological recovery; cardiac function improved steadily, and he was weaned off cardiac medications. In view of positive MRD, the family was counseled for allogeneic hematopoietic stem cell transplantation after salvage chemotherapy. As conventional salvage protocols in AML contained anthracyclines such as idarubicin were not feasible in this child due to cardiac dysfunction, he was treated with one cycle each of high-dose cytarabine (18 g/m2), venetoclax-azacitidine, and fludarabine, cytarabine, granulocyte colony-stimulating factor (GCSF) (FLAG)-bortezomib. He continued to be refractory to treatment and was palliated subsequently."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Diphtheria"
+    ],
+    "icd10": [
+      "A36"
+    ],
+    "stated": "diphtheria",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

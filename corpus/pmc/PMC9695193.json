@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9695193",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9695193/",
+    "title": "Severe Leptospirosis: A Case Report.",
+    "authors": [
+      "Cardoso J",
+      "Gaspar A",
+      "Esteves C"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.30712",
+    "pmid": "36439595",
+    "pmcid": "PMC9695193"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Cardoso J, Gaspar A, Esteves C. Severe Leptospirosis: A Case Report. Cureus. 2022. doi:10.7759/cureus.30712. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 56-year-old female patient with a personal history of peptic ulcers, obesity, and active smoking. She was admitted to the emergency department with a three-week history of fever (38.4ºC), headache, dyspnea, and cough.",
+    "Laboratory tests revealed hemoglobin level of 10.5 g/dL, C-reactive protein level of 24.3 mg/dL, and creatinine level of 5.3 mg/dL. Hepatic and coagulation function values were within normal parameters. Gasometry revealed respiratory insufficiency type 1 and metabolic acidemia. Image exams were performed chest x-ray (Figure 1) showed a diffuse infiltrative opacification and the chest computed tomography scan (Figure 2) revealed diffuse multifocal bilateral ground-glass densification in all lung lobes, with some areas with a tendency to coalesce, aspects that were compatible with the diagnostic hypothesis of alveolar hemorrhage or acute respiratory distress syndrome. Blood, sputum, and urine cultures were performed and later came back negative.",
+    "Antibiotic empiric treatment was initiated with piperacillin and tazobactam and azithromycin for suspected pneumonia. It was also suspected small vessel vasculitis (pulmonary-renal syndrome), so steroids (methylprednisolone) were started.",
+    "On the first day of hospitalization, due to worsening symptoms, she was admitted to the Intensive Care Unit (ICU) with the suspected diagnosis of Community Acquired Pneumonia with respiratory failure requiring invasive mechanical ventilation and small vessel vasculitis (alveolar hemorrhage and acute kidney injury.",
+    "In the ICU, a transthoracic echocardiogram was performed, which revealed good systolic and diastolic function and the absence of regurgitation or stenosis. A bronchoscopy was also performed, which revealed the presence of blood distributed throughout the bronchial tree, coming mainly from the upper lobar bronchi, compatible with alveolar hemorrhage.",
+    "By day 13, due to clinical improvement, she was transferred to the internal medicine ward. The autoimmune study performed was normal. However, as it showed improvement in the treatment performed, the ICU discharge diagnosis remained small vessel vasculitis and pneumonia."
+  ],
+  "reveal": [
+    "After a careful anamnesis, leptospirosis was suspected because she worked in a prison kitchen with poor hygiene conditions and sometimes rats were seen. It was requested MAT for leptospira and the diagnosis was confirmed.",
+    "The main complication during hospitalization was critical illness myopathy and physiotherapy was performed with good response. As intercurrence also stands out as acute cystitis to Enterobacter Aerogenes (isolation in the bacteriological examination of urine). She underwent six days of antibiotherapy with Cefuroxime.",
+    "She was discharged from the hospital for follow-up in Internal Medicine and Rehabilitation Physical Medicine. With the articulation of the Hospital Physiotherapy Service and the outpatient Physiotherapy Teams, the patient underwent physiotherapy at the hospital twice a week and at home three times a week. At the internal medicine appointment, complementary exams were performed, such as analyses, chest x-ray and echocardiograms, to assess her recovery. After three months, the patient returned to work feeling well."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Leptospirosis"
+    ],
+    "icd10": [
+      "A27"
+    ],
+    "stated": "leptospirosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

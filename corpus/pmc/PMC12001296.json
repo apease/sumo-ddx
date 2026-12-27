@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12001296",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12001296/",
+    "title": "Persistent Trichomoniasis in Pregnancy: A Case Report Calling for Further Research to Alternative Antibiotic Treatment.",
+    "authors": [
+      "Sabet DT",
+      "Yu H",
+      "Prior L",
+      "Wedisinghe L"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.80702",
+    "pmid": "40242693",
+    "pmcid": "PMC12001296"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Sabet DT, Yu H, Prior L et al. Persistent Trichomoniasis in Pregnancy: A Case Report Calling for Further Research to Alternative Antibiotic Treatment. Cureus. 2025. doi:10.7759/cureus.80702. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 39-year-old woman, gravida 4, para 3, presented at the antenatal clinic at 21+1 weeks gestation for a routine visit."
+  ],
+  "reveal": [
+    "She had a history of persistent trichomoniasis lasting over two years, despite receiving four courses of metronidazole. She was in a monogamous, long-term relationship with a partner who had consistently tested negative for T. vaginalis and had undergone prophylactic treatment. She had last tested positive for trichomonas during her first antenatal visit with her family doctor, at which time she was treated with a course of metronidazole. At her 21+1 week visit, a test of cure was collected along with a screen for chlamydia and gonorrhea. The result returned positive for trichomonas (Table 1). A presumptive diagnosis of persistent trichomoniasis was made. After consulting with the obstetric medicine team, a routine course of 400 mg oral metronidazole twice daily for seven days was recommended, followed by a repeat test of cure after one month. She was advised to have her partner tested and treated if necessary and to remain abstinent until both partners had tested negative.",
+    "At 24+4 weeks gestation, she presented to the maternity day assessment unit with signs of threatened preterm labor (TPTL). She reported experiencing daily intermittent lower abdominal cramping for the past week. Upon assessment, she was found to be contracting every two to three minutes with moderate intensity, each lasting 45-50 seconds, as confirmed through palpation and a tocodynamometer (Figure 1). A speculum examination revealed a long, closed cervix, and a test to exclude preterm labor was negative. A recent routine ultrasound, performed three days prior, showed a normal cervical length of 45 mm (normal >35 mm). Despite receiving analgesia and nifedipine according to protocol, her contractions persisted, leading to her transfer to a tertiary center. She was diagnosed with uterine irritability secondary to trichomoniasis. A course of metronidazole was reinitiated, and she was discharged once her contractions settled.",
+    "She returned for her follow-up appointment at 28 weeks, at which point her test of cure again returned positive for trichomonas (Table 1). After consultation with the infectious diseases team, a further seven-day course of metronidazole was recommended, with the same precautions as before. Currently, routine clinical testing for metronidazole resistance in T. vaginalis is not available. As a result, a presumptive diagnosis of metronidazole-resistant trichomoniasis was made. This led to a multidisciplinary team recommendation to avoid further treatment with metronidazole, except for a final course one week before her elective repeat cesarean section.",
+    "She presented to the maternity day assessment unit on four additional occasions between 29 and 36+6 weeks of gestation, each time showing signs of TPTL. During each presentation, she experienced regular, moderate-intensity contractions that required opioid analgesia. At her final presentation, at 36+6 weeks, she reported contractions and per vaginal spotting. Cardiotocography showed signs of fetal distress, prompting an emergency cesarean section. A male infant weighing 2,640 g was delivered. He was assessed by pediatricians as being in good condition, and antibiotic therapy was not indicated."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Trichomoniasis"
+    ],
+    "icd10": [
+      "A59"
+    ],
+    "stated": "trichomoniasis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

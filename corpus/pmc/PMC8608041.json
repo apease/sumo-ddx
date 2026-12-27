@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8608041",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8608041/",
+    "title": "Q Fever: An Emerging Reality in Portugal.",
+    "authors": [
+      "Lencastre Monteiro R",
+      "Nascimento R",
+      "Diogo J",
+      "Bernardino R",
+      "Nazário Leão R"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.19018",
+    "pmid": "34853746",
+    "pmcid": "PMC8608041"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Lencastre Monteiro R, Nascimento R, Diogo J et al. Q Fever: An Emerging Reality in Portugal. Cureus. 2021. doi:10.7759/cureus.19018. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 59-year-old man with a medical history of essential hypertension begins complaining of fever with an axillary temperature of 39°C, dyspnea, chills, headache and nausea without cough, sputum or chest pain. No other focal complaints. He denied relevant epidemiological context. Respiratory infection was assumed and empirical antibiotics were started with amoxicillin 875mg + clavulanic acid 125mg bid associated with azithromycin 500mg id.",
+    "After 72 hours without improvement, the patient was referred to the emergency department. Clinically he was febrile at 39.4ºC with a maculopapular, non-pruritic, symmetrical exanthem in the axillary region with extension to the inguinal region and hemodynamically stable, eupneic with normal pulmonary auscultation.",
+    "Lab tests shown no leukocytosis, C-reactive protein 324.5 mg/dL and increased cytocholestasis parameters revealed by aspartate aminotransferase 81 U/L, alanine aminotransferase 71 U/L, gamma-glutamyl transferase 106 U/L and alkaline phosphatase 206 U/L. Chest radiography (Figure 1) and chest computed tomography (Figure 2) reveal the presence of consolidation in the right upper lobe with air bronchogram.",
+    "The patient was admitted with atypical lobar pneumonia and started on empiric piperacillin/tazobactam 4.5g 4id for seven days. The extensive differential diagnosis that was considered is summarized in Table 1. At bronchofibroscopy the direct examination of bronchoalveolar lavage (LBA) revealed no microorganisms, including alcohol-resistant bacilli and the cultural examination was negative."
+  ],
+  "reveal": [
+    "LBA was positive for Coxiella burnetii and quantitative serologies had positive Immunoglobulins (Ig)M antibodies phase I and II and IgG antibodies positive for phase II and negative for phase I. Transesophageal echocardiography ruled out endocarditis. Given the benign course, previous antibiotic therapy, time of disease and exclusion of endocarditis no doxycycline was started.",
+    "On re-evaluation at three and six months, the patient was asymptomatic with serological IgG antibodies phase I <200, so there was considered to be no progression to persistent infection or post-fever fatigue syndrome."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "QFever"
+    ],
+    "icd10": [
+      "A78"
+    ],
+    "stated": "coxiella burnetii",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

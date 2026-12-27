@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7841720",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7841720/",
+    "title": "Mixed Upper and Lower Motor Neuron Damage in Japanese Encephalitis Virus Infection.",
+    "authors": [
+      "Ghosh R",
+      "Dubey S",
+      "Chatterjee S",
+      "Kanti Ray B",
+      "Benito-León J"
+    ],
+    "journal": "Case reports in neurology",
+    "year": 2020,
+    "doi": "10.1159/000510711",
+    "pmid": "33568983",
+    "pmcid": "PMC7841720"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Ghosh R, Dubey S, Chatterjee S et al. Mixed Upper and Lower Motor Neuron Damage in Japanese Encephalitis Virus Infection. Case reports in neurology. 2020. doi:10.1159/000510711. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 27-year-old woman, permanent resident of Birbhum district of West Bengal, was admitted to the emergency department with altered consciousness and recurrent generalized tonic–clonic seizures since morning. Brief background history suggested that she had headache and high-grade fever with chills and rigors for last 4 days. After securing airway, breathing, establishment of circulatory supports and seizure control, a brief systemic examination was done. She was extremely restless and had a Glasgow coma scale score of 9 (E2M4V3). She was febrile (39.6°C) with neck stiffness, and positive Kernig's and Brudzinski's signs. There was bilateral miosis and sluggish reaction to light. Increased tone and brisk deep tendon reflexes were noted in the upper limbs, whereas flaccidity and areflexia were noted in lower extremities, being plantar responses absent. Other systemic examinations were within normal limit. There was no clue of any poisoning, connective tissue disorders, bite mark, or rash."
+  ],
+  "reveal": [
+    "She belonged to an endemic zone of Japanese B encephalitis and malaria, but she was not vaccinated against the former . Drugs, recent vaccination, addiction, and family history were non-contributory. A working diagnosis of acute encephalitis syndrome was made. At admission, intravenous lorazepam (4 mg, slow bolus) was given to stop seizures. Intravenous antibiotic (ceftriaxone 4 g/day) and antiviral (acyclovir 3 g/day) were given before confirmation of etiology on empirical basis. She was put on intravenous levetiracetam (2 g/day) for seizure prophylaxis. Intracranial pressure measurement was not possible in our set up. Intravenous mannitol was given to decrease intracranial pressure (20%, 5 mL/kg in 30 min as first dose; then 2.5 mL/kg at 6-h intervals up to 48 h).",
+    "Routine metabolic panel including complete hemogram, glucose, renal, liver, thyroid function tests, and lipid profile were normal. Tests for malarial parasites and dengue virus were negative. Brain magnetic resonance imaging showed asymmetrical (right > left) bilateral thalamic and midbrain lesions, hyperintense on T2 and T2-fluid-attenuated inversion recovery (FLAIR)-weighted imaging with mild diffusion restriction on diffusion-weighted imaging and apparent diffusion coefficient map, suggestive of encephalitis (Fig. 1). Lumbar puncture revealed a high opening pressure of 40 cm H2O (normal: 7–18 cm H2O). Cerebrospinal fluid showed pleocytosis (18 white blood cells per mm3 [normal: 0–5 per mm3] being all lymphocytes), elevated protein (60 mg/dL [normal: 15–45 mg/dL]), and normal glucose concentrations. Paired sera for Japanese B encephalitis-IgM by enzyme-linked immunosorbent assay method were positive. Paired sera for other viruses including herpes simplex virus, varicella zoster virus, enterovirus, and dengue were negative, as well as scrub typhus-IgM and Leptospira−IgM. Urine toxicology screening was negative. Connective tissue disorders were ruled out by necessary investigations.",
+    "A detailed neurological examination was possible only after 5 days of admission when she regained consciousness. She had dysarthric speech, intermittent irrelevant and incoherent talks with stated facts that never actually happened. She had a low mood most of the time with intermittent anger outbursts and poor attention. It was evident that there was anterograde amnesia, impairment of registration and word recall along with poor attention. In fact, impaired attention made detailed cognitive evaluation difficult. There was medial convergence of eyeballs and upward gaze restriction. There was no involvement of pupils and other cranial nerves. Upper limbs had dystonic posturing and cogwheel rigidity (left > right). The power of bilateral upper limbs was 4+/5 on medical research council (MRC) scale. All deep tendon reflexes of upper limbs were brisk. She also showed flaccid, areflexic paraparesis with absent plantar responses. The power of left lower limb was 0/5, while that of right lower limb was 1/5 (MRC). There was no involvement of sensory system, bladder, bowel, or autonomic nervous system. A repeat neurological examination, on day 15 of admission, showed marked wasting (distal > proximal, left > right), and intermittent fasciculation in both lower limbs. To evaluate the cause of flaccid, areflexic paraparesis, contrast enhanced MRI of whole spine was performed and showed no abnormality. Nerve conduction study revealed decreased compound muscle action potentials exclusively in lower limbs (left more than right) with intact sensory nerve action potentials. Electromyogram (EMG) showed chronic denervation potentials and presence of spontaneous activity in lower limbs, but not in upper limbs, indicative of focal anterior horn cell involvement.",
+    "After 6 months of follow-up, there was a significant improvement in Glasgow coma scale (15/15). However, detailed cognitive evaluation still revealed persistent frontal subcortical type impairment. Her upper limb dystonia responded well with trihexyphenidyl and clonazepam. Cramps in the lower limb slightly improved with symptomatic management with gabapentin, methylcobalamin, and vitamin E. During the last visit, the power of her left and right lower limbs was 1/5 and 3/5 (MRC), respectively; meanwhile, bilateral upper limb power was 4+/5 with normal muscle tone."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "JapaneseEncephalitis"
+    ],
+    "icd10": [
+      "A830"
+    ],
+    "stated": "japanese",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

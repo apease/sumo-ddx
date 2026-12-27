@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8395265",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8395265/",
+    "title": "Aseptic meningitis and hydrocephalus secondary to neurosarcoidosis.",
+    "authors": [
+      "Pandey A",
+      "Stoker T",
+      "Adamczyk LA",
+      "Stacpoole S"
+    ],
+    "journal": "BMJ case reports",
+    "year": 2021,
+    "doi": "10.1136/bcr-2021-242312",
+    "pmid": "34446511",
+    "pmcid": "PMC8395265"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Pandey A, Stoker T, Adamczyk LA et al. Aseptic meningitis and hydrocephalus secondary to neurosarcoidosis. BMJ case reports. 2021. doi:10.1136/bcr-2021-242312. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "In September 2020, a 53-year-old Caucasian woman was admitted to hospital with gait instability, urinary incontinence and confusion. She had a history of hypertension for which she was taking antihypertensives and a maternal history of breast cancer which was diagnosed in the seventh decade. Her symptoms started in the preceding May with a sudden headache and associated blurred vision, which was treated as a migraine. However, over the next 3 months, her headache persisted. During this time, she also developed memory problems."
+  ],
+  "reveal": [
+    "A Magnetic Resonance Imaging (MRI) scan of the brain in August revealed dilated ventricles consistent with hydrocephalus (figure 1). When she was admitted to hospital, on examination, she had mild gait instability and her blood pressure was 220/142 mm Hg. Her routine blood tests were normal aside from a mild lymphopaenia which was present from the onset of her symptoms in May. Serum Angiotensin Converting Enzyme (ACE) was non-elevated at <12 units/L (normal range (NR): 20–70). Her Addenbrooke’s Cognitive Examination–Revised (ACE-R) score was 45/100. Her cerebrospinal fluid (CSF) showed an elevated white cell count of 60 cells/µL (NR: 0–5), an elevated protein of 1.04 g/L (normal range: 0.15–0.45) and a low glucose of 1.6 mmol/L (NR: 2.2–4.0). Subsequent CSF flow cytometry confirmed lymphocytosis with T-cell predominance with no phenotypic evidence of an atypical lymphoid infiltrate. Whole-body imaging showed widespread lymphadenopathy (figures 2 and 3). Imaging of the brain showed enhancement in the occipital lobe and tectal plate (figure 4). A subsequent core biopsy of the right inguinal lymph node showed granulomatous lymphadenitis (figure 5). She underwent extensive testing for infective pathogens and an autoimmune screen, both of which were negative."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ViralMeningitis"
+    ],
+    "icd10": [
+      "A87"
+    ],
+    "stated": "hydrocephalus",
+    "mesh_major": [
+      "Central Nervous System Diseases",
+      "Hydrocephalus",
+      "Meningitis, Aseptic",
+      "Sarcoidosis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

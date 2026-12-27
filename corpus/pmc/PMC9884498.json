@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9884498",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9884498/",
+    "title": "Atypical Presentation of Scarlet Fever.",
+    "authors": [
+      "Alotaibi A",
+      "Binsaqr MA",
+      "Mutlaq MR",
+      "Khojah AA",
+      "Khojah SA",
+      "Mohamed HA"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.33142",
+    "pmid": "36721591",
+    "pmcid": "PMC9884498"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Alotaibi A, Binsaqr MA, Mutlaq MR et al. Atypical Presentation of Scarlet Fever. Cureus. 2022. doi:10.7759/cureus.33142. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 27-year-old girl attended the dermatology clinic for evaluation of skin rash. The rash started two weeks prior as asymptomatic red spots scattered on the dorsum of the hands and feet only. She denied any history of fever, sore throat, or other respiratory symptoms. There was no recent contact with ill patients and review of other systems revealed no complaints. On physical examination, the girl looked well and vitally stable. She had multiple blanchable erythematous macules covering the dorsal aspect of hands and feet till the level of wrists and ankles joints, respectively (Figure 1).",
+    "The patient's palms, soles, and rest of the body were clear with no petechiae or papules. Examination of the mouth revealed strawberry tongue with normal oral mucosa. No rash was detected at the hard or soft palate, and the cervical lymph nodes were not enlarged. Investigations showed normal complete blood count (CBC); Epstein Barr virus (EBV) markers and Viral Capsid Antigen (VCA) Immunoglobulin M (IgM) were negative. Antistreptolysin O (ASO) titer was 240 IU/ml."
+  ],
+  "reveal": [
+    "The diagnosis of scarlet fever was made and the patient prescribed amoxicillin-clavulanic acid, 625 mg twice daily for 10 days. The rash disappeared completely within a week (Figure 2). The differential diagnosis was papular purpuric gloves socks syndrome and other infectious rash like kawasaki."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ScarletFever"
+    ],
+    "icd10": [
+      "A38"
+    ],
+    "stated": "scarlet fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

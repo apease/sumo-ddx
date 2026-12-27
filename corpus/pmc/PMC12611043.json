@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12611043",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12611043/",
+    "title": "Salmonellosis Outbreak in a Rottweiler Kennel Associated with Raw Meat-Based Diets.",
+    "authors": [
+      "Boneva-Marutsova B",
+      "Marutsov P",
+      "Geisler ML",
+      "Zhelev G"
+    ],
+    "journal": "Animals : an open access journal from MDPI",
+    "year": 2025,
+    "doi": "10.3390/ani15213196",
+    "pmid": "41227526",
+    "pmcid": "PMC12611043"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Boneva-Marutsova B, Marutsov P, Geisler ML et al. Salmonellosis Outbreak in a Rottweiler Kennel Associated with Raw Meat-Based Diets. Animals : an open access journal from MDPI. 2025. doi:10.3390/ani15213196. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The kennel houses a population of nine Rottweilers, comprising three males and six females, three of which had recently whelped. Each dog was housed individually in a cage measuring 2.5 × 3.2 m2. Regular cleaning procedures included daily waste removal and washing the floor with running water. Food and water bowls were thoroughly cleaned and disinfected. Additionally, the kennel was thoroughly cleaned once or twice a week with diluted bleach, depending on the level of dirt.",
+    "The adult dogs are primarily fed a raw meat-based diet (RMBD) from unlicensed origin, typically composed of a mixture of beef, chicken, turkey, and offal collected from various slaughterhouses. The meat is stored frozen in pre-portioned packages. Once thawed, the portions are kept refrigerated and used within three to four days.",
+    "Preventive health management within the kennel focuses on routine deworming and the administration of mandatory core vaccinations in accordance with standard veterinary protocols.",
+    "The epidemiological narrative of the outbreak began with the parturition of a five-year-old female dog. According to the owner’s recollections, approximately one-week post-partum, the animal exhibited clinical signs of gastrointestinal disease. These signs included lethargy, vomiting, and diarrhoea, with faeces described as mushy or watery. Despite maintaining a normal appetite, the bitch experienced weight loss, and insufficient milk production necessitated supplementing the puppies with a milk replacer. The attending veterinarian prescribed metronidazole at a dosage of 10–15 mg/kg administered orally every 12 h, which led to resolution of the dam’s clinical signs. However, around 48 h following the onset of the dam’s illness, clinical signs of vomiting and diarrhoea emerged in the puppies, with all eight individuals in the litter affected within 36 h. The local veterinarian initially treated them with metronidazole, which only provided temporary improvement; clinical signs rapidly reappeared, with increased vomiting frequency and progressively watery, bloody faeces. Although the puppies continued to show appetite, their growth rates appeared to be delayed. One puppy exhibited more severe clinical signs, including lethargy, reduced appetite, and signs of marked dehydration. The local veterinarian observed pale mucous membranes, prolonged capillary refill time, and haematochezia. To further investigate, he conducted a rapid diagnostic test for canine parvovirus, coronavirus, and Giardia duodenalis. The test results returned positive for Giardia. Consequently, a therapeutic regimen comprising fenbendazole (50 mg/kg SID for 3 days), sulphonamide (15 mg/kg bodyweight BID for 5 days), and metronidazole (25 mg/kg BID, for 5 days) was instituted. Additionally, to restore the blood’s fluid volume, electrolyte solutions were administered subcutaneously and orally.",
+    "This treatment led to an improvement in the affected puppies; however, complete resolution of clinical signs was not achieved.",
+    "A comparable situation occurred in litter B 16 days later. In this case, a two-year-old dam successfully delivered seven neonates. Shortly after parturition, the dam developed clinical signs of illness, which subsequently manifested in the offspring. The clinical course in the neonates was notably more severe, with all puppies exhibiting overt signs of disease. The earlier diagnosis of giardiasis in litter A served as the basis for administering fenbendazole and metronidazole to these animals as well. This treatment resulted in temporary clinical improvement lasting approximately 24–48 h, after which a recurrence of symptoms was observed. The local veterinarian repeated the rapid diagnostic tests and performed more in-depth parasitological examinations, all of which yielded negative results. These findings indicated that the observed clinical presentation was unlikely to be due to a recurrence of the previous infection.",
+    "Since clinical symptoms have only been observed in the dogs that gave birth and their offspring, to minimise potential risks to the last pregnant dog, the owner moved her away from the others. Three weeks before parturition, the dam had been isolated in a designated maternity ward as a preventive measure to mitigate potential health risks; however, this approach was ultimately unsuccessful. The puppies from litter C, along with their three-year-old dam, were the last to show clinical signs of health issues. In this third litter, which consists of ten puppies, the owner has noted a recurrence of the same health problems observed previously.",
+    "Meanwhile, gastrointestinal symptoms were observed in the remaining six adult dogs in the kennel, comprising three males and three non-pregnant females. These dogs were affected within a period of 27 days between the birth of the second and third female. The owner, however, is unable to recall the precise order in which each of them became ill. The clinical symptoms exhibited by these dogs were comparable, although they were generally milder than those that had been observed in previous cases. Among them, the most severely affected was a 15-month-old female (Cara) which exhibited vomiting, bloody diarrhoea, polyuria/polydipsia, anorexia, reduced activity levels, and a hunched posture. Cara received additional treatment with amoxicillin in standard doses, which resulted in improvement in her condition.",
+    "As the health situation remained unresolved and in view of the conflicting diagnostic findings, the owner decided to seek additional veterinary assistance. Subsequently, a team of veterinarians from the Department of Veterinary Microbiology, Infectious and Parasitic Diseases at Trakia University conducted an on-site inspection of the kennel and performed further investigations.",
+    "During the general examination, a range of clinical signs were observed in the puppies from litter C, as well as in their mother. The neonate puppies exhibited faecal staining due to diarrhoea, some of them presenting with abdominal distension, which later progressed to sunken bellies. Frequent vocalisations accompanied by whimpering and decreased appetite were observed. None of the puppies in the litter or the bitch showed signs of hyperthermia. Upon abdominal palpation, the puppies displayed abdominal guarding, indicative of visceral pain. These clinical findings supported the need for further diagnostic investigation to determine the underlying cause of the gastrointestinal disorder.",
+    "During the field visit, individual samples were collected from all adult dogs and six neonatal puppies. Each sample set consisted of approximately 10 g of faeces, accompanied by faecal swabs and vomitus, for comprehensive bacteriological examination. To aid in source tracing of the outbreak, environmental and food samples were also obtained. These included portions of raw food (N = 3 pooled samples), as well as swabs from food bowls (N = 6), floors (N = 6), and cage walls (N = 6). All samples were initially cultured in both liquid enrichment media (Tryptic Soy Broth and Selenite Broth) and solid media (Blood Agar Base and MacConkey agar, HiMedia™, Maharashtra, India)."
+  ],
+  "reveal": [
+    "Incubation was conducted under both aerobic and anaerobic conditions at 37 °C for 24 h to encompass a broad spectrum of bacterial growth Lactose-negative colonies grown on MacConkey agar were specifically selected for further examination as potential Salmonella isolates. Serological typing of suspected Salmonella colonies by slide agglutination revealed that they belonged to group B. In partnership with Laboklin in Germany, the samples were sent for additional analysis. The procedure begins with transferring 10 mL of the broth and vortexing. Then they are streaked out onto an XLD agar plate (Thermo Scientific™ XLD Agar, Vantaa, Finland) and are performing liquid enrichment using Tetrathionate and Selenite broth. Incubation occurs at 42 °C for 24 h. Additionally, 3 mL of the mixed bouillon is transferred into Tetrathionate and Selenite bouillon for liquid enrichment. After this, a loopful of the enriched broth was then subcultured onto both XLD agar and CHROMagar Salmonella (Becton Dickinson GmbH, Heidelberg, Germany), with an additional incubation for 24 h at 42 °C. Post-incubation, CHROMagar plates were inspected for violet colonies, whereas XLD plates were examined for black colonies characteristic of Salmonella spp. Suspect colonies were further subcultured on Hektoen agar (Thermo Scientific™ Hektoen, Vantaa, Finland) and CHROMagar. Genus-level identification was performed using MALDI-TOF mass spectrometry (MALDI Biotyper® sirius one; Bruker). Serological typing of confirmed Salmonella isolates was conducted according to the classical White–Kauffmann–Le Minor scheme , using slide agglutination with specific O- and H-antigen sera (Sifin Diagnostics, Berlin, Germany)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Salmonellosis"
+    ],
+    "icd10": [
+      "A02"
+    ],
+    "stated": "salmonella",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12533549",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12533549/",
+    "title": "The Many Faces of Enteric Fever: A Case Report on Septic Shock With Tachyarrhythmias, Icterus With Isolated Thrombocytopenia, and Enterocolitis With Leukopenia.",
+    "authors": [
+      "Khatal SJ",
+      "Koithara B",
+      "Khatri A"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.92543",
+    "pmid": "41111763",
+    "pmcid": "PMC12533549"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Khatal SJ, Koithara B, Khatri A. The Many Faces of Enteric Fever: A Case Report on Septic Shock With Tachyarrhythmias, Icterus With Isolated Thrombocytopenia, and Enterocolitis With Leukopenia. Cureus. 2025. doi:10.7759/cureus.92543. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "Case 1",
+    "A 55-year-old male patient presented to our emergency room with a history of fever for three days, associated with generalized weakness, abdominal pain, and bloating. He lacked any known comorbidities. A general physical examination revealed a pulse of 116 beats/minute, a blood pressure of 90/60 mmHg, and cold, clammy extremities. He, however, lacked any signs of dehydration, and his systemic examination revealed a diffusely tender abdomen. Suspecting septic shock with an abdominal focus, blood, stool, and urine cultures were sent, and he was started on empirical intravenous ceftriaxone, metronidazole, and vasopressors. Preliminary laboratory results showed leukocytosis (total leukocyte count of 13,400 per μL), associated with elevated serum procalcitonin levels (8.66 ng/mL) and raised venous lactate (6.2 mEq/L), confirming sepsis. His laboratory results also showed nonoliguric acute kidney injury (AKI; serum creatinine of 4.33 mg/dL) and elevated levels of serum aspartate transaminase (141 U/L). A point-of-care ultrasound (POCUS) of his abdomen showed fatty infiltration of the liver. His hospital course was further complicated by two episodes of paroxysmal supraventricular tachycardia followed by an episode of sustained atrial fibrillation, requiring chemical cardioversion to restore sinus rhythm. The cause of sequential tachyarrhythmias was not forthcoming, as his serum electrolyte levels were within normal limits, and a two-dimensional echocardiogram showed a structurally and functionally normal heart. Urine culture did not yield any pathogens, but his blood and stool cultures did isolate Salmonella Paratyphi B. Antibiotic therapy was subsequently optimized by the withdrawal of metronidazole and escalating the dose of ceftriaxone to 2 g, twice-daily, following which complete clinical resolution was achieved.",
+    "Case 2",
+    "A 25-year-old male patient presented to our outpatient department with a history of fever for eight days, accompanied by diarrhea and abdominal pain. A general physical examination revealed icterus and bilateral, nonpitting, pedal edema. A per-abdominal exam was performed, which revealed only mild epigastric tenderness on deep palpation. His remaining systemic examination findings were unremarkable. Initial laboratory test results confirmed direct hyperbilirubinemia with elevated levels of serum total and direct bilirubin (8.8 and 7.04 mg/dL, respectively). Severe thrombocytopenia was also present (platelet count of 26,000/mm3) despite normal serum hemoglobin levels and adequate total leukocyte count. His presenting features, accompanied by direct hyperbilirubinemia and severe isolated thrombocytopenia, made us consider a tropical illness. Thus, a tropical fever polymerase chain reaction panel was ordered, which included serological markers for dengue, chikungunya, leptospirosis, rickettsial infections, and malaria, which was negative. HIV and Hepatitis B and C serologies were negative as well. A POCUS of his abdomen showed hepatomegaly (17 cm) and pseudothickening of the gallbladder wall."
+  ],
+  "reveal": [
+    "While enteric fever does not classically present with icterus, his predominant gastrointestinal findings coupled with early isolated thrombocytopenia allowed us to maintain a high index of suspicion for typhoid, despite negative serology. Our suspicions were confirmed by an isolate of Salmonella Typhi on blood culture. He was started on intravenous ceftriaxone at a dose of 2 g, twice daily. A good clinical response was indicated by resolution of thrombocytopenia and direct hyperbilirubinemia accompanied by symptom clearance.",
+    "Case 3",
+    "A 64-year-old female patient, known diabetic and hypertensive, presented to our emergency room with a history of fever for two days, accompanied by multiple episodes of diarrhea. On initial evaluation, she appeared drowsy and had a pulse of 106 beats/minute, a blood pressure of 80/60 mmHg, along with cool extremities and raised venous lactate (5.7 mEq/L), suggesting shock. Per-abdominal examination revealed a diffusely tender abdomen, and hence, a contrast-enhanced CT of her abdomen was ordered, which showed edematous changes in the walls of the terminal ileum, ileocecal valve, cecum, and large bowel, suggesting an infectious process (Figure 1).",
+    "Preliminary laboratory investigations, however, suggested only moderate anemia (hemoglobin of 9.7 g/dL). Blood, urine, and stool cultures were sent, following which she was started on empirical intravenous ceftriaxone, metronidazole, and inotropic support. Despite these measures, her clinical status worsened as indicated by worsening leukopenia (total leukocyte count of 2,100/μL) associated with relative lymphocytosis (absolute lymphocyte count of 1,239/μL). Empirical antibiotic therapy was escalated to meropenem. Although urine and stool cultures were sterile, Salmonella Paratyphi B was isolated on blood culture. Ceftriaxone sensitivity was confirmed, meropenem was withdrawn, and targeted antimicrobial therapy was instituted with intravenous ceftriaxone at a dose of 2 g twice daily. The patient showed a good response, with her laboratory parameters indicating immune reconstitution (total leukocyte count of 9,300/μL) and complete clinical resolution. The laboratory parameters of all three cases are summarized in Table 1."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "EntericFever"
+    ],
+    "icd10": [
+      "A01"
+    ],
+    "stated": "enteric fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

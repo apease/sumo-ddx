@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8167374",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8167374/",
+    "title": "Endogenous ocular nocardiosis.",
+    "authors": [
+      "Castle G",
+      "Heath G"
+    ],
+    "journal": "GMS ophthalmology cases",
+    "year": 2021,
+    "doi": "10.3205/oc000183",
+    "pmid": "34123700",
+    "pmcid": "PMC8167374"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Castle G, Heath G. Endogenous ocular nocardiosis. GMS ophthalmology cases. 2021. doi:10.3205/oc000183. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The case is an 82-year-old female who was originally investigated via gastroenterology for unintentional weight loss and raised inflammatory markers, with normal CT scan of thorax, abdomen and pelvis. She was subsequently diagnosed with giant cell arteritis (biopsy positive) after she presented to the eye clinic with right arteritic ischaemic optic neuropathy and jaw claudication. She received 3 pulses of intravenous methylprednisolone only to be re-admitted 2 weeks later with what was thought to be a flare of her disease. This resulted in her receiving a further 3 pulses of the same corticosteroid.",
+    "She was reviewed in the neuro-ophthalmology clinic 3 weeks later appearing unwell despite normal vital signs and unremarkable physical examination. Her CRP had increased and dilated ocular fundus exam revealed bilateral subretinal lesions, which were choroidal abscesses (Figure 1 (Fig. 1), Figure 2 (Fig. 2)).",
+    "She was admitted from clinic and underwent an extensive array of investigations."
+  ],
+  "reveal": [
+    "Three positive blood cultures confirmed that she was suffering from Nocardia cyriacigeorgica and imaging revealed dissemination to multiple organs. Chest x-ray now showed segmental consolidation, MRI brain showed multiple punctate lesions consistent with disseminated CNS nocardiosis; high resolution CT chest now showed scattered lung nodules, MRI spine showed appearances suggestive of a right-sided psoas abscess secondary to discitis of L4/5, and normal transoesophageal echocardiography (Figure 3 (Fig. 3), Figure 4 (Fig. 4)).",
+    "Despite receiving a course of intravenous antibiotics, there was no improvement in her general condition, and after discussion with family, treatment was subsequently withdrawn. The patient was transferred to the local hospice for palliative care where she died."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Nocardiosis"
+    ],
+    "icd10": [
+      "A43"
+    ],
+    "stated": "nocardia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8098779",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8098779/",
+    "title": "Leptospirosis, a Re-emerging Threat.",
+    "authors": [
+      "Brito Monteiro M",
+      "Egídio de Sousa I",
+      "Piteira M",
+      "Coelho S",
+      "Freitas P"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.14295",
+    "pmid": "33968509",
+    "pmcid": "PMC8098779"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Brito Monteiro M, Egídio de Sousa I, Piteira M et al. Leptospirosis, a Re-emerging Threat. Cureus. 2021. doi:10.7759/cureus.14295. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The case refers to a 59-year-old man, a construction worker, with a past medical history of hypertension and moderate alcohol intake. He lived in an urban area and denied recent travel or animal contact. However, he confessed to having some contact with a small rural area close to home.",
+    "He was seen in the emergency room with a five-day history of fever and myalgia (predominantly in the lower limbs and lumbar region) worsened then by vomiting and abdominal discomfort. On admission, vital signs and physical examination were unremarkable.",
+    "Blood tests revealed anemia (11.9 g/dl), raised inflammatory markers (leukocytosis 10300 /L and C-reactive protein 37.7 mg/dL), thrombocytopenia (56000 /L), acute kidney injury (creatinine 2.39 mg/dl to a baseline of 1.25 mg/dl), raised creatinine kinase (CK) suggesting rhabdomyolysis (CK 8288 U/L), hepatic cytolysis and cholestasis (TGO 291 UI/L, TGP 99 UI/L, GGT 101 UI/L, total hyperbilirubinemia 1.46mg/dl) and raised lactate (3.24 mmol/L). Urinalysis showed proteinuria (150 mg per day) and haematuria. Renal ultrasound was normal.",
+    "Assuming sepsis with multiorgan dysfunction, blood cultures were collected as well as bacterial and viral serologies were performed. Fluid therapy was initiated with an improvement of the lactate levels (3.24 > 1.9 mmol/L) and rhabdomyolysis. Despite that, the patient developed a rapid deterioration with worsening kidney and liver function as well as haematologic impairments. He was admitted to the intensive care unit (ICU) and started on invasive mechanical ventilation, vasopressor support, and continuous renal replacement therapy.",
+    "The hypothesis of zoonosis was raised based on symptoms (flu-like) and the combination of the laboratory findings (especially thrombocytopenia and liver and kidney dysfunction) despite the weak epidemiological history. Empirical antibiotics were started with doxycycline and meropenem. Blood cultures, as well as bacterial and viral serologies, were negative including leptospire-specific IgM by ELISA."
+  ],
+  "reveal": [
+    "Due to a high degree of suspicion, a real-time PCR test for leptospirosis was performed which came back positive, thus confirming the diagnosis. He completed eight days of doxycycline with favorable clinical and analytical progression. Unfortunately, serologies were not repeated during hospitalization. He was discharged on day 14 with no sequels."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Leptospirosis"
+    ],
+    "icd10": [
+      "A27"
+    ],
+    "stated": "leptospirosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

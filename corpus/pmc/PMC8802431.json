@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8802431",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8802431/",
+    "title": "Neonatal tetanus with good outcomes at a regional referral hospital in Eastern Uganda: a case report.",
+    "authors": [
+      "Nakubulwa C",
+      "Opio E",
+      "Alekat GS",
+      "Kibetenga M",
+      "Alaroker FOE"
+    ],
+    "journal": "Journal of medical case reports",
+    "year": 2022,
+    "doi": "10.1186/s13256-022-03255-4",
+    "pmid": "35094701",
+    "pmcid": "PMC8802431"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Nakubulwa C, Opio E, Alekat GS et al. Neonatal tetanus with good outcomes at a regional referral hospital in Eastern Uganda: a case report. Journal of medical case reports. 2022. doi:10.1186/s13256-022-03255-4. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A full-term Itesot female neonate (birth weight 2800 g) delivered by spontaneous vaginal delivery from a health center III was referred to Soroti Regional Referral Hospital special Care Unit (SCU) at 9 days of life. She cried immediately after delivery with a recorded Apgar score of 8 at 1 minute and 9 at 5 minutes. The neonate was stable, breastfed well, and was discharged the next day in a good condition. On the fourth day of life, the mother reported abnormal behavior that was of gradual onset. She noticed excessive crying, tightness of the baby’s lips with progressive difficulty in breast feeding, and stiffening of the body especially when touched. By the ninth day of life, the baby could no longer breast feed and developed a fever that prompted the parents to seek care at a nearby health facility. They were then referred to our facility with a diagnosis of neonatal sepsis."
+  ],
+  "reveal": [
+    "The mother reported having received only one injection of the tetanus toxoid during the third trimester of pregnancy and did not remember receiving similar vaccines in her childhood or teenage age. She also reported that the floor of their house had just been freshly smeared with cow dung and the neonate had been sleeping on a thin mattress laid directly on the floor. She, however, reported no application of cow dung or other substances on the baby’s umbilical cord.",
+    "On admission, we found the neonate febrile at 39 °C, fully conscious but with lockjaw and facial and generalized rigidity. She also demonstrated increased abdominal muscle rigidity and generalized spasms when touched. The umbilical stamp, though still wet, was clean with no sign of infection. She had tachycardia at 172 beats per minute and tachypnea at 72 breaths per minute, with bronchovesicular breath sounds and transmitted sounds but low oxygen saturation ranging from 76% to 82% on room air. A diagnosis of neonatal tetanus with autonomic dysfunction was made at this point with a differential of neonatal meningitis.",
+    "The complete blood count done showed a normal hemogram for her age, and a blood smear revealed no malaria parasites. Biochemical results also revealed normal renal function as well as serum electrolytes but with a slight elevation in serum bilirubin levels. Given the unstable clinical state, a lumbar puncture for cerebral spinal fluid (CSF) analysis was not done and neither was blood culture taken (services not available at the facility). She was started on:Supportive care: oxygen therapy at 0.5 L/minute by nasal prongs, nursed in a dark room and given maintenance intravenous (IV) fluids with dextrose 10% and Ringer’s lactate. Nasogastric tube insertion was attempted on admission but was unsuccessful due to very frequent spasms.IV antibiotics; cefotaxime 50 mg/kg per dose eight-hourly, gentamycin at 5 mg/kg once daily, and metronidazole 7.5 mg/kg per dose 12-hourly for 14 days.Spasm control: IV diazepam loaded at 1 mg/kg, then maintained at 0.3 mg/kg/hour. IV magnesium sulfate loading at 50 mg/kg, then maintenance of 30 mg/kg/hour as per local protocol (Fig. 1). We monitored the frequency and intensity of spasms (Fig. 2). There was no improvement in spasms after 24 hours, so we increased the diazepam infusion to 0.4 mg/kg/hour.With no access to tetanus immunoglobulin, we gave her two doses of intramuscular (IM) equine tetanus antitoxin (TAT) serum, each containing 1500 IU on days 2 and 3 of admission.",
+    "Once the nasal gastric tube insertion was successful, we initiated expressed breast milk for nutrition.",
+    "Physiotherapy was initiated on the 19th day of admission when spasms had stopped; the nasogastric tube was removed, and breast feeding was restarted.",
+    "She was discharged after 24 days of in-patient care, in a stable state on oral diazepam at 0.3 mg/kg/hour given six-hourly. On review 2 weeks later, she was well, with normal tone and reflexes, and was breast feeding well with no reoccurrence of spasms. Oral diazepam was tapered off successfully, and the infant is now growing well with no neurologic sequelae. She was immunized as per the immunization schedule for infants, and the mother got two doses of tetanus toxoid vaccine after discharge as per World Health Organization (WHO) recommendation."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "NeonatalTetanus"
+    ],
+    "icd10": [
+      "A33"
+    ],
+    "stated": "tetanus",
+    "mesh_major": [
+      "Infant, Newborn, Diseases",
+      "Tetanus"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

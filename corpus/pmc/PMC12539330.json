@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12539330",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12539330/",
+    "title": "Amebiasis of the Gallbladder: A Rare Presentation.",
+    "authors": [
+      "Chandra E",
+      "Badgurjar MK",
+      "Mukhiya GW",
+      "Parihar S",
+      "Pandya N"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.92837",
+    "pmid": "41127724",
+    "pmcid": "PMC12539330"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Chandra E, Badgurjar MK, Mukhiya GW et al. Amebiasis of the Gallbladder: A Rare Presentation. Cureus. 2025. doi:10.7759/cureus.92837. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 25-year-old female patient presented in November 2023 with complaints of pain in the epigastric region radiating to the right hypochondrium for 15 days. There was no history of dysentery, vomiting, fever, or weight loss. On examination, the patient was in good general condition without any tenderness or palpable mass over the abdomen. An ultrasound of the whole abdomen was suggestive of cholelithiasis. Liver function tests (LFTs) were deranged with an increase in alkaline phosphatase. Further, magnetic resonance cholangiopancreatography (MRCP) was done to rule out choledocholithiasis. MRCP was suggestive of cholelithiasis with cholecystitis. To further investigate the cause of persistently increased alkaline phosphatase, endoscopic ultrasound was performed, which suggested common bile duct (CBD) sludge or CBD stone, and endoscopic retrograde cholangiopancreatography (ERCP) was done with CBD stenting. An interval laparoscopic cholecystectomy was performed after four weeks of ERCP. Intraoperatively, adhesions were found between the gallbladder and duodenum, with a thickened gallbladder wall. The gallbladder was excised and sent for biopsy. The patient had an uneventful post-operative period of two days and was discharged comfortably. Biopsy results were suggestive of acute-on-chronic necrotizing cholecystitis with cholelithiasis, showing numerous eosinophils and neutrophils, with inflammation extending to involve the muscularis mucosa (Figure 1), trophozoites of E. histolytica along with numerous neutrophils and eosinophils (Figure 2), and necrosis of the mucosa of the gallbladder wall (Figure 3)."
+  ],
+  "reveal": [
+    "In view of amebiasis, the patient was advised to take metronidazole 500 mg thrice a day for 14 days. Ultrasonography (USG) of the whole abdomen and LFT were repeated after treatment and were found within normal limits. The patient was called after four weeks of surgery for stent removal. The patient remained stable and had no complaints at the two-month follow-up. A flowchart or timeline of the patient’s diagnostic process is presented in Figure 4."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Amebiasis"
+    ],
+    "icd10": [
+      "A06",
+      "A064",
+      "A065"
+    ],
+    "stated": "amebiasis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6691433",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6691433/",
+    "title": "Post-mumps acute disseminated encephalomyelitis in an adolescent.",
+    "authors": [
+      "Rehani V",
+      "Mahto SK",
+      "Sheoran A",
+      "Singh A",
+      "Verma P",
+      "Kaushik K"
+    ],
+    "journal": "Journal of family medicine and primary care",
+    "year": 2019,
+    "doi": "10.4103/jfmpc.jfmpc_437_19",
+    "pmid": "31463290",
+    "pmcid": "PMC6691433"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Rehani V, Mahto SK, Sheoran A et al. Post-mumps acute disseminated encephalomyelitis in an adolescent. Journal of family medicine and primary care. 2019. doi:10.4103/jfmpc.jfmpc_437_19. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "An 18-year-old man presented with complaints of fever for 3 days, which was high grade, continuous in nature, and not associated with chills and rigor. The patient developed altered sensorium 1 day prior to admission. There was no significant medical or surgical history. There was no history of any vaccination in childhood or in recent past. On examination, he was unconscious with Glasgow Coma Scale (GCS) score of E4V1M4. His core temperature was 100°F. The blood pressure and pulse rate were 110/80 mmHg and 82 beats/minute, respectively. CNS examination revealed spastic tone along with bilateral positive Babinski sign. Meningeal signs were positive, and no cranial nerve involvement was seen. Rest of the general physical and systemic examination did not reveal any abnormality.",
+    "Laboratory investigations revealed blood count, liver function tests, and renal function tests were all within normal limits. Tests for viral hepatitis, malaria serology, and HIV were negative. Dengue serology and chikungunya serology were negative. Noncontrast computed tomography of head was normal. Cerebrospinal fluid (CSF) examination revealed total leukocyte count of two cells with protein 49 mg/dL and sugar 59 mg/dL."
+  ],
+  "reveal": [
+    "Mumps serology [immunoglobulin M (IgM) antibodies by MAC ELISA; NIV, Pune] was positive, but IgG antibodies were absent. Serology and CSF polymerase chain reaction for Epstein–Barr virus, herpes simplex virus 1, cytomegalovirus, herpes simplex virus 1, measles, and rubella were negative. CSF for oligoclonal bands and antiaquaporin-4 antibodies were negative. CSF polymerase chain reaction for mumps was positive.",
+    "Contrast-enhanced magnetic resonance imaging (CEMRI) brain showed altered signal intensity in bilateral subcortical white matter and cortex, thalamus, pons, and middle cerebellar peduncle with restricted diffusion and no significant postcontrast enhancement suggestive of ADEM [Figure 1]. CEMRI T-2 flair image of sagittal section showed involvement of cortex with no periventricular involvement [Figure 2].",
+    "Pulse steroid therapy was initiated, but the patient, however, developed respiratory distress and was shifted to the intensive care unit and intubated and put on SIMV mode of ventilation. The patient showed no significant improvement on pulse steroid therapy, and plasmapharesis was planned due to nonaffordability of intravenous immune globulin. After seven cycles of plasma exchange, he showed improvement with GCS of E4VTM6. The patient was discharged later after tracheostomy closure. Three months after the discharge, the patient requires assistance in daily activities. GCS has improved to E4V2M6 and no relapse or deterioration was seen."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Mumps"
+    ],
+    "icd10": [
+      "B26"
+    ],
+    "stated": "mumps",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

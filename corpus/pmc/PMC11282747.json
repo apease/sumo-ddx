@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11282747",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11282747/",
+    "title": "Scrub typhus with hemorrhagic stroke: a case report.",
+    "authors": [
+      "Bhatta OP",
+      "Chand S",
+      "Chand H",
+      "Bhetwal P",
+      "Awasthi S",
+      "Acharya A",
+      "Poudel RC"
+    ],
+    "journal": "Journal of medical case reports",
+    "year": 2024,
+    "doi": "10.1186/s13256-024-04667-0",
+    "pmid": "39061090",
+    "pmcid": "PMC11282747"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bhatta OP, Chand S, Chand H et al. Scrub typhus with hemorrhagic stroke: a case report. Journal of medical case reports. 2024. doi:10.1186/s13256-024-04667-0. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 40-year-old Nepali female from the far western region of Nepal presented to our emergency department with sudden onset weakness in the left side of her body for the last six hours. She had difficulty speaking for the same duration. However, the patient had no history of loss of consciousness or comprehension. She developed a fever 7 days prior, which was moderate to high grade, continuous, and without chills or rigor. It was initially associated with mild headaches, multiple episodes of nonbilious vomiting, and generalized body weakness but not with vision difficulty, altered mentation, cough, chest pain, abdominal pain, or burning urine. Her symptoms did not resolve even after 4 days of over-the-counter medication. For the last 3 days, she had shortness of breath and cough with occasional mucoid expectoration.",
+    "On initial assessment, the patient was confused and anxious with a Glasgow coma scale (GCS) of E4 V4 M6 (14/15), a temperature of 102 °F, blood pressure (BP) of 80/50 mmHg, heart rate of 123 beats per minute, and oxygen saturation (SPO2) of 78% at room air. She was pale and icteric with bilateral chest crepitations. Head-to-toe examination revealed a rash with a brownish-black scab in the right buttock region (Fig. 1). The pupils were reactive to light, bilateral plantar responses were normal, and there was no neck rigidity. The past medical and surgical history was unremarkable.",
+    "A noncontrast computed tomography (CT) scan of the head revealed acute parenchymal hemorrhage in the right frontal lobe with vasogenic edema and mild mass effects (Fig. 2). Serological tests were performed for dengue, leptospirosis, and Brucella, which were reported to be negative. Tuberculosis was excluded based on negative sputum acid-fast bacilli (AFB) staining and sputum culture results, and human immunodeficiency (HIV) serology was negative. Similarly, thick and thin smears for malaria and polymerase chain reaction (PCR) for coronavirus disease 2019 (COVID-19) were also negative."
+  ],
+  "reveal": [
+    "However, the scrub typhus test was positive for IgM ELISA (Scrub Typhus Detect™ IgM ELISA Kit by InBios). Ultrasonography (USG) of the abdomen and pelvis revealed diffuse gallbladder thickening, borderline splenomegaly, and pleural effusion (right > left). Chest radiography at admission revealed bilateral pulmonary infiltrates and features suggestive of pulmonary edema (Fig. 3).",
+    "Laboratory investigations revealed a total leukocyte count (TLC) of 13,200 cells/μL, neutrophils (N) 88%, lymphocytes (L) 5%, monocytes (M) 4%, hemoglobin 10 g/dL, platelets 660,000 cells/μL, random blood sugar 71.2 mg/dL, blood urea 80 mg/dL, serum creatinine 1.7 mg/dL, and serum sodium 134.5 mg/dL. A liver function test showed bilirubin total 6.2 mg/dL and direct 2.7 mg/dL, alanine transaminase 72.3 units/L, aspartate transaminase 228.6 units/L, and alkaline phosphatase 619.9 IU/L. Arterial blood gas (ABG) results were as follows: pH 7.348, paO2 96 mmHg, paCO2 29.5 mmHg, bicarbonate 17.3 mmol/L, and lactate 2.02 mmol/L. The blood cultures were sterile. The detailed laboratory investigations are presented in Table 1.",
+    "Based on brain imaging and serological findings, the working diagnosis was scrub typhus with multiple organ dysfunction syndrome and intracranial hemorrhage. The primary differential diagnoses were dengue fever, falciparum malaria, leptospirosis, and COVID-19.",
+    "After the initial evaluation, the patient was transferred to the intensive care unit (ICU) and managed with inotropic support, antipyretics, antibiotics (Piperacillin–tazobactam injection and doxycycline injection), nebulization, and other supportive measures. Initially, oxygen saturation was maintained at 10 L/minute via a nonrebreather face mask (NRBFM). However, her condition deteriorated within an hour, and her oxygen requirement increased, requiring 15 L/minute of oxygen via the NRBFM. Diuretics (torsemide injection) were administered to treat the pulmonary edema, and inotropic support was continued. The patient was mechanically ventilated on the second day of admission because of respiratory distress and a fall in GCS score (during intubation, E3V2M5). She was scheduled for conservative management of the ICH after neurosurgical consultation.",
+    "Following 3 days of mechanical ventilation and conservative treatment for ICH, she was extubated on the third day with good recovery of her respiratory function, resolution of multiorgan dysfunction (MODS), and maintenance of saturation of 92–94% with oxygen support of 2–3 L/minute via nasal prongs.",
+    "Her neurological status after extubation was good with residual left hemiparesis. The patient began maintaining saturation in room air on the sixth day of admission, and was discharged on the tenth day after being advised to seek physiotherapy. During her recent follow-up after 6 months, she recovered well, with a recent neurological examination showing residual left hemiparesis."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ScrubTyphus"
+    ],
+    "icd10": [
+      "A753"
+    ],
+    "stated": "scrub typhus",
+    "mesh_major": [
+      "Scrub Typhus",
+      "Hemorrhagic Stroke",
+      "Anti-Bacterial Agents"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

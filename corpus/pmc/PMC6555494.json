@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6555494",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6555494/",
+    "title": "Atypical Presentation of Viral Gastroenteritis in a Three-year-old Child Due to a UNC80 Mutation.",
+    "authors": [
+      "Stenehjem KK",
+      "Schweigert J",
+      "Kumar P"
+    ],
+    "journal": "Cureus",
+    "year": 2019,
+    "doi": "10.7759/cureus.4395",
+    "pmid": "31223553",
+    "pmcid": "PMC6555494"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Stenehjem KK, Schweigert J, Kumar P. Atypical Presentation of Viral Gastroenteritis in a Three-year-old Child Due to a UNC80 Mutation. Cureus. 2019. doi:10.7759/cureus.4395. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A three-year-old male presented to the emergency room (ER) with persistent thrusting of his pelvis anteriorly and inconsolable crying. The patient has a complex past medical history significant for hypotonia, developmental delays, and poor weight gain due to a UNC80 mutation of 44 Mb homozygosity of 2q33.1-q37.3 and smaller regions of homozygosity on chromosomes two, three, 11, and 16. Due to this mutation, the patient has a past history of reactive airway disease and recurrent pneumonia. He requires BiPap to assist his oxygenation during the night. He uses a cough assist machine four times daily to help clear his secretions. He is unable to clear the secretions due to his hypotonia caused by the chromosomal abnormality. Nutrition is received via his G-tube. He is non-verbal at baseline due to significant developmental delay.",
+    "Eighteen days prior to admission, the patient developed a low-grade fever, non-productive cough, and nasal congestion. He was diagnosed with pneumonia, given one dose of intramuscular ceftriaxone, and given a five-day course of oral cefdinir with subsequent improvement of his symptoms. Three days prior to admission, the patient’s fever, rhinorrhea, and cough worsened. On the day prior to admission, the patient developed projectile non-bloody, bilious emesis. In the ER, the patient appeared distressed, had a fever (38.0℃), heart rate of 168 beats per minute, and a respiratory rate of 30 breaths per minute.",
+    "On admission, the patient was placed on oxygen via nasal cannula and given acetaminophen, ketamine, and fentanyl for pain control. Following medication, the physical exam yielded a happy child in a non-toxic state. His abdomen was soft, non-tender, with normal bowel sounds. The liver edge was palpable, and his gastrostomy tube (G-tube) feeding site was free of infection. A chest X-ray was consistent with viral pneumonia as mild perihilar bronchial wall thickening and interstitial opacities were visualized (Figure 1). An abdominal computerized tomography (CT) scan showed copious amounts of stool in the large intestine without evidence of intussusception, appendicitis, colitis, or a volvulus (Figures 2-3). The patient’s parents stated his last bowel movement was one day prior and was semi-soft and normal. They also stated that he typically stooled a small amount, several times a day. A viral panel from a nasopharyngeal swab was ordered, which was positive for enterovirus. All other labs were within normal limits."
+  ],
+  "reveal": [
+    "The patient was diagnosed with viral gastroenteritis and pneumonia.",
+    "Constipation remained an issue despite the diagnosis of viral gastroenteritis. The patient was given polyethylene glycol for treatment of his constipation. After a period of no bowel movements, the dose was increased. Subsequently, the patient had two medium bowel movements and one smaller movement during the night.",
+    "The patient received intravenous (IV) normal saline at 30 mL/hr for presumed dehydration along with IV ceftriaxone at admission. The patient pulled out the IV during his hospital stay, and IV antibiotic access was not further pursued or continued due to viral infectious etiology. The patient took polyethylene glycol during his stay for his constipation. The patient was given nutrition via his G-tube.",
+    "The patient was discharged after improving on oral polyethylene glycol with instructions on oral rehydration and home-based monitoring."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ViralGastroenteritis"
+    ],
+    "icd10": [
+      "A08"
+    ],
+    "stated": "viral gastroenteritis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

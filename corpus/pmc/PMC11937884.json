@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11937884",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11937884/",
+    "title": "Recurrent amoxicillin-induced aseptic meningitis.",
+    "authors": [
+      "Banner J",
+      "Krulisky K",
+      "Frakes E"
+    ],
+    "journal": "BMJ case reports",
+    "year": 2025,
+    "doi": "10.1136/bcr-2024-262311",
+    "pmid": "40132930",
+    "pmcid": "PMC11937884"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Banner J, Krulisky K, Frakes E. Recurrent amoxicillin-induced aseptic meningitis. BMJ case reports. 2025. doi:10.1136/bcr-2024-262311. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A woman in her 70s presented to the emergency department (ED) in 2023 with 1 day of headache and neck pain that she described as constant, non-radiating, achy and worse with head movement."
+  ],
+  "reveal": [
+    "She endorsed dental work with preoperative amoxicillin administered the day prior. Vital signs were within normal limits and the physical examination was unremarkable aside from minimal pain with full neck extension. Laboratory evaluation did not demonstrate a significant leucocytosis but did demonstrate a neutrophil predominance of 92.8% and cerebralspinal fluid (CSF) protein of 127 (elevated) and white blood cells 80, 64% polymorphonuclear neutrophils and 34% monocytes. CT head and neck did not reveal any acute intracranial processes, though a small 3 mm right tonsillar abscess was noted. MRI brain 3 days following initial amoxicillin exposure demonstrated mild dural thickening along the bilateral cerebral hemispheres, slightly more pronounced along the frontal lobes, which can be seen with meningitis (figure 1). She reports two similar episodes and symptoms requiring several weeks in the hospital:",
+    "In 2017, she presented to an outside hospital with 1 week of nausea, vomiting, myalgias, headache and neck pain. A detailed history revealed recent amoxicillin-clavulanate therapy for a urinary tract infection (UTI). At that time, the work-up demonstrated the following: lumbar puncture (LP) with 143 white blood cells, total protein 189 mg/dL, no red blood cells, 90% lymphocytes, 5% monocytes, 2% eosinophils, 3% neutrophils and negative Gram stain—thought to represent viral meningitis with lymphocytic pleocytosis and elevated protein on LP. In the ED, she was empirically started on acyclovir, ampicillin, vancomycin and ceftriaxone. CT head was without abnormality and cultures of CSF for fungal or bacterial growth were also negative, so vancomycin and ampicillin were subsequently discontinued. A full viral respiratory panel, herpes simplex virus (HSV) PCR, West Nile, varicella IgM/PCR, HIV and Coccidio Ab were negative. Ceftriaxone was continued for additional coverage of possible UTI. Acyclovir was discontinued when HSV labs resulted negative. The patient was diagnosed with aseptic meningitis, possibly related to recent amoxicillin-clavulanate therapy for a UTI. Patient was managed symptomatically with maintenance fluids, Phenergan for nausea and acetaminophen and ketorolac and oxycodone as needed for pain. By the morning of discharge, the patient was feeling much better with only minimal nausea, and her pain had resolved.",
+    "In 2022, the patient presented to hospital with 3 days of worsening confusion, transient episodes of ‘garbled speech’, staring spells and tremulousness. This had been associated with headaches, neck pains, chills and nausea. Patient reported a recent history of watery, non-bloody and diarrhoeal illness that lasted for about 1 month and a recent sore on her lip. The recent colonoscopy was normal, and she was not started on antibiotics as the diarrhoeal illness had spontaneously resolved. Additionally, her daughter reported that the patient had a dental procedure 3 days prior and was prescribed amoxicillin postprocedure. Regarding medical history, the daughter recalled that the patient was diagnosed with bacterial meningitis in 2017 at an outside hospital but was unable to specify the causative organism. The team was unable to obtain outside records during the admission; however, a review of records later confirmed the 2017 illness to be aseptic meningitis, as documented above.",
+    "In the ED, she had multiple measured fevers up to 103.5°F, with associated hypotension (lowest blood pressure 96/62 mmHg) and tachycardia (maximum heart rate 130 BPM). She was started on ceftriaxone, vancomycin and acyclovir for empiric treatment of meningitis. She had an LP that was consistent with viral meningitis with WBCs of 169 with 15% PMNs, 43% lymphocytes, 42% monocytes, protein to 214 and glucose of 60. Workup on admission included a negative CT and an EEG with findings of focal intermittent rhythmic delta activity in the left temporal region, which suggests focal cerebral disturbance in the left temporal region. However, MRI Fluid-Attenuated Inversion Recovery (FLAIR) 5 days after amoxicillin exposure demonstrated increased signal in the sulci of the posterior parietal and occipital lobes consistent with meningeal inflammation (figure 2). Given the presence of oral lip lesions prior to presentation, rapid onset encephalopathy and aphasia with EEG findings showing cerebral disturbance in the left temporal region, the presentation was highly suggestive of HSV meningoencephalitis. Although HSV serologies were negative, there are cases of seronegative HSV meningoencephalitis that lead to the decision for extended treatment with acyclovir for a duration of 21 days. Vancomycin and ceftriaxone were discontinued. Patient’s fever curve and mentation improved rapidly with intravenous acyclovir, further supporting the diagnosis of HSV meningoencephalitis. Autoimmune meningoencephalitis was considered with the presence of elevated CSF IgG, although less likely given imaging findings did not show the presence of vasculitis and the patient did not have autoimmune symptoms or family history of autoimmune disease. Patient was discharged and completed the full course of antibiotics with complete resolution of symptoms.",
+    "In her third admission in 2023, diagnosis of AIAM was delayed due to #1 difficulty accessing documentation from the outside hospital and #2 investigations into documented diagnosis of PCR negative HSV encephalitis during the second admission.",
+    "Due to the delay in this diagnosis, treatment with amoxicillin for the peritonsillar abscess was started with subsequent vomiting, body aches and intermittent fever up to 38.6. This second dose was 3 days after initial dental prophylaxis. Soon after, documentation from previous admissions was obtained and reviewed, supporting the growing hypothesis suspecting aseptic meningitis resulting from amoxicillin exposure.",
+    "Mild symptoms continued despite 48 hours elapsing since discontinuing the most recent amoxicillin dose. Administration of a migraine cocktail (ketorolac, prochlorperazine, diphenhydramine) was followed by symptomatic improvement. Patient was stable and found ready to discharge 72 hours after the most recent dose of amoxicillin with as needed availability of supportive medications (baclofen, prochlorperazine, ibuprofen and acetaminophen) and clindamycin for treatment of the peritonsillar abscess.",
+    "The patient returned to the ED 2 days after discharge with persistent symptoms, including headache, nausea, light sensitivity, body aches, confusion and a perceived weakness in her lower extremities. While she did not report any new symptoms, her son noted increasing confusion, which prompted her return. She experienced mild symptomatic relief with prochlorperazine for nausea, ibuprofen for pain and baclofen for sleep, but had not taken these medications for over 24 hours due to an inability to tolerate anything orally. She attempted 650 mg of acetaminophen without improvement and estimated her daily caloric intake since discharge to be around 250 calories. Overall, she felt subjectively worse and had only taken clindamycin once since discharge.",
+    "As most literature reported symptoms of AIAM resolving within an average of 4.4 days other potential causes of her symptoms were pursued. Repeat CT showed growth of the abscess from 3 mm to 9 mm, and intravenous clindamycin was restarted. The investigation found the patient to be consistently using ibuprofen for spinal stenosis and neuropathies, which can be another cause of aseptic meningitis. Discontinuing all medications that have been reported to cause aseptic meningitis resulted in improvement of symptoms. However, symptoms continued to fluctuate over the next 5 days but were overall well-controlled. Weakness was attributed to deconditioning, and she was approved for discharge to a skilled nursing facility now 11 days since second amoxicillin administration for the peritonsillar abscess."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ViralMeningitis"
+    ],
+    "icd10": [
+      "A87"
+    ],
+    "stated": "amoxicillin",
+    "mesh_major": [
+      "Meningitis, Aseptic",
+      "Amoxicillin",
+      "Anti-Bacterial Agents"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

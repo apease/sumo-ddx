@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11060875",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11060875/",
+    "title": "A Case of Ketorolac-Induced Aseptic Meningitis.",
+    "authors": [
+      "Shahin L",
+      "Rogers A",
+      "Swain L",
+      "Ourn FF",
+      "Barber T"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.57349",
+    "pmid": "38690497",
+    "pmcid": "PMC11060875"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Shahin L, Rogers A, Swain L et al. A Case of Ketorolac-Induced Aseptic Meningitis. Cureus. 2024. doi:10.7759/cureus.57349. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 63-year-old male with diabetes and hypertension presented to the emergency room with swelling of the throat occurring the morning of the presentation. He was evaluated at a medical center prior to arrival where he was given diphenhydramine 50 mg IV once, famotidine 20 mg IV once, and methylprednisolone 125 mg IV once and discharged with suspected angioedema due to angiotensin-converting enzyme (ACE) inhibitor. A week earlier, he also had swelling in the throat that resolved after taking over-the-counter Allegra. The patient denied any known allergies to food, medications, or environmental factors. He denied having had any allergy testing done in the past. He admitted to compliance with lisinopril 20 mg every day for the past three years with no issues. There was no significant family history reported. The timeline of the main events of the case is illustrated in Figure 1.",
+    "On examination, he was afebrile with a temperature of 36.6°C, blood pressure of 186/91 mmHg, pulse of 98 bpm, respiratory rate of 20 breaths per minute, and oxygen saturation of 97% on room air. His physical exam was remarkable for left submental lymphadenopathy that was tender to palpation and an erythematous soft palate. Laboratory tests revealed a total white blood cell count of 6,170/mL with a differential of 88.7% neutrophils and 10% lymphocytes. The absolute eosinophil count was in the normal low range. COVID-19, rapid strep, and mononucleosis tests were negative and procalcitonin level was unremarkable. A noncontrast computed tomography (CT) of the neck with contrast showed that the larynx was slightly asymmetric with some soft tissue swelling of the left vocal cords. The patient was given dexamethasone 10 mg and hydralazine 20 mg in the emergency room and admitted for clinical surveillance. His home blood pressure medication, lisinopril, was held to rule out drug-induced angioedema.",
+    "On the first day of admission, the otolaryngology consult evaluated the patient and cleared him for discharge after the throat pain and swelling resolved. However, earlier that morning, the patient had a low-grade fever of 37.9°C and he complained of a generalized headache, for which he was subsequently given ketorolac 15 mg IV twice. The patient received a total of 30 mg of ketorolac within 48 hours. Upon re-evaluation, the patient was found to have nuchal rigidity with positive Kernig’s sign, Brudzinski’s sign, and Jolt accentuation. Meningeal signs were present approximately eight to 10 hours after the second dose of ketorolac was administered. The rest of his physical exam was otherwise unremarkable. Because the patient had concerning symptoms of meningitis, empiric treatment was initiated with antibiotic and antiviral therapy, and a prompt lumbar puncture order was placed for a definitive diagnosis. Blood cultures were drawn prior to initiation of treatment with vancomycin, ceftriaxone, ampicillin, and acyclovir. A loading dose of vancomycin 1750 mg was administered, followed by vancomycin 1250 mg IV bid for one day and vancomycin 1500 mg IV twice daily for two days, ceftriaxone 2 gm IV twice daily for four days, ampicillin 2 gm IV six times daily for four days, and acyclovir 700 mg IV three times daily for four days. Isolation precautions were followed per the Centers for Disease Control and Prevention (CDC) guidelines .",
+    "By the second day of admission, the throat pain and swelling had completely resolved, and the patient’s headache improved. No meningeal signs were present on the physical exam. A noncontrast CT scan of the head was done prior to the lumbar puncture to rule out any intracranial abnormality. Complete CSF analysis is presented in Table 1. The lumbar puncture was significant for white blood cell (WBC) count of 11 cells/mm3 (normal range: 0-5 cells/mm3) and CSF glucose of 97 mg/dL (normal range: 40-70 mg/dL). CSF protein, red blood cell (RBC), polymorphs, monocytes, and lymphocytes were within normal limits."
+  ],
+  "reveal": [
+    "Infectious disease was consulted and recommended discontinuing NSAIDs for suspected drug-induced aseptic meningitis. Ketorolac was promptly discontinued, and the patient improved without specific intervention. The patient received empiric meningitis treatment for four days until the blood and CSF cultures were negative after 72 hours and the CSF meningitis and encephalitis polymerase chain reaction (PCR) panel and cryptococcal tests came back negative. The patient was optimized for discharge with follow up instructions and the presumptive diagnosis of aseptic meningitis induced by NSAIDs. Preliminary screening for autoimmune disease with antinuclear antibody was negative."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ViralMeningitis"
+    ],
+    "icd10": [
+      "A87"
+    ],
+    "stated": "aseptic meningitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

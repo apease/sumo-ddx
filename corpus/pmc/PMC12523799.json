@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12523799",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12523799/",
+    "title": "Pathological investigation and microbiological confirmation of Bartonella quintana endocarditis: A case of trench fever without the trench or fever.",
+    "authors": [
+      "Grace N",
+      "LeBlanc JJ",
+      "Boodman C",
+      "Lindsay R",
+      "Dibernardo A",
+      "Loomer C",
+      "Coatsworth H",
+      "Bernard KA",
+      "McCracken GR",
+      "McNeil S",
+      "Castonguay M",
+      "Patriquin G"
+    ],
+    "journal": "IDCases",
+    "year": 2025,
+    "doi": "10.1016/j.idcr.2025.e02385",
+    "pmid": "41103718",
+    "pmcid": "PMC12523799"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Grace N, LeBlanc JJ, Boodman C et al. Pathological investigation and microbiological confirmation of Bartonella quintana endocarditis: A case of trench fever without the trench or fever. IDCases. 2025. doi:10.1016/j.idcr.2025.e02385. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "An 80-year-old man presented to the emergency department with exercise fatigue, worsening over a two-week period in the winter of 2017. He had no comorbidities, and was otherwise in good health, except for known severe aortic insufficiency, most recently documented on transthoracic echocardiogram (TTE) six months prior, that was being managed conservatively. He had undergone mitral valve repair ten years prior with no concerns for infectious etiology at that time. At baseline, he was able to perform approximately one hour of heavy physical labour before resting, however for the preceding two-week period, he required rest with minimal activity, due to dyspnea. At the time of presentation, he denied any infectious or constitutional symptoms (fever, anorexia, night sweats), had no complaints of myalgias, arthralgias, or shin pain, and his vital signs were within normal limits. There was no history to suggest exposure to zoonotic pathogens, nor was there a history of excessive alcohol consumption or tobacco use. He had no known louse infestation, nor did he have occupational or social risk factors for louse exposure. He had no risk factors for HIV, and was not tested. He underwent bioprosthetic aortic valve replacement (with three doses of peri-operative intravenous cefazolin), which was uncomplicated, demonstrating a thin, trileaflet aortic valve, with no obvious vegetations noted intra-operatively on gross inspection. The explanted native valve was placed in formalin and examined by a cardiac pathologist. On closer inspection in the laboratory, there was a 0.2 cm vegetation on one cusp, which was sampled for light microscopy. On hematoxylin and eosin (H&E) staining (Fig. 1), the vegetation was composed of fibrin and neutrophils, with an infiltrate of lymphocytes, plasma cells, and histiocytes at its attachment to the valvular cusp, associated with superficial cusp injury (including elastic fragmentation and reduplication and with neovascularization), diagnostic of healing infective endocarditis. Tissue special stains for microorganisms revealed coccoid bacteria that appeared weakly Gram-negative (see Fig. 2 [(H&E), elastic stain, Gram, Grocott’s methenamine silver (GMS), and Steiner stains]). There were no additional histopathologic abnormalities in the aortic valve.",
+    "Sections of paraffin-embedded formalin-fixed aortic valve tissue were referred to the National Microbiology Laboratory (NML) in Winnipeg, Canada, for 16S ribosomal DNA (rDNA) PCR and sequencing, revealing a a 343 bp amplicon with 95.3 % identity to B. quintana."
+  ],
+  "reveal": [
+    "Given the limited sequence quality (<99 %), additional real-time PCR and sequencing methods were performed to confirm the Bartonella species. The pan-Bartonella PCR targeting the 16–23S rRNA intergenic spacer 3 (ITS3) region was positive, as was the B. quintana PCR targeting yopP. The B. henselae PCR targeting pap31 was negative. PCR and sequencing of two additional targets was performed: a 440 bp region of RNA polymerase B (rpoB) yielded 99.5 % identity to B. quintana (Genbank accession number AF165994) [compared to 93.4 % (411/440) identity to B. hensalae (BX897699)] and a 350 bp segment of heat shock protein (hsp) (i.e., groEL) showed 99.4 % identity to B. quintana (AB290196) [compared to 94.6 % (331/350) identity to B. hensalae (BX897699)].",
+    "Approximately two months after his initial surgery, baseline serum was collected for IFA testing (Focus Diagnostics, Cyprus, California, USA) at the NML, and revealed positive IgG antibodies against B. henselae and B. quintana with titres of > 1:4096 for each (well above the positive cut-off suggested by the manufacturer of ≥1:64, and a cutoff used in the literature, of ≥1:256 ). In addition to following his Bartonella serology, the initial antibiotic-naïve state of the patient made for an opportunity to also attempt to grow the organism from his blood, thereby confirming an on-going active bacteremia. Upon the report of his aortic valve PCR and sequencing results, approximately 11 weeks after his surgery, two sets of blood cultures were collected in conventional BACTEC bottles and incubated on the BACTEC FX automated blood culture system (BD, Franklin Lakes, NJ, USA), using a protocol for incubation beyond the standard five-day period. The bottles were blindly subcultured at 7 and 14 days of incubation onto chocolate agar (Thermo Fisher Scientific, Nepean, ON, Canada) using 1 ml aliquots applied as lawns with a sterile loop. Plates were sealed and initially incubated lid-side-up for 12 h to allow for absorption of excess blood. They continued incubation at 35ºC in 5 % CO2 until growth was apparent by 14 days. Though the original bottles remained on the incubator for a total of 30 days, they did not flag as positive by the instrument during that time. Colonies were subjected to matrix assisted laser desorption ionization time-of-flight spectroscopy (MALDI-ToF; BioMerieux Canada, St-Laurent, QC, Canada), but an identification could not be confirmed. Subsequent B. quintana PCR by the NML confirmed the isolate to be B. quintana as did 16S rRNA PCR performed in the Division of Microbiology, Nova Scotia Health (NSH; Halifax, NS) and sequencing was submitted to McLab Molecular Cloning Laboratories (San Frncisco, CA). The 16S rRNA gene sequencing revealed a 100.0 % (715/715 bp) matches to 16 B. quintana genomes (e.g., GenBank accession number CP076602). The B. henselae sequence with greatest homology in this region was ATCC 49882 T (CP072902) that matched only at 98.6 % (705/715 bp). These among the previously described investigations added more credibility to the identification of the organism as B. quintana.",
+    "After molecular identification of the organism, and coinciding with acquiring baseline serology and blood cultures, the patient was treated with a 12-week course of doxycycline 100 mg orally twice daily, with a two-week concomitant course of rifampin 300 mg orally twice daily. The patient tolerated his antibiotics well and remained asymptomatic throughout the treatment course. His inflammatory markers [C-reactive protein (CRP) and erythrocyte sedimentation rate (ESR)] were checked for the first time only after his surgery, but resolved over time, and his IgG titres, ultimately fell and were sustained at 1:1024 (Table 1). Surveillance blood cultures drawn at 2-weeks and 6-weeks post antibiotic completion were negative despite prolonged four-week incubation and blind subculturing weekly to solid media for an additional four-week incubation. Follow-up TTEs performed approximately three months and 42 months post-surgery demonstrated normal left ventricle size and systolic function, without regurgitation, and stable mild mitral valve regurgitation."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "TrenchFever"
+    ],
+    "icd10": [
+      "A790"
+    ],
+    "stated": "bartonella",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

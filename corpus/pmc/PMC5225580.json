@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5225580",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5225580/",
+    "title": "Plasmodium falciparum malaria co-infection with tick-borne relapsing fever in Dakar.",
+    "authors": [
+      "Diallo MA",
+      "Kane BS",
+      "Ndiaye M",
+      "Dieng M",
+      "Diongue K",
+      "Badiane AS",
+      "Seck MC",
+      "Ndiaye D"
+    ],
+    "journal": "Malaria journal",
+    "year": 2017,
+    "doi": "10.1186/s12936-017-1682-6",
+    "pmid": "28077149",
+    "pmcid": "PMC5225580"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Diallo MA, Kane BS, Ndiaye M et al. Plasmodium falciparum malaria co-infection with tick-borne relapsing fever in Dakar. Malaria journal. 2017. doi:10.1186/s12936-017-1682-6. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 28-year-old-male patient presented on June 9, 2016 to the health post of Pikine (sub-urban of Dakar) for headache, vomiting, diarrhea, low back pain and arthralgia. Suspecting malaria, an HRP2-based RDT specific to Plasmodium falciparum was performed."
+  ],
+  "reveal": [
+    "The test was positive for falciparum malaria. Following the Senegalese national policy guidelines for the treatment for uncomplicated malaria, the patient was given artemether 20 mg + lumefantrine 120 mg at admission and every 8 h for a total of six doses. Four days later, the patient was referred to Aristide Le Dantec Hospital. He presented with fever (39 °C), soreness, abdominal pain and vomiting.",
+    "The onset of symptoms had occurred brutally 4 days before, marked by intense and not radiating back pain without triggers or calming factors. There was also continuous soreness and joint pain without any particular pattern, associating intense asthenia, which is temporarily relieved by usual analgesics. There was also diffuse headache, without axial stiffness. There was no photophobia nor phonophobia, associating with vomiting and nausea, two to three fluids diarrhoeas that lasted 3 days without fever nor concept of eating suspected food and no similar cases in the entourage.",
+    "Investigations shown that the patient was from Velingara (south of Senegal) and had come to Dakar 2 months earlier. He had no previous medical history. The blood pressure was 120/80 mmHg. There was no sign of clinical anaemia. The rest of the examination was normal. Laboratory test showed thrombocytopenia (platelets 40 × 109/mm3) as the only abnormal haematological test. A thick film from peripheral blood was performed and sent to the parasitology laboratory of Le Dantec Hospital. Thick film was stained with 10% Giemsa. Trophozoite of P. falciparum was identified at parasite density of 47 parasites per microlitre. In addition, spirochetes of Borrelia were observed indicating a malaria co-infection with borreliosis (Fig. 1).",
+    "Treatment consisted of doxycycline 200 mg daily during 14 days. No further symptoms were noted. Effectiveness of treatment was confirmed by negative microscopy for both malaria parasites and spirochetes."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RelapsingFever"
+    ],
+    "icd10": [
+      "A68"
+    ],
+    "stated": "falciparum malaria",
+    "mesh_major": [
+      "Coinfection",
+      "Malaria, Falciparum",
+      "Relapsing Fever",
+      "Tick-Borne Diseases"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

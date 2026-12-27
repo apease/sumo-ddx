@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7012562",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7012562/",
+    "title": "Pediatric Herpes Zoster.",
+    "authors": [
+      "Quesada D",
+      "Morsky L",
+      "Aguìñiga-Navarrete P",
+      "Garrett MB"
+    ],
+    "journal": "Clinical practice and cases in emergency medicine",
+    "year": 2020,
+    "doi": "10.5811/cpcem.2019.10.44301",
+    "pmid": "32064420",
+    "pmcid": "PMC7012562"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Quesada D, Morsky L, Aguìñiga-Navarrete P et al. Pediatric Herpes Zoster. Clinical practice and cases in emergency medicine. 2020. doi:10.5811/cpcem.2019.10.44301. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A previously healthy 10-year-old Hispanic male presented with a chief complaint of a rash on his left chest and back for three days. The rash began gradually, which was described as both itching and burning in sensation. Prior to the onset of the rash, the patient stated that he had felt a burning sensation to the area where the rash eventually developed."
+  ],
+  "reveal": [
+    "According to his parents, the patient was fully vaccinated, including the varicella vaccine, and had never contracted chicken pox. They denied any sick contacts at home. The patient had no other known risk factors such as trauma, family history of HZ, autoimmune diseases, or other malignancies that would have predisposed him to HZ. All reviews of systems were negative.",
+    "Physical examination was remarkable for grouped vesicles noted on the left anterior chest and healing vesicles with eschars noted on the left upper back (Image). The rash appeared along the sixth thoracic dermatome. The rash was painful, blanched with palpation, and was without induration or discharge. Vital signs and the remainder of the physical examination were unremarkable. Diagnosis of HZ was clinical, given the classic unilateral dermatomal distribution and vesicular appearance of the rash. The patient remained stable during his emergency department (ED) visit and was discharged home with a prescription for acyclovir and acetaminophen for anticipated neuropathic pain, generally associated with HZ. Patient was advised to follow up with his pediatrician in one week.",
+    "The patient’s mother was contacted approximately three weeks after his ED visit using a Spanish-speaking phone translator. The mother informed the author that the rash had lasted approximately eight days and the lesions were completely healed the following week. She reported that he no longer had any pain at the site of the rash. Of note, his younger sister, who was 10 months old, developed a rash all over her body, including back, buttocks, and legs, and was diagnosed with varicella."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "HerpesZoster"
+    ],
+    "icd10": [
+      "B02"
+    ],
+    "stated": "varicella",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

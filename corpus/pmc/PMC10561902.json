@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10561902",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10561902/",
+    "title": "Generalized Tetanus in an Adult Patient.",
+    "authors": [
+      "Castaneda K",
+      "Lemus LF",
+      "Revelo E"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.44958",
+    "pmid": "37818493",
+    "pmcid": "PMC10561902"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Castaneda K, Lemus LF, Revelo E. Generalized Tetanus in an Adult Patient. Cureus. 2023. doi:10.7759/cureus.44958. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 63-year-old male from a rural background presented to the emergency department after suffering an injury with a disc grinder in his right knee. The injury at that time was 10 cm in length and 5 cm in width with irregular borders and active bleeding. The patient initially consulted with a primary care physician (PCP) at a rural health clinic who treated the injury with stitches and a course of antibiotics (amoxicillin 500 mg PO TID for 7 days). Following this, the patient presented to the ED of a second-level hospital one week after the initial injury with progressive right knee pain, hydrophobia, lockjaw, and sustained spasms of the face muscles that started two days ago. There was no past medical history, he denied taking medications daily, and there were no known allergies. The patient had incomplete immunization status."
+  ],
+  "reveal": [
+    "With regard to tetanus vaccination, his last dosage was unknown. Intramuscular tetanus vaccine was applied at a local health clinic one day before presenting to the ED.",
+    "On examination, his heart rate (HR) was 96 beats per minute, blood pressure (BP) was 110/75 mmHg, respiratory rate (RR) was 19 breaths per minute, oxygen saturation was 98% in room air, and he was afebrile with a temperature of 36.9 degrees Celsius. Physical examination showed trismus of the jaw, risus sardonicus, neck rigidity, increased tonicity of abdominal muscles, and a wound with stitches in the right knee, without dressings, with edema and drainage of seropurulent discharge. The right knee presented with redness and pain on palpation. Hypertonic extremities, generalized muscle spasms, and back arching spasms were seen (Figure 1). On neurological examination, the patient was oriented to time and place. Cranial nerves, deep tendon reflexes, strength, and sensitivity were normal.",
+    "The patient was admitted to the acute medical unit for further testing, with a differential diagnosis of meningoencephalitis post-vaccine and septic arthritis of the right knee. Tetanus was not considered due to the time from vaccine application to the onset of symptoms. Chest X-ray (Figure 2), CT scan of the brain (Figure 3), and lumbar puncture were done. His initial laboratory results are shown in Tables 1-2, blood, urine, and CSF cultures were also sent.",
+    "General surgery was consulted, and they managed with the removal of stitches, where bloody purulent fluid was observed and a culture sample was negative. The presence of three fragments of foreign body, the largest estimated as 2 x 1 cm was extracted( Figure 4). A right knee X-ray was done (Figure 5).",
+    "Blood cultures taken on the date of admission came back positive for Clostridium tetani while other cultures were negative. After further evaluation by infectious disease the diagnosis of generalized tetanus was done and the patient was started on penicillin G 4 million units every four hours, metronidazole 500 mg IV QID, and intramuscular tetanus immunoglobulin. On the second day of hospitalization, the patient began to deteriorate clinically and the decision to begin mechanical ventilation was made for airway protection. After 12 days of stay in the ICU, the patient developed septic shock, acute kidney injury (AKI) stage 3, and abdominal obstruction. The patient was pronounced dead secondary to multiorgan system failure after 15 days in the ICU."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Tetanus"
+    ],
+    "icd10": [
+      "A35"
+    ],
+    "stated": "tetanus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

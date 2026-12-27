@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8646222",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8646222/",
+    "title": "Herpes Zoster Following Covaxin Receipt.",
+    "authors": [
+      "Muhie OA",
+      "Adera H",
+      "Tsige E",
+      "Afework A"
+    ],
+    "journal": "International medical case reports journal",
+    "year": 2021,
+    "doi": "10.2147/IMCRJ.S345288",
+    "pmid": "34880682",
+    "pmcid": "PMC8646222"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "attribution": "Muhie OA, Adera H, Tsige E et al. Herpes Zoster Following Covaxin Receipt. International medical case reports journal. 2021. doi:10.2147/IMCRJ.S345288. Licensed under CC-BY-NC-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 72-year-old female lady who was otherwise healthy presented to our outpatient department with a complaint of left lateral chest pain. She received COVAXIN vaccine a month before her presentation. A week after the receipt of the vaccine, she witnessed a rash on the left lateral chest that had not crossed the midline. There was not much pain initially, but subsequently she started to have pain in the same area. She has no known chronic medical disease. She was not taking any medication that could potentially suppress her immunity. She had no trauma to her chest.",
+    "Upon physical examination, she was worried about the chest pain, otherwise she was stable. Her BP was 110/70 mmHg, PR was 86 per minute. Chest examination was normal. She has a healed herpetic scar on the left T4 dermatome (shown in Figure 1).",
+    "During the investigation, we found the fasting blood sugar (FBS) to be 85 mg/dl; her HIV antibody test was nonreactive. Similarly, Rapid Plasma Reagin (RPR, syphilitic test) was negative. Her creatinine was 0.9 mg/dl and chest radiography was normal."
+  ],
+  "reveal": [
+    "With the above information, we diagnosed her with herpes zoster with post-herpetic neuralgia.",
+    "She was given analgesics and discharged with reassurance."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "HerpesZoster"
+    ],
+    "icd10": [
+      "B02"
+    ],
+    "stated": "herpes zoster",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

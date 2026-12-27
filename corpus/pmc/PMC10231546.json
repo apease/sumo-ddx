@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10231546",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10231546/",
+    "title": "Dengue Fever in a Neonate: A Case Report.",
+    "authors": [
+      "Bhattarai CD",
+      "Yadav BK",
+      "Basnet R",
+      "Karki M",
+      "Chauhan S"
+    ],
+    "journal": "JNMA; journal of the Nepal Medical Association",
+    "year": 2023,
+    "doi": "10.31729/jnma.8099",
+    "pmid": "37203936",
+    "pmcid": "PMC10231546"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bhattarai CD, Yadav BK, Basnet R et al. Dengue Fever in a Neonate: A Case Report. JNMA; journal of the Nepal Medical Association. 2023. doi:10.31729/jnma.8099. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "Our patient is a 23 days old male born at term, appropriate for gestational age newborn with uneventful antenatal and postnatal history, delivered vaginally at a maternity hospital. The patient presented to the tertiary care centre with complaints of fever for four days decreased feeding and lethargy with no history of vomiting, fast and noisy breathing, loose stool, and bleeding from any site.",
+    "At the day of admission, the baby had a fever of 104°F, heart rate of 130 beats per minute, respiratory rate of 66 breaths per minute, and capillary refill time of less than three seconds with all peripheral pulses palpable."
+  ],
+  "reveal": [
+    "Considering the age, a neonatal sepsis workup was done which showed thrombocytopenia. Renal function test values were within normal limits. Blood culture results were negative. Cerebrospinal fluid analysis was not done because of the low platelets count. After admission, a baby was managed on intravenous cefotaxime and amikacin for five days. Despite the use of antibiotics, the neonate was febrile till the fifth day of admission and platelets count decreased to 30000 platelets per microliter of blood. One pint of PRBC was transfused and the platelet count was increased to 69000 platelets per microliter of blood. The baby not settled to antibiotics was upgraded to injection meropenem. Dengue non-structural protein 1 (NS1) antigen and antibodies IgM were sent on the fourth day of admission, which came positive whereas IgG came negative. Further, the mother was investigated in the lines of dengue suspecting vertical transmission. However, all the tests came negative. Hence, a diagnosis of postnatally acquired dengue was made at this point. The platelets count of the newborn was monitored daily. There was no mucosal bleeding or any internal bleeding. A platelet transfusion was done. Once the fever and the platelet were in normal range, the patient was discharged after 21 days of admission."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "DengueFever"
+    ],
+    "icd10": [
+      "A90"
+    ],
+    "stated": "thrombocytopenia",
+    "mesh_major": [
+      "Dengue",
+      "Thrombocytopenia"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

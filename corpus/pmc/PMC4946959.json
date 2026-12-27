@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4946959",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4946959/",
+    "title": "Generalized Tetanus Initially Presenting with Dysmasesis.",
+    "authors": [
+      "Farooq O",
+      "Dar IH",
+      "Dar MI",
+      "Rashid S",
+      "Zunga PM",
+      "Tarfarosh SF"
+    ],
+    "journal": "Cureus",
+    "year": 2016,
+    "doi": "10.7759/cureus.644",
+    "pmid": "27433422",
+    "pmcid": "PMC4946959"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Farooq O, Dar IH, Dar MI et al. Generalized Tetanus Initially Presenting with Dysmasesis. Cureus. 2016. doi:10.7759/cureus.644. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 58-year-old normotensive, non-diabetic, nonsmoker male farmer was brought to the Emergency Department of SMHS hospital, Srinagar, by his wife with a three-day history dysmasesis (difficulty in chewing) followed by severe stiffness of jaw. It was gradual in onset and progressive. This was followed by stiffness in the upper and lower limbs. The patient could not flex his limbs due to stiffness. The patient was not able to walk due to stiffness in the lower limbs and gradually felt stiffness in the whole body over a period of three days. There was a two-day history of occasional painful spasms in the upper and lower limbs. Also, there was a history of several episodes of profuse sweating.",
+    "There was a history of trauma to the right hand (palm), which the patient sustained while working in fields about 20 days earlier; unfortunately, he neglected the wound and did not apply any dressing over the wound. No history of any visual impairment, doubling of vision, any inward or outward deviation of the eyes, any facial asymmetry, deviation of the angle of the mouth, drooling of saliva, or hearing impairment was present. The patient’s history was also negative for any difficulty in swallowing, nasal twang of voice, nasal regurgitation, difficulty in breathing, muscle twitching, paresthesias, numbness of any part of the body, inability to feel hot or cold, bladder and bowel involvement, any rash, oral ulcers, joint pains, any swelling/redness/tenderness of the joints, or photosensitivity.",
+    "On examination, the patient was conscious and oriented to time, place, and person. Pulse rate was 88 beats per minute and it was regular. The patient’s blood pressure was recorded as 120/80 mmHg, the temperature was 98˚F (axillary), and respiratory rate was 16 breaths per min. There was no pallor, icterus, cyanosis, or edema. The jugular venous pressure was not raised, and there was no thyromegaly. Risus sardonicus was present as shown in Figure 1. Informed patient consent was obtained for treatment.",
+    "Cardiorespiratory findings were insignificant for any abnormality. However, on abdominal examination, board-like rigidity was felt and the recti abdominis were palpable, but no organomegaly or ascites was found.",
+    "On central nervous system examination, higher mental functions were normal, speech was normal, MMSE score was 26/26, and muscle bulk was normal (equal bilaterally). Both the upper and lower limb spasticity was Grade 4. Opisthotonus was present as seen in Figure 2. Strength could not be assessed due to generalized spasticity. Deep tendon reflexes were exaggerated (3+). Babiniski’s sign was positive. There were no cerebellar signs. Spine examination was normal. Sensory examination was also normal.",
+    "All the biochemical parameters, including complete blood count, renal function tests, and liver function tests, were normal at the time of presentation. Arterial blood gas analysis was also normal. Serum Ca2+ and PO4+ levels were normal. Routine urine examination was normal. Creatine phosphokinase levels were within normal limits."
+  ],
+  "reveal": [
+    "Blood and wound culture specimens were sent at the time of admission, but results were not received until a week after starting the treatment; the results were positive for the growth of rod-shaped, gram-positive Clostridium tetani. Chest x-ray and ECG were normal. Magnetic resonance imaging (MRI) of the brain was normal. Serum anti-tetanus immunoglobulin (IgG antibodies) were low at 0.04 IU/L, and the immunization history was not remembered by the patient or his attendant.",
+    "The patient was managed as a case of tetanus on high clinical suspicion. Our management modalities included nasogastric tube feeding, antiseptic dressing, and injection of human anti-tetanus globulin (3,000 units) intramuscular stat and injection tetanus toxoid intramuscular stat. The patient was then put on all of the following medications for seven days: injections of Metrogel (metronidazole), 500 mg intravenous q.i.d., diazepam tablets, 10 mg q.i.d., injections of heparin, 5,000 units subcutaneous b.i.d., and Liofen xl (Baclofen) tablets, 5 mg t.i.d. for two days, 10 mg t.i.d. for two days, 15 mg t.i.d. for 2 days, and 20 mg t.i.d. on the last day of hospitalization.",
+    "Within a week, the patient showed marked improvement, the dysmasesis, trismus, and stiffness improved significantly, and he was able to continue his daily activities without any help. The patient was discharged to follow-up in the Neurology OPD at our hospital. On discharge, diazepam, 10 mg tablets t.i.d., and Liofen xl (Baclofen), 20 mg tablets b.i.d. were prescribed for one week."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Tetanus"
+    ],
+    "icd10": [
+      "A35"
+    ],
+    "stated": "clostridium tetani",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

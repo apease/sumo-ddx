@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8829671",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8829671/",
+    "title": "Cutaneous diphtheria complicated oncologic reconstruction surgery in osteosarcoma.",
+    "authors": [
+      "Abdolkarimi B",
+      "Amanati A",
+      "Bahoush Mehdiabadi G"
+    ],
+    "journal": "Clinical case reports",
+    "year": 2022,
+    "doi": "10.1002/ccr3.5425",
+    "pmid": "35154731",
+    "pmcid": "PMC8829671"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Abdolkarimi B, Amanati A, Bahoush Mehdiabadi G. Cutaneous diphtheria complicated oncologic reconstruction surgery in osteosarcoma. Clinical case reports. 2022. doi:10.1002/ccr3.5425. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 15‐year‐old female, a known case of right lower limb osteosarcoma with a history of reconstruction surgery after tumor resection, visited for SSI on April 01, 2021. She has a history of open reduction and internal fixation of the right tibia using a cadaveric bone graft in a rural setup elsewhere. During the 14th course of chemotherapy, she developed localized surgical site cellulitis, which progressed gradually to complete wound dehiscence after about 4 weeks. On admission, a large skin defect over the anterior aspect of the right tibia with an exposed black cadaveric bone (about 3 cm below the knee) was found (Figure 1). Despite primary surgical debridement, a progressive necrotic ulcer developed around the skin defect 3 weeks later.",
+    "Wound culture and gram‐stain from pus discharge, in addition to right tibia magnetic resonance imaging (MRI) with and without intravenous contrast injection performed for the investigation of osteomyelitis (Figure 2)."
+  ],
+  "reveal": [
+    "C. diphtheriae was identified in the wound culture. Accordingly, intramuscular penicillin‐G (1.2 million units/day), intravenous ciprofloxacin (500 mg/Q 12‐h), and vancomycin (500 mg/Q 6‐h) started. Horse serum diphtheria antitoxin (20,000 international units) infused simultaneously during 4 h after skin sensitivity testing (Basredka method). Diphtheria and tetanus (DT) vaccines also were injected. Throat and nasal swabs were taken from her family members. Chemoprophylaxis with erythromycin was also given to the family members.",
+    "The patient was kept on contact isolation until cultures from the throat, nose, and wound were negative. Evaluation of bone and subcutaneous tissue around the wound was done by ultrasonography and MRI. Osteomyelitis was ruled out by MRI, and the skin lesions improved, and repeat cultures did not have any growth of C. diphtheriae after about 2 weeks.",
+    "Cadaveric bone was replaced with a metal prosthesis (Figure 3) after clinical improvement about 6 weeks after anti‐diphtheria treatment (Figure 4). The patient's chemotherapy continued successfully without further complications."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Diphtheria"
+    ],
+    "icd10": [
+      "A36"
+    ],
+    "stated": "diphtheria",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

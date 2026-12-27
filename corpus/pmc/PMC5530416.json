@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5530416",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5530416/",
+    "title": "Pertussis Reinfection in an Adult: A Cause of Persistent Cough Not to Be Ignored.",
+    "authors": [
+      "Koufakis T",
+      "Paschala A",
+      "Siapardanis D"
+    ],
+    "journal": "Case reports in infectious diseases",
+    "year": 2017,
+    "doi": "10.1155/2017/4786141",
+    "pmid": "28785495",
+    "pmcid": "PMC5530416"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Koufakis T, Paschala A, Siapardanis D. Pertussis Reinfection in an Adult: A Cause of Persistent Cough Not to Be Ignored. Case reports in infectious diseases. 2017. doi:10.1155/2017/4786141. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 40-year-old female patient presented with complaints of prolonged, paroxysmal cough for the last 4 weeks. The cough was followed by gasping for breath and rarely vomiting. She was obese (body mass index 41 kg/m2) and had a history of recently diagnosed Diabetes Mellitus Type 2, for which she was on metformin, 500 mg, orally, twice a day. She had received a 7-day course of amoxicillin-clavulanic acid (1000 mg, twice a day) and inhaled fluticasone, with no clinical response.",
+    "On physical examination, she was looking fatigued and had low grade fever (37.4°C) and mild sinus tachycardia (95 beats per minute), while her blood pressure and oxygen saturation were normal (140/90 mmHg and 98%, resp.). On lung auscultation, chest sounded clear. Her initial laboratory evaluation was normal, apart from elevated C-Reactive Protein (CRP) (Table 1). However, her chest X-ray demonstrated a right upper lobe consolidation (Figure 1)."
+  ],
+  "reveal": [
+    "After looking back at her personal medical record, we discovered that the patient had undergone a pertussis infection, at the age of ten. The original diagnosis had been confirmed by a positive result for Bordetella pertussis nasopharyngeal aspirate specimen culture and the disease had been treated with erythromycin. She had been never vaccinated against the disease, as confirmed by her medical record documentation and the patient's mother who was also interviewed.",
+    "Further laboratory work-up revealed negative urine antigen tests for Streptococcus pneumoniae and Legionella pneumophila, negative immune serologic tests for Mycoplasma pneumoniae, Chlamydophila pneumoniae, and Coxiella burnetii, and negative urine and blood cultures. Nasopharyngeal samples for culture and PCR for pertussis were not taken early in the course of infection, due to lack of suspicion of pertussis. The diagnosis of acute pertussis infection was established by high titer (120 ELISA units/ml) of IgG antibodies against Pertussis Toxin (PT). The serological testing was performed in a private laboratory, with a commercial assay for measuring IgG anti-PT antibodies (Savyon Diagnostics, Ashdod, Israel), accredited according to European (EN) 15189 standard, as proposed by the European Center for Disease Prevention and Control (ECDC) guidelines for pertussis laboratory diagnosis . The patient was treated with a 7-day clarithromycin course (500 mg, twice a day), which resulted in the control of her symptoms within the next 2 weeks. No other similar case was reported among the patients' relatives or coworkers; therefore, the source of transmission remains unknown. One month after recovery, she started a full vaccination course with tetanus-diphtheria-pertussis (Tdap) combination vaccine. In her follow-up visits she remained free of symptoms and in good physical condition, while her chest X-ray returned to normal."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pertussis"
+    ],
+    "icd10": [
+      "A37"
+    ],
+    "stated": "pertussis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

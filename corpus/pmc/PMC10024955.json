@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10024955",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10024955/",
+    "title": "Pulmonary Actinomycosis: A Diagnostic Challenge.",
+    "authors": [
+      "Ferreira M",
+      "Ferreira L",
+      "Amorim Pereira I",
+      "Santos Silva A",
+      "Henriques Ferreira I"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.35118",
+    "pmid": "36945282",
+    "pmcid": "PMC10024955"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Ferreira M, Ferreira L, Amorim Pereira I et al. Pulmonary Actinomycosis: A Diagnostic Challenge. Cureus. 2023. doi:10.7759/cureus.35118. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 68-year-old man with a history of type II diabetes, hypertension, overweight, dyslipidemia, gastroparesis, and past smoking (70 pack years) was being evaluated in an outpatient appointment after an episode of community-acquired pneumonia in November 2020, for which he received a seven-day course of amoxicillin and clavulanate. In April 2021, anorexia and weight loss were reported. A control chest CT revealed a parenchymal consolidation in the anterior segment of the upper right lobe of the lung with numerous centrilobular micronodules in a tree-in-bud morphology (Figure 1). At this stage, there were no significant findings on physical examination or respiratory insufficiency/hypoxemia. Laboratory tests showed a white blood cell count of 13 840/uL, hemoglobin levels of 14,4g/dL, C-reactive protein of 130mg/L (0-5mg/L), and an erythrocyte sedimentation rate of 58mm/h. Flexible bronchoscopy revealed stenosis on the anterior segment of the right upper lobe bronchus. Bronchoalveolar lavage cultures were negative."
+  ],
+  "reveal": [
+    "A transbronchial biopsy was performed and despite negative cultures, the histology showed the presence of branched filamentous gram-positive colonies consistent with Actinomyces species.",
+    "The diagnosis of pulmonary actinomycosis was presumed. As the patient was being managed as an outpatient without respiratory insufficiency, treatment with oral amoxicillin (1 500mg/day) was chosen. After six weeks of treatment, there were no signs of clinical improvement. Control CT showed a dimensional lesion increase, and c-reactive protein (161mg/L) and erythrocyte sedimentation rate (116mm/h) presented the same ominous tendency. An f-fluorodeoxyglucose (FDG) positron emission tomography/computed tomography (PET/CT) revealed an area of parenchymal consolidation in the upper right lobe with a high metabolism [early maximum standardized uptake value (SUV) of 10.5] and also hilar and mediastinal lymph nodes with SUV between three and four.",
+    "At this point, the results of F-FDG PET/CT combined with the clinical and imaging non-response to antibiotic therapy raised suspicion about the possibility of a lung cancer diagnosis. Therefore, a transthoracic needle biopsy was performed: cultures were negative; histopathologic examination showed an exuberant inflammatory infiltrate with lymphoplasmacytic predominance, no signs of malignancy, and negative staining with periodic acid-Schiff (PAS) and Ziehl-Neelsen. The possibility of inadequate antibiotic management was considered, and treatment was switched to an intravenous administration route. Despite negative cultures, clavulanate was added to cover possible co-pathogens. After two weeks on this antibiotic regimen, there was a complete remission of symptoms and laboratory findings. Following two more weeks of oral antibiotic regimen transition, the patient was discharged and was kept on the same treatment for the following six months. After treatment, there was no relapse of symptoms, and control CT revealed full resolution of the process, although with sequelae bronchiectasis (Figure 2)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Actinomycosis"
+    ],
+    "icd10": [
+      "A42"
+    ],
+    "stated": "actinomyces",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

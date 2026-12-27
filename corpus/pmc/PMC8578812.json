@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8578812",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8578812/",
+    "title": "Lyme Borreliosis as a Trigger for Autoimmune Disease.",
+    "authors": [
+      "Yehudina Y",
+      "Trypilka S"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.18648",
+    "pmid": "34786243",
+    "pmcid": "PMC8578812"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Yehudina Y, Trypilka S. Lyme Borreliosis as a Trigger for Autoimmune Disease. Cureus. 2021. doi:10.7759/cureus.18648. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 35-year-old woman was referred to the rheumatologist in October 2020 with complaints of pain in the hand joints, episodes of low-grade fever, skin rashes over the hand and trunk, general weakness, and fatigue. In August 2020, she had sustained an insect bite after which she developed changes in skin color (purple-cyanotic areas) and skin thickening on the right lateral surface of the trunk and right buttock. Subsequently, she noticed a gradual onset of general weakness, pain in the hand joints, episodes of increased temperature (up to 37.2°C-37.5°C), and a change in the color of the skin over the hand (Gottron's sign - violaceous erythema over the back of the fingers). The patient consulted a dermatologist, who prescribed topical treatment (ointment containing steroids) for dermatitis for one month but with no response. Owing to the worsening of her condition (increase in body temperature and articular syndrome), she consulted the rheumatologist.",
+    "Skin examination revealed a rounded purple-cyanotic painless dense formation, which was difficult to plicate, on the right lateral surface of the trunk and buttock, and poikiloderma of the hand skin (Figures 1, 2).",
+    "Series of clinical blood tests conducted between October 2020 and February 2021 showed the following results: leukopenia (WBC count range: 3.07-2.67 × 109/L); increased erythrocyte sedimentation rate (range: 33-39 mm/h); C-reactive protein (CRP) 48 mg/L, glomerular filtration rate 92 mL/min/1.73m2, proteinuria (24-hour urinary protein: 0.5 g/L)."
+  ],
+  "reveal": [
+    "Considering the history of a tick bite, skin changes, and articular syndrome, the patient underwent serological testing for Lyme borreliosis. Enzyme immunoassay and Western blot analysis were positive for specific anti-Borrelia burgdorferi IgG and IgM (IgG and IgM ≥ 1.1; Ig M OspC, p 41, p39, p23; Ig G VlsE, р41- positive).",
+    "The patient was diagnosed with LD and was prescribed antibiotic therapy with doxycycline 100 mg, twice per day orally for 28 days. Following therapy, her general condition improved with resolution of joint pain, weakness, normalization of body temperature, and decrease in rashes.",
+    "However, at the end of January 2021, i.e., two months after the antibiotic therapy, the patient presented again with episodes of increased body temperature (peak: 38.3°C), butterfly-like bilateral erythema on the cheek, diffuse alopecia, pain, and morning stiffness in the metacarpophalangeal, interphalangeal and wrist joints lasting more than two hours, weight loss of 4 kg in a month, pronounced chilliness of the fingers. Taking into account the change in the clinical manifestations, further investigations were conducted to exclude systemic connective tissue diseases and lymphoma.",
+    "The patient underwent a biopsy of a skin lesion with a depth and width of 2 cm (Figures 3, 4). Direct immunofluorescence study revealed large-globular deposits of immunoglobulins in the basement membrane. In the subepithelial dermis, there was vasodilation of the papillary layer, with no pronounced perivascular lymphocytic infiltrates (not an acute phase); erythrocytes and mononuclear cells were observed in the vascular lumen. The biopsy impression was hyperkeratosis, thinning, atrophy of the epidermis with vacuolar degeneration of the basal layer and detachment of the squamous epithelial layer.",
+    "Tests for some immunological markers were performed: antinuclear antibodies (ANA), 1: 320 (positive), homogeneous pattern; anti-nRNP, 26 U/mL (positive); compliment C3 and C4, normal; antibodies to double-stranded DNA and anti-Smith - negative; lupus anticoagulant was detected, screening test 65.8 sec (31.0-44.0), confirmation test 39.8 (30.0-38,0); LA-AUTO 1.6533 (1.5-2.0, moderate risk).",
+    "Nailfold capillaroscopy was performed to differentiate the genesis of Raynaud’s phenomenon (Figure 5). When analyzing the capillary blood flow, attention was paid to significant disorganization of the capillary network, multidirectional capillary loops, and microhemorrhages. The shape of the capillary loops was atypical: crossed, twisted, branched. Expanded giant capillaries, bush-like were observed, which indicated neoangiogenesis. Capillaries with elements of arteriolospasm, expansion of the venular segment, and stasis in the transitional areas were found. Venous plexus and venulo-venular anastomoses were visualized. The specific gravity was reduced, indicative of avascular zones. The capillaroscopic picture was consistent with a scleroderma-like pattern and spastic type of microcirculation.",
+    "The clinical data and the presence of an entry criterion (ANA titer 1: 320) allowed us to diagnose SLE (20 points: fever, subacute cutaneous lupus, polyarthritis, proteinuria, alopecia, high lupus anticoagulant) according to the current diagnostic criteria EULAR/ACR 2019 .",
+    "Therefore, prednisolone (PZ) 40 mg per day, hydroxychloroquine (HCQ) 400 mg per day, calcium, and vitamin D were prescribed. At a three-month follow-up, there was a significant improvement in the general condition of the patient, i.e., general well-being, a temperature within the normal range, significant improvement in articular syndrome, and decreased intensity of facial rashes. The patient was advised to continue the prescribed treatment with regular follow-up examination.",
+    "We searched the literature for a similar clinical problem and identified only seven case reports and one cohort of patients with Lyme borreliosis-related autoimmune disease development."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LymeDisease"
+    ],
+    "icd10": [
+      "A692"
+    ],
+    "stated": "lyme borreliosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6950542",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6950542/",
+    "title": "First report of Lyme borreliosis leading to cardiac bradydysrhythmia in two cats.",
+    "authors": [
+      "Tørnqvist-Johnsen C",
+      "Dickson SA",
+      "Rolph K",
+      "Palermo V",
+      "Hodgkiss-Geere H",
+      "Gilmore P",
+      "Gunn-Moore DA"
+    ],
+    "journal": "JFMS open reports",
+    "year": 2020,
+    "doi": "10.1177/2055116919898292",
+    "pmid": "31949917",
+    "pmcid": "PMC6950542"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Tørnqvist-Johnsen C, Dickson SA, Rolph K et al. First report of Lyme borreliosis leading to cardiac bradydysrhythmia in two cats. JFMS open reports. 2020. doi:10.1177/2055116919898292. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 7-year-old male neutered Maine Coon cat was presented to the Royal (Dick) School of Veterinary Studies (RDSVS), for assessment of a newly detected arrhythmia. The cat had outdoor access and was fully vaccinated (against feline calicivirus [FCV], feline herpes virus [FeHV], feline panleucopenia virus [FPV] and feline leukaemia virus [FeLV]). The cat was fed a commercial dry food. It had been more than 1 year since any parasite treatment. The arrhythmia was identified during a routine physical examination. There was no significant previous medical history, other than chronic osteoarthritis (OA) of the hips. The owners reported a circular erythematous lesion resembling a tick bite target lesion of about 1 cm diameter on the cat’s ventral abdomen 10 months previously, following a camping trip with the owners in the Scottish Highlands.",
+    "Physical examination revealed the cat to be bright, alert and responsive (body weight 6.97 kg; body condition score [BCS] 6/9). Respiratory rate and character were normal (32 breaths per min), oral mucus membranes were pink and moist, and capillary refill time (CRT) was <2 s. Heart rate was variable, ranging between bradycardia at 60 beats per min (bpm) and 140 bpm; no murmurs were evident. Heart rhythm was irregular, with multiple suspected ectopic beats audible; pulse strength was strong, but pulse deficits were present. Rectal temperature was normal. Both hips had reduced mobility, with some discomfort (consistent with chronic OA of the hip), but no other joints were painful or swollen, and the remainder of the physical examination was unremarkable.",
+    "Electrocardiography (ECG) was performed using a standard six-lead technique, revealing periods of sinus rhythm at 160 bpm, interspersed with periods of bradydysrhythmia with ventricular bigeminy and ventricular ectopic beats. There were multiple rhythm abnormalities – including triplets (relatively malignant as R on T in the central beat), singular ectopy, ventricular ectopy from different foci, periods of sinus, and periods of bigeminy and trigeminy.",
+    "Blood pressure was normal (130 mmHg, Doppler method). Atropine (0.04 mg/kg IV) resulted in a sustained sinus rhythm for 30 mins, followed by a sustained idioventricular rhythm.",
+    "Echocardiography (ECHO) revealed no myocardial changes and no gross structural disease. There was a mild decrease in systolic function based on a decreased fractional shortening (27%, reference >30%) and borderline left ventricular internal diameter in systole (14.1 mm, reference interval [RI] 6.1–14.1 mm).",
+    "A 24 h ECG (Holter monitor) was fitted and revealed marked dysrhythmia, including a third-degree atrioventricular (AV) block, plus multifocal ventricular ectopy occurring both singly and in triplets, with periods of bigeminy and trigeminy (Figures 1 and 2). Sustained sinus rhythm occurred only occasionally with a heart rate of 140–160 bpm.",
+    "Routine haematology and serum biochemistry, including total thyroxine concentration and electrolytes, revealed no abnormalities. Serum cardiac troponin I (Beaufort) was within the reference interval (RI) (0.02; RI <0.03), as was taurine concentration (IDEXX). Urine analysis, including culture and urine protein:creatinine ratio, was unremarkable.",
+    "Our differentials for the cardiac arrhythmias were primary cardiomyopathy or cardiomyopathy secondary to systemic disease. Owing to sporadic reports of cardiomyopathy owing to infectious disease in humans (Lyme carditis in particular) and cats, we pursued further infectious disease testing.– In-house blood testing for feline immunodeficiency virus and FeLV (SNAP FIV/FeLV Combo Test; IDEXX) was negative. Serology for Toxoplasma gondii (IgG and IgM antibodies; Biobest Laboratories) was negative. Serology for B burgdorferi was positive at 5.5 (RI <4.5 [IgG ELISA; LVPD, University of Liverpool]), with a test that has been validated for use in cats."
+  ],
+  "reveal": [
+    "Whole-blood PCR tests for Borrelia, Bartonella and Ehrlichia/Anaplasma species (Acarus) were negative for all three groups of pathogens.",
+    "Seropositivity in isolation is not diagnostic for clinical Lyme disease, and, as such, the presumptive diagnosis of Lyme carditis was made based on positive serology of B burgdorferi in conjunction with compatible clinical signs. The cat was treated with doxycycline (Ronaxan [Boehringer Ingelheim Animal Health UK], 10 mg/kg q24h PO) for 30 days. A home visit a month later by one of the authors (DGM) revealed a heart rate of 120 bpm, no obvious dysrhythmia and regular matched pulses.",
+    "The cat remained clinically asymptomatic, and was re-examined 1 year later; ECHO and ECG revealed a structurally normal heart with a heart rate of 140–160 bpm, and no dysrhythmia. At 17 months after initial presentation, B burgdorferi serology was repeated and found to be unchanged from previously (5; RI <4.5). Regular re-examination until euthanasia owing to a thymoma 2.5 years later consistently found a heart rate of 160–200 bpm, with a regular rhythm and good strength matching pulses. Post-mortem examination revealed a grossly and histologically normal heart, with no signs of remaining Lyme disease-associated interstitial myocarditis. This case demonstrates clinical resolution of bradydysrhythmia believed to have been caused by B burgdorferi infection, following treatment of doxycycline; the bradydysrhythmia did not return in the 4 years after treatment."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LymeDisease"
+    ],
+    "icd10": [
+      "A692"
+    ],
+    "stated": "borrelia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

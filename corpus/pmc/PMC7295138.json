@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7295138",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7295138/",
+    "title": "Brucellosis: An Elusive Backyard Agent.",
+    "authors": [
+      "Rizvi Z",
+      "Iqbal T",
+      "Bokhary H",
+      "Chaudhry S"
+    ],
+    "journal": "Cureus",
+    "year": 2020,
+    "doi": "10.7759/cureus.8154",
+    "pmid": "32550072",
+    "pmcid": "PMC7295138"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Rizvi Z, Iqbal T, Bokhary H et al. Brucellosis: An Elusive Backyard Agent. Cureus. 2020. doi:10.7759/cureus.8154. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 58-year-old retired man of Pakistani origin, known smoker, presented to our outpatient clinic with fever for the past one month. It was associated with painful body aches, dry cough, reduced appetite, and fatigue. The fever had been present for every day, and it was of a step ladder pattern, with a rise during the evening time. It achieved a maximum of 102°F in the evening and it reduced to approximately 99°F during the early morning with associated chills and rigors. The patient did not report any other symptoms. There was no significant past medical history. He was prescribed oral amoxicillin by a local doctor previously for his symptoms with no improvement noted.",
+    "On physical examination, an ill looking man with a body temperature of 101°F, a pulse rate of 76/min, a blood pressure of 120/70 mmHg, and a respiratory rate of 18 breaths/min. On inspection, there was no apparent rash, marks, or swellings present. On palpation, no tenderness was present. Respiratory and abdominal system examinations were normal and had no positive findings. There was no lymphadenopathy or hepatosplenomegaly.",
+    "Investigations revealed normal hemoglobin (14.7 g/dL) and platelet count (269 × 103/mm3). However, white blood cell (WBC) counts were raised (10,800/mm3) and differential counts were skewed (neutrophils 66%, lymphocytes 20%, monocytes 9%, and eosinophils 5%). Further blood biochemistry showed normal blood sugar fasting (108 mg/dL) and thyroid function tests; he had low levels of folic acid (2.3 ng/mL) and 25-hydroxy vitamin D (11.39 ng/mL). Liver function tests revealed mildly raised serum glutamic pyruvic transaminase (SGPT) (43 IU/L) and increased levels of gamma-glutamyl transferase (GGT) (94 U/L). C-reactive protein (CRP) and erythrocyte sedimentation rate (ESR) were measured and were increased (71.62 mg/L and 49 mm/first hour). Malarial infection was excluded out by means of a negative blood smear test. Sputum smear for acid fast bacilli revealed no growth."
+  ],
+  "reveal": [
+    "However, blood test for brucella IgM antibodies was positive (1.31). Initial chest radiograph did not show any anomaly.",
+    "Due to the prolonged pyrexia of unknown origin initially, a preliminary diagnosis of enteric fever was made. He was admitted to the hospital in-patient department under the care of a specialist in internal medicine. The initial diagnosis was suspected to be enteric fever, based on the endemicity in the area, and accordingly he was started on azithromycin and ceftriaxone therapy. Blood tests done later during the admission revealed the presence of brucella antibodies, leading to the definitive diagnosis of brucellosis and change in treatment plan.",
+    "Furthermore, imaging studies three days after admission consisted of a chest radiograph, which showed mildly prominent subcentimeteric mediastinal hilar lymph nodes and emphysematous changes in lungs (Figure 1). CT of the chest was ordered, and it showed multiple subcentemetric mediastinal hilar lymphadenopathy. The diagnosis of brucellosis was made due to the presence of brucella antibodies in the blood report. Additionally, this seemed like an appropriate diagnosis due to Brucella being silently prevalent in the rural areas of Pakistan. Human brucellosis is known to cause a wide array of symptoms, of which some were present in the presenting case. Following confirmation of brucellosis, he was treated with doxycycline (100 mg twice daily) and rifampicin (600 mg once daily). After treatment was completed, the patient was discharged with a three-week follow-up to the medical clinic."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Brucellosis"
+    ],
+    "icd10": [
+      "A23"
+    ],
+    "stated": "brucella",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

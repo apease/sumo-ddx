@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4759734",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4759734/",
+    "title": "Plague in China 2014-All sporadic case report of pneumonic plague.",
+    "authors": [
+      "Li YF",
+      "Li DB",
+      "Shao HS",
+      "Li HJ",
+      "Han YD"
+    ],
+    "journal": "BMC infectious diseases",
+    "year": 2016,
+    "doi": "10.1186/s12879-016-1403-8",
+    "pmid": "26895880",
+    "pmcid": "PMC4759734"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Li YF, Li DB, Shao HS et al. Plague in China 2014-All sporadic case report of pneumonic plague. BMC infectious diseases. 2016. doi:10.1186/s12879-016-1403-8. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "We report data for three sporadic patients who were respectively admitted to hospital in July, September, and October, 2014, in Gansu province of China. Their medical records were compiled and reviewed by their attending physicians.",
+    "Y. pestis was isolated from specimens from the upper (nasopharyngeal swabs) or the lower (sputum) respiratory tract, whole blood, plasma, and serum specimens. The blood, sputum, and nasopharyngeal swab specimens were collected for strain isolation and for serological tests to determine the F1 antibody concentration via indirect hemagglutination assay (IHA) . We also used reverse IHA to detect the Y. pestis F1 antigen from sputum and throat samples .",
+    "Patient 1 was a 38-year-old man has no underlying disease, who developed symptoms of fever two days after exposure to a herding dog that had seized a marmot on July 11, 2014. High fever and arrhythmia showed 2 day after the onset of illness. He lived in Yumen City, Gansu, and was admitted to the Yumen People’s Hospital on July 13.",
+    "Patient 2, a 46-year-old man, has no underlying conditions, who presented to the Yumen People’s Hospital with symptoms of high fever, cough and unconscious on Oct. 1, 2014. This patient was a shepherd who worked at Subei County. He had unknown exposure before the onset of symptoms. He lived in Yumen City, Gansu.",
+    "Patient 3 was a 50-year-old man who was a herder and lived in Subei County, Yumen City, Gansu. He had no underlying disease, and unknown exposure history before the onset of symptoms. Patient 3 had high fever, cough and dyspnea two hours before admission to Subei Hospital on Oct. 14, 2014. He was unconscious when he presented to the hospital.",
+    "The demographic and epidemiologic characteristics of the three patients are summarized in Table 1.",
+    "We confirmed that all the three patients were infected with Y. pestis by means of real-time RT-PCR, microscopy, and IHA. The IHA titer of antibody to F1 antigen of patient 1 was 1:40 (serum); and the reverse IHA antibody titres were 1:6400 (nasopharyngeal swab specimen) and 1:12800 (sputum). PCR tests for Y. pestis fra and pla showed positive results . On July 18, Y. pestis strains were isolated from sputum, blood and nasopharyngeal swab samples and identified through bacteriophage lysis test and PCR.",
+    "The IHA titer of antibody to F1 antigen of patient 2 was 1:160 (lymphatic fluid) and 1:2560 (serum); the reverse IHA titre was 1:1024 (serum). PCR test for Y. pestis fra and pla was positive . On October 3, Y. pestis strains were isolated from sputum, lymphatic fluid and blood samples, Gram-negative curtobacterium with two obtuse and trachychromatic ends was found by thick smear microscopy, and the bacteriophage lysis test was positive.",
+    "Patient 3 Gram-negative curtobacterium with obtuse and trachychromatic on both ends was found by thick smear microscopy from sputum and blood samples, antibody to F1 antigen was detected at a titre of 1:800 through IHA (serum); the reverse IHA showed titres of 1:5120 (serum). PCR test for Y. pestis fra and pla was positive , and identified by bacteriophage lysis test, microscopy and PCR.",
+    "All the pathogen results of the patients are also shown in Table 2.",
+    "The clinical characteristics of the patients are shown in Table 1."
+  ],
+  "reveal": [
+    "Fever, cough, and dyspnea were the most common symptoms. haemorrhage spots can be seen all over the body at the critical period of the plague. The pulse was faster than normal (>100 b/min), while the respiratory rate was also fast. Spo2 was lower than normal. The breathing was low in the left lung and there was a moist rale in both lungs in patient 1, the breathing was low in both lung and there were moist rales in both lungs in patient 2. There were wheezing and moist rales in both lungs in patient 3.",
+    "The laboratory results of the patient 1 and 2 are shown in Table 2. As the health condition of patient 3 was very serious and he died 1.3 h after admission to the hospital, blood and urine sample had not been gathered and the laboratory measurements had not received. The Haemoglobin was increased; Prothrombin time and Activated partial thromboplastin time were prolonged. Platelets count was normal or decreased. Elevated levels of aspartate aminotransferase, creatine and urea were observed in the two patients. C-reactive protein was increased obviously. The electrolytes such as K+ Na+, Cl−, and Ca2+ were various degrees decreased. There were protein and urobilinogen in urine.",
+    "It was very valuable to take chest radiography for patient 1 and 2. Chest radiographs showed spotted and flocculent shadows in the upper and middle right lung field and large flakes of shadows in the left lung field in patient 1 on July 15. Increased pulmonary vascular markings in both lungs, little flakes of shadows in the both lung field, especially around the hila; ribbon thickened along the interlobar pleura were noted in patient 2 on Oct 1 (Figs. 1 and 2).",
+    "Several complications of the illness were observed. All the patients had ARDS. Patient 1 and 2 had septic shock, acute renal damage, acute liver injury, encephalopathy, DIC and electrolyte disturbance.",
+    "All the three patients accepted mask hydrogen and the flow rate of oxygen of patient 3 was as high as 6 L/min. Antibiotic therapy was administered in patient 1 and 3. Patient 1 received intravenous cefoperazone (1.5 g) and sulbactam (4 ml) at first, and then antibiotic were changed into streptomycin (1 g) and gentamicin (8 mg); Clindamycin (0.9 g) was administrated intravenously in patient 3.",
+    "As all the patients’ condition progressed before administration, the patients missed the treatment window. For patient 1, the local village clinic and local hospital misdiagnosed the disease because of limited medical facilities. Despite timely emergency treatment, patient 1 died 14 h after admission owing to progressive dyspnea. Patient 2 died 3 h after admission owing to Septic shock and dyspnea. Patient 3 died of refractory hypoxemia after 1.3 h in the hospital.",
+    "Patient 1 had 151 contacts, patient 2 had 41 and patient 3 had 22. All the contacts were immediately were quarantined at home. IHA assay was used to detect F1 antibody in paired sera of the contacts. 3 contacts of Patient 1, 1 contact of Patient 2, and 1 contact of Patient 3 showed weak positive result. The remaining contacts were negative. Preventive medications such as streptomycin intramuscular (0.75 g) and oral sulfadiazine (2 g per day, in three doses per day), were given to all the contacts: All contacts were quarantined for 9 days under professional medical observation.",
+    "The corpse and contaminated objects were sent to a biosafety disposal unit and the area of contamination was sterilized. All dogs belonged to the patients as herding dogs that might have come into contact with the patients (five of patient 1 and three of patient 3) with F1 antibody positive were culled. Marmot depopulation was performed in the grazing location."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Plague"
+    ],
+    "icd10": [
+      "A20"
+    ],
+    "stated": "plague",
+    "mesh_major": [
+      "Plague"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

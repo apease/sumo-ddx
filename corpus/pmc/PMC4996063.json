@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4996063",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4996063/",
+    "title": "Free anterolateral thigh flap harvesting from paralytic limbs in post-polio syndrome.",
+    "authors": [
+      "Changchien CH",
+      "Chen WC",
+      "Su YM"
+    ],
+    "journal": "Case reports in plastic surgery & hand surgery",
+    "year": 2016,
+    "doi": "10.1080/23320885.2016.1200978",
+    "pmid": "27583272",
+    "pmcid": "PMC4996063"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Changchien CH, Chen WC, Su YM. Free anterolateral thigh flap harvesting from paralytic limbs in post-polio syndrome. Case reports in plastic surgery & hand surgery. 2016. doi:10.1080/23320885.2016.1200978. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 53-year-old wheelchair-bound man presented with a cT4aN0M0 right lower gingival squamous cell carcinoma (53 × 36 × 40 mm)."
+  ],
+  "reveal": [
+    "He had suffered from childhood-onset poliomyelitis that was complicated with atrophy of both the lower extremities. His medical history included pure motor lacunar infarction with left hemiplegia for 5 years, with preoperative, bilateral, Grade 4 lower limb muscle power using the Medical Research Council’s grading system. Tumor ablation, segmental mandibulectomy from the symphysis to the right ramus, and a right supraomohyoid neck dissection were performed, resulting in a through-and-through right buccal defect. A reconstruction plate was used to reinforce the strength of the mandible (Figure 1). The right buccal defect was reconstructed using a left ALT-free flap with a portion of the vastus lateralis muscle and six cutaneous perforators. The skin paddle for the mucosa defect measured 8 × 8 cm and for the cheek defect measured 11 × 9 cm in a snowman configuration. The descending branch of the lateral circumflex femoral artery was anastomosed to the right superior thyroid artery, and the two comitant veins of the descending branch of the lateral circumflex femoral artery were anastomosed to the right superior thyroid vein and a branch of right internal jugular vein. A split-thickness skin graft was harvested from the left medial thigh and was used to close the donor site defect. The flap survived, and the patient’s post-operative course was uneventful. The total duration of hospitalization was 11 days. After 2 years and 11 months of follow-up, the flap has a bulky appearance but there is no exposure of the reconstruction plate or trismus, and the grafted donor site is unobtrusive (Figure 2). The bilateral lower limb muscle power remained at Grade 4."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Poliomyelitis"
+    ],
+    "icd10": [
+      "A80"
+    ],
+    "stated": "poliomyelitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

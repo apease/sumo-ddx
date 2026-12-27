@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9117821",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9117821/",
+    "title": "Massive Lower Gastrointestinal Hemorrhage as a Complication of Severe Campylobacter Enteritis.",
+    "authors": [
+      "Sharma R",
+      "Attarha BO",
+      "Abadeer K",
+      "Ribeiro B"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.24239",
+    "pmid": "35602845",
+    "pmcid": "PMC9117821"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Sharma R, Attarha BO, Abadeer K et al. Massive Lower Gastrointestinal Hemorrhage as a Complication of Severe Campylobacter Enteritis. Cureus. 2022. doi:10.7759/cureus.24239. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 48-year-old male with a history of the cerebral vascular accident two years prior and hypertension presented to the emergency room complaining of five days of progressive worsening epigastric abdominal pain accompanied by severe diarrhea that began after eating Chinese food. The patient reported taking over-the-counter anti-diarrheal medications which initially improved his symptoms, however, he again became concerned when he began to have hematochezia about 24 hours prior to coming to the hospital. Upon further questioning, the patient denied any history of hemorrhoids, family history of colon cancer, or any issues with bowel function prior to presentation. He also denied the use of non-steroidal anti-inflammatory drugs and alcohol. His only medications were anti-hypertensives and a statin.",
+    "Investigation",
+    "Upon initial presentation, he was tachycardic to the 120s, hypotensive, and diaphoretic. Initial complete blood count and chemistry panels are shown below in Table 1. The patient had no history of anemia and his hemoglobin was normal two months prior. Lactic acid was found to be elevated to 4.1. While in the emergency department, the patient had multiple episodes of hematochezia. He was given one liter of lactated ringers, transfused two units of packed red blood cells (pRBCs), and was also started on intravenous pantoprazole. Vitamin K administration was deferred as the coagulation panel was within normal limits. The patient underwent Computed tomography angiography for acute GI bleeding which revealed extravasation in the cecum and proximal ascending colon (Figure 1). The patient was admitted to the medical intensive care unit (MICU) and the GI service was consulted along with interventional radiology for possible intervention. Upon arrival at the MICU, the patient continued to have persistent episodes of hematochezia associated with diaphoresis and hypotension.",
+    "Treatment and outcome",
+    "Upon evaluation, the patient reported he had not had anything to eat in 12+ hours due to ongoing abdominal pain and the GI service decided to pursue bedside esophagogastroduodenoscopy (EGD) and colonoscopy. Colonoscopy revealed diffuse blood and blood clots along the entire colon (Figure 2). Additionally, mucosal abnormalities were visualized around the cecum and were most prominent at the ileocecal valve. No one source of active bleeding was identified and a clip was placed on the mucosal abnormalities near the ileocecal valve. Mucosal biopsies were also taken from the ileocecal valve area given the apparent abnormality. EGD was performed and was grossly normal with no signs of bleeding or evident pathology."
+  ],
+  "reveal": [
+    "The enteric pathogen nucleic acid amplification test (NAAT) which was ordered on admission resulted shortly after the completion of the EGD/colonoscopy and was positive for Campylobacter.",
+    "Oral azithromycin was started for treatment of Campylobacter infection for three days, which the patient was able to tolerate. The patient required two additional units of pRBCs and thereafter remained stable. He subsequently had formed bowel movements with no evidence of hematochezia or melena. Other than the medications mentioned above, no other medications were used in the therapeutic management of the patient. Biopsy results from the ileocecal valve showed colonic mucosa with acute colitis without evidence of chronicity or granulomas (nonspecific inflammation).",
+    "The patient had a total four-day hospital course. On stabilization and resolution of symptoms, the patient was discharged home. The patient’s hemoglobin was stable at 7.9 g/dL at the time of discharge. The patient was scheduled for outpatient follow-up with the gastroenterology clinic, however, was lost to follow-up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "CampylobacterEnteritis"
+    ],
+    "icd10": [
+      "A045"
+    ],
+    "stated": "campylobacter",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

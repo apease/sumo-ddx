@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4414654",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4414654/",
+    "title": "Cluster of serogroup W-135 meningococcal disease in 3 military recruits.",
+    "authors": [
+      "Jo YM",
+      "Bae SM",
+      "Kang YH"
+    ],
+    "journal": "Journal of Korean medical science",
+    "year": 2015,
+    "doi": "10.3346/jkms.2015.30.5.662",
+    "pmid": "25931801",
+    "pmcid": "PMC4414654"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Jo YM, Bae SM, Kang YH. Cluster of serogroup W-135 meningococcal disease in 3 military recruits. Journal of Korean medical science. 2015. doi:10.3346/jkms.2015.30.5.662. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "In late April 2011, a 19-yr-old male military recruit at his 4th week in the Korea Army Training Center in Nonsan, Chungcheongnamdo, Korea, arrived at the emergency room (ER) presenting with fever, headache, and mental deterioration. He had experienced a cough, myalgia, and fever for one day at the military base, at which point he visited the military district hospital. His vital signs were unstable and he was referred to our hospital that same day. At the ER, he had a temperature of 36℃, blood pressure of 130/80 mmHg, pulse rate of 84/min, and respiratory rate of 22/min. Multiple purpuric spots were present on his trunk and lower extremities. Laboratory analytical results on admission were as follows: 20,400 leukocytes/µL with 90% neutrophils, hemoglobin 11.1 g/dL, platelets 75,000/µL, and C-reactive protein (CRP) 12.8 mg/dL. In the cerebrospinal fluid (CSF), leukocytes were 21,708/µL with 90% neutrophils and the glucose level was < 1.0 mg/dL."
+  ],
+  "reveal": [
+    "With a presumptive diagnosis of meningococcal meningitis after blood and CSF culture, intravenous ceftriaxone was initiated. Five hours post-presentation, the patient was transferred to another hospital on parental request. Gram staining and antigen detection of CSF were negative and no microorganisms were cultured from his CSF and blood. Later on, we were notified that he was discharged without any complications.",
+    "Two days after the first case, a 21-yr-old male recruit in a different regiment from the same military training base was admitted to our hospital, presenting with high fever, purpura fulminans, and a confused mentality. He had shown symptoms of an upper respiratory tract infection for more than 10 days. He joined the military march training one day prior to admission, despite progressive myalgia. At admission, he had a blood pressure of 100/70 mmHg, temperature of 38.8℃, heart rate of 134/min, and respiratory rate of 24/min. Laboratory tests showed 2,500 leukocytes/µL (67% segmented, 14% band neutrophils), platelets of 78,000/µL, and a CRP of 6.6 mg/dL. CSF analysis showed 42 leukocytes/µL (95% neutrophils), protein 18 g/dL, and glucose 66 mg/dL. Physical examination revealed nuchal rigidity. Soon after blood and CSF sampling for bacterial culture, a ceftriaxone injection was initiated based on a suspicion of meningococcal meningitis. Eight hours after the admission, he suddenly had asystole and cardiopulmonary resuscitations were unsuccessfully performed four times. He expired within 16 hr of hospitalization. Two days after his death, Gram-negative diplococci were observed in his blood and CSF.",
+    "Six days after the index case, a 20-yr-old male military recruit was admitted to the ER presenting with fever and headache, which he had experienced for more than 24 hr. He was from the same military training base, but in a different regiment from the previous two patients. He had been in training for one month. The patient was alert and had no acute distress. Presenting symptoms included a generalized maculopapular rash with some hemorrhagic transformation on his entire body. The doctor at Nonsan Army Hospital made a presumptive diagnosis of meningococcal disease and injected ceftriaxone before the patient was transferred to our hospital. The patient's vital signs on admission to our hospital were as follows: body temperature 36.7℃, blood pressure 80/50 mmHg, heart rate 60/min, and respiratory rate 20/min. Initial laboratory test results were as follows: 22,900 leukocytes/µL with 90.6% neutrophils, hemoglobin 12.8 g/dL, and platelets 213,000/µL. There was no evidence of meningitis. Antibiotic treatment was continued as it had been in the two previous patients. He was hospitalized for 15 days and discharged without any residual complications. No microorganisms were cultured from his CSF and blood.",
+    "The samples of serum and CSF from all three patients, and the two isolates from the second patient's blood and CSF were forwarded to the Korea Centers for Disease Control and Prevention (CDC) for further analysis. Identification of the organism and serogrouping were performed by polymerase chain reaction (PCR). NM serogroup W-135 was identified from the sera and CSF, by real-time PCR for sodC and serogroup-specific PCR targeting synG . We confirmed NM serogroup W-135 as the etiological organism in the three cases.",
+    "The two isolates from the second patient were analyzed for antimicrobial susceptibility and molecular typing characterization. Multilocus sequence typing (MLST), sequencing of the outer membrane proteins PorA and FetA, and pulsed-field gel electrophoresis (PFGE), were performed to define the clonal complex and the subtype, according to described methods . These strains showed full susceptibility to ceftriaxone, levofloxacin, azithromycin, and rifampicin, and intermediate susceptibility to penicillin. The MLST analysis showed a novel sequence type, ST-8912, with an undetermined clonal complex. The PFGE patterns of these isolates showed ≥94% homology (Fig. 1). By the molecular characterization, these two strains were designated as W-135:P1.5-1,2-2:F3-9:ST-8912."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MeningococcalDisease"
+    ],
+    "icd10": [
+      "A39"
+    ],
+    "stated": "meningitis",
+    "mesh_major": [
+      "Meningitis",
+      "Neisseria meningitidis, Serogroup W-135",
+      "Sepsis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

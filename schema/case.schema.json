@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ontologyportal/sumo-ddx/schema/case.schema.json",
+  "title": "sumo-ddx case",
+  "description": "One published case. Mirrors crates/ddx-engine/src/case.rs, which also enforces the rules JSON Schema cannot: the id prefix matches source.kind, the licence allows publication of the case and its encoding, and the presentation does not name the final diagnosis.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "source", "license", "retrieved", "presentation", "final_diagnosis"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "id": { "type": "string", "pattern": "^(pmc|dpdx|synthetic):.+$" },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "url", "title"],
+      "properties": {
+        "kind": { "enum": ["pmc", "dpdx", "synthetic"] },
+        "url": { "type": "string" },
+        "title": { "type": "string" },
+        "authors": { "type": "array", "items": { "type": "string" } },
+        "journal": { "type": ["string", "null"] },
+        "year": { "type": ["integer", "null"] },
+        "doi": { "type": ["string", "null"] },
+        "pmid": { "type": ["string", "null"] },
+        "pmcid": { "type": ["string", "null"] }
+      }
+    },
+    "license": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["spdx", "url", "attribution"],
+      "properties": {
+        "spdx": {
+          "type": "string",
+          "pattern": "^(CC0-1\\.0|CC-BY(-SA|-NC|-NC-SA)?-[0-9.]+|LicenseRef-US-Government-Work)$"
+        },
+        "url": { "type": "string" },
+        "attribution": { "type": "string" }
+      }
+    },
+    "retrieved": { "type": "string", "format": "date" },
+    "presentation": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+    "reveal": { "type": "array", "items": { "type": "string" } },
+    "final_diagnosis": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sumo", "stated", "basis", "reviewed"],
+      "properties": {
+        "sumo": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+        "icd10": { "type": "array", "items": { "type": "string" } },
+        "stated": { "type": "string" },
+        "mesh_major": { "type": "array", "items": { "type": "string" } },
+        "basis": { "type": "string" },
+        "reviewed": { "type": "boolean" }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["kif", "status"],
+        "properties": {
+          "kif": { "type": "string" },
+          "status": { "enum": ["present", "absent"] },
+          "sentence": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "notes": { "type": "array", "items": { "type": "string" } }
+  }
+}

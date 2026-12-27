@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9413868",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9413868/",
+    "title": "Actinomycosis of the middle turbinate.",
+    "authors": [
+      "Mnejja M",
+      "Achour I",
+      "Abbes A",
+      "Regaieg M",
+      "Bouayed W",
+      "Jlidi R",
+      "Hammami B",
+      "Charfeddine I"
+    ],
+    "journal": "Clinical case reports",
+    "year": 2022,
+    "doi": "10.1002/ccr3.6289",
+    "pmid": "36052023",
+    "pmcid": "PMC9413868"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Mnejja M, Achour I, Abbes A et al. Actinomycosis of the middle turbinate. Clinical case reports. 2022. doi:10.1002/ccr3.6289. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 55‐year‐old female patient was referred to our outpatient clinic for a 3‐month history of a left nasal obstruction concomitant with purulent nasal discharge and facial algia nonresponding to many courses of oral antibiotics. Her medical history included diabetes mellitus. The patient did not relate any dental history nor facial trauma history. The endoscopic examination revealed a purulent rhinorrhoea and a hypertrophic middle turbinate with granulomatous mucosa, filling the nasal cavity and repressing the septum. Oral cavity examination did not reveal any dental abnormality. Computed tomography scan of the paranasal sinuses showed a heterogeneous lesion of the left Middle turbinate focally hyperdense filling the nasal cavity and repressing the septum. Ipsilateral maxillary, ethmoid, and frontal sinuses were entirely filled. No sinus wall erosion was noted (Figure 1). Fungal sinusitis was suspected. Our patient underwent a functional endoscopic sinus surgery consisting of a left middle turbinoplasty, a left middle meatotomy, and a left functional endoscopic ethmoidectomy. A sphenoidotomy was also performed since the lesion was intraoperatively extensive to the sphenoid ostium."
+  ],
+  "reveal": [
+    "However, the presence of white lumps, intraoperatively, was in favor of actinomycosis (Figure 2). Histopathology confirmed indeed the latter diagnosis given the presence of actinomycetes (Figure 3). Thus, the patient received a 4‐week‐oral amoxicillin‐clavulanic acid cure (80 mg/kg/day). The clinic and endoscopic 6‐month follow‐up did not reveal any sign of relapse."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Actinomycosis"
+    ],
+    "icd10": [
+      "A42"
+    ],
+    "stated": "actinomycosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

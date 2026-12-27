@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5889854",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5889854/",
+    "title": "A Case of Congenital Syphilis Presenting with Unusual Skin Eruptions.",
+    "authors": [
+      "Leung AKC",
+      "Leong KF",
+      "Lam JM"
+    ],
+    "journal": "Case reports in pediatrics",
+    "year": 2018,
+    "doi": "10.1155/2018/1761454",
+    "pmid": "29770234",
+    "pmcid": "PMC5889854"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Leung AKC, Leong KF, Lam JM. A Case of Congenital Syphilis Presenting with Unusual Skin Eruptions. Case reports in pediatrics. 2018. doi:10.1155/2018/1761454. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 2-week-old male infant presented with asymptomatic, erythematous, desquamative lesions on the hands and feet which were noted at birth. He was born to a 30-year-old, G2P2 mother who had poor prenatal care for social and economic reasons. The mother did not have a venereal disease research laboratory (VDRL) test or rapid plasma reagin (RPR) test during the pregnancy. Parents were sexually active and had multiple sexual partners. They were nonconsanguineous, asymptomatic, and apparently healthy. The infant was born at 38 weeks gestation following a normal spontaneous vaginal delivery. Apgar scores were 5 and 7 at 1 and 5 minutes, respectively. Birth weight was 2.8 kg, length 45.8 cm, and head circumference 33 cm. The infant was formula fed. He had a poor appetite and was not thriving.",
+    "On examination, his weight was 2.85 kg (3rd percentile), length 46 cm (1 cm below 3rd percentile), and head circumference 33.2 cm (1 cm below 3rd percentile). Vital signs were stable (temperature 37.2°C, heart rate 82 beats per minute, and respiratory rate 30 breaths per minute). The infant was pale and mildly irritable. There were no dysmorphic features. He had a normal muscle tone and no focal neurological deficits. Movements of the extremities were normal. He had nasal congestion and snuffles. Skin examination revealed diffuse, erythematous, palmoplantar keratoderma with desquamation and fissures on his hands and feet, especially over the palms and soles (Figures 1 and 2). Multiple linear scaly fissures were noted at the angles of his mouth (Figure 2). The fingernails and toenails were thick and long (Figures 1 and 2). The abdomen was slightly distended. The liver was 2 cm below the costal margin, and the spleen tip was palpable. There was no lymphadenopathy. The ophthalmologic examination was normal. The rest of the examination was unremarkable. In particular, there was no mucous membrane involvement or hair abnormality.",
+    "A complete blood cell count demonstrated a hemoglobin of 9.3 g/dL, reticulocyte count of 6%, white cell count of 7,250/µl, and platelet count of 97,000/µL. Coombs test was negative. His serum total protein was 5 g/dL with an albumin level of 2.8 g/dL. C-reactive protein (CRP) was 7 mg/L. Results of liver function tests were normal with an aspartate aminotransferase (AST) level of 27 IU/L, alanine aminotransferase (ALT) level 14 IU/L, and total bilirubin level of 0.3 mg/dL. Serologic tests for toxoplasmosis, rubella, cytomegalovirus, Epstein–Barr virus, and herpes simplex virus were all negative."
+  ],
+  "reveal": [
+    "The infant had a positive VDRL titer of 1 : 256 and a positive Treponema pallidum hemagglutination (TPHA) test. Concurrently, the mother had a positive VDRL titer of 1 : 16 and a positive TPHA test. Given these findings, a diagnosis of congenital syphilis was made. The infant's cerebrospinal fluid (CSF) examination was normal, and CSF-VDRL test was negative. No microorganism was identified in culture specimens of blood, urine, or CSF. Radiographs of long bones were normal. Hearing test was normal.",
+    "The patient was treated with intravenous aqueous crystalline penicillin 50,000 u/kg/dose every 8 hours for a total of 10 days. His skin eruption, except the thick nails, resolved after 14 days of treatment (Figure 3). Contact tracing was initiated, and his parents were treated with procaine penicillin 2.4 million units intramuscularly as a single dose. At one month of age, the infant had a hemoglobin of 10.5 g/dL, reticulocyte count of 2%, white cell count of 7,630/µl, and platelet count 235,000/µL. The patient was followed up with VDRL titer, physical examination, and measurement of growth parameters. The VDRL titer decreased to 1 : 2 dilutions at 3 months. At 6-month follow-up, physical examination, including examination of the nails, was normal. The infant was thriving well with a weight of 7.4 kg (between the 10th and 25th percentiles) and length of 65 cm (10th percentile)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "CongenitalSyphilis"
+    ],
+    "icd10": [
+      "A50"
+    ],
+    "stated": "treponema pallidum",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

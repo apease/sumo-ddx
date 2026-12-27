@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7936015",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7936015/",
+    "title": "Chronic Undiagnosed Brucellosis Presenting as Sciatica.",
+    "authors": [
+      "Rozis M",
+      "Vlamis J",
+      "Pneumaticos SG"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.13114",
+    "pmid": "33728133",
+    "pmcid": "PMC7936015"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Rozis M, Vlamis J, Pneumaticos SG. Chronic Undiagnosed Brucellosis Presenting as Sciatica. Cureus. 2021. doi:10.7759/cureus.13114. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 51-year-old Greek male patient was admitted to our clinic, referring to intense headaches and hip pain lasting for 12 hours. His medical history was significant for an episode of incomplete cauda equina syndrome of unknown etiology, with additional corrosion of the sacrum, dura mater disruption, and cerebrospinal fluid leak. This resulted in a productive sinus ending posteriorly to the right greater trochanter nine years ago. After that, he was treated with a lumboperitoneal valve implantation, but two years later, he developed a soft tissue infection at the sinus outfall. The radiological evaluation revealed multiple abscesses of the lower lumbar spine and the S1-S2 vertebrae. The physicians performed a superficial surgical debridement of the soft tissue around the buttock without bony intervention. Despite being an ineffective treatment option, the reason for not proceeding with bone lesion debridement remains unclear. In those cultures, Staphylococcus aureus was isolated. Interestingly, at that time, specific cultures for Salmonella spp were negative. We suppose that the doctors tried to connect the infection recurrence with specific bacteria causing sacroiliitis, like Salmonella spp."
+  ],
+  "reveal": [
+    "However, no tests for brucellosis were found in the patient’s medical report at that period. Oral medication with moxifloxacin did not manage to control the infection in the long term, with the patient having multiple surgical soft tissue debridements in the past. Meanwhile, no episodes of meningitis were noticed.",
+    "The patient also reported the last hospital visit six months before his current admission with exacerbating hip pain and excessive sinus fluid production. The right hip joint was typical on plain roentgenography, with multiple sclerotic and osteolytic lesions noted on the right sacroiliac joint (Figure 1).",
+    "The magnetic resonance imaging (MRI) with intravenous contrast agent (gadoteric acid) revealed multiple osteolytic lesions of the right sacroiliac joint and the L4 vertebra (Figure 2).",
+    "Evaluating the former MRI imaging from the patient's medical file, the epidural sinus was notably expanded around the right hip joint affecting the piriformis muscle belly and tendon, and finally communicating with the joint capsule (Figures 3, 4, 5)",
+    "Despite the alteration of the imaging findings, the patient was treated conservatively with blinded intravenous administration of ciprofloxacin and clindamycin and oral celecoxib. This conservative treatment scheme six months ago managed to improve his symptoms until today.",
+    "On our clinical examination, a posterior thigh scar and a sinus just posteriorly to the greater trochanter were noted.",
+    "Lumbar spine range of motion (ROM), leg muscle strength, reflexes, and sensation of both limbs were normal. The patient had significant gait difficulty with intolerable weight-bearing, a positive Trendelenburg sign on the right hip, and a painful log-roll test. Hip flexion was relatively comfortable at 20°, extension 10°, and abduction/adduction of 20°. At that time, the sacroiliac joint's clinical evaluation was misleading as the FABER test could not be performed, and distraction/compression tests were controversial.",
+    "On our radiological evaluation, brain computed tomography (CT) was standard, while anterior hip soft tissue ultrasound revealed a newly formed cavity communicating with the regional sinus. The CT of the lumbar spine and hip confirmed the former findings revealing additional intramuscular multiple abscesses of the psoas (Figures 6, 7)",
+    "Cerebrospinal fluid (colorless, glucose=60-80% of serum glucose, lactate dehydrogenase (LDH)=10% of serum LDH) and abscess fluid cultures were negative for common bacteria, where no fungal cultures were obtained. Due to radiological imaging characteristics with multiple abscess cavities affecting non-continuous vertebras, in addition to the sacroiliac joint and psoas involvement and culture-negative abscesses, chronic brucellosis was highly suspected. The serum agglutination test (SAT-Wright) was positive, with an SAT titer of 320 (>1/160, prozone phenomenon). We thereafter proposed a surgical debridement and lumboperitoneal valve removal, but the patient denied any further operation. By rejecting every surgical recommendation, we could not obtain different cultures but from the local sinus, which were positive for Staphylococcus aureus and Streptococcus mutans and negative for Brucella species, results that are indicative for sinus contamination. Thus, we proceeded with oral administration of doxycycline (200 mg/day), ciprofloxacin (800 mg/day), and rifampicin (900 mg/day). Additional administration of celecoxib (200 mg/day) was prescribed. The patient was discharged with instructions for tactical follow-up for clinical examination and inflammatory markers (white blood cells [WBC], erythrocyte sedimentation rate [ESR], C-reactive protein [CRP]) evaluation. After six months of antibiotics administration, his blood laboratory markers remained slightly high with ESR=30 mm/1st h, WBC=12300/uL, and CRP=3,3 mg/dl, but the patient is asymptomatic regarding pain and reports unimportant gait abnormalities. Although the indices remained borderline, the antibiotic scheme reached a maximum duration of six months. Our infectious disease specialist consultation proposed against treatment continuation, under the high possibility of side effects due to the prolonged treatment period. In addition, the patient was informed that in case of a major relapse, radical debridement would be unavoidable. Eventually, subsequent MRI on six-month evaluation revealed improved sinuses tract imaging (Figures 8, 9).",
+    "Nonetheless, they remainclinically productive with a fluid quantity of less than 10ml/day. To date, 14 months after the final admission, the patient has no prominent sinus, while the laboratory examination, including ESR and CRP, is regular. He reports significant pain control and gait improvement, and spine and pelvic roentgenography do not show notable alterations. He is instructed for periodic blood test evaluation and is strongly advised to proceed to radical surgical debridement in future disease relapse.",
+    "The authors have obtained informed consent about data publication, including photographs, clinical history, and radiological images."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Brucellosis"
+    ],
+    "icd10": [
+      "A23"
+    ],
+    "stated": "brucellosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

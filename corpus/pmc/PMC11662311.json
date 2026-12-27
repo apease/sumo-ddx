@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11662311",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11662311/",
+    "title": "Endocarditis and ascending aortic aneurysm with aortic valve insufficiency secondary to late syphilis: Case report.",
+    "authors": [
+      "Robayo-Amortegui H",
+      "Rojas-Perdomo J",
+      "Tuta-Quintero E",
+      "Valenzuela-Faccini N",
+      "Fuentes-Pérez C",
+      "Cely-Cely A",
+      "Gómez-López E"
+    ],
+    "journal": "Science progress",
+    "year": 2024,
+    "doi": "10.1177/00368504241308956",
+    "pmid": "39703036",
+    "pmcid": "PMC11662311"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Robayo-Amortegui H, Rojas-Perdomo J, Tuta-Quintero E et al. Endocarditis and ascending aortic aneurysm with aortic valve insufficiency secondary to late syphilis: Case report. Science progress. 2024. doi:10.1177/00368504241308956. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 46-year-old woman was admitted in October 2022 to Fundación Clínica Shaio. She presented to the emergency department with a spectrum of symptoms, including bilateral lower limb edema persisting for 50 days, intermittent self-resolving chest pain, decreased functional capacity even with minimal exertion, and episodes of paroxysmal nocturnal dyspnea. Her medical history revealed prior tobacco, marijuana, and cocaine use, which ceased 5 years prior, as well as a previous occupation as a sex worker, transitioning to a stylist over the last decade. Upon admission, she presented with hypotension, desaturation, and dyspnea. Clinical examination revealed a mesodiastolic grade IV/VI murmur at the aortic focus, jugular venous distension graded at 2, and lower limb edema.",
+    "Transthoracic and transesophageal echocardiograms unveiled significant aortic valve damage potentially stemming from previous endocarditis, along with aneurysmal dilation of the ascending aorta, valvular heart disease, and generalized hypokinesia, resulting in an ejection fraction of 41% (Figure 1). The right ventricle maintained normal size and preserved function, with a shortening fraction of 42%. Furthermore, contrast chest angiotomography demonstrated ectasia of the ascending aorta with a diameter of 56 mm, indicative of a fusiform aneurysm (Figure 2). Suspecting infective endocarditis, blood cultures were obtained, alongside serological testing for human immunodeficiency virus, hepatitis, and serial bacilloscopy, all of which returned negative results. However, venereal disease research laboratory and rapid plasma reagin tests yielded positive results for antibodies against Tp, with dilutions of 1:32 and 1:64, respectively, confirming a diagnosis of tertiary cardiovascular syphilis. A cerebrospinal fluid study ruled out neurosyphilis.",
+    "The patient was admitted to the intensive care unit due to cardiogenic shock that required vasopressor and inotropic support, and initial empirical antibiotic treatment of infective endocarditis was started with ampicillin combined with ceftriaxone. Once hemodynamic stabilization was achieved without the need for vasopressor support, a surgical replacement of the aortic valve and ascending aorta was performed. The procedure was carried out via median sternotomy using hypothermic cardiopulmonary bypass with cannulation through the femoral artery and central bicaval cannulation."
+  ],
+  "reveal": [
+    "During the surgery, an aneurysmal dilation from the sinotubular junction to the aortic isthmus was identified, along with severe aortic valve insufficiency attributable to scar-related endocarditis and a drained abscess with scarring beneath the non-coronary sinus. The surgical procedure involved the replacement of the aortic valve with a 28-mm Ultra Mosaic bioprosthetic valve and the aortic root. The ascending aorta was replaced using a 32-mm Gelweave graft. In addition, the supra-arch vessels were reconstructed during operation. This included careful reconnection to ensure adequate blood flow after surgery. Histopathological examination of the aortic aneurysm showed chronic inflammatory involvement of the adventitia, the media, the vasa vasorum, and the aortic valve, suggesting chronic endocarditis with scarring and acute components (Figure 3).",
+    "Postoperatively, the patient required cardiovascular intensive care unit management, including vasopressor and mechanical ventilation support for 7 days, followed by an uncomplicated hospitalization and a 3-week course of benzathine penicillin G 6000000 IU per day intravenously based on current guidelines and literature.– A telephone follow-up at 3 months post-discharge indicated satisfactory progress with no additional hospitalizations required. Additionally, we were unable to obtain further information or follow-up imaging studies, as the patient did not attend her scheduled infectious disease follow-up appointments. Finally, informed consent has been obtained from the patient for publication of the case report and accompanying images (Supplementary File). Ethical approval by a research ethics committee was not required. The reporting of this study conforms to CARE guidelines (Supplementary File)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LateSyphilis"
+    ],
+    "icd10": [
+      "A52"
+    ],
+    "stated": "aortic valve insufficiency",
+    "mesh_major": [
+      "Aortic Valve Insufficiency",
+      "Aortic Aneurysm"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

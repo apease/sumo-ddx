@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC13281855",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13281855/",
+    "title": "Rare Survival of a 9-Year-Old Boy Managed for Post-Neonatal Tetanus Without Intensive Care at Soroti Regional Referral Hospital, Uganda: A Case Report.",
+    "authors": [
+      "Odiit A",
+      "Akello F",
+      "Lujuna T",
+      "Mukiibi JK",
+      "Engoru CE",
+      "Ochora M"
+    ],
+    "journal": "International medical case reports journal",
+    "year": 2026,
+    "doi": "10.2147/IMCRJ.S612887",
+    "pmid": "42327674",
+    "pmcid": "PMC13281855"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Odiit A, Akello F, Lujuna T et al. Rare Survival of a 9-Year-Old Boy Managed for Post-Neonatal Tetanus Without Intensive Care at Soroti Regional Referral Hospital, Uganda: A Case Report. International medical case reports journal. 2026. doi:10.2147/IMCRJ.S612887. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 9-year-old African boy was admitted to the Paediatric ward of Soroti Regional Referral Hospital on 17 December 2025. He presented with chest and neck pain for three days, followed by progressive painful spasms involving the whole body and inability to drink or eat for one day. One week prior to admission, he sustained a small wound on the right great toe after accidentally kicking a rock while playing football barefoot. The wound was cleaned at home and no medical care was sought as he only had mild pain then. He did not receive tetanus prophylaxis or antibiotics at the time. He was otherwise well prior to this freak toe accident.",
+    "The child had received Bacille Calmette–Guérin (BCG) and oral polio vaccine at birth. However, he missed all the 6, 10 and 14 weeks mandatory vaccine as recommended by the Uganda National Expanded Program on Immunization (UNEPI) due to severe maternal illness and family-social disruption at that time. These include polio vaccines, pentavalent vaccine against Diphtheria, whooping cough, tetanus, hepatitis B, and Hemophilus influenza type B (DPT-Hep B-Hib), Pneumococcal Conjugate Vaccine and Rota virus vaccine given at 6,10 and 14 weeks. He later received Measles-Rubella vaccine at 9 and 18 months but did not get any of the missed vaccines. His growth and development were reportedly normal, with no history of major illness and he had a satisfactory school performance.",
+    "On admission, the child weighed 23 kg. He had a normal axillary temperature of 36.9°C, pulse rate of 90 beats/min, but he was tachypneic with a respiratory rate of 42/min, and had a normal oxygen saturation of 98% on room air. He had mild pallor but not jaundice or lymphadenopathy. A 1 cm wound was present on the dorsal aspect of the right great toe, with soil and debris. It was not discharging any pus or serous fluid. The wound was not septic and the surrounding skin was normal.",
+    "He was fully conscious but anxious, sweating profusely, and had difficulty speaking. He had generalized hypertonia with severe spasms triggered by light touch or movement. Other systemic exams were unremarkable at admission. On the day following admission, he developed low-grade fever (37.6°C) and urinary retention with a distended bladder.",
+    "A clinical diagnosis of generalized tetanus (Ablett classification- Grade 3) was made based on the classic features of severe trismus, generalized spasms triggered by touch, hypertonia, respiratory distress and a history of a contaminated penetrating wound. Other differentials considered included acute bacterial meningitis and hypocalcemic tetany; however, the presence of classic stimulus-induced spasms, trismus, and a contaminated wound supported the diagnosis of generalized tetanus. We however did not do any other calcium levels to rule out tetany due to resource constraints.",
+    "A Complete Blood Count (CBC)and liver function tests were done and the results are shown in Table 1 below. A lumbar puncture was not done because of the frequent spasms and hypertonia."
+  ],
+  "reveal": [
+    "The neutrophilia and thrombocytosis on the CBC is consistent with an immune inflammatory response to the Clostridium tetani. The raised AST and ALT with an AST>ALT ratio of about 1.8 shows more of possible muscle origin of the transaminitis rather than pure liver damage. This could be consistent with mild rhabdomyolysis from spasms in a tetanus infection.",
+    "The child was managed in a quiet, darkened isolation room within the main paediatric ward due to unavailability of an intensive care unit bed. Nursing care focused on minimal stimulation and close monitoring. A nasogastric tube was inserted for oral feeding. Intravenous normal saline and 10% dextrose were administered to supplement enteral intake. Urinary retention was managed by urethral catheterization. Wound toilet and debridement were performed under sedation.",
+    "Sedation was initiated using intravenous diazepam 5 mg alternating every three hours with intravenous chlorpromazine 50 mg. Doses were gradually escalated based on spasm severity, reaching diazepam 10 mg and chlorpromazine 125 mg per dose over the course of admission. The high chlorpromazine dose was due to failure to achieve spasm control with the lower recommended doses of 25 mg−50 mg per dose. He had no adverse effects of the medications. Despite newer guidelines suggesting use of magnesium sulphate, we used chlorpromazine because of its previous successful use among older children and also from a previous case study of an 11 year old child in Kampala, Uganda.",
+    "Antibiotic therapy included intravenous ceftriaxone 100 mg/kg once daily and intravenous metronidazole 7.5 mg/kg every 8 hours for 21 days.",
+    "Due to limited availability, human tetanus immunoglobulin was obtained 10 days after hospital admission. A total of 2500 IU was administered, with 2250 IU given intramuscularly and 1250 IU infiltrated locally around the affected limb. Such high doses are recommended for active treatment of tetanus., At discharge, 0.5 mL intramuscular tetanus toxoid (TTCV) was administered in the deltoid region. During admission, he developed cellulitis at a previous intravenous cannula site above the left ankle, which was treated pharmacologically. The cellulitis did not warrant change of antibiotics. On day 21 of treatment, tetanus toxoid was administered intramuscularly to initiate active immunization. The child continued to improve, resumed oral intake, and was later discharged on day 25 in stable condition with follow-up scheduled for completion of tetanus toxoid doses.",
+    "The chronology of events and treatment plan of this child is shown in Table 2 below."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "NeonatalTetanus"
+    ],
+    "icd10": [
+      "A33"
+    ],
+    "stated": "clostridium tetani",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

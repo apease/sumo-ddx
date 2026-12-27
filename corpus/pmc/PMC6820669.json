@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6820669",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6820669/",
+    "title": "An Unusual Clinical Presentation of Scrub Typhus.",
+    "authors": [
+      "Sethuraman VK",
+      "Balasubramanian K"
+    ],
+    "journal": "Cureus",
+    "year": 2019,
+    "doi": "10.7759/cureus.5568",
+    "pmid": "31695987",
+    "pmcid": "PMC6820669"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Sethuraman VK, Balasubramanian K. An Unusual Clinical Presentation of Scrub Typhus. Cureus. 2019. doi:10.7759/cureus.5568. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 15-year-old girl from rural area was admitted with a history of fever with chills, headache, cough with scanty expectoration, and myalgia for five days duration. On examination, she was febrile (temperature 101°F), dehydrated and toxic appearing, tachypnoeic (26 breaths/min), and had pulse rate of 102/min and blood pressure of 100/60 mmHg with no skin rashes, eschar, and lymphadenopathy. Her systemic examination revealed tubular bronchial breathing in the left supraclavicular, infraclavicular, axillary, and suprascapular areas along with fine crepitations with SpO2 of 85%-90% in room air with normal cardiovascular status. Her abdominal and neurological examination was normal. The patient was diagnosed clinically to have left upper lobe consolidation with respiratory failure due to community-acquired pneumonia and started on injection ceftriaxone suspecting bacterial etiology along with oxygen after sending relevant investigations. Arterial blood gas analysis showed hypoxemia with respiratory alkalosis. Chest radiograph on admission revealed left upper and mid-zone heterogenous opacities with air bronchogram (Figure 1). Her investigations are summarized in Table 1.",
+    "Contrary to our expectation, investigations revealed a normal white blood cell count with sputum negative for Gram stain and no growth in culture which is unusual in a case of bacterial pneumonia. Because of upper lobe involvement investigations for pulmonary tuberculosis were done which turned out to be negative. Even after two days of antibiotics the patient’s fever persisted and tachypnoea worsened and she became hypotensive (80/60 mmHg) and she was started on noninvasive ventilation and vasopressor. Computed tomography of the chest showed left upper and lingular lobe consolidation with air bronchogram with no pleural effusion (Figure 2)."
+  ],
+  "reveal": [
+    "As the patient is immunocompetent with normal white blood cell count and mild thrombocytopenia, our locality being a high prevalence area, scrub typhus was suspected and enzyme-linked immunosorbent assay (ELISA) for scrub typhus was done which came out to be positive. Oral doxycycline was added to the treatment regime and treated as scrub typhus pneumonia. Within 24 hours of adding doxycycline, fever spikes reduced and respiratory distress started improving. The patient was weaned of noninvasive ventilation on the seventh day and chest radiograph before discharge showed complete resolution of opacities which is unusual as radiological findings due to pneumonia lag behind the clinical improvement by few weeks (Figure 3). She was discharged home on the 10th day of admission on oral doxycycline for four more days and on follow-up visit after a week, she was asymptomatic."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Typhus"
+    ],
+    "icd10": [
+      "A75"
+    ],
+    "stated": "typhus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

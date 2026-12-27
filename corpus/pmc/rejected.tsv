@@ -1,0 +1,503 @@
+pmid	sumo	reason
+36285255	Cholera	no case section
+32009457	Cholera	case section cannot be split before the diagnosis
+36865607	Cholera	article-type research-article
+30807619	Cholera	no case section
+31319654	Cholera	no case section
+11138935	Cholera	article-type review-article
+38124692	Cholera	licence not publishable: CC-BY-NC-ND-4.0
+34249537	EntericFever	title suggests a differential, not a final diagnosis
+39022206	EntericFever	title suggests a differential, not a final diagnosis
+31259125	EntericFever	case section cannot be split before the diagnosis
+36053585	EntericFever	article-type research-article
+34153002	EntericFever	article-type research-article
+34956792	TyphoidFever	case section cannot be split before the diagnosis
+24884719	ParatyphoidFever	case section cannot be split before the diagnosis
+32195117	ParatyphoidFever	licence not publishable: CC-BY-NC-ND-4.0
+34153001	ParatyphoidFever	article-type research-article
+30820022	Salmonellosis	article-type research-article
+38298220	Salmonellosis	licence not publishable: CC-BY-NC-ND-4.0
+17080585	Salmonellosis	article-type letter
+36824554	CampylobacterEnteritis	title suggests a differential, not a final diagnosis
+32923365	ClostridioidesDifficileInfection	licence not publishable: CC-BY-NC-ND-4.0
+39483290	ClostridioidesDifficileInfection	licence not publishable: CC-BY-NC-ND-4.0
+32509528	Botulism	title suggests a differential, not a final diagnosis
+39501395	Botulism	no case section
+31096593	Botulism	no case section
+32475192	Amebiasis	title suggests a differential, not a final diagnosis
+42973744	Amebiasis	title suggests a differential, not a final diagnosis
+37501684	Amebiasis	title suggests a differential, not a final diagnosis
+35410146	Amebiasis	case section cannot be split before the diagnosis
+24696625	ViralGastroenteritis	case section cannot be split before the diagnosis
+32850074	ViralGastroenteritis	case section cannot be split before the diagnosis
+34754685	ViralGastroenteritis	case section cannot be split before the diagnosis
+37674310	RotavirusGastroenteritis	article-type research-article
+25356210	RotavirusGastroenteritis	licence not publishable: CC-BY-NC-ND-3.0
+28730138	NorovirusGastroenteritis	case section cannot be split before the diagnosis
+42094924	NorovirusGastroenteritis	licence not publishable: CC-BY-NC-ND-4.0
+22423242	NorovirusGastroenteritis	licence not publishable: CC-BY-NC-ND-3.0
+42978796	NorovirusGastroenteritis	licence not publishable: CC-BY-NC-ND-4.0
+28588843	NorovirusGastroenteritis	case section cannot be split before the diagnosis
+38765342	Gastroenteritis	title suggests a differential, not a final diagnosis
+40918791	Gastroenteritis	case section cannot be split before the diagnosis
+38229795	Gastroenteritis	case section cannot be split before the diagnosis
+34367387	PulmonaryTuberculosis	title suggests a differential, not a final diagnosis
+35757072	PulmonaryTuberculosis	title suggests a differential, not a final diagnosis
+33536684	PulmonaryTuberculosis	title suggests a differential, not a final diagnosis
+37065342	PulmonaryTuberculosis	title suggests a differential, not a final diagnosis
+34123385	PulmonaryTuberculosis	title suggests a differential, not a final diagnosis
+29218257	PulmonaryTuberculosis	title suggests a differential, not a final diagnosis
+39735087	PulmonaryTuberculosis	case section cannot be split before the diagnosis
+33014710	PulmonaryTuberculosis	no case section
+31384555	PulmonaryTuberculosis	licence not publishable: CC-BY-NC-ND-4.0
+39507197	PulmonaryTuberculosis	case section cannot be split before the diagnosis
+34964756	MiliaryTuberculosis	title suggests a differential, not a final diagnosis
+39790787	MiliaryTuberculosis	title suggests a differential, not a final diagnosis
+38800156	MiliaryTuberculosis	title suggests a differential, not a final diagnosis
+34540524	MiliaryTuberculosis	title suggests a differential, not a final diagnosis
+32963150	MiliaryTuberculosis	title suggests a differential, not a final diagnosis
+38955203	MiliaryTuberculosis	article-type research-article
+40926907	MiliaryTuberculosis	case section cannot be split before the diagnosis
+31453039	MiliaryTuberculosis	case section cannot be split before the diagnosis
+37007430	MiliaryTuberculosis	case section cannot be split before the diagnosis
+33251059	MiliaryTuberculosis	case section cannot be split before the diagnosis
+31360637	MiliaryTuberculosis	licence not publishable: CC-BY-NC-ND-4.0
+32789033	MiliaryTuberculosis	case section cannot be split before the diagnosis
+33100470	MiliaryTuberculosis	no case section
+33687934	MiliaryTuberculosis	case section cannot be split before the diagnosis
+25018656	MiliaryTuberculosis	case section cannot be split before the diagnosis
+30189694	MiliaryTuberculosis	case section cannot be split before the diagnosis
+30662828	MiliaryTuberculosis	licence not publishable: CC-BY-NC-ND-4.0
+28560175	MiliaryTuberculosis	licence not publishable: CC-BY-NC-ND-4.0
+34343197	Plague	article-type research-article
+39296840	Plague	article-type research-article
+16229781	Plague	article-type brief-report
+36237562	Tularemia	no case section
+32670793	Tularemia	licence not publishable: CC-BY-NC-ND-4.0
+36958014	Tularemia	article-type brief-report
+32939357	Tularemia	licence not publishable: CC-BY-NC-ND-4.0
+28396776	Tularemia	case section cannot be split before the diagnosis
+38294118	Tularemia	article-type research-article
+31662926	Tularemia	no case section
+32875038	Anthrax	licence not publishable: CC-BY-NC-ND-4.0
+31073544	Anthrax	licence not publishable: CC-BY-NC-ND-4.0
+39563882	Anthrax	licence not publishable: CC-BY-NC-ND-4.0
+38196565	Anthrax	no case section
+16710982	Anthrax	article-type letter
+34071062	Anthrax	no case section
+21251266	Anthrax	article-type research-article
+12396917	Anthrax	article-type brief-report
+20122147	Anthrax	article-type research-article
+12781008	Anthrax	article-type research-article
+31685787	Brucellosis	licence not publishable: CC-BY-NC-ND-4.0
+37187940	Glanders	licence not publishable: CC-BY-NC-ND-4.0
+30782129	Melioidosis	title suggests a differential, not a final diagnosis
+29046753	Melioidosis	title suggests a differential, not a final diagnosis
+17479916	Melioidosis	title suggests a differential, not a final diagnosis
+31411183	Melioidosis	article-type other
+34646734	Melioidosis	licence not publishable: CC-BY-NC-ND-4.0
+33911455	Melioidosis	case section cannot be split before the diagnosis
+26458777	Melioidosis	article-type research-article
+35910825	Melioidosis	case section cannot be split before the diagnosis
+29915776	Melioidosis	case section cannot be split before the diagnosis
+32509481	Melioidosis	case section cannot be split before the diagnosis
+37450033	RatBiteFever	title suggests a differential, not a final diagnosis
+31315559	RatBiteFever	title does not name the condition
+35693327	RatBiteFever	title does not name the condition
+33038206	RatBiteFever	title does not name the condition
+34039283	RatBiteFever	title does not name the condition
+41550370	RatBiteFever	title does not name the condition
+32280934	RatBiteFever	title does not name the condition
+34583654	RatBiteFever	title does not name the condition
+37637554	RatBiteFever	case section cannot be split before the diagnosis
+16972359	RatBiteFever	article-type letter
+29912693	RatBiteFever	article-type brief-report
+27051784	RatBiteFever	licence not publishable: CC-BY-NC-ND-4.0
+40727474	Erysipeloid	title suggests a differential, not a final diagnosis
+40353110	Erysipeloid	title suggests a differential, not a final diagnosis
+37323333	Erysipeloid	case section cannot be split before the diagnosis
+38173884	Erysipeloid	licence not publishable: CC-BY-NC-ND-4.0
+30320195	Erysipeloid	licence not publishable: CC-BY-NC-ND-4.0
+31360559	Leptospirosis	title suggests a differential, not a final diagnosis
+39106996	Leptospirosis	case section cannot be split before the diagnosis
+15109405	Leptospirosis	article-type review-article
+34457255	CatScratchDisease	title does not name the condition
+33305138	CatScratchDisease	title suggests a differential, not a final diagnosis
+36277508	CatScratchDisease	title does not name the condition
+35314550	CatScratchDisease	title does not name the condition
+36711423	CatScratchDisease	title does not name the condition
+36147775	CatScratchDisease	title does not name the condition
+38333562	CatScratchDisease	title suggests a differential, not a final diagnosis
+38913229	CatScratchDisease	title does not name the condition
+37885521	CatScratchDisease	title does not name the condition
+25988023	CatScratchDisease	title does not name the condition
+32568056	CatScratchDisease	article-type research-article
+25756063	CatScratchDisease	case section cannot be split before the diagnosis
+37383972	Leprosy	title suggests a differential, not a final diagnosis
+35592040	Leprosy	title suggests a differential, not a final diagnosis
+24616859	Leprosy	title suggests a differential, not a final diagnosis
+34013095	Leprosy	licence not publishable: CC-BY-NC-ND-4.0
+32519656	Leprosy	article-type research-article
+25883486	Leprosy	case section cannot be split before the diagnosis
+32009092	NontuberculousMycobacterialDisease	licence not publishable: CC-BY-NC-ND-4.0
+35198369	NontuberculousMycobacterialDisease	case section cannot be split before the diagnosis
+42647309	NontuberculousMycobacterialDisease	case section cannot be split before the diagnosis
+30775326	Listeriosis	case section cannot be split before the diagnosis
+40777941	NeonatalTetanus	article-type research-article
+33235766	NeonatalTetanus	case section cannot be split before the diagnosis
+38947596	NeonatalTetanus	case section cannot be split before the diagnosis
+39081295	NeonatalTetanus	case section cannot be split before the diagnosis
+41120940	NeonatalTetanus	licence not publishable: CC-BY-NC-ND-4.0
+30918197	Tetanus	licence not publishable: CC-BY-NC-ND-4.0
+35855941	Tetanus	licence not publishable: CC-BY-NC-ND-4.0
+33532106	Tetanus	no case section
+31890394	Diphtheria	title suggests a differential, not a final diagnosis
+33364166	Diphtheria	licence not publishable: CC-BY-NC-ND-4.0
+33109284	Diphtheria	article-type research-article
+15109425	Diphtheria	article-type brief-report
+33397635	Diphtheria	article-type other
+29326823	Diphtheria	case section cannot be split before the diagnosis
+12781024	Diphtheria	article-type letter
+35075995	Diphtheria	article-type review-article
+9840245	Pertussis	article-type research-article
+33653842	Pertussis	case section cannot be split before the diagnosis
+34604009	Pertussis	no case section
+30643110	Pertussis	article-type research-article
+36980098	ScarletFever	no case section
+29695936	MeningococcalDisease	case section cannot be split before the diagnosis
+39284609	MeningococcalDisease	article-type other
+26890305	MeningococcalDisease	article-type research-article
+25188495	MeningococcalDisease	article-type research-article
+29606119	MeningococcalDisease	case section cannot be split before the diagnosis
+28348753	MeningococcalDisease	case section cannot be split before the diagnosis
+24565379	MeningococcalDisease	article-type brief-report
+21589841	MeningococcalDisease	licence not publishable: none
+35414928	Sepsis	title suggests a differential, not a final diagnosis
+25206054	Sepsis	title suggests a differential, not a final diagnosis
+39082525	Actinomycosis	title suggests a differential, not a final diagnosis
+32039066	Actinomycosis	title suggests a differential, not a final diagnosis
+31250417	Actinomycosis	title suggests a differential, not a final diagnosis
+32529000	Actinomycosis	title suggests a differential, not a final diagnosis
+30693265	Actinomycosis	no case section
+31304018	Nocardiosis	title suggests a differential, not a final diagnosis
+32775192	Nocardiosis	licence not publishable: CC-BY-NC-ND-4.0
+41226460	Bartonellosis	article-type research-article
+43157526	Erysipelas	title suggests a differential, not a final diagnosis
+39366912	Erysipelas	article-type letter
+32499847	Erysipelas	no case section
+40750158	Erysipelas	licence not publishable: CC-BY-NC-ND-4.0
+40287784	Erysipelas	article-type research-article
+39812239	Erysipelas	article-type letter
+40355211	Erysipelas	article-type research-article
+28197462	Erysipelas	no case section
+16229770	Legionellosis	article-type research-article
+25531804	Legionellosis	article-type brief-report
+25340315	Legionellosis	article-type brief-report
+31728267	Legionellosis	no case section
+35369568	Legionellosis	licence not publishable: CC-BY-NC-ND-4.0
+28529020	Legionellosis	article-type research-article
+28845335	CongenitalSyphilis	title suggests a differential, not a final diagnosis
+32264923	EarlySyphilis	case section cannot be split before the diagnosis
+34433795	EarlySyphilis	article-type review-article
+36237821	LateSyphilis	title suggests a differential, not a final diagnosis
+35355571	LateSyphilis	title suggests a differential, not a final diagnosis
+31942434	Syphilis	title suggests a differential, not a final diagnosis
+31646160	Syphilis	title suggests a differential, not a final diagnosis
+33235767	Syphilis	title suggests a differential, not a final diagnosis
+31406680	Syphilis	licence not publishable: CC-BY-NC-ND-4.0
+25878647	Syphilis	no case section
+28300925	Syphilis	case section cannot be split before the diagnosis
+32099808	Syphilis	licence not publishable: CC-BY-NC-ND-4.0
+32637440	Syphilis	licence not publishable: CC-BY-NC-ND-4.0
+33732839	Syphilis	licence not publishable: CC-BY-NC-ND-4.0
+42947270	Syphilis	article-type other
+32395427	Gonorrhea	licence not publishable: CC-BY-NC-ND-4.0
+34367437	Gonorrhea	no case section
+17953118	Gonorrhea	article-type letter
+41282378	Gonorrhea	case section cannot be split before the diagnosis
+38290157	Gonorrhea	article-type research-article
+36917153	Gonorrhea	article-type research-article
+30792826	LymphogranulomaVenereum	title suggests a differential, not a final diagnosis
+40062065	LymphogranulomaVenereum	title suggests a differential, not a final diagnosis
+30891106	LymphogranulomaVenereum	title suggests a differential, not a final diagnosis
+40385297	LymphogranulomaVenereum	title suggests a differential, not a final diagnosis
+35979244	LymphogranulomaVenereum	title suggests a differential, not a final diagnosis
+35004036	LymphogranulomaVenereum	title suggests a differential, not a final diagnosis
+35762449	LymphogranulomaVenereum	title suggests a differential, not a final diagnosis
+31625852	LymphogranulomaVenereum	article-type brief-report
+21540364	LymphogranulomaVenereum	article-type research-article
+39867140	LymphogranulomaVenereum	case section cannot be split before the diagnosis
+28577539	LymphogranulomaVenereum	case section cannot be split before the diagnosis
+30643842	LymphogranulomaVenereum	licence not publishable: CC-BY-NC-ND-4.0
+33604091	ChlamydialInfection	title suggests a differential, not a final diagnosis
+30663870	ChlamydialInfection	licence not publishable: CC-BY-NC-ND-4.0
+30701012	ChlamydialInfection	licence not publishable: CC-BY-NC-ND-4.0
+34307820	ChlamydialInfection	licence not publishable: CC-BY-NC-ND-4.0
+42321676	Chancroid	title suggests a differential, not a final diagnosis
+26396454	GranulomaInguinale	title suggests a differential, not a final diagnosis
+42689285	GranulomaInguinale	title suggests a differential, not a final diagnosis
+42800341	GranulomaInguinale	title suggests a differential, not a final diagnosis
+24958990	GranulomaInguinale	title suggests a differential, not a final diagnosis
+30066775	GranulomaInguinale	licence not publishable: CC-BY-NC-ND-4.0
+38989076	GranulomaInguinale	case section cannot be split before the diagnosis
+42100146	GranulomaInguinale	licence not publishable: CC-BY-NC-ND-4.0
+36730040	Trichomoniasis	licence not publishable: CC-BY-NC-ND-4.0
+41853431	GenitalHerpes	title suggests a differential, not a final diagnosis
+28373917	GenitalHerpes	title suggests a differential, not a final diagnosis
+33598284	GenitalHerpes	licence not publishable: CC-BY-NC-ND-4.0
+31090830	GenitalHerpes	licence not publishable: CC-BY-NC-ND-4.0
+23259977	Bejel	article-type letter
+22607961	Bejel	article-type brief-report
+31996251	Yaws	case section cannot be split before the diagnosis
+36572006	Yaws	article-type research-article
+32675137	RelapsingFever	article-type research-article
+27353196	RelapsingFever	article-type research-article
+25625502	RelapsingFever	article-type research-article
+33619068	RelapsingFever	article-type other
+29296249	LymeDisease	title suggests a differential, not a final diagnosis
+35419384	LymeDisease	no case section
+36805866	LymeDisease	case section cannot be split before the diagnosis
+36676022	LymeDisease	no case section
+40727494	Psittacosis	no case section
+34869453	Psittacosis	case section cannot be split before the diagnosis
+9204302	Psittacosis	article-type research-article
+29719801	Psittacosis	licence not publishable: CC-BY-NC-ND-4.0
+34381682	Psittacosis	licence not publishable: CC-BY-NC-ND-4.0
+37492645	Psittacosis	licence not publishable: CC-BY-NC-ND-4.0
+36268359	Psittacosis	licence not publishable: CC-BY-NC-ND-4.0
+39455918	Psittacosis	licence not publishable: CC-BY-NC-ND-4.0
+36970243	Psittacosis	licence not publishable: CC-BY-NC-ND-4.0
+34040985	Psittacosis	licence not publishable: CC-BY-NC-ND-4.0
+30561321	Trachoma	article-type brief-report
+16492074	Trachoma	article-type other
+26369561	Typhus	title suggests a differential, not a final diagnosis
+32818424	Typhus	article-type brief-report
+34367389	Typhus	licence not publishable: CC-BY-NC-ND-4.0
+24741228	Typhus	case section cannot be split before the diagnosis
+38476416	Typhus	case section cannot be split before the diagnosis
+24741229	Typhus	case section cannot be split before the diagnosis
+10511530	LouseBorneTyphus	article-type research-article
+19624912	LouseBorneTyphus	article-type research-article
+33148588	MurineTyphus	title suggests a differential, not a final diagnosis
+26223226	MurineTyphus	title suggests a differential, not a final diagnosis
+18394297	MurineTyphus	article-type letter
+30559335	MurineTyphus	article-type research-article
+37325262	ScrubTyphus	title suggests a differential, not a final diagnosis
+32187008	SpottedFever	article-type brief-report
+36543366	SpottedFever	case section cannot be split before the diagnosis
+37554360	SpottedFever	case section cannot be split before the diagnosis
+31645532	SpottedFever	licence not publishable: CC-BY-NC-ND-4.0
+36561293	SpottedFever	case section cannot be split before the diagnosis
+29846472	SpottedFever	article-type other
+30334711	SpottedFever	article-type brief-report
+28348768	SpottedFever	case section cannot be split before the diagnosis
+37283937	SpottedFever	case section cannot be split before the diagnosis
+19751607	SpottedFever	article-type letter
+34079651	RockyMountainSpottedFever	title suggests a differential, not a final diagnosis
+37609088	RockyMountainSpottedFever	case section cannot be split before the diagnosis
+35100242	RockyMountainSpottedFever	article-type research-article
+28930006	RockyMountainSpottedFever	article-type review-article
+38269125	RockyMountainSpottedFever	licence not publishable: CC-BY-NC-ND-4.0
+18214179	RockyMountainSpottedFever	article-type brief-report
+32426169	RockyMountainSpottedFever	case section cannot be split before the diagnosis
+29279696	RockyMountainSpottedFever	case section cannot be split before the diagnosis
+30858949	QFever	title does not name the condition
+41059722	QFever	article-type research-article
+33643842	QFever	licence not publishable: CC-BY-NC-ND-4.0
+32818415	QFever	article-type review-article
+38854890	QFever	case section cannot be split before the diagnosis
+33363741	TrenchFever	licence not publishable: CC-BY-NC-ND-4.0
+35402161	Ehrlichiosis	title suggests a differential, not a final diagnosis
+33219798	Ehrlichiosis	article-type brief-report
+27088220	Ehrlichiosis	article-type brief-report
+34729357	Ehrlichiosis	licence not publishable: CC-BY-NC-ND-4.0
+37092507	Poliomyelitis	no case section
+36199938	Poliomyelitis	case section cannot be split before the diagnosis
+38899274	Poliomyelitis	case section cannot be split before the diagnosis
+31198752	Poliomyelitis	case section cannot be split before the diagnosis
+37251433	Poliomyelitis	licence not publishable: CC-BY-NC-ND-4.0
+36284819	Poliomyelitis	case section cannot be split before the diagnosis
+31011024	Poliomyelitis	case section cannot be split before the diagnosis
+30906361	CreutzfeldtJakobDisease	title suggests a differential, not a final diagnosis
+34760082	CreutzfeldtJakobDisease	case section cannot be split before the diagnosis
+40584981	CreutzfeldtJakobDisease	case section cannot be split before the diagnosis
+42443997	CreutzfeldtJakobDisease	licence not publishable: CC-BY-NC-ND-4.0
+35228978	CreutzfeldtJakobDisease	case section cannot be split before the diagnosis
+39687838	CreutzfeldtJakobDisease	case section cannot be split before the diagnosis
+32461843	CreutzfeldtJakobDisease	case section cannot be split before the diagnosis
+27621721	CreutzfeldtJakobDisease	no case section
+32269889	CreutzfeldtJakobDisease	case section cannot be split before the diagnosis
+34486485	CreutzfeldtJakobDisease	article-type report
+38021531	CreutzfeldtJakobDisease	case section cannot be split before the diagnosis
+34466255	CreutzfeldtJakobDisease	licence not publishable: CC-BY-NC-ND-4.0
+34177067	SubacuteSclerosingPanencephalitis	licence not publishable: CC-BY-NC-ND-4.0
+26809815	SubacuteSclerosingPanencephalitis	article-type review-article
+35458463	SubacuteSclerosingPanencephalitis	no case section
+16356180	SubacuteSclerosingPanencephalitis	article-type research-article
+41731448	SubacuteSclerosingPanencephalitis	licence not publishable: CC-BY-NC-ND-4.0
+40483442	SubacuteSclerosingPanencephalitis	licence not publishable: CC-BY-NC-ND-4.0
+31660255	SubacuteSclerosingPanencephalitis	licence not publishable: CC-BY-NC-ND-4.0
+31489275	SubacuteSclerosingPanencephalitis	case section cannot be split before the diagnosis
+31263736	Rabies	title suggests a differential, not a final diagnosis
+31359946	Rabies	no case section
+30605446	Rabies	article-type research-article
+32027626	Rabies	article-type research-article
+36119256	Rabies	case section cannot be split before the diagnosis
+31002064	Rabies	article-type brief-report
+30571670	Rabies	article-type research-article
+36451958	Rabies	licence not publishable: CC-BY-NC-ND-4.0
+29307972	Rabies	no case section
+33157968	JapaneseEncephalitis	title suggests a differential, not a final diagnosis
+31593101	JapaneseEncephalitis	case section cannot be split before the diagnosis
+16710983	JapaneseEncephalitis	article-type letter
+32047783	JapaneseEncephalitis	case section cannot be split before the diagnosis
+22837781	JapaneseEncephalitis	case section cannot be split before the diagnosis
+29043965	JapaneseEncephalitis	article-type research-article
+38953004	JapaneseEncephalitis	case section cannot be split before the diagnosis
+22712500	JapaneseEncephalitis	article-type research-article
+34454464	TickBorneEncephalitis	title does not name the condition
+31538929	TickBorneEncephalitis	title does not name the condition
+31871772	TickBorneEncephalitis	title does not name the condition
+28830430	TickBorneEncephalitis	title does not name the condition
+40128988	TickBorneEncephalitis	title does not name the condition
+34578356	TickBorneEncephalitis	title does not name the condition
+39860968	TickBorneEncephalitis	title does not name the condition
+41302080	TickBorneEncephalitis	title does not name the condition
+36823716	TickBorneEncephalitis	title does not name the condition
+41305841	TickBorneEncephalitis	title does not name the condition
+27434395	TickBorneEncephalitis	title does not name the condition
+25403498	TickBorneEncephalitis	case section cannot be split before the diagnosis
+23569451	ViralMeningitis	title suggests a differential, not a final diagnosis
+37113836	ViralMeningitis	title suggests a differential, not a final diagnosis
+31166468	ViralMeningitis	article-type research-article
+36607874	ViralMeningitis	article-type research-article
+41476957	ViralMeningitis	case section cannot be split before the diagnosis
+33288365	DengueFever	title suggests a differential, not a final diagnosis
+34159023	DengueFever	case section cannot be split before the diagnosis
+37786459	DengueFever	licence not publishable: CC-BY-NC-ND-4.0
+38585152	DengueFever	case section cannot be split before the diagnosis
+31488206	DengueHemorrhagicFever	case section cannot be split before the diagnosis
+31763099	Chikungunya	title suggests a differential, not a final diagnosis
+34136251	Chikungunya	article-type case-study
+30150331	Chikungunya	case section cannot be split before the diagnosis
+32104718	Chikungunya	licence not publishable: CC-BY-NC-ND-4.0
+34695803	Chikungunya	article-type research-article
+32556042	Chikungunya	article-type other
+33088712	Chikungunya	licence not publishable: CC-BY-NC-ND-4.0
+26793467	Chikungunya	licence not publishable: CC-BY-NC-ND-4.0
+41570068	Chikungunya	article-type research-article
+29727450	RiftValleyFever	article-type research-article
+24565408	RiftValleyFever	article-type letter
+37216056	RiftValleyFever	licence not publishable: CC-BY-NC-ND-4.0
+37731970	RiftValleyFever	case section cannot be split before the diagnosis
+15116716	RiftValleyFever	article-type letter
+30675833	RiftValleyFever	article-type research-article
+28096531	RiftValleyFever	article-type research-article
+27822717	RiftValleyFever	article-type research-article
+29346272	ZikaFever	no case section
+32079143	YellowFever	no case section
+32466490	YellowFever	case section cannot be split before the diagnosis
+27406389	YellowFever	article-type research-article
+29565840	YellowFever	article-type research-article
+31608161	YellowFever	case section cannot be split before the diagnosis
+31310221	YellowFever	article-type brief-report
+31441759	LassaFever	article-type brief-report
+31291900	LassaFever	case section cannot be split before the diagnosis
+32977629	LassaFever	article-type research-article
+20507773	LassaFever	article-type letter
+20875288	LassaFever	article-type brief-report
+31296177	LassaFever	case section cannot be split before the diagnosis
+36992478	LassaFever	article-type research-article
+30558538	LassaFever	case section cannot be split before the diagnosis
+16704848	LassaFever	article-type brief-report
+31961316	CrimeanCongoHemorrhagicFever	title does not name the condition
+29724249	CrimeanCongoHemorrhagicFever	title does not name the condition
+15663851	CrimeanCongoHemorrhagicFever	title does not name the condition
+24926169	CrimeanCongoHemorrhagicFever	title does not name the condition
+29148370	CrimeanCongoHemorrhagicFever	title does not name the condition
+37323327	CrimeanCongoHemorrhagicFever	title does not name the condition
+27795839	CrimeanCongoHemorrhagicFever	title does not name the condition
+24564994	CrimeanCongoHemorrhagicFever	title does not name the condition
+22022629	CrimeanCongoHemorrhagicFever	title does not name the condition
+26430344	CrimeanCongoHemorrhagicFever	title does not name the condition
+19523314	CrimeanCongoHemorrhagicFever	title does not name the condition
+39641460	CrimeanCongoHemorrhagicFever	title does not name the condition
+25412070	EbolaVirusDisease	article-type research-article
+26471197	EbolaVirusDisease	case section cannot be split before the diagnosis
+33789012	EbolaVirusDisease	article-type research-article
+26079309	EbolaVirusDisease	article-type brief-report
+25837242	EbolaVirusDisease	article-type research-article
+32450292	EbolaVirusDisease	article-type research-article
+32560095	EbolaVirusDisease	no case section
+28073857	EbolaVirusDisease	article-type research-article
+26690042	EbolaVirusDisease	article-type letter
+26812218	EbolaVirusDisease	article-type brief-report
+25412069	EbolaVirusDisease	article-type research-article
+34006400	HerpesSimplexInfection	title suggests a differential, not a final diagnosis
+38074975	HerpesSimplexInfection	title suggests a differential, not a final diagnosis
+37503307	HerpesSimplexInfection	title suggests a differential, not a final diagnosis
+39104640	HerpesSimplexInfection	no case section
+25320695	HerpesSimplexInfection	licence not publishable: none
+33008676	Varicella	title suggests a differential, not a final diagnosis
+33145224	Varicella	title suggests a differential, not a final diagnosis
+33753367	Varicella	article-type other
+38112097	Varicella	article-type brief-report
+33598402	Varicella	no case section
+33150112	HerpesZoster	title suggests a differential, not a final diagnosis
+26131388	HerpesZoster	title suggests a differential, not a final diagnosis
+37069879	HerpesZoster	title suggests a differential, not a final diagnosis
+30210118	HerpesZoster	article-type methods-article
+30828558	HerpesZoster	case section cannot be split before the diagnosis
+35281131	HerpesZoster	case section cannot be split before the diagnosis
+37081909	HerpesZoster	licence not publishable: CC-BY-NC-ND-4.0
+35880209	Smallpox	case section cannot be split before the diagnosis
+22799750	Smallpox	article-type research-article
+36104166	Smallpox	article-type brief-report
+30693196	Smallpox	licence not publishable: CC-BY-NC-ND-4.0
+23446513	Smallpox	article-type research-article
+14725307	Smallpox	article-type letter
+40078726	Smallpox	licence not publishable: CC-BY-NC-ND-4.0
+19624930	Smallpox	article-type brief-report
+39027066	Monkeypox	case section cannot be split before the diagnosis
+38023611	Monkeypox	case section cannot be split before the diagnosis
+36096397	Monkeypox	article-type brief-report
+37149137	Monkeypox	licence not publishable: none
+38769742	Monkeypox	article-type letter
+36657823	Monkeypox	licence not publishable: none
+35938150	Monkeypox	licence not publishable: CC-BY-NC-ND-4.0
+39698761	Monkeypox	article-type research-article
+36822985	Monkeypox	article-type research-article
+36694609	Monkeypox	case section cannot be split before the diagnosis
+37965126	Monkeypox	licence not publishable: CC-BY-NC-ND-4.0
+37927981	Measles	no case section
+31538004	Measles	article-type editorial
+32507126	Measles	no case section
+30323934	Measles	case section cannot be split before the diagnosis
+29329528	Measles	article-type research-article
+29152266	Measles	article-type case-study
+32278677	Measles	article-type brief-report
+29978780	Measles	article-type research-article
+31850111	Measles	licence not publishable: http://creativecommons.org/licenses/CC BY-NC/4.0
+28068211	Measles	article-type brief-report
+39687253	Measles	licence not publishable: CC-BY-NC-ND-3.0
+36569709	Rubella	case section cannot be split before the diagnosis
+21311649	Rubella	licence not publishable: none
+26870820	Rubella	article-type research-article
+30124420	Rubella	article-type brief-report
+35434055	HepatitisA	title does not name the condition
+37070022	HepatitisA	title does not name the condition
+39559679	HepatitisA	title does not name the condition
+31744461	HepatitisA	title does not name the condition
+38021877	HepatitisA	title does not name the condition
+37187646	HepatitisA	title does not name the condition
+36999654	HepatitisA	title does not name the condition
+36381892	HepatitisA	title does not name the condition
+37868431	HepatitisA	title does not name the condition
+30918590	HepatitisA	title does not name the condition
+34820469	HepatitisA	licence not publishable: CC-BY-NC-ND-4.0
+31565125	HepatitisB	no case section
+29198036	HepatitisB	article-type research-article
+31864420	Mumps	case section cannot be split before the diagnosis
+40226210	Mumps	licence not publishable: CC-BY-NC-ND-4.0
+32225125	Mumps	article-type research-article
+28928593	Mumps	no case section

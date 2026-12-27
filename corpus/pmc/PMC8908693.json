@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8908693",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8908693/",
+    "title": "Typhoid fever presenting with gastric ulcer bleeding.",
+    "authors": [
+      "Jeon HJ",
+      "Lee JS",
+      "Lee BS",
+      "Kim SH",
+      "Lee ES",
+      "Sung JK",
+      "Moon HS",
+      "Kang SH",
+      "Lee HS",
+      "Choi S",
+      "Sa-Kong H",
+      "Cheon S",
+      "Eun HS"
+    ],
+    "journal": "BMC gastroenterology",
+    "year": 2022,
+    "doi": "10.1186/s12876-022-02192-2",
+    "pmid": "35272630",
+    "pmcid": "PMC8908693"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Jeon HJ, Lee JS, Lee BS et al. Typhoid fever presenting with gastric ulcer bleeding. BMC gastroenterology. 2022. doi:10.1186/s12876-022-02192-2. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 32-year-old woman consulted our hospital for fever lasting four days, and right upper quadrant pain and melena that started the day before admission. Her medical and family histories were unremarkable. She did not drink alcohol and was a nonsmoker. Physical examination revealed moderate right upper quadrant tenderness and a high fever (39.8 °C). Her initial laboratory workup showed an aspartate transaminase (AST) of 106 IU/L, alanine transaminase (ALT) of 97 IU/L, gamma-glutamyl transpeptidase of 108 IU/L, alkaline phosphatase of 123 IU/L, lactate dehydrogenase of 682 IU/L, and C-reactive protein of 14.2 mg/dL. Her hemoglobin level, white blood cell count, and platelet count were within normal range. The serologic markers of viral hepatitis A, B, and C were all negative. Abdominal computed tomography and magnetic resonance cholangiopancreatography revealed mild hepatomegaly and a small benign hepatic cyst measuring 0.8 cm. However, esophagogastroduodenoscopy revealed three gastric ulcers with flat black hemorrhagic spots, which were located from the anterior and posterior walls of the gastric antrum to the greater curvature of the gastric midbody (Fig. 1). The patient did not take medications, such as non-steroidal anti-inflammatory drugs, that could cause gastric ulcers. Histopathological examination of the biopsy specimen, obtained from each ulcer, revealed chronic atrophic gastritis. The patient was treated with antibiotics, hepatotonics, and proton pump inhibitor. The additional serologic tests, performed after admission, showed no evidence of Epstein-Barr virus hepatitis, cytomegalovirus hepatitis, Wilson’s disease, autoimmune hepatitis, or other rare type of hepatitis. The patient’s melena was relieved by conservative treatment on the third admission day, and her hemoglobin level was maintained at 12.5 g/dL. On the fifth day after admission, she abruptly developed hematochezia, and her hemoglobin dropped from 12.5 to 10.8 g/dL. Her AST and ALT levels increased to 442 IU/L and 248 IU/L, respectively."
+  ],
+  "reveal": [
+    "At a time, Salmonella enterica serovar Typhi was isolated from blood cultures. Upper endoscopy and colonoscopy, and liver biopsy were reserved for severe hematochezia or persistent elevation of liver enzymes. The antibiotic regimen was switched from piperacillin-tazobactam plus moxifloxacin to ceftriaxone, according to the antibiotic susceptibility test. The next day, the patient’s hematochezia stopped, and she started passing loose stools with near-normal color. Her AST and ALT levels gradually decreased, and she was discharged on the 12th day after admission without clinical symptoms. However, her fever recurred one month after her discharge, and she was readmitted and Salmonella enterica serovar Typhi was confirmed again via blood culture. Follow-up esophagogastroduodenoscopy (EGD) was performed after 7 weeks of initial EGD and revealed a significantly healed gastric ulcer (Fig. 2). Whole body bone scan and colonoscopy were performed to identify the reservoir for the relapsed infection, however, she had a negative result (Figs. 3, 4). She was treated with ceftriaxone for additional one month and was discharged without complications."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "TyphoidFever"
+    ],
+    "icd10": [
+      "A010"
+    ],
+    "stated": "salmonella",
+    "mesh_major": [
+      "Stomach Ulcer",
+      "Typhoid Fever"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

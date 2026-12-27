@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11282383",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11282383/",
+    "title": "A Rare Case of Subacute Sclerosing Panencephalitis in an Immunized Patient.",
+    "authors": [
+      "Shaligram R",
+      "Garud BP",
+      "Jadhav RS",
+      "Chalipat S",
+      "Mane S"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.63258",
+    "pmid": "39070335",
+    "pmcid": "PMC11282383"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Shaligram R, Garud BP, Jadhav RS et al. A Rare Case of Subacute Sclerosing Panencephalitis in an Immunized Patient. Cureus. 2024. doi:10.7759/cureus.63258. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A five-year-old male child presented with a 15-day history of high-grade fever, intermittently relieved by medications, accompanied by progressive neurological symptoms. He experienced difficulty walking and sitting without support, along with a progressive loss of balance. Additionally, the patient reported excessive sleepiness over the past 10 days."
+  ],
+  "reveal": [
+    "Despite being fully immunized, including receiving the measles vaccine, he had no prior history of measles infection.",
+    "Upon examination, the child appeared drowsy with a Glasgow Coma Scale score of 9, displaying myoclonic jerks in both upper and lower limbs, along with atonia and intentional tremors. Meningeal signs were absent. Higher function changes such as non-specific behavioral disturbances and increased restlessness were observed. Cranial nerve examination yielded normal results. Basic deep tendon reflexes were brisk and extensor plantar responses were extensor. In addition, frequent myoclonic drops were observed.",
+    "MRI findings revealed small hyperintensities in bilateral periventricular areas, suggestive of possible ischemic changes or encephalitis (Figure 1). The CSF analysis revealed elevated levels of total IgG (7.2) and positive measles IgG antibodies (4.98), indicative of SSPE (Table 1). Other CSF parameters, such as cell count, neutrophil/lymphocyte ratio, protein, glucose, adenosine deaminase, and lactate levels, were within normal ranges. The virology panel results were negative.",
+    "Additional investigations did not reveal any abnormalities (Table 2). These findings, combined with the CSF results, confirmed the diagnosis of SSPE in the patient.",
+    "The EEG findings indicated high-amplitude quasiperiodic slow wave complexes synchronized with myoclonic jerks, suggestive of SSPE (Figure 2). This abnormal brain wave pattern was characteristic of SSPE and further supported the diagnosis in this case.",
+    "The patient was initiated on a treatment regimen consisting of isoprinosine, lamivudine, and intrathecal interferon-alpha. Isoprinosine acts by inhibiting protein synthesis, lamivudine works by inactivating viral RNA, and intrathecal interferon alpha enhances phagocytic and cytotoxic mechanisms. Symptomatic management was also provided to address specific symptoms. The primary goal of this treatment approach was to achieve partial improvement in symptoms or slow down disease progression.",
+    "Following the treatment course, the patient showed some improvement, and there were no further complications. Subsequently, the patient was discharged and scheduled for follow-up after one month to monitor progress and adjust treatment as necessary."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SubacuteSclerosingPanencephalitis"
+    ],
+    "icd10": [
+      "A811"
+    ],
+    "stated": "measles",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

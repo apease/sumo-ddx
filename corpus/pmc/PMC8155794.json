@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8155794",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8155794/",
+    "title": "Shigellosis Presenting as Meningism.",
+    "authors": [
+      "Shah MV",
+      "Olowoyo O",
+      "Chandna S",
+      "Gurland I"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.14707",
+    "pmid": "34055547",
+    "pmcid": "PMC8155794"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Shah MV, Olowoyo O, Chandna S et al. Shigellosis Presenting as Meningism. Cureus. 2021. doi:10.7759/cureus.14707. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 39-year-old Mexican man with a history of a seizure 14 years ago was brought to the emergency department (ED) with a complaint of one day of confusion. Two days before admission, he had approximately 10 bouts of watery, non-bloody stools. Additionally, he had four episodes of non-bloody, non-bilious vomiting. There was associated abdominal pain, dizziness, and lightheadedness. On the day before admission, he developed fever, chills, myalgias, and arthralgias followed by a 10/10 throbbing headache with neck stiffness. His wife noticed he was confused, and thus she brought him to the ED for evaluation. His last meal two days ago was tamales with pork. No other family members consumed that food. There were no sick contacts at home or work. He reported no tick bites. His past medical history was significant for one episode of seizure 14 years ago, the etiology of which was unknown, and he was not treated with anti-epileptic medications. He was born and raised in Mexico. He moved to the USA at the age of 15 years. He had not traveled recently. He is married and has no promiscuous sexual activity. He works in construction and denies smoking, consuming alcohol, or recreational drug use. On examination, his temperature was 103.1°F, pulse was 132 beats per minute, blood pressure was 106/71 mm Hg, respiratory rate 18 breaths per minute, and 98% oxygen saturation on room air. Overall, the patient was in significant distress. He was oriented to time place and person, had a dry oral mucosa, and had a positive jolt test. On abdominal examination, there was diffuse generalized abdominal tenderness and hyperactive bowel sounds, with no focal neurological deficits. White cell count was 13.1 x 103 mm3 (normal range: 4.0-11.0 x 103 mm3), and the basic metabolic panel was significant for non-anion gap metabolic acidosis. Clostridium difficile toxin by polymerase chain reaction (PCR), and Cryptosporidium and Giardia antigens were negative. Influenza A and B and respiratory viral panel by PCR were negative. Rapid HIV1 and HIV2 screens were non-reactive. CT of the abdomen and pelvis (Figure 1) showed diffuse colonic wall thickening from the rectosigmoid to the proximal ascending colon consistent with pancolitis.",
+    "CT of the head (Figure 2) showed a single 7-mm ring-enhancing lesion with a dot-like intrinsic calcification along the right parietal lobe.",
+    "His physical findings were suggestive of meningitis, and therefore he was treated empirically with vancomycin and ceftriaxone. He received 30 mL/kg bolus of fluid resuscitation. Our differential diagnosis at that point was sepsis from meningitis versus bacterial gastroenteritis."
+  ],
+  "reveal": [
+    "The enteric panel was PCR-positive for Shigella. Stool culture was positive for Shigella flexneri. Magnetic resonance imaging (MRI) of the brain (Figure 3) showed a small T2 hyperintense, homogeneously enhancing lesion in the right parietal lobe with associated calcification.",
+    "After empiric treatment for bacterial meningitis with IV vancomycin and ceftriaxone, neck stiffness resolved within 8-10 hours of admission, and meningitis was thought to be less likely. A lumbar puncture was deferred and vancomycin was discontinued. The abdominal pain was attributed to Shigella flexneri infectious colitis and was treated with IV ceftriaxone and azithromycin. The patient's MRI of the brain demonstrated a small lesion with some calcification. This was considered to be an incidental finding. The decision at that time was to observe and not treat. An ophthalmology evaluation demonstrated no retinal lesions. Before considering treatment, a QuantiFERON assay and Strongyloides immunoglobulin G (IgG) were sent. The QuantiFERON assay was negative. The Strongyloides IgG was positive and the patient was treated with two doses of ivermectin (0.200 mg/kg daily for two days). However, given that the patient was asymptomatic and the lesion was partially calcified, we decided to hold treatment for neurocysticercosis."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Shigellosis"
+    ],
+    "icd10": [
+      "A03"
+    ],
+    "stated": "shigella",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

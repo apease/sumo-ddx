@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12488269",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12488269/",
+    "title": "Atypical Erysipelas With Serohematic Bullae and Necrosis: A Delayed Diagnostic and Therapeutic Challenge.",
+    "authors": [
+      "Tueros B",
+      "Vargas A",
+      "Rodriguez F",
+      "Fernández Ponce I"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.91362",
+    "pmid": "41041112",
+    "pmcid": "PMC12488269"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Tueros B, Vargas A, Rodriguez F et al. Atypical Erysipelas With Serohematic Bullae and Necrosis: A Delayed Diagnostic and Therapeutic Challenge. Cureus. 2025. doi:10.7759/cureus.91362. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 60-year-old woman with a medical history of fibromyalgia, hypertension, and grade I obesity sustained trauma to her left leg after being struck by a rusty metal sheet. She developed pain, a burning sensation, and erythema at the site of injury. She presented to the trauma department, where a left leg X-ray showed no evidence of fracture. She was prescribed clindamycin 300 mg every eight hours for 10 days and naproxen 500 mg every 12 hours for five days. However, she did not complete this treatment because her symptoms rapidly worsened. The following day, she was evaluated by dermatology, where a clinical diagnosis of cellulitis was made, and she was prescribed amoxicillin/clavulanic acid 500 mg every 12 hours for five days. She only received one dose, as that same evening her clinical condition deteriorated, with the development of extensive erythema and violaceous discoloration of the leg (Figure 1).",
+    "She was admitted the next day due to rapid progression of the lesion, which now presented with necrotic areas, bullae, and a 5 cm serohematic mass on the medial aspect of the left ankle (Figure 2).",
+    "Laboratory evaluation, including complete blood count and glucose levels, was within normal limits. Wound cultures and a skin biopsy were performed but showed no significant findings. At this point, intravenous ceftriaxone (2 g/day) was initiated and continued for 10 days.",
+    "During hospitalization, dermatology and infectious disease consultations were obtained. Initially, necrotizing fasciitis was considered due to the rapid evolution and necrosis, particularly during the last five days of hospitalization."
+  ],
+  "reveal": [
+    "However, the final diagnosis by the infectious disease team was bullous erysipelas. Following clinical improvement, the patient was discharged with oral cephalexin 500 mg every six hours for nine days. At outpatient follow-up, the patient showed resolution of the acute infection, with the affected area in the recovery phase characterized by desquamation and post-inflammatory changes (Figure 3).",
+    "Nevertheless, she continued to experience burning pain and decreased sensitivity in the affected region, consistent with post-infectious neuropathic symptoms. These were managed with gabapentin, with partial but progressive improvement."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Erysipelas"
+    ],
+    "icd10": [
+      "A46"
+    ],
+    "stated": "erysipelas",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

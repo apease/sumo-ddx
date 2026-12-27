@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4290190",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4290190/",
+    "title": "Childhood lichen planus pemphigoides triggered by chickenpox.",
+    "authors": [
+      "Mohanarao TS",
+      "Kumar GA",
+      "Chennamsetty K",
+      "Priyadarshini T"
+    ],
+    "journal": "Indian dermatology online journal",
+    "year": 2014,
+    "doi": "10.4103/2229-5178.146169",
+    "pmid": "25593817",
+    "pmcid": "PMC4290190"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Mohanarao TS, Kumar GA, Chennamsetty K et al. Childhood lichen planus pemphigoides triggered by chickenpox. Indian dermatology online journal. 2014. doi:10.4103/2229-5178.146169. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 5-year-old female child presented with two months history of tense fluid filled lesions. Two weeks prior to appearance of these lesions, she had dark coloured, scaly, itchy skin lesions over her trunk and extremities. Fluid filled lesions appeared on normal skin as well as over the pre-existing scaly lesions."
+  ],
+  "reveal": [
+    "She recently had an episode of chickenpox one month prior to the scaly skin lesions. Physical examination revealed multiple erythematous-to-violaceous papules and plaques varying in size from 0.3 mm to 5 cm distributed over the trunk and the extremities [Figures 1 and 2]. Multiple tense bullae are distributed predominantly over the upper and lower extremities, a few of them hemorrhagic. Hyperkeratotic plaques with fissures were present over the central aspects of both the palms and soles in addition to a few deep-seated vesicular lesions [Figure 3]. There was no oral involvement.",
+    "Skin biopsies were taken from two sites: one from an intact bulla and the second from an erythematous papule. Histopathology of the bullous lesion revealed orthokeratosis, hypergranulosis, acanthosis, and subepidermal bulla with no acantholytic cells [Figure 4a]. Adjacent basal cells showed liquefactive degeneration with scattered mixed inflammatory infiltrate of lymphocytes and occasional plasma cells in the upper dermis [Figure 4b]. Apoptotic keratinocytes or civatte bodies were scattered in the epidermis [Figure 5]. Biopsy from the papule revealed hyperkeratosis, hypergranulosis, acanthosis with pointed rete ridges, focal basal cell degeneration, melanin incontinence, perivascular and periappendageal inflammatory infiltrate of eosinophils, neutrophils and mononuclear cells. Direct immunoflourescence of biopsy drawn from peribullous skin revealed immunoglobulin G (IgG) and C3c deposition at BMZ and C3c deposition at appendages and vessel walls consistent with the diagnosis of LPP. Routine hemogram, urinalysis and chest X-ray are within normal limits.",
+    "The patient was treated with oral prednisolone 20 mg daily and showed significant clinical improvement within a span of 10 days. She is currently on maintenance dose of prednisolone and follow up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Varicella"
+    ],
+    "icd10": [
+      "B01"
+    ],
+    "stated": "chickenpox",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

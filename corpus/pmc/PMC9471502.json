@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9471502",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9471502/",
+    "title": "Scrub Typhus Meningoencephalitis: An Overlooked Entity.",
+    "authors": [
+      "Upadhyaya A",
+      "Alam MR",
+      "Raeen AA",
+      "Upadhyaya S",
+      "Pathania M",
+      "Upadhyaya S",
+      "Sivanu K"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.28989",
+    "pmid": "36133506",
+    "pmcid": "PMC9471502"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Upadhyaya A, Alam MR, Raeen AA et al. Scrub Typhus Meningoencephalitis: An Overlooked Entity. Cureus. 2022. doi:10.7759/cureus.28989. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "All three cases have been described briefly, followed by a table containing relevant details.",
+    "Case 1",
+    "A 52-year-old female farmer, resident of Gulmi district (hilly region of Nepal), with no prior comorbidities, complained of moderate-grade intermittent fever with myalgia for five days and confusion for one day. She had hypoactive delirium and could not recognize any of her relatives. There was no history of headache, rash, vomiting, trauma, or seizure. There was no history of cough, hemoptysis, jaundice, abdominal pain, constipation or diarrhea, oliguria, or dysuria. There was no recent travel history, and vaccination history was unavailable. Clinical examination was relevant for pallor, confusion, meningismus, right-sided peripheral facial nerve palsy, and dysarthria. Fundoscopy was negative for papilledema. Non-tender hepatosplenomegaly was noted, but there was no evidence of insect bite marks or eschars (Table 1). After sending the blood samples for a baseline evaluation, the patient was initially treated with empirical antibiotic therapy for bacterial meningitis. Non-contrast computed tomography (NCCT) of the brain was obtained, which showed a normal study. Her laboratory results revealed leukocytosis with neutrophilia, thrombocytopenia, and hepatic and renal dysfunction. The blood culture did not grow any organism. Lumbar puncture was performed, and cerebrospinal fluid (CSF) analysis showed lymphocytic pleocytosis and high CSF adenosine deaminase."
+  ],
+  "reveal": [
+    "Serology for locally prevalent tropical infections was ordered and was positive for scrub typhus immunoglobulin M (IgM)/indirect immunofluorescence assay (IFA). Evaluation for other tropical infections was negative (Table 2). The empirical antibiotic therapy was switched to oral doxycycline, and the patient showed significant clinical improvement and recovered without any neurological sequelae (Table 1).",
+    "Case 2",
+    "A 19-year-old female student from Arghakhanchi district (hilly region of Nepal), with no prior comorbidities, presented with a complaint of moderate-grade intermittent fever for 10 days prior to presenting to our hospital. There was no associated headache, rash, cough, abdominal pain, constipation or diarrhea, oliguria, or dysuria. She also had edema in her lower limbs for five days that was gradually progressive, not associated with dyspnea, orthopnea, frothy urine, or oliguria. She had two to three episodes of vomiting for two days that were non-projectile, non-bilious, non-blood stained, and contained food particles. She developed confusion for a day in the later course of the disease. She was agitated, had hyperactive delirium, and could not recognize her relatives. There was no recent travel history, and the patient was fully vaccinated per the national immunization schedule. On examination, she was pale, afebrile, and hemodynamically stable. She was not oriented to time, place, and person. Neck rigidity was present, but there was no papilledema. Non-tender hepatosplenomegaly was also noted. There was no evidence of any insect bite marks or eschar (Table 1). After sending the relevant blood samples, the patient was initially treated with empirical antibiotic therapy for bacterial meningitis. NCCT of the brain was obtained, and it was a normal study. Her laboratory parameters revealed leukocytosis and thrombocytopenia with hepatic and renal dysfunction. The blood culture did not grow any organism. Lumbar puncture was performed, and CSF analysis showed lymphocytic pleocytosis and high CSF adenosine deaminase. Serology for locally prevalent tropical infections was ordered and was positive for scrub typhus IgM/IFA. Evaluation for other tropical infections was negative (Table 2). The empirical antibiotic therapy was switched to oral doxycycline, and the patient showed significant clinical improvement (Table 1).",
+    "Case 3",
+    "A 47-year-old female farmer, resident of Gulmi district (hilly region of Nepal), with no prior comorbidities, presented with complaints of low-grade intermittent fever and myalgia for 12 days. It was not associated with headache, vomiting, rash, cough, abdominal pain, constipation or diarrhea, oliguria, or dysuria. She also had acute-onset dyspnea for two days with a Modified Medical Research Council (MMRC) grade of two, with no associated orthopnea, cough, or oliguria. She also developed an altered mental state for two days in the later course of the disease. She had hyperactive delirium, was self-muttering, and could not recognize any of her relatives. There was no recent travel history, and vaccination history was unavailable. On examination, she was pale, dehydrated, febrile with a 102°F axillary temperature, hypotensive, and had tachycardia. She was not oriented to time, place, and person. There was neck rigidity. There was no evidence of insect bite marks or eschars on her body (Table 1). The chest X-ray, electrocardiogram, and D-dimer were normal. Her laboratory parameters evidenced leukocytosis with hepatic and renal dysfunction. The blood culture did not grow any organism. Because of financial constraints, CSF analysis and CT brain could not be done for the patient. Serology for locally prevalent tropical infections was ordered and was positive for scrub typhus IgM/ICT. Evaluation for other tropical infections was negative (Table 2). The empirical antibiotic therapy was switched to IV doxycycline, to which the patient responded rapidly. She was discharged in a hemodynamically stable condition with oral doxycycline (Table 1)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Typhus"
+    ],
+    "icd10": [
+      "A75"
+    ],
+    "stated": "typhus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

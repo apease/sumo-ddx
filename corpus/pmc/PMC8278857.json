@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8278857",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8278857/",
+    "title": "Disseminated nocardiosis in an immunocompetent patient.",
+    "authors": [
+      "Ndlovu M",
+      "Jeena PM",
+      "Thula SA",
+      "Singh SA",
+      "Masekela R"
+    ],
+    "journal": "African journal of thoracic and critical care medicine",
+    "year": 2019,
+    "doi": "10.7196/AJTCCM.2019.v25i4.026",
+    "pmid": "34286268",
+    "pmcid": "PMC8278857"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Ndlovu M, Jeena PM, Thula SA et al. Disseminated nocardiosis in an immunocompetent patient. African journal of thoracic and critical care medicine. 2019. doi:10.7196/AJTCCM.2019.v25i4.026. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "An 8-year-old female child was referred to Inkosi Albert Luthuli Central Hospital (IALCH) from a provincial hospital with a 4-month history of chronic purulent sputum, severe weight loss and constitutional symptoms. There was no tuberculosis (TB) contact but her 6-year-old brother had similar symptoms. They lived on a farm at Nkonjeni in rural KwaZulu-Natal, South Africa. She was assessed as having pulmonary tuberculosis and commenced on 4-drug anti-tuberculosis therapy (rifampicin/isoniazid/pyrazinamide and ethambutol) at the provincial hospital. The diagnosis of TB was based on the clinical presentation and chest radiology (Fig. 1).",
+    "GeneXpert and TB cultures were negative. The erythrocyte sedimentation rate (ESR) was greater than 140 mm/hr, monocytes 2.56 ×109 /L and the globulin fraction was 37 g/L. Her HIV test was negative.",
+    "After 2 months of TB treatment, the patient deteriorated and presented to the provincial hospital with severe respiratory distress. A chest X-ray showed a right pleural effusion, a thoracentesis yielded pus and an inter-costal chest drain was inserted. She developed respiratory failure, and she was referred to the paediatric intensive care unit (PICU) at IALCH for mechanical ventilation. On examination, she was clinically wasted, weighed 24 kg (z-score between –2 and –3), was in respiratory distress, displaying pallor, clubbing and axillary lymphadenopathy. She had absent breath sounds on the right hemithorax with left-sided crackles. Abdominal examination revealed a 7 cm firm hepatomegaly with 3 cm splenomegaly. She was encephalopathic with meningism. An initial assessment of disseminated TB was made. She was intubated and ventilated. TB treatment was continued, and ethambutol was changed to ethionamide. Meropenem was added to the treatment. An urgent computed tomography (CT) brain scan showed age incongruent cerebral and cerebellar involutional changes with no basal enhancement or hydrocephalus or features of raised intracranial pressure (Fig. 2). Lumbar puncture showed lymphocytes of 28, neutrophils of 12, no erythrocytes, glucose 1.1 mmol/L, protein 2.5 g/L and chloride 122 mmol/L. Admission blood results: white blood cells were 45.3 ×109 /L, with predominant neutrophilia of 35 ×109 /L and monocytes of 4.99 ×109 /L, Platelets were 1169 ×109 /L, ESR >140 mm/hr and procalcitonin 52 ng/dL.",
+    "Gene Xpert and TB culture were negative. A CT chest scan showed destruction of the right lung with bronchiectasis and cavities (Fig. 3)."
+  ],
+  "reveal": [
+    "Endotracheal aspirates and pleural fluid cultured Nocardia spp. sensitive to meropenem and co-trimoxazole. An assessment of disseminated nocardiosis was made. The patient was treated with meropenem and high-dose co-trimoxazole and after 7 days of therapy she showed signs of improvement, was successfully extubated and transferred to the infectious diseases unit to continue with both antibiotics and TB treatment. A month later, she developed generalised tonic-clinic seizures and decreased level of consciousness (Glasgow Coma Scale (GCS) score 7/15) and localising sign of dilated left pupil. She was then re-ventilated and transferred back to PICU. An urgent CT brain showed active tetra-ventricular hydrocephalus with transependymal seepage. An external ventricular drain was inserted by the neurosurgeons; however, the patient continued to deteriorate and demised on the ventilator.",
+    "Her 6-year-old brother was admitted to the infectious diseases unit with a persistent cough with no involvement of the central nervous system. His sputum cultured Norcadia spp. sensitive to imipenem, ceftriaxone and co-trimoxazole. He was treated with ceftriaxone and high-dose cotrimoxazole. He recovered completely and was discharged home."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Nocardiosis"
+    ],
+    "icd10": [
+      "A43"
+    ],
+    "stated": "nocardia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

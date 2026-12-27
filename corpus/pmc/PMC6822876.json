@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6822876",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6822876/",
+    "title": "Sepsis-induced Hyperleukocytosis in a Preterm.",
+    "authors": [
+      "Alatassi EU",
+      "Sukkar M",
+      "Garrada FN"
+    ],
+    "journal": "Cureus",
+    "year": 2019,
+    "doi": "10.7759/cureus.5594",
+    "pmid": "31700707",
+    "pmcid": "PMC6822876"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Alatassi EU, Sukkar M, Garrada FN. Sepsis-induced Hyperleukocytosis in a Preterm. Cureus. 2019. doi:10.7759/cureus.5594. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A preterm male (26 weeks of gestation), born to a 31-year-old middle eastern multigravida mother by normal vaginal delivery, was referred for preterm care on Day 1. The mother had poor antenatal care and had not received antenatal steroids. There was no ABO or Rh incompatibility. On examination, the baby weighed 900 gm and had no obvious dysmorphic feature. He was lethargic, tachypneic, with intercostal retractions.",
+    "Investigations revealed Hb 10.5 g/dl and WBC count 159,000/µL(64% neutrophils). His platelet count was 258,000/µL while C-reactive protein (CRP) was negative. The complete metabolic panel, coagulation studies, and chest X-ray were within normal limits.",
+    "The baby was started on supportive care, fluid, and IV antibiotics (ampicillin+gentamycin). WBC counts were repeated on Day 4 and showed an increasing WBC count (185,500/ µL) with predominant neutrophils. Blood and cerebrospinal fluid (CSF) cultures were taken, and antibiotics were changed empirically to vancomycin and meropenem. The result of blood and CSF cultures came back negative. Peripheral blood smear and bone marrow aspiration were requested; the results were not suggestive of leukemia."
+  ],
+  "reveal": [
+    "Sepsis was presumed clinically to be the promoter of hyperleukocytosis. No source of infection could be identified.",
+    "The patient was closely monitored for intracranial hemorrhage, respiratory failure, hyperuricemia, renal failure, and other known complications of hyperleukocytosis. The WBC counts were closely monitored and repeated every other day; they showed a dramatic reduction within five days of starting vancomycin and meropenem and were eventually 14,700/µL on the 15th day of life. The patient responded well to supportive care and was discharged after 62 days of hospital stay."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Sepsis"
+    ],
+    "icd10": [
+      "A40",
+      "A41"
+    ],
+    "stated": "sepsis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7427037",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7427037/",
+    "title": "Ehrlichiosis-Induced Atrial Flutter: An Unusual Cause of Atrial Flutter.",
+    "authors": [
+      "Kunnumpurath A",
+      "Kamoga GR"
+    ],
+    "journal": "Journal of investigative medicine high impact case reports",
+    "year": 2020,
+    "doi": "10.1177/2324709620950128",
+    "pmid": "32787462",
+    "pmcid": "PMC7427037"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Kunnumpurath A, Kamoga GR. Ehrlichiosis-Induced Atrial Flutter: An Unusual Cause of Atrial Flutter. Journal of investigative medicine high impact case reports. 2020. doi:10.1177/2324709620950128. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 46-year-old Caucasian male from Arkansas with a past medical history of multiple sclerosis, plaque psoriasis presented with generalized weakness of 1 week duration. He also had associated fever and chills for the past day."
+  ],
+  "reveal": [
+    "He did admit to multiple tick bites (2 days ago) from recent travel in Arkansas prior to the symptoms starting. He does not know the duration of tick attachment and did not notice any engorged ticks on removal. On examination, he had a fever of 100.5 °F and a heart rate of 70 beats per minute that was irregularly irregular. Significant laboratory values include a white blood cell count of 4200/µL with 77% neutrophils, platelets of 83 000/µL. Sodium was 131 mEq/L. His BUN (blood urea nitrogen) was 12 mg/dL and creatinine was 1.4 mg/dL. Liver enzymes were within normal limits. Electrocardiogram (EKG) obtained showed variable block atrial flutter with heart rate <100 beats per minute (prior EKG showed normal sinus rhythm; Figure 1). The patient was treated empirically with doxycycline, intravenous fluids, and metoprolol tartrate. E chaffeensis immunoglobulin M (IgM) Ab was positive with titers >1:40 consistent with tick-borne illness due to E Chaffeensis. The patient’s symptoms improved over the next couple of days and eventually discharged. Repeat EKG 1 month later showed normal sinus rhythm (Figure 2)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Ehrlichiosis"
+    ],
+    "icd10": [
+      "A7982"
+    ],
+    "stated": "tick bites",
+    "mesh_major": [
+      "Atrial Flutter",
+      "Ehrlichia chaffeensis",
+      "Ehrlichiosis",
+      "Tick Bites"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

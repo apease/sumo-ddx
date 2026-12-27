@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8597809",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8597809/",
+    "title": "Ocular Neisseria gonorrhea in a patient on immune checkpoint inhibitors.",
+    "authors": [
+      "Sopeyin A",
+      "Park MM",
+      "Pointdujour-Lim R"
+    ],
+    "journal": "Oman journal of ophthalmology",
+    "year": 2021,
+    "doi": "10.4103/ojo.ojo_331_20",
+    "pmid": "34880585",
+    "pmcid": "PMC8597809"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Sopeyin A, Park MM, Pointdujour-Lim R. Ocular Neisseria gonorrhea in a patient on immune checkpoint inhibitors. Oman journal of ophthalmology. 2021. doi:10.4103/ojo.ojo_331_20. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "An 84-year-old man with metastatic cutaneous melanoma of the forearm treated with ICIs: nivolumab, cabiralizumab, and APX005M, developed worsening bilateral mucopurulent discharge over 2 days. He was prescribed ciprofloxacin eye drops in both eyes (OU) and later referred for worsening pain and blurred vision OU. The best-corrected vision was 20/400 right eye (OD) and 20/70 left eye (OS). The baseline vision was 20/70 OD due to a prior central retinal vein occlusion and 20/30 OS. Examination revealed periorbital erythema, eyelid edema, circumferential hemorrhagic chemosis, and copious mucopurulent discharge OU [Figure 1]. Extraocular motility was severely limited OU. Fundus examination revealed dense vitritis OD and was normal OS. B-scan ultrasound confirmed vitritis OD [Figure 2]. Magnetic resonance imaging orbits with contrast showed bilateral postseptal fat stranding consistent with postseptal cellulitis. Gram stain of the mucopurulent discharge showed Gram-negative diplococci."
+  ],
+  "reveal": [
+    "The patient was admitted and treated empirically for Neisseria gonorrhoeae with a 2-week course of intravenous ceftriaxone and systemic azithromycin. Later, cultures confirmed Neisseria gonorrhoeae [Figure 3]. Urine testing for chlamydia and gonorrhea was negative. Within 24 h of systemic treatment, vitritis OD resolved [Figure 4]. Six days after treatment, visual acuity returned to baseline, ocular motility was full, and chemosis completely resolved."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Gonorrhea"
+    ],
+    "icd10": [
+      "A54"
+    ],
+    "stated": "neisseria gonorrhoeae",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10548267",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10548267/",
+    "title": "Case Report: Metagenomic next-generation sequencing applied in diagnosing psittacosis caused by Chlamydia psittaci infection.",
+    "authors": [
+      "Xu W",
+      "Wang Q",
+      "Li L",
+      "Zhu B",
+      "Cai Q",
+      "Yi X",
+      "Fang R",
+      "Wang Q"
+    ],
+    "journal": "Frontiers in cellular and infection microbiology",
+    "year": 2023,
+    "doi": "10.3389/fcimb.2023.1249225",
+    "pmid": "37799338",
+    "pmcid": "PMC10548267"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Xu W, Wang Q, Li L et al. Case Report: Metagenomic next-generation sequencing applied in diagnosing psittacosis caused by Chlamydia psittaci infection. Frontiers in cellular and infection microbiology. 2023. doi:10.3389/fcimb.2023.1249225. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "Case 1: On 3 November 2022, a five years old girl (case 1) who resides in the urban area of Shanghai, east China, developed symptoms of nasal stuffiness and cough, with a body temperature of 37.3°C (Table 1). Then she took azithromycin suspension (1.5g qd po) for three days at home. Until 6 November 2022, the above symptoms were relieved, and her temperature returned to normal. Remitted cough appeared on 15 November 2022 in this patient, with less sputum, and she was admitted to our hospital (Supplementary Table 1). Chest computed tomography (CT) indicated inflammation in the upper and lower lobe of the right lung (Figure 1A). Interviews with the relatives regarding potential risk factors revealed that her family purchased a parrot in the bird and flower market on 24 October 2022, and the parrot died on 9 November 2022. On 15 November 2022, she took azithromycin (0.2g qd po), but no relief was noticed in the cough until the next day.",
+    "On 19 November 2022, her cough continued, so she was hospitalized with a tentative diagnosis of community-acquired pneumonia (suspected C. psittaci infection) for further treatment. Blood routine results revealed abnormal proportions of lymphocytes (51.14%) and neutrophils (39.84%). High CD4+ T cell proportion (50.9%) and a high ratio of CD4 to CD8 (CD4/CD8, 2.06) were also observed (Supplementary Table 1)."
+  ],
+  "reveal": [
+    "On the same day, respiratory pathogens, including the Mycoplasma pneumoniae, Chlamydia pneumoniae, Adenoviridae, Respiratory syncytial virus, Influenza A virus, and Influenza B virus, were detected using an indirect immunofluorescence test. The Influenza B virus antibody IgM test revealed a positive result: 67.84 (+), but no other respiratory pathogen was identified. Classical microbiological culture methods in blood and sputum for other typical bacteria were negative. No mycobacterium tuberculosis was detected. From 19 November 2022, the patient was treated with azithromycin (0.2g ivgtt qd) for three days in the hospital.",
+    "Throat swab-mNGS performed on 22 November 2022 identified sequences of Haemophilus parainfluenzae (242973 reads) and Streptococcus pneumoniae (7459 reads), but no C. psittaci-specific sequence was detected. The online Supplementary Material provided detailed information on sample collection and mNGS procedure (Data Sheet 1). The mNGS data generated in this study have been deposited in the NCBI Sequence Read Archive under BioProject accession number PRJNA951887. Ultimately, the final diagnosis of case 1 was community-acquired pneumonia (suspected psittacosis) accompanied by influenza B virus infection. After then, her cough symptom disappeared, and she was discharged On 24 November 2022. The timelines of contact, disease occurrence and development, and recovery are demonstrated in Table 1. Finally, quantitative real-time PCR (qRT-PCR) performed for C. psittaci detection in her throat swab sample revealed a negative result (Table 2; Figure 2). The online Supplementary Material included detailed information on qRT-PCR test primers, amplification mixture (Supplementary Table 2), and reaction procedure (Supplementary Table 3).",
+    "Case 2: This is case 1’s grandfather, a 57-year-old male, who lived in the same house in the urban area of Shanghai, China, as case 1. At noon on 13 November 2022, the patient felt nausea without apparent cause and experienced a fever (temperature of 39.5°C), nausea, and hypodynamia at night on the same day (Supplementary Table 4). Ibuprofen (0.2g qd po) and cephalosporin (0.2g bid po) were taken for three days while the symptoms were recurrent. He came to a local hospital on 13 November 2022 and was examined by chest CT, which revealed inflammation in the left lower lung (Figure 1B). Anti-infection therapy was adopted by administrating the second-generation cephalosporins (0.25g tid po) for two days. As the condition was not improved, he was admitted to our hospital and hospitalized on 18 November 2022 with a fever (temperature of 39°C), hypodynamia, and sore limbs. The admission examination demonstrated relatively high levels of white blood cells, neutrophil proportion, C-reaction protein, and procalcitonin, high CD4/CD8 (2.46), and significant signs of liver injury (Supplementary Table 4). No respiratory pathogen was identified. Classical microbiological culture methods in blood and sputum for other typical bacteria found none.",
+    "Epidemiological investigation indicated his contact history with the parrot, as in case 1. Consequently, this patient’s bronchoalveolar lavage fluid (BALF) sample was collected and detected by mNGS for etiological diagnosis on 19 November 2022. The online Supplementary Material provided detailed information on sample collection and mNGS procedures (Data Sheet 1). The result obtained on 20 November 2022 reported a reasonably high abundance of C. psittaci genome (58318 reads), with a relative abundance of 86.1% (Table 2) and a coverage rate of 97.20% (Supplementary Figure 1). The results of mNGS were confirmed by performing a qRT-PCR test for C. psittaci, in which a positive outcome was obtained (Table 2; Figure 2). The detected C. psittaci was typed as ST100001 in the Multilocus-sequence typing (MLST) system, a new MLST profile (Supplementary Table 5). The patient was diagnosed with community-acquired pneumonia (C. psittaci infection), hyponatremia, and liver injury and symptomatically treated with piperacillin sodium/tazobactam sodium for injection (4.5g q12h) (day 1-7) combined azithromycin (0.5g ivgtt qd) (day 1) or moxifloxacin (0.4g ivgtt qd) (day 2-7), and glutathione combined magnesium isoglycyrrhizinate injection (day 1-7) for liver protection. Six days later (24 November 2022), he was discharged after returning close to a premorbid condition.",
+    "Case 3: This is a 35-year-old female who is case 1’s mother and lives with the family members. They lived together as a family. In the afternoon of 15 November 2022, she got a fever, and the temperature reached 39.8°C, accompanied by headache, muscular soreness, rigor, hypodynamia, chest stuffiness, and anhelation. No improvement was found after oral administration of Lianhua Qingwen capsule (4 capsules tid) and benorilate tablets (0.5g qd po), so she was admitted to the local hospital on 16 November 2022 (Supplementary Table 6). Chest CT demonstrated inflammation accompanied by partial pleural thickening at the lower lobe of the right lung and calcification at the upper lobe of the right lung (Figure 1C). Her symptoms eased after taking the second-generation cephalosporins (0.25g tid po). However, the fever, headache, hypodynamia, and muscular stiffness recurred on 18 November 2022, which was not improved after administration of Minocycline hydrochloride capsules (200mg qd po).",
+    "On 19 November 2022, she was received as an inpatient in our hospital, tentatively diagnosed with community-acquired pneumonia in the emergency department. Her contact history with the parrot was the same with case 1. Blood routine showed a 15.11% proportion in monocytes. Abnormalities in 56.79mg/L of C-reaction protein level and 3.53mmol/L of K ion concentration were noted. No respiratory pathogen was identified. Classical microbiological culture methods in blood and sputum for other typical bacteria were negative. No mycobacterium tuberculosis was detected. After admission to the hospital, she was treated with moxifloxacin (0.4g ivgtt qd) (day 1) and the fever was kept down on the next day, then the drug was changed into doxycycline (0.1g q12h po) (day 2-5). BALF-mNGS test was conducted in case 3 on 22 November 2022, and C. psittaci (7 reads, 13.58% of relative abundance) was also identified on 24 November. A positive result for C. psittaci was also generated by the qRT-PCR test in her BALF sample (Table 2 and Figure 2). Therefore, the final diagnosis was community-acquired pneumonia (C. psittaci infection), and the above treatment was maintained. On 24 November 2022, she was discharged in good condition.",
+    "Case 4: This patient is case 1’s father, a 34-year-old male, who lives as a family member with the above cases. On 18 November 2022, he developed symptoms of headache and hypodynamia, with a self-detected temperature of 37.2°C (Supplementary Table 7). Blood routine in the emergency department on the same day showed no abnormality. Chest CT showed a slight fibrosis at the middle lobe of the right lung and a minor thickening at the lower bilateral pleura (Figure 1D). From 18 November 2022 to 20 November, minocycline capsules (200mg qd po) were taken. On 21 November 2022, this patient was further examined in blood routine (43% of neutrophils and 46.8% of lymphocyte) and chest CT (no difference was found with the last examination). Doxycycline (0.1g q12h po) replaced minocycline in the following three days, and his symptoms disappeared. On 23 November 2022, sputum-mNGS was performed, but no C. psittaci was detected. No C. psittaci was detected by qRT-PCR test (Table 2 and Figure 2)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Psittacosis"
+    ],
+    "icd10": [
+      "A70"
+    ],
+    "stated": "chlamydia",
+    "mesh_major": [
+      "Psittacosis",
+      "Chlamydophila psittaci"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8511905",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8511905/",
+    "title": "Scarlet fever in an adult patient: A challenging diagnosis in an airway emergency.",
+    "authors": [
+      "Ferreira LCM",
+      "Oliveira A",
+      "Pereira C",
+      "Guedes A",
+      "Assunção JP"
+    ],
+    "journal": "SAGE open medical case reports",
+    "year": 2021,
+    "doi": "10.1177/2050313X211049908",
+    "pmid": "34659770",
+    "pmcid": "PMC8511905"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Ferreira LCM, Oliveira A, Pereira C et al. Scarlet fever in an adult patient: A challenging diagnosis in an airway emergency. SAGE open medical case reports. 2021. doi:10.1177/2050313X211049908. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 44-year-old healthy male patient, presented with fever, myalgias, dry cough, and mild odynophagia. He was self-medicated with over-the-counter medication consisting of an association of acetominophen, brompheniramine, caffeine and ascorbic acid, and levodropropizine.",
+    "Four days later, the patient was admitted to the emergency department presenting pruritic rash on the trunk and groin. After improvement with intramuscular clemastine, he was discharged from the hospital medicated with hydroxyzine. Three days later (7 days after the onset of the symptoms), the patient returned to the emergency department, due to worsening of symptoms, namely, severe odynophagia, generalizes pruritic rash, hoarseness, fever, dyspnea, and dry cough. On clinical inspection, no tonsillar hypertrophy or inflammatory signs of the oral cavity or posterior pharynx were detected and no cervical adenopathies were palpable. The patient was anxious and febrile (38°C), but was hemodynamically stable and had a peripheral oxygen saturation level of 100% without oxygen supplementation. A hypersensitivity reaction was assumed and intramuscular clemastine and intravenous hydrocortisone and lysine acetylsalicylate were administered. The patient was reassessed 2 h later, but maintained dyspnea and presented a more generalized exanthema, associated with fever and a peripheral oxygen saturation level of 100% without oxygen supplementation.",
+    "The laboratory tests revealed neutrophilia without eosinophilia and a protein-chain-reaction of 8.55 mg/dL (N <0.50 mg/dL). The chest X-ray was normal. The diagnosis of a viral infection with bacterial over-infection and associated hypersensitivity reaction was hypothesized and the patient was discharged home medicated with azithromycin, paracetamol, and prednisolone.",
+    "The patient returned 4 h later due to significant worsening of dyspnea and stridor. At this time, pharyngeal edema was noticed. Intramuscular epinephrine (0.5 mg) was immediately administered, as well as intravenous clemastine (2 mg) and hydrocortisone (200 mg). A Venturi face mask was placed, with oxygen at 4 L per minute.",
+    "The Anesthesiology team was contacted for collaboration, due to the eminence of airway obstruction. On our arrival, the patient was terribly anxious, unable to speak, and seated upright. A stridor was audible and, in the imminence of complete airway obstruction, orotracheal intubation was immediately decided. Lidocaine 4% was used to achieve topical anesthesia and 1 mg of intravenous midazolam was administered. Direct laryngoscopy showed innumerous scattered vesicles and exuberant oedema of the oropharyngeal structures, deeming the identification of anatomical structures impossible. Orotracheal intubation was achieved in spontaneous ventilation, at second attempt with a videolaryngoscope and a no. 5 microlaryngeal endotracheal tube (Figure 1).",
+    "A surgical tracheotomy was later performed, to achieve adequate ventilation of the patient and intravenous antibiotic therapy with amoxicillin, clavulanic acid, and clindamycin was started. The patient was admitted to the intensive care unit under sedation with remifentanil and propofol and was mechanical ventilated till 16 h post-operatively."
+  ],
+  "reveal": [
+    "The clinical course, as well as the characteristics and localization of the rash, raised the suspicion of scarlet fever, at the ninth day of clinical symptoms. Blood cultures were performed for aerobic and anaerobic microorganisms and cervical computed tomography (CT) did not show cervical abscess. Despite the clinical criteria score, like Centor Score, was unlikely for streptococci (5%–10%), an oropharyngeal swab was performed and antigen for group A streptococci was positive. The antibiotic therapy was altered to penicillin G.",
+    "The patient progressed favorably, and was discharged from the intensive care unit to the ward on the third day post-tracheotomy. The tracheotomy was closed on the sixteenth day and the patient was discharged home on the nineteenth day."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ScarletFever"
+    ],
+    "icd10": [
+      "A38"
+    ],
+    "stated": "scarlet fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

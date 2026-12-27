@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11776913",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11776913/",
+    "title": "Donovanosis: Case series of a rare entity in the background of declining incidence worldwide.",
+    "authors": [
+      "Sriram CK",
+      "Krishnaram AS"
+    ],
+    "journal": "Indian journal of sexually transmitted diseases and AIDS",
+    "year": 2024,
+    "doi": "10.4103/ijstd.ijstd_105_23",
+    "pmid": "39886234",
+    "pmcid": "PMC11776913"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Sriram CK, Krishnaram AS. Donovanosis: Case series of a rare entity in the background of declining incidence worldwide. Indian journal of sexually transmitted diseases and AIDS. 2024. doi:10.4103/ijstd.ijstd_105_23. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 45-year-old married male, a manual laborer, presented to our outpatient department with complaints of painless and ulcerative lesions over the genitals for the past 4 months. Initially, the lesion was small to start as a papule and gradually increased in size to attain the present size. There was no history of lesions elsewhere in the body. There was a history of frequent bleeding from the lesion after minor trauma. He is oriented heterosexually and had unprotected penovaginal intercourse with a commercial sex worker 6 months ago. His spouse was healthy with no history of similar illness.",
+    "On examination, there were multiple, regular, and well-defined nontender ulcers of varying sizes with exuberant granulation tissue and elevated margin seen over the foreskin [Figure 1a]. There was no urethral discharge on milking. There was bilateral painless and firm inguinal lymphadenopathy. Other areas including the anal and perianal region and systemic examination were normal. Genital examination of his spouse did not reveal any abnormality."
+  ],
+  "reveal": [
+    "Clinically, a diagnosis of donovanosis was entertained and investigations proceeded. Darkfield microscopy from the exudate was performed and negative for Treponema pallidum. Gram staining and Tzanck smear were negative. A crush smear was done on the edge of the ulcer and stained with Giemsa. It revealed pinkish and ovoid bodies containing dark blue nuclei with bipolar condensation lying within the macrophages suggestive of Donovan bodies [Figure 1b]. Serology for HIV 1 and 2, herpes simplex virus (HSV), and venereal disease research laboratory turned out to be nonreactive. A diagnosis of donovanosis without any coinfection was confirmed and he was started on capsules Doxycycline 100 mg twice daily for 21 days. Unfortunately, he did not come for a follow-up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "GranulomaInguinale"
+    ],
+    "icd10": [
+      "A58"
+    ],
+    "stated": "donovanosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

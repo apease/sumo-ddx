@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8493987",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8493987/",
+    "title": "A child with a rare presentation of ocular bartonellosis.",
+    "authors": [
+      "Shariffudin NS",
+      "Min TW",
+      "Adnan A",
+      "Hashim H",
+      "Teo KSS"
+    ],
+    "journal": "Taiwan journal of ophthalmology",
+    "year": 2021,
+    "doi": "10.4103/tjo.tjo_29_20",
+    "pmid": "34703746",
+    "pmcid": "PMC8493987"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Shariffudin NS, Min TW, Adnan A et al. A child with a rare presentation of ocular bartonellosis. Taiwan journal of ophthalmology. 2021. doi:10.4103/tjo.tjo_29_20. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 6-year-old boy with no underlying illness was referred for bilateral painless blurred vision of 2 weeks duration which was incidentally picked up during routine eye screening by an optometrist. It was not associated with eye redness or discharge. He had an episode of fever about a month before the onset of the ocular symptoms which resolved with oral antibiotics. He had numerous contacts with stray cats outside the house compound but denied any injuries caused by the cats during those encounters. He also had positive contact with a TB patient who was his maternal grandfather; he was diagnosed with PTB <3 years ago and had completed anti-TB treatment. The boy had completed his immunization (including Bacille Calmette-Guerin vaccination) up to his age.",
+    "Upon general examination, the patient was of medium build, afebrile with no palpable lymph nodes. There was no evidence of any scratch or bite marks. Ocular examination revealed best-corrected visual acuity (BCVA) for right eye was 20/200 and left eye was 20/120. Pupils were equal, round, and reactive. Anterior segment examination was unremarkable. Dilated bilateral fundus examination showed bilateral optic disc swelling with dense peripapillary retinochoroiditis and the lesion extensively involved posterior pole to mid peripheral retina [Figure 1]. The retina appeared thickened and edematous. On examination, no vitritis or periphlebitis seen. Optical coherence tomography (OCT) revealed bilateral diffuse retinal thickening of the macula with intraretinal fluid and central cystoid changes [Figure 2a].",
+    "Fluorescein angiogram showed bilateral hot discs with angiographic cystoid macular edema and vasculitis in all quadrants of the retina. There were also the areas of nonperfusion at the peripheral retina in both eyes, which was more widespread in the left eye [Figure 3].",
+    "Mantoux test was negative, and chest X-ray was unremarkable. Full blood count, renal profile, and liver function tests were normal. Infective screening for syphilis, leptospirosis, melioidosis, and toxoplasmosis was all negative.",
+    "The patient was initially treated as presumed ocular TB based on clinical presentation and history of exposure to a PTB patient. In contrast, his TB workup was negative. He was referred to pediatric team for co-management of TB and was started on anti-TB medications consisting of oral isoniazid 150 mg once daily (OD), rifampicin 200 mg OD, pyrazinamide 500 mg OD, and pyridoxine 5 mg OD. Indirect laser panretinal photocoagulation to the nonperfused retina was performed under general anesthesia. In view of severe diffuse macular edema, oral prednisolone (1 mg/kg) was also instituted. He developed side effects (deranged liver function test) during the initial course of anti-TB therapy; thus, treatment was withheld by pediatrician."
+  ],
+  "reveal": [
+    "Incidentally, it was at this time that Bartonella serology testing by immunofluorescence assay came back positive with immunoglobulin (Ig) M titers more than 1:24 and IgG titers more than 1:128. Hence, the child was treated for ocular bartonellosis and started on intravenous ceftriaxone 375 mg twice daily (BD) (50 mg/kg/day), completed for 10 days and continued with syrup co-trimoxazole 66 mg BD (4 mg/kg) for 6 weeks and tapering dose of oral prednisolone. His blood pressure and blood sugar were normal. Visual acuity showed improvement in both eyes. Right eye BCVA was 20/80 (from 20/200) and left eye was 20/70 (from 20/120). The peripapillary retinitis and retinochoroiditis in both eyes gradually regressed [Figure 4]. On follow-up, OCT showed marked reduction of intraretinal fluid and foveal thickening [Figure 2b]. At present, the cystoid macular edema was very much reduced but not completely resolved due to its chronicity."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bartonellosis"
+    ],
+    "icd10": [
+      "A44"
+    ],
+    "stated": "bartonella",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

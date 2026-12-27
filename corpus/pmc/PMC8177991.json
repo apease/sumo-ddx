@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8177991",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8177991/",
+    "title": "Q Fever Endocarditis in Northeast Iran.",
+    "authors": [
+      "Heydari AA",
+      "Mostafavi E",
+      "Heidari M",
+      "Latifian M",
+      "Esmaeili S"
+    ],
+    "journal": "Case reports in infectious diseases",
+    "year": 2021,
+    "doi": "10.1155/2021/5519164",
+    "pmid": "34136293",
+    "pmcid": "PMC8177991"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Heydari AA, Mostafavi E, Heidari M et al. Q Fever Endocarditis in Northeast Iran. Case reports in infectious diseases. 2021. doi:10.1155/2021/5519164. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The patient was a 60-year-old male farmer and rancher who lived in the rural region of Chenaran County in Khorasan Razavi province (northeast Iran). The patient had a history of direct contact with domestic animals such as sheep and goats. On 21 March 2018, his symptoms were started with mild fever (which had no specific pattern) and severe night sweats. Also, chills, weakness, lethargy, and fatigue were gradually added to the clinical symptoms. During the next five months, he was referred to different physicians for treatment, but the patient's condition did not improve.",
+    "The patient was hospitalized on 8 July 2018, with a complaint of fever, severe night sweats, weakness, lethargy, severe fatigue, severe anorexia, and weight loss (4.5 kg during the last five months). The patient had no history of immune deficiency. At the initial examination, SpO2, temperature, and blood pressure were 94%, 38°C, and 130/80 mmHg, respectively. In the cardiac examination, there was a systolic murmur (grade: 3/6), the heart rhythm was irregular, and the pulses were full, symmetrical, and irregular. No fingertip cyanosis and clubbing were observed. No abnormalities were reported on abdominal examination.",
+    "Liver enzyme tests, electrolytes, blood urea nitrogen, and creatinine were normal. Other tests were performed to monitor the patient symptoms, including urine test, coagulation test, and rheumatoid test, all of which were reported to be normal. WBC count (8000 cells/μl), platelet, hemoglobin level, and erythrocyte sedimentation rate (24 mm/h) were normal, but the C-reactive protein level was increased (32.3 mg/dl).",
+    "Increased vascular marking was evident on chest radiographs. Otherwise, it was normal. On echocardiography performed for the patient, the right and left ventricles were enlarged, and a highly mobile and hypovascular mass with 1∗7∗9 mm size was reported to be attached to the atrial side of the mitral valve. According to clinical and paraclinical and echocardiographic findings, the probable diagnosis of endocarditis was suggested for the patient. Blood cultures were negative several consecutive times, and the results of serological and culture tests for brucellosis were negative."
+  ],
+  "reveal": [
+    "Finally, due to the clinical course of the disease and the negative results of blood cultures, attention was drawn to culture-negative endocarditis, especially Q fever. In order to confirm the diagnosis of Q fever, blood and serum samples of the patient were sent to the National Reference Laboratory of Q Fever in Pasteur Institute of Iran, and serological and molecular tests were requested.",
+    "PCR was negative for the detection of C. burnetii in the blood sample. Phase I and II IgG antibodies against C. burnetii were evaluated by the indirect immunofluorescent assay (IFA) (Focus Diagnostics, Cypress, CA, USA), and antibody titers of IgG phase I and II against C. burnetii were 1 : 16384 and 1 : 2048, respectively. According to these results, Q fever endocarditis was considered to be the final diagnosis.",
+    "From the time of hospitalization until the time of suspected culture-negative endocarditis, the patient was treated with ceftriaxone 1 gr/day. Afterwards, due to the probable diagnosis of culture-negative endocarditis, the previous drug was changed to ciprofloxacin (400 mg twice daily), ampicillin-sulbactam (3 gr every 6 hours), and gentamicin (240 mg/daily). After the confirmation of Q fever endocarditis, doxycycline (100 mg/ twice daily) and hydroxychloroquine (200 mg every 8 hours) were prescribed for 18 months. According to the echocardiographic findings and in consultation with the cardiac surgery team, the patient became a candidate for angiography and mitral valve repair, but the patient refused surgery. The patient was also visited every three months for 8 months and was found to be well and satisfied over the follow-up period. After that, the patient did not continue the regular contact with us."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "QFever"
+    ],
+    "icd10": [
+      "A78"
+    ],
+    "stated": "q fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

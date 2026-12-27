@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10512765",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10512765/",
+    "title": "The Uneventful Use of Modern-Day Anesthetic Drugs in Post-polio Paralytic Patients: A Report of Three Cases.",
+    "authors": [
+      "Poonuraparampil JA",
+      "Karim HMR",
+      "Nayak P",
+      "Vijapurkar S",
+      "Sandeep G"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.43913",
+    "pmid": "37746429",
+    "pmcid": "PMC10512765"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Poonuraparampil JA, Karim HMR, Nayak P et al. The Uneventful Use of Modern-Day Anesthetic Drugs in Post-polio Paralytic Patients: A Report of Three Cases. Cureus. 2023. doi:10.7759/cureus.43913. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "Case I",
+    "A 37-year-old male, approximately 50 kg, was diagnosed with a fracture mid-shaft of the right femur following a road traffic accident (RTA) and planned for open reduction and internal fixation (ORIF) with titanium elastic nailing system (TENS). The patient had no history of head injury, nausea, vomiting, loss of consciousness, seizure, and ear, nose, and throat bleeding. No other injury or symptoms suggestive of respiratory or cardiac illness were noted."
+  ],
+  "reveal": [
+    "He gave a history of bilateral poliotic lower limbs with flexion contracture of the bilateral knee and hand-knee gait for 35 years. His Glasgow Coma Scale (GCS) was 15/15, heart rate (HR) was 90/minute, blood pressure (BP) was 134/80 mmHg, and respiratory rate (RR) was 18/minute. The bilateral knee had flexion contracture of approximately 90 degrees; muscle wasting and rigidity were present in both lower limbs. The right lower limb had a foot drop with an ankle power of 0/5. The left lower limb's ankle power was 1/5. Knee and hip power and deep tendon reflex (DTR) of the right lower limb could not be examined due to fracture, while DTR of the left lower limb's knee and ankle reflex was normal. The right lower limb had a loss of fine touch sensation. Airway examination did not predict anticipated difficulty. The spine was scoliotic of >50-degree Cobb's angle over (lumbar) L1-L3 levels with a tuft of hair on the skin at that area. Laboratory tests were within normal limits. Chest X-ray revealed scoliosis and within-normal-limit lung fields.",
+    "With informed consent, the patient was taken for surgery under GA. Following three minutes of preoxygenation, GA was induced with intravenous (IV) fentanyl 100 mcg and propofol 100 mg; 30 mg rocuronium IV was used as a muscle relaxant; the train of four (TOF) became zero at 220 seconds. At the same time, an age-adjusted minimum alveolar concentration (MACage) of 0.8 was achieved with 1:1 oxygen and nitrous oxide and 6% desflurane dial settings. Then, a classic laryngeal mask airway (LMA) of size 4 was inserted and secured, and volume control ventilation was initiated with a tidal volume of 400 mL, fraction of inspired oxygen (FiO2) of 50%, fresh gas flow of 800 mL/minute, RR of 12/minute, and positive end-expiratory pressure of 5 cmH2O. GA was maintained with 1:1 oxygen and nitrous oxide and titrated desflurane to maintain MAC of 0.8-1; rocuronium supplementation was TOF-guided. The patient was already on Ringer's lactate (RL) infusion, starting in the preoperative period, and has received 500 mL until the induction. The surgery lasted for two hours. IV RL 500 mL was intraoperatively administered for compensating blood loss of 150 mL, and urine output was 65 mL. Paracetamol 1 g and ondansetron 4 mg IV were also administered. At the end of the surgery, neuromuscular blockade was reversed with neostigmine 2.5 mg, and glycopyrrolate 0.4 mg IV was administered at TOF count 3 and was extubated (LMA removed) successfully without any complication or delay in recovery (Figure 1). His postanesthesia care unit (PACU) stay was one hour, and the ward stay was uneventful until discharge.",
+    "Case II",
+    "A 36-year-old male, 59 kg, was planned for transurethral incision of the prostate (TUIP). He suffered from poliomyelitis at the age of two years and developed progressive wasting and deformity of the right lower limb, including the foot. He could still walk without support and discomfort and perform daily activities independently. He had no other medical, surgical, or allergy-related co-morbidities or symptoms suggestive of cardiorespiratory illness. His HR was 75/minute, BP was 120/70 mmHg, and RR was 14/minute. Muscle wasting and foot drop were noted in the right lower limb; ankle power was 2/5. Sensations and DTR of the lower limbs were normal; anticipated airway difficulty was absent. Spine examination and an X-ray revealed mild scoliosis over L1-L4 levels; laboratory tests were within normal limits.",
+    "With informed consent, SAB was performed in the sitting position, using a 25-gauge Quincke needle via midline approach at the L3-L4 levels. Hyperbaric 0.5% bupivacaine 2.6 mL with fentanyl 25 mcg as adjuvant was injected intrathecally. The patient was made supine immediately, and the table was kept neutral; sensory and motor blockades were achieved within seven minutes. Intraoperative vitals remained within 20% of baseline. The patient received IV Ringer's lactate 200 mL as co-loading and 100 mL/hour as maintenance. The surgery lasted for 45 minutes. He was observed in the PACU; no surgical or anesthesia-related adverse events were noted. One hour into the PACU, the modified Bromage scale was grade 1, and he was shifted to the ward. Postoperative analgesia was maintained with IV paracetamol 1 g thrice a day for the first 24 hours and then converted to tablet paracetamol and discharged without complication.",
+    "Case III",
+    "A 36-year-old male, 54 kg, had a fall and sustained a fracture of the right distal supracondylar femur, inferior pole patella, and distal end of the left radius; ORIF of the distal right femur was planned. No history and clinical findings suggestive of head or other vital structure injuries were noted. He had no allergy to known drugs or medical and surgical co-morbidities. He suffered from polio in childhood, which resulted in right lower limb wasting and flexion contracture of 10 degrees at the knee, and he could walk only with support. Symptoms and signs of cardiorespiratory illness were absent; HR was 77 per minute, BP was 130/90 mmHg, RR was 16 per minute, and oxygen saturation (SpO2) was 98% on room air. Right lower limb foot drop was present; motor power could not be tested due to fracture, but sensations were intact. Airway examination and laboratory test reports were within normal limits.",
+    "With informed consent, he was taken up for surgery under SAB performed in the sitting position using a 24-gauge Quincke needle via midline approach at L3-L4 levels; hyperbaric 0.5% bupivacaine 3 mL was administered. The patient was made supine immediately, and the table was positioned at neutral; adequate sensory and motor blockades were achieved within four minutes. Intraoperatively, the patient had a fall of HR to 55 per minute but did not require any pharmacological intervention; blood pressure remained within a 20% fall from baseline. The patient received IV Ringer's lactate 250 mL as co-loading and 100 mL/hour as maintenance. The patient also received RL for blood losses at a rate of three times, and RL of nearly 900 mL was also infused. The surgery lasted for 120 minutes. He was observed in the PACU; no surgical or anesthesia-related adverse events were noted. One hour into the PACU, the modified Bromage scale was grade 1, and he was shifted to the ward. Postoperative analgesia was maintained with IV paracetamol 1 g thrice a day and IV tramadol 50 mg as and when required at pain score of >3 on a 0-10 rating scale for the first 24 hours and then converted to tablet paracetamol. He had no anesthesia-related complications until discharged from the hospital."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Poliomyelitis"
+    ],
+    "icd10": [
+      "A80"
+    ],
+    "stated": "polio",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

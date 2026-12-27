@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10368958",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10368958/",
+    "title": "Recurrent Genital Herpes Triggering Ulcerative Pyoderma Gangrenosum.",
+    "authors": [
+      "Deoghare S",
+      "Gupta S",
+      "Pol D",
+      "Masare A",
+      "Kumar A"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.40953",
+    "pmid": "37503492",
+    "pmcid": "PMC10368958"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Deoghare S, Gupta S, Pol D et al. Recurrent Genital Herpes Triggering Ulcerative Pyoderma Gangrenosum. Cureus. 2023. doi:10.7759/cureus.40953. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 33-year-old married woman, with no history of high-risk sexual behavior and one sexually active partner (her husband), presented with complaints of multiple painful raw areas over her genitals for six weeks. She gave a history of multiple yellowish-raised lesions on the groin that formed raw areas within three to four days and were associated with severe pain.",
+    "On examination, three well-defined shallow ulcers with violaceous margins and granulation tissue at the base were present, one on the mons pubis and two on the vulva (Figure 1).",
+    "Histopathological examination showed a dense perivascular neutrophilic infiltrate (Figure 2).",
+    "Hematological and biochemical investigations were within normal limits, and pus cultures showed no growth. Viral markers were non-reactive. On the basis of Delphi criteria, a diagnosis of genital ulcerative PG was made .",
+    "The patient's initial treatment was intra-lesional triamcinolone acetate, administered once every three weeks and three times in total. While on treatment, she complained of an increase in burning and pain that aggravated with menstruation for two months. She was then started on oral cyclosporine 100 mg twice daily and topical tacrolimus 0.1% ointment twice daily. But even after this, the monthly aggravation continued, even after the initial response to the treatment."
+  ],
+  "reveal": [
+    "The patient was then diagnosed with genital herpes triggering before the onset of menses. This was treated initially with episodic treatment with oral acyclovir 400 mg thrice a day for five days. This was done for two months. After observing a favorable response to this treatment, the patient was shifted to a suppressive dose of oral acyclovir 400mg twice a day, along with continued oral cyclosporine and topical tacrolimus. The patient responded to this treatment (Figure 3). The herpes simplex virus 2 (HSV-2) IgG was found to be elevated."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "GenitalHerpes"
+    ],
+    "icd10": [
+      "A60"
+    ],
+    "stated": "genital herpes",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

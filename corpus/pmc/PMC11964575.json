@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11964575",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11964575/",
+    "title": "Localized Leg Erythema as the Primary Symptom of Scarlet Fever: An Atypical Presentation.",
+    "authors": [
+      "Ito Y"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.79983",
+    "pmid": "40177453",
+    "pmcid": "PMC11964575"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Ito Y. Localized Leg Erythema as the Primary Symptom of Scarlet Fever: An Atypical Presentation. Cureus. 2025. doi:10.7759/cureus.79983. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A seven-year-old boy presented to our department with leg rashes. On the day of the visit, he complained of mild pruritic rashes on both legs. He reported no prodrome symptoms, including fever and sore throat. Upon presentation, he appeared well and medically stable, with no other symptoms such as sore throat, fever, malaise, or respiratory symptoms. Physical examination revealed no fever on palpation and revealed multiple erythematous macules, measuring 5-10 mm in size, on the front of the left lower leg and bilateral dorsal surfaces of the feet, which blanched on palpation (Figure 1). The soles were spared, with no visible rash in these areas. No other skin abnormalities were observed, including on the face, neck, chest, or upper extremities. A review of systems revealed pharyngeal erythema: painless, pale erythema of the soft palate without petechiae, vesicles, or ulcers. There were no additional findings, such as a red or white strawberry tongue, tonsillitis, or cervical lymphadenopathy.",
+    "A consultation with pediatrics indicated that the rash characteristics were nonspecific, and initially, a viral-induced exanthema was considered."
+  ],
+  "reveal": [
+    "However, due to the outbreak of Streptococcus pyogenes infections in the surrounding area, it was recommended to rule out streptococcal infection despite the atypical distribution of the rash for scarlet fever. Further history-taking from his parent revealed an outbreak of streptococcal pharyngitis at his daycare center, and the rapid pharyngeal streptococcal antigen test yielded a positive result. There was no history of exposure to other bacterial or viral infections. Based on these findings, and excluding other diseases, a diagnosis of scarlet fever was made. Due to a penicillin shortage, he was treated with cefditoren pivoxil 100 mg twice daily (9 mg/kg/day), leading to an improvement in pruritus and rash. After seven days of treatment, his symptoms resolved completely, and no additional symptoms, including fever, malaise, sore throat, or new rashes, were reported during the treatment period."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ScarletFever"
+    ],
+    "icd10": [
+      "A38"
+    ],
+    "stated": "streptococcus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

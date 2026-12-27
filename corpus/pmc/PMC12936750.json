@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12936750",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12936750/",
+    "title": "Subacute sclerosing panencephalitis in a child six years after measles infection.",
+    "authors": [
+      "Le Feur L",
+      "Henry S",
+      "Jeziorski E",
+      "Dina J",
+      "Piarroux J",
+      "Meyer P",
+      "Foulongne V"
+    ],
+    "journal": "IDCases",
+    "year": 2026,
+    "doi": "10.1016/j.idcr.2026.e02528",
+    "pmid": "41767720",
+    "pmcid": "PMC12936750"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Le Feur L, Henry S, Jeziorski E et al. Subacute sclerosing panencephalitis in a child six years after measles infection. IDCases. 2026. doi:10.1016/j.idcr.2026.e02528. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "An 8-year-old boy was brought to the emergency department for evaluation of brief episodes of impaired awareness and spasms involving the lower limbs. These events occurred without any recent trauma, fever, vomiting, or diarrhea episodes, and with a preserved general condition. He was subsequently admitted to the pediatric neurology department for suspected epilepsy associated with focal seizures. During the initial medical history, no significant personal medical background was identified, and the family reported no consanguinity either. However, there was a family history of a single febrile seizure in the father at the age of 18, and a case of generalized epilepsy in a distant cousin.",
+    "Upon admission, the patient was experiencing myoclonic status epilepticus and/or brief spasms despite triple antiepileptic therapy with vigabatrin, levetiracetam, and topiramate. Clinical examination revealed loss of muscle tone and disorientation in time and space. An awake electroencephalogram (EEG) (Fig. 1). Showed a poorly organized background for the patient's age, with diffuse fast rhythms and slow waves in the right posterior region. Numerous myoclonic spasms were recorded on video and electromyography (EMG), sometimes preceding a burst of abnormalities on the EEG. Brain magnetic resonance imaging (MRI) (Fig. 2) revealed FLAIR hyperintensities in the cortico-subcortical regions of the right central area, right trigone, and right temporal and occipital lobes. Additional cortical hyperintensities were suspected in the frontal convexities and anterior temporal lobes bilaterally.",
+    "An intravenous loading dose of clonazepam at 0.015 mg/kg was administered, followed by maintenance therapy via continuous perfusion, then oral administration. Simultaneously, intravenous methylprednisolone pulses were given at 20 mg/kg for 3 days, and lacosamide was introduced, resulting in a reduction of seizure frequency.",
+    "Given the neurological presentation, EEG findings (Fig. 1), and MRI abnormalities (Fig. 2), the case was reviewed during a national epilepsy multidisciplinary team meeting."
+  ],
+  "reveal": [
+    "The differential diagnoses considered included autoimmune disease, metabolic disorder, and SSPE secondary to measles infection.",
+    "Plasma amino acid chromatography did not reveal evidence of a metabolic disorder. Testing for anti-neutrophil cytoplasmic antibody (ANCA), onconeural, anti-NMDA, anti-MOG, and anti-ganglioside antibodies were negative, providing no support for a diagnosis of autoimmune neurological disease. The patient’s serologies for CMV, EBV, VZV, and HSV were consistent with past infections. However, in the evaluation for an inflammatory condition, IgG and albumin levels were measured in both serum and cerebrospinal fluid (CSF), resulting in a total Link index of 2.65 (reference range < 0.7). A Link index (with a normal albumin quotient) greater than 0.7 is considered indicative of intrathecal immunoglobulin synthesis , which was the case in our patient. This synthesis suggests a state of systemic hyperimmunization that may be associated with multiple sclerosis, a chronic inflammatory, infectious, post-infectious, or neoplastic disease of the central nervous system.",
+    "Further discussion with the parents revealed that the patient had contracted measles at the age of two, despite being unvaccinated or having received at most a single dose of the vaccine. The mention of the infectious episode was indeed found in his medical records, but no evidence of a vaccine dose being administered was found. A lumbar puncture was performed, showing a CSF cell count of 6 cells/mm³ , and PCR testing for viral pathogens: CMV (BeGenius CMV ELITe MGB, ELITech), HSV, VZV (RealStar alpha Herpesvirus, Altona), and Enterovirus (Bosphore ADEP Panel Kit, Anatolia Geneworks) was negative. Automated chemiluminescence immunoassay was carried out with Liaison XL (Diasorin) to measure IgG antibodies directed against the measles virus in both CSF and serum. Serum and CSF samples IgG dosages were highly positive with furthermore a link index > 3, suggestive for an intrathecal focalization of immunoglobulin secretion. The samples were subsequently sent to the French National Reference Center for Measles for confirmation. The results, showing a CSF/serum relative quotient (CSQrel) of 17.010 (>1.5) according to the Euroimmun test instruction (EUROIMMUN-Software-EUROLabCSF indd), indicate intrathecal synthesis of measles-specific immunoglobulins, consistent with a diagnosis of subacute sclerosing panencephalitis. The patient did not receive any immunoglobulin administration before the measurements.",
+    "Following consultation with infectious disease and immunology specialists, as well as a national multidisciplinary case review, a treatment was initiated, consisting of lamivudine 10 mg/kg/day, isoprinosine 50 mg/kg/day, and Beresmi (ropeinterferon alfa-2b) 210 μg every two weeks. A ketogenic diet was also implemented as an adjunctive therapy to limit neuronal hyperstimulation. Despite these interventions, the child's condition continued to deteriorate over the following weeks, requiring the placement of a nasogastric feeding tube and an implantable port-a-cath. Lamivudine and Beresmi were discontinued due to multiple adverse effects. An anticonvulsant treatment including valproic acid, clonazepam, and piracetam was initiated, allowing for better tolerance of the frequent daily myoclonic seizures that persisted.",
+    "The patient was subsequently transferred to a pediatric rehabilitation institute. To date, the patient has developed severe disabilities with mixed spastic quadriparesis requiring botulinum toxin injections. The other clinical conditions also included dystonic-dyskinetic movements, daily seizures, loss of language and head control, and both urinary and fecal incontinence. He also presents with severe intellectual disability, posterior sialorrhea, and need for assistance with all activities of daily living."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SubacuteSclerosingPanencephalitis"
+    ],
+    "icd10": [
+      "A811"
+    ],
+    "stated": "measles",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4323985",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4323985/",
+    "title": "Cerebral nocardiosis.",
+    "authors": [
+      "Baldawa S",
+      "Nayak N",
+      "Kukreja S",
+      "D'souza D",
+      "Diyora B",
+      "Sharma A"
+    ],
+    "journal": "Asian journal of neurosurgery",
+    "year": 2014,
+    "doi": "10.4103/1793-5482.146661",
+    "pmid": "25685238",
+    "pmcid": "PMC4323985"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Baldawa S, Nayak N, Kukreja S et al. Cerebral nocardiosis. Asian journal of neurosurgery. 2014. doi:10.4103/1793-5482.146661. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 20-year-old female presented with gradual onset progressive weakness in her right upper and lower limbs of 3 weeks duration. She also had persistent holocranial headache associated with multiple episodes of vomiting since 1-week. She did not have convulsions or fever during the course of her illness. Three months prior to the onset of the present illness, she was diagnosed to have pulmonary tuberculosis and was on intensive regimen of antituberculous therapy (Isoniazid, Rifampcin, Ethambutol and Pyrizinamide). On clinical examination, her pulse was 56/min. She had bilateral sixth nerve palsy and right upper motor neuron facial palsy. Her fundus examination revealed gross papilledema. She had right spastic hemiparesis with power grade 3/5 and 2/5 in upper and lower limbs respectively. Right plantar response was extensor. Magnetic resonance imaging (MRI) of the brain revealed multiple mutiloculated lesions in the left medial frontal lobe. Largest of the lesions measured 4 cm in diameter with multiple smaller lesions located posteriorly. The lesions demonstrated central hypointense signals on T1-weighted imaging (T1-WI) with corresponding hyperintense signals on T2-WI [Figure 1a and 1b]. The peripheral rim revealed isointense signals on T1-WI and hypointense signals on T2-WI [Figure 1a and 1b]. On gadolinium contrast administration, thick, smooth enhancement of the peripheral rim was noted [Figure 1c and 1d]. Diffusion-weighted imaging revealed hyperintense signal within the lesions [Figure 2a] with corresponding apparent diffusion coefficient revealing hypointense signals [Figure 2b] suggestive of restricted diffusion. Fluid attenuated inversion recovery sequence revealed hyperintense signals adjacent to the lesions suggestive of vasogenic edema [Figure 2c]. Chest ray revealed right apical infiltrates. Laboratory workup showed the leucocytosis (white blood cell 13000/cmm) and elevated sedimentation rate (70 mm/h in first 1 h). The presumptive imaging diagnosis was multiple tubercular abscesses. At surgery multiloculated, thick walled abscess was encountered in the left medial frontal region. Aspiration of the largest abscess cavity revealed non-foul smelling pus. Total excision of the abscess was performed. Aspirated pus was sent for g stain, aerobic, anaerobic and tubercular bacilli culture. Examination of pus smear revealed g positive branching filaments."
+  ],
+  "reveal": [
+    "The bacilli were partially acid alcohol fast suggestive of Nocardia species [Figure 3a]. Growth was obtained on blood agar and Lowenstein Jensen media after 96 h of incubation [Figure 3b]. Smears from culture also revealed g positive filaments which were partially acid fast. Biochemical reactions were performed which revealed catalase positive, urease positive, oxidase test negative and reduction of nitrates to nitrites. Blood culture remained sterile. Sputum culture did not reveal growth of Nocardia or tuberculous bacilli. Postoperatively, she received broad spectrum empirical antibiotic therapy and antituberculous drugs until culture reports were available. Following the growth of Nocardia on culture, she was started on trimethoprim/sulphamethoxazole (TMP/SMX) (960/4800 mg) daily. In the postoperative period, her right hemiparesis improved to grade 4/5 power. On Follow up at 3 months, her bilateral sixth nerve palsy had resolved partially and she was independent for her daily activities. MRI of the brain performed at 6 months did not show any signs of relapse [Figure 4a and b] following which TMP/SMZ was discontinued."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Nocardiosis"
+    ],
+    "icd10": [
+      "A43"
+    ],
+    "stated": "nocardia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11060014",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11060014/",
+    "title": "An Abnormal Presentation of Rocky Mountain Spotted Fever: A Case Report.",
+    "authors": [
+      "Nelson JJ",
+      "Buchmiller K",
+      "Valentine MJ",
+      "Lakshmanan K",
+      "Kayastha A",
+      "Dhingra JS",
+      "Fisher RG",
+      "Parry CA",
+      "Konrad AK",
+      "Mughal A",
+      "Kirila CE"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.57319",
+    "pmid": "38690503",
+    "pmcid": "PMC11060014"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Nelson JJ, Buchmiller K, Valentine MJ et al. An Abnormal Presentation of Rocky Mountain Spotted Fever: A Case Report. Cureus. 2024. doi:10.7759/cureus.57319. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 29-year-old male presented to the emergency department with altered mental status and a hypertensive crisis, with an upper limit blood pressure recording at 218/80 mmHg. Concerns were raised by his family regarding recent changes in behavior over the past week, as the patient often repeated himself, stating, \"I just don't feel like myself.\" The patient is employed as a mailman in a rural area with exposure to tall, weed-like grass and low, overhanging tree branches. Upon questioning, he did not recall any insect bites, skin rash, or subjective fever. No ticks or tick bites were observed. Common symptoms of meningitis or encephalitis, including neck stiffness, photosensitivity, and noise sensitivity, were absent. The neurological examination was unremarkable, and a neurology consultation yielded no significant findings. Head CT, head and neck CTA, CXR, brain MRI, urinalysis, and acute meningitis panel were noncontributory. Positive laboratory findings included a leukocytosis with a WBC count of 14.9 × 109/L (normal WBC reference range: 4.5 × 109/L to 10.1 × 109/L), and cerebrospinal fluid (CSF) revealed 102 red blood cells in a colorless fluid. Due to the elevated blood pressure, the patient was promptly given hydralazine to mitigate cardiovascular risk and end-organ damage. The differential diagnosis consisted of metabolic encephalopathy, sepsis, hypoxic conditions, and infectious etiology. Given the acuity of the patient's symptoms in the context of his occupation and environmental exposure, an infectious etiology was suspected. Empirical antibiotic therapy consisting of 1 g/50 ml of intravenous (IV) ceftriaxone was begun based on infectious disease recommendations. Subsequently, the patient was admitted for further observation and management.",
+    "During hospitalization, serial monitoring of leukocyte counts revealed fluctuating values coinciding with gradual improvement. His initial WBC count decreased to 12.2 × 109/L, increased to 12.4 × 109/L, and then decreased to 10.7 × 109/L on days 1, 2, and 3, respectively. His altered mental status continually improved each day.",
+    "Infectious disease was consulted again on day 1 of observation and recommended administering an extra intramuscular injection of ceftriaxone. On the third day of observation, the patient reported a tick crawling over his left hand. With this new information, titers for tick-borne illnesses were ordered. Titers for Lyme disease, Ehrlichia, and Babesia microti returned negative."
+  ],
+  "reveal": [
+    "However, IgM titers for RMSF from Rickettsia rickettsii were positive. After patient stabilization and the return of WBCs to normal range, the patient was discharged with instructions to take two 100 mg doxycycline tablets per day for seven days and to follow up with his primary care provider. A hospital course timeline is found in Figure 1."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RockyMountainSpottedFever"
+    ],
+    "icd10": [
+      "A770"
+    ],
+    "stated": "rickettsia rickettsii",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

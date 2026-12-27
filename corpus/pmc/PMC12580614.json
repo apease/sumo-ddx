@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12580614",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12580614/",
+    "title": "Hemopericardium Following Norovirus Gastroenteritis in a Child: An Uncommon Presentation.",
+    "authors": [
+      "Hamed M",
+      "Karuppaswamy V"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.93767",
+    "pmid": "41189868",
+    "pmcid": "PMC12580614"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Hamed M, Karuppaswamy V. Hemopericardium Following Norovirus Gastroenteritis in a Child: An Uncommon Presentation. Cureus. 2025. doi:10.7759/cureus.93767. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 20‑month‑old previously healthy boy was brought to the emergency department with respiratory distress, fatigue, and reduced oral intake. Two weeks earlier, he had experienced an episode of acute viral gastroenteritis with vomiting, watery diarrhea, and fever, which resolved spontaneously. There was no history of trauma, bleeding disorders, or anticoagulant use.",
+    "On examination, he appeared pale and tachypneic with subcostal retractions. His vital signs were: heart rate (HR) 145/min, blood pressure (BP) 106/75 mmHg, respiratory rate (RR) 47/min, temperature 36.5°C, and peripheral oxygen saturation (SpO₂) 95% on room air (Table 1). Jugular venous distension and muffled heart sounds were noted, while the lungs were clear and the abdominal examination was unremarkable.",
+    "The investigations revealed severe microcytic anemia (hemoglobin 6.8 g/dL, decreased from 10 g/dL measured one week earlier at another private hospital) with reticulocytosis and thrombocytosis. The coagulation profile was normal apart from a markedly elevated D-dimer, consistent with active fibrinolysis and recent hemorrhage. Liver, renal, and coagulation studies, G6PD activity, hemoglobin electrophoresis, and blood film were otherwise unremarkable. Carnitine and acylcarnitine profiles were normal, excluding major metabolic defects or fatty acid oxidation disorders. Cardiac biomarkers showed elevated N-terminal pro-B-type natriuretic peptide (NT-proBNP) and troponin-T, indicating cardiac strain with mild myocardial injury."
+  ],
+  "reveal": [
+    "An extensive infectious, metabolic, and autoimmune workup was otherwise negative; however, stool polymerase chain reaction (PCR) performed two weeks earlier was positive for norovirus genogroup II, suggesting a potential viral trigger for the hemorrhagic pericardial effusion (Tables 2-8).",
+    "Chest radiography demonstrated cardiomegaly, characterized by a globular cardiac silhouette and a cardiothoracic ratio of 0.58 (Figure 1). Electrocardiography revealed sinus tachycardia with low QRS voltage. Transthoracic echocardiography showed a large pericardial effusion measuring approximately 2.5 cm, with echogenic densities suggestive of hemopericardium and echocardiographic features of tamponade physiology (Figure 2). Chest computed tomography (CT) angiography confirmed the presence of a large pericardial effusion without vascular anomalies, with Hounsfield unit (HU) values ranging between 39 and 62, consistent with hemorrhagic content (Figure 3).",
+    "The child was admitted to the pediatric intensive care unit (PICU) and managed with supplemental oxygen, intravenous fluids, nonsteroidal anti-inflammatory drugs (NSAIDs), and empirical antibiotics. He subsequently underwent urgent pericardiocentesis, which drained approximately 200 mL of hemorrhagic fluid. Cytological and microbiological analyses of the fluid were negative for bacterial, viral, mycobacterial, and malignant causes. No recurrence of effusion was noted during hospitalization.",
+    "The patient achieved complete clinical recovery and was discharged after 14 days. At six-week follow-up, he remained asymptomatic, and repeat echocardiography demonstrated complete resolution of the pericardial effusion with normal cardiac function (Figure 4). He continues to be followed by pediatric cardiology, with a plan for reassessment and repeat echocardiography at six months post-discharge."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "NorovirusGastroenteritis"
+    ],
+    "icd10": [
+      "A0811"
+    ],
+    "stated": "norovirus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11738103",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11738103/",
+    "title": "Radiation-Associated Herpes Zoster: A Clinical Case.",
+    "authors": [
+      "Aleksiev T",
+      "Popov V",
+      "Dobrev H"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.75857",
+    "pmid": "39822422",
+    "pmcid": "PMC11738103"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Aleksiev T, Popov V, Dobrev H. Radiation-Associated Herpes Zoster: A Clinical Case. Cureus. 2024. doi:10.7759/cureus.75857. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "We present a 50-year-old female patient referred to us by the Clinic of Radiation Oncology for mild radiodermatitis. The initial complaints were of a nodule in the area of the right breast in the upper outer quadrant, which the patient palpated. A full body CT scan with contrast was performed with data for a small tumor formation (Figure 1). The patient was staged as T1N0M0 and, after biopsy, underwent a sectoral surgical excision of a tumor of the right breast (lumpectomy) and axillary lymph node dissection with 11 negative lymph nodes. The tumor was histologically proved as invasive ductal carcinoma with size 0.6 cm, IHC: E-cadherin (+ve), ER (+ve) in 80%, PR (+ve) in 20%, Her 2 (-ve) 1+, Ki-67. Three weeks after that, the patient was started on postoperative radiotherapy to the area of the remaining breast and chest wall. RT was performed on linear accelerator Elekta Infinity with a daily dose of 2 Gy to a total prescribed dose of 50 Gy. The breast was immobilized by an individual thermoplastic mask and was treated with volumetric modulated arc therapy. It is important to note that the volume of the breast is 2988 cm3, which is a prerequisite for more side effects and radiodermatitis.",
+    "Dose distribution in all critical organs is presented in Table 1.",
+    "On the first visit to the Clinic of Dermatology and Venereology, the patient presented with mild radiodermatitis in the area of the right breast following ten fractions of RT. We performed a thermography, which showed a mild elevation of the temperature of the affected area. Five days after the visit, the patient was referred to us again with complaints of burning pain and a vesicular eruption in the previously affected area. We did a second thermography examination, which showed further elevation of the temperature (Figure 2)."
+  ],
+  "reveal": [
+    "A clinical diagnosis of Herpes zoster was made, and therapy with 5x400 mg Acyclovir daily was administered, and a recommendation was to temporarily discontinue RT (Figure 3). Ten days after the start of the treatment, the patient presented with a visibly improved dermatological status; no new vesicles, single exudating erosions and crusts, erythema was still visible. The patient continued therapy with a maintenance dose of Acyclovir to avoid reactivation of HZ and to continue RT without further interruption."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "HerpesZoster"
+    ],
+    "icd10": [
+      "B02"
+    ],
+    "stated": "herpes zoster",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

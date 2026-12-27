@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10785114",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10785114/",
+    "title": "A patient presenting with early syphilis and features of general paralysis of insane - An interesting case report in the 21st century!",
+    "authors": [
+      "Bindu RS",
+      "Aiswarya BH",
+      "Nair SP",
+      "Mathew R",
+      "Gopinath DV"
+    ],
+    "journal": "Indian journal of sexually transmitted diseases and AIDS",
+    "year": 2023,
+    "doi": "10.4103/ijstd.ijstd_1_23",
+    "pmid": "38223151",
+    "pmcid": "PMC10785114"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Bindu RS, Aiswarya BH, Nair SP et al. A patient presenting with early syphilis and features of general paralysis of insane - An interesting case report in the 21st century!. Indian journal of sexually transmitted diseases and AIDS. 2023. doi:10.4103/ijstd.ijstd_1_23. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 66-year-old unemployed unmarried male presented with skin lesions of 2½ months duration. The lesions were asymptomatic and initially started on the upper lip as an erythematous area followed by raised lesion at the same site. Later, the patient noted raised and scaly lesions on the scrotum, gluteal region, palms and soles, and then trunk. The patient's bystander revealed the he was of late noncooperative and over talkative. The skin lesions were not associated with any constitutional symptoms. The patient gave a history of multiple unprotected men sex men (MSM) activity since the age of 20 years with known and casual male partners. The contacts were peno-oral contact and he was the active partner. The last sexual contact was peno-oral, 2 months ago with a known MSM partner. There was no history of blood transfusion or intravenous drug abuse. There was no history of past psychiatrist illness.",
+    "On examination, the patient was thin built. He was hostile and overt talkative. The facies were normal. There was no generalized lymphadenopathy and other general examination findings were noncontributory. On dermatological examination, the patient had a well-defined erythematous plaque with an ulceration of 2 cm × 3 cm on the upper lip extending from the lateral aspect to the midline. The ulcer was nontender, nonbleeding to touch with indurated base, and floor covered by slough and crust [Figure 1]. The ulcer was suggestive of primary chancre. There were multiple discrete well-defined skin colored to hypopigmented papules and plaques with scaling on the palms [Figure 2], anterior abdomen [Figure 3], and scrotum [Figure 4]. These lesions were suggestive of secondary syphilis. The oral cavity, genital mucosa, and eyes were normal. There was no cervical or inguinal lymphadenopathy. The hair and nails were normal. On neurological examination, he was found to be in a dysphoric mood with grandiose ideas. His cognitive functions and speech were normal. A psychiatric evaluation denoted hypomania and hyperactive delirium. Cranial nerve examinations were within the normal limits with normal pupillary reflex. The eyes were reacting to both light and accommodation. There was no sensory deficit on the lower limbs. Pressure and vibration sense were normal. The motor examination revealed an absent ankle and knee jerk and on cerebellar function examination, the tandem walking was found to be impaired, but the Romberg's test was negative. These clinical features were suggestive of GPI. The cardiovascular system was normal, there was no hepato-splenomegaly and bladder function were normal.",
+    "The patient's blood hemogram, hepatic, renal function, electrolytes, and erythrocyte sedimentation rate were within the normal limits."
+  ],
+  "reveal": [
+    "Dark field examination from the lip ulcer was negative for treponema pallidium. VDRL was reactive 1:32 dilution and treponema pallidum hemagglutination assay (TPHA) positive. His serological tests of HIV, HbsAg, and HCV were negative. A lumbar puncture followed by cerebrospinal fluid (CSF) examination showed VDRL and TPHA to be positive, white blood cell count 20/mm3 (normal <5 cells/mm3), glucose 119 mg/dL (grossly elevated), and protein 110 mg/dL (grossly elevated). A magnetic resonance imaging (MRI) scan of the brain was normal and did not also show any features of senile dementia or space-occupying lesion. We made a final diagnosis of neurosyphilis – GPI with early syphilis-both primary and secondary syphilis. The patient was started on injection crystalline penicillin 40 lakhs units fourth hourly for 14 days as per National AIDS Control Organization (NACO) regime. This high dose regime was sufficient to treat also early syphilis, so we did not give additional treatment for early syphilis. At the end of the therapy, the patient showed considerable improvement in behavior and interaction with others."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "EarlySyphilis"
+    ],
+    "icd10": [
+      "A51"
+    ],
+    "stated": "treponema",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

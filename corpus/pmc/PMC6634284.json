@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6634284",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6634284/",
+    "title": "An Unusual Case of Extensively Drug Resistant Typhoid Fever.",
+    "authors": [
+      "Bhatti JM",
+      "Memon Y",
+      "Sarfaraz S",
+      "Salahuddin N"
+    ],
+    "journal": "Cureus",
+    "year": 2019,
+    "doi": "10.7759/cureus.4664",
+    "pmid": "31328056",
+    "pmcid": "PMC6634284"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Bhatti JM, Memon Y, Sarfaraz S et al. An Unusual Case of Extensively Drug Resistant Typhoid Fever. Cureus. 2019. doi:10.7759/cureus.4664. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 31-year-old woman was admitted with high grade intermittent fever, jaundice, and watery diarrhea of one month. A week into the febrile illness, she developed pain and inflammation over the right upper arm extending below the elbow. Her past history was relevant only for controlled hypothyroidism.",
+    "On examination, the patient was alert, oriented, but ill-appearing with fever, dehydration, and icterus. There was an inflamed, indurated swelling with blisters extending from the distal third of the upper arm to the proximal one-third of the forearm, involving the elbow joint. Movement at the joint was limited due to pain. The remainder of the examination was unremarkable except for mild tenderness over the epigastrium. Her laboratory investigations are shown in Table 1.",
+    "Viral hepatitis and human immunodeficiency virus (HIV) antibodies were negative."
+  ],
+  "reveal": [
+    "Two blood cultures grew Salmonella typhi that was resistant to ampicillin, chloramphenicol, co-trimoxazole, ciprofloxacin, ceftriaxone and cefixime, and sensitive to all carbapenems and azithromycin. An ultrasound (US) of the elbow revealed large fluid collection with septations, which was incised and drained. Salmonella typhi was isolated from culture of the pus with identical sensitivities as in the blood cultures.",
+    "Meropenem 1 gm i/v 8 hourly and azithromycin 500 mg i/v od were started intravenously, but she continued to have high fever and the dose of meropenem was doubled on Day 5. During admission, the patient developed severe epigastric pain and vomiting for which she was kept nil per oral and a nasogastric tube was placed. She started to have small episodes of per rectal bleed from the eighth day of illness leading to an intermittent drop in hemoglobin. D-dimers were >15000 and fibrin degradation products >20 ug/ml suggestive of disseminated intravascular coagulation (DIC), although the activated partial thromboplastin time (APTT) remained within normal limits. Supportive blood and blood products were continued. On the 11th day the patient started having massive per rectal bleed, became hypotensive and remained so despite aggressive blood transfusions. A computed tomography (CT) scan of the abdomen reported thickening at the ileocecal junction and cecal pole with significant mesenteric lymphadenopathy and fibrotic bands in both lung fields. Digital subtraction angiography was done to identify the source of gastrointestinal (GI) bleeding. Angiography of the superior mesenteric artery (SMA), inferior mesenteric artery (IMA), mesenteric arteries, and celiac artery was performed using a 5F catheter and 035 hydrophilic guide wire. Non-ionic contrast was injected. Bleeding was detected from the cecal branch of the SMA, seen as a blush. Figure 1 shows blush of the contrast (arrow and circle) from the cecal artery, indicating acute bleeding in the cecum.",
+    "The bleeding was stopped by using micro coils. The final angiogram showed cessation of bleeding (Figure 2).",
+    "Defervescence occurred on Day 12. The patient subsequently improved clinically and her lab parameters returned to normal. She was discharged to home care on azithromycin 500 mg daily for an additional one week. Follow-up as an outpatient an additional two weeks later showed complete recovery from the infection."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "TyphoidFever"
+    ],
+    "icd10": [
+      "A010"
+    ],
+    "stated": "salmonella typhi",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

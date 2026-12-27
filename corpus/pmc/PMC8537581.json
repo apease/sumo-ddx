@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8537581",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8537581/",
+    "title": "Neoehrlichia mikurensis Causing Thrombosis and Relapsing Fever in a Lymphoma Patient Receiving Rituximab.",
+    "authors": [
+      "Sjöwall J",
+      "Kling K",
+      "Ochoa-Figueroa M",
+      "Zachrisson H",
+      "Wennerås C"
+    ],
+    "journal": "Microorganisms",
+    "year": 2021,
+    "doi": "10.3390/microorganisms9102138",
+    "pmid": "34683459",
+    "pmcid": "PMC8537581"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Sjöwall J, Kling K, Ochoa-Figueroa M et al. Neoehrlichia mikurensis Causing Thrombosis and Relapsing Fever in a Lymphoma Patient Receiving Rituximab. Microorganisms. 2021. doi:10.3390/microorganisms9102138. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "This 48-year-old man was diagnosed with follicular lymphoma grade II involving the bone marrow, in 2005. He was successfully treated with rituximab monotherapy and stayed in remission until 2017, when splenomegaly, increased systemic inflammatory activity, fatigue, weight loss, night sweats, and dry cough arose. A diagnostic splenectomy confirmed the recurrence of follicular lymphoma (grade IIIa, without evidence of transformation). He was treated with four doses of rituximab with good response. In June of 2019, progression of the lymphoma to the cervical lymph nodes was confirmed, so an additional four treatment cycles of rituximab in monotherapy were initiated. Before the last dose by the end of September, he started to feel sick and developed intermittent high fever (≥39.5 °C) with chills lasting for several days. Concomitantly, he noticed a raised skin rash without fluctuation, 8×8 cm in diameter, with a central wound in the gluteal region. He had received acupuncture in the region a few days before and was not aware of any previous tick or insect bites, although he was an avid outdoorsman. Flucloxacillin was prescribed for seven days, with slow improvement of the gluteal resistance. A few weeks later, he developed high fever again and fatigue. As demonstrated in Figure 1, he was slightly anaemic and had an elevated CRP (158 mg/L; reference <10 mg/L), platelet count (507 × 109/L; reference 140–350 × 109/L) and total WBC (17 × 109/L; reference 3.5–8.8 × 109/L) with neutrophilia (11 × 109/L; reference 1.7–7.5 × 109/L). The patient was admitted to hospital, treated with intravenous cefotaxime and improved already the next day. A chest X-ray was normal, and blood, nasopharyngeal and urine cultures were without growth. He was discharged from the hospital the following day."
+  ],
+  "reveal": [
+    "This episode was the beginning of a 19 month-long disease period featuring relapsing fever with night sweats, dry cough, chills, and weight loss leading to repeated hospitalisations, numerous antibiotic treatments (beta lactam antibiotics, trimethoprim-sulfamethoxazol, clindamycin, ciprofloxacin) and extensive medical investigations. He developed repeated thrombotic episodes engaging several deep veins (the popliteal, fibular, posterior tibial, deep femoral) bilaterally in the lower extremities, despite ongoing treatment with a direct acting oral anti-factor Xa inhibitor (apixaban, 5 mg twice daily) and high dose of low-molecular weight heparin (tinzaparin 24,000 IU/day, corresponding to 210 IU/kg). Pulmonary embolism, however, was not detected. In addition, peripheral vein catheters caused bilateral thrombophlebitis in the basilic and cephalic veins on several occasions and the right jugular vein showed by ultrasound examination signs of inflammation in the vascular wall at the sites of previous central venous catheters. Blood tests did not reveal any coagulation disorders, including a lupus anticoagulant test that was within the reference limits and antiphospholipid antibodies were negative. He underwent computed tomography (CT) scans of the thorax and abdomen without signs of infection or other pathological findings. Transoesophageal echocardiography ruled out endocarditis. Repeated bacterial and fungal cultures from blood, as well as cultures from urine, sputum and nasopharynx were without growth and PCR analyses of bacterial DNA in the upper airways were negative. Serological analysis of HIV, hepatitis B and C, toxoplasma including toxoplasma DNA in plasma, SARS-CoV-2 including RNA in blood, cytomegalovirus and Epstein–Barr virus, tick-borne encephalitis virus and Coxiella burnetii were negative. A panel of autoantibodies, including antinuclear antibodies (ANA) and anti-neutrophil cytoplasmic antibodies (ANCA), was negative and complement proteins (C) 3 and C4 were increased, contradicting immune complex-mediated disease. Serum immunoglobulin G (5.1–4.3 g/L; reference 6.7–15 g/L), A (0.58–0.37 g/L; reference 0.88–4.5 g/L) and M (<0.20 g/L; reference 0.27–2.1) g/L) levels decreased during the period of illness.",
+    "In August 2020, another cycle of rituximab with addition of bendamustin was initiated due to continued relapsing fever and symptoms that were interpreted to indicate recurrence of lymphoma. The treatment was finished in November. However, the fever episodes continued, and the patient suffered from progressive fatigue, weight loss and a deteriorated general condition. Antibiotic treatments had a very short effect on the fever and the inflammatory parameters in blood co-varied with the raised body temperature. Computed tomography of the thorax and lung angiography were normal. He underwent an 18F-fluorodeoxyglucose (FDG) positron emission tomography–computed tomography (PET–CT) in March 2021, showing an elongated increased uptake in the left groin (Figure 2) as well as uptake under the left diaphragm, and slight uptake in a couple of lymph nodes in the external iliac region bilaterally. Besides these findings, the PET-CT study did not reveal any signs of infection or malignancy. The elongated highly metabolic FDG uptake corresponded to the distal part of the left external iliac vein and the proximal part of the deep femoral vein, visualised by both the CT component of the PET-CT (Figure 3) and ultrasound (Figure 4) with increased wall thickness.",
+    "At the end of March 2021, when the patient was readmitted to the hospital due to high fever and elevated inflammatory markers in the blood, an infectious diseases specialist (J.S.) with interest in tick-borne diseases was consulted. Since the patient had several known risk factors and a typical clinical presentation, suspicion of neoehrlichiosis immediately arose. The day before, doxycycline therapy had been empirically prescribed with a subsequent rapid effect on the fever and general condition. The diagnosis of neoehrlichiosis was established a few days later by PCR analysis of N. mikurensis DNA in EDTA-anticoagulated blood (analysed via C.W. at the Department of Clinical Microbiology, Sahlgrenska University hospital, Gothenburg, Sweden), with a very high bacterial load (cycle threshold 17). The patient completed a three-week course of doxycycline (200 mg daily) and remained without fever. His general condition slowly improved, and he gained weight. Unfortunately, the extensive thrombotic vascular lesions still cause him discomfort, lower leg oedema and difficulties in exercising."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RelapsingFever"
+    ],
+    "icd10": [
+      "A68"
+    ],
+    "stated": "relapsing fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

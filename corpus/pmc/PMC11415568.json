@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11415568",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11415568/",
+    "title": "Severe measles with pneumonitis in an immunocompetent adult.",
+    "authors": [
+      "Lee D",
+      "Mercer O",
+      "Halai V",
+      "Gill L",
+      "Macleod C",
+      "Lampejo T"
+    ],
+    "journal": "Clinical medicine (London, England)",
+    "year": 2024,
+    "doi": "10.1016/j.clinme.2024.100239",
+    "pmid": "39208983",
+    "pmcid": "PMC11415568"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Lee D, Mercer O, Halai V et al. Severe measles with pneumonitis in an immunocompetent adult. Clinical medicine (London, England). 2024. doi:10.1016/j.clinme.2024.100239. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 44-year-old man presented to our hospital emergency department with a 1-week history of malaise, myalgia, dry cough and diarrhoea, followed by a 1-day history of fever and a widespread rash."
+  ],
+  "reveal": [
+    "He had recently been in contact with his two grandchildren, who had both had confirmed measles 2 weeks earlier. He had no history of recent travel abroad and reported receiving all recommended childhood vaccinations in the UK, including measles vaccination. He was otherwise healthy with no past medical history, or any known underlying immunosuppression.",
+    "On examination, he was pyrexial with a widespread blanching erythematous maculopapular rash (Fig. 1). No Koplik spots were seen. He was hypoxic, requiring 3 L supplementary oxygen via nasal cannulae, and tachypnoeic at 25–30 breaths per minute, therefore requiring hospital admission. Blood tests showed raised inflammatory markers (C-reactive protein 36 mg/L (normal <5 mg/L)) and lymphopenia (lymphocytes 0.69 × 109/L (normal 1–4 × 109/L)). Serum liver function tests showed a raised aspartate aminotransferase 147 U/L (normal 10–50 U/L) and gamma-glutamyl transferase 148 U/L (normal 1–55 U/L), with normal alkaline phosphatase 98 U/L (normal 30–130 U/L) and bilirubin 8 U/L (normal 1–55 U/L). He had a mild thrombocytopenia (platelets 143 × 109/L (normal 150–450 × 109/L)) but otherwise normal full blood count, coagulation, fibrinogen and renal function tests. HIV serology was negative. A chest radiograph demonstrated multifocal nodular opacities within both lower zones and right hilar adenopathy, suggesting infective/inflammatory aetiology (Fig. 2A). He was admitted to a single room with airborne precautions and notified to the local health protection team as a suspected case of measles. A mouth swab subsequently tested positive for measles virus RNA, confirming the diagnosis.",
+    "He rapidly deteriorated on the day of admission, with progressively worsening hypoxia and breathlessness requiring ICU admission for high-flow-nasal oxygen (HFNO); FiO2 60 % at a flow rate of 60 L/min to maintain oxygen saturations of 94–98 %. A computed tomography pulmonary angiogram was negative for pulmonary embolism, but showed widespread inflammatory change with multifocal nodular consolidation and ground glass opacities, bibasal bronchial wall thickening and reactive bihilar and mediastinal adenopathy (Fig. 2B-D). He was commenced on oral ribavirin (400 mg twice daily) for measles pneumonitis and his antibiotics were escalated from doxycycline to levofloxacin (he reported a penicillin allergy).",
+    "He improved clinically over the next few days and was weaned off supplementary oxygen. He tolerated the ribavirin well with no evidence of haemolytic anaemia (ribavirin's primary dose-limiting side effect). He completed 4 days of ribavirin and antibiotics after which he was discharged home, making a full recovery. He remained well and was asymptomatic at outpatient review 1 month later."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Measles"
+    ],
+    "icd10": [
+      "B05"
+    ],
+    "stated": "measles",
+    "mesh_major": [
+      "Measles",
+      "Pneumonia"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5392982",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5392982/",
+    "title": "Report of the first clinical case of intestinal trichomoniasis caused by Tritrichomonas foetus in a cat with chronic diarrhoea in Brazil.",
+    "authors": [
+      "Hora AS",
+      "Miyashiro SI",
+      "Cassiano FC",
+      "Brandão PE",
+      "Reche-Junior A",
+      "Pena HFJ"
+    ],
+    "journal": "BMC veterinary research",
+    "year": 2017,
+    "doi": "10.1186/s12917-017-1026-3",
+    "pmid": "28412947",
+    "pmcid": "PMC5392982"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Hora AS, Miyashiro SI, Cassiano FC et al. Report of the first clinical case of intestinal trichomoniasis caused by Tritrichomonas foetus in a cat with chronic diarrhoea in Brazil. BMC veterinary research. 2017. doi:10.1186/s12917-017-1026-3. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A seven-month-old, entire male domestic shorthair kitten was presented to the Veterinary Hospital of the School of Veterinary Medicine – University of São Paulo, Brazil, in October 2013. This cat had a six-month history of persistent large intestinal diarrhoea, faecal incontinence, prostration, apathy and weight loss. Previously to the cat presentation at the Veterinary Hospital of the School of Veterinary Medicine, the cat was presented to veterinary practitioners and several different anthelminthics, metronidazole and sulfadimetoxin (dosage not available) were blindly administrated without success. The cat had been confined indoor, and had contact with three asymptomatic cats and a dog. Unfortunately, it was not possible to evaluate the contacting animals due to low compliance of the owner.",
+    "At physical examination, the cat showed sensibility to abdominal palpation in the mesogastric region, thickened bowel loops with faecal content, inflammation at the anal region and a body temperature of 39.2 °C. Screening tests for feline leukaemia virus - FeLV and feline immunodeficiency virus - FIV (SNAP FIV/FeLV Combo Test, Idexx Laboratories) were performed and the results were negative.",
+    "Faecal flotation was negative for the presence of nematode eggs, Giardia species cysts and coccidian oocysts using sugar centrifugation flotation as previously described .",
+    "The fresh faecal sample obtained via colon flush was suspended in an equal volume of normal saline and microscopically examined under a cover slip using 200X and 400X magnification."
+  ],
+  "reveal": [
+    "Tritrichomonas sp. was identified by direct examination, which revealed very large numbers of motile trophozoites featuring a pyriform body, which measured approximately 10 to 20 μm in length, with three free anterior flagella, an undulating membrane running the length of the body and one posterior flagellum (Fig. 1a and b). The trophozoites exhibited jerky, progressive forward motion (Additional file 1: Movie S1). The motile characteristics of T. foetus differ from Giardia sp. in that a falling leaf motility has been observed .",
+    "Additional file 1: Tritrichomonas foetus in cat faeces. Fresh preparation in saline 0.85%. The trophozoites exhibited jerky, progressive forward motion. (MOV 39828 kb)",
+    "Both T. foetus and Pentatrichomonas hominis can occur in the intestinal tract of cats . P. hominis lives as a mere commensal in the colon of cats and a number of other mammalian hosts including humans, pigs, dogs, water buffalos, cows, and goats . Tritrichomonas sp. and Pentatrichomonas sp. are not easily differentiated from one another by examining living material or organisms stained with routinely used histological stains . Thus, molecular methods to detect T. foetus and Pentatrichomonas sp. were performed.",
+    "DNA was extracted directly from the fresh faecal sample using a commercial DNA extraction kit (DNeasy® Blood & Tissue, Qiagen), according to the manufacturer’s protocol. T. foetus and P. hominis were tested using the primers and conditions previously described by Felleisen et al. and Crucitti et al. , respectively.",
+    "Coinfection with T. foetus and P. hominis was not observed herein, unlike the prior study conducted in Brazil, in which three of the four T. foetus-positive cats were infected with P. hominis, although both studies using the same set of primers for the molecular diagnosis of both infections . The amplicon corresponding to T. foetus (347 bp) was purified using ExoSAP-IT PCR Product Cleanup (USB Products Affymetrix, Cleveland, OH) and submitted to bidirectional DNA sequencing with BigDye 3.1 (Applied Biosystems, Carlsbad, CA), according to the manufacturer’s protocols. The products were resolved using a 3500 Genetic Analyser (Applied Biosystems, Foster, CA), and the electropherograms were analysed with Phred at http://asparagin.cenargen.embrapa.br/phph/. Positions with a quality score of >20 were used to generate contiguous sequences with Cap-Contig implemented in the software Bioedit 7.0.9.0 . The sequence was then submitted to BLAST/n at http://www.ncbi.nlm.nih.gov/BLAST to confirm the amplicon identities. Each sequence was aligned with homologous sequences from T. foetus retrieved from GenBank with CLUSTAL/W in Bioedit 7.0.9.0, and a phylogenetic tree for the nucleotide sequences was generated using the neighbor-joining distance algorithm and the maximum composite likelihood model with 1000 bootstrap replicates using MEGA 5.0 . A sequence identity matrix was performed with Bioedit 7.0.9.0. The nucleotide sequence determined in this work was submitted to GenBank under accession number KU680816.",
+    "Feline isolates and bovine isolates are morphologically indistinguishable . Current evidence suggests that T. foetus and T. suis appear to correspond to the same species , as observed herein (Fig. 2). This finding is also sustained by a minor difference (0.04%) in identity in the sequences from T. foetus (KJ439572, GU170219) and T. suis (JN006998) retrieved from GenBank compared to the sequence from this study.",
+    "The kitten was treated with 30 mg/kg of ronidazole, administered orally once a day for 14 days, which resulted in improvement in faecal consistency and frequency without adverse effects. However, adverse effects, such as reversible neurological signs, including lethargy, trembling of extremities, ataxia, agitation, facial tremors and hyperesthesia, have already been observed in cats treated with this drug ."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Trichomoniasis"
+    ],
+    "icd10": [
+      "A59"
+    ],
+    "stated": "trichomonas",
+    "mesh_major": [
+      "Cat Diseases",
+      "Diarrhea",
+      "Protozoan Infections, Animal",
+      "Tritrichomonas foetus"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

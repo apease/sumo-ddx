@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11706303",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11706303/",
+    "title": "An Unexpected Case of Generalized Tetanus.",
+    "authors": [
+      "Baptista L",
+      "Viana L",
+      "Almeida C",
+      "Pinheiro IS",
+      "Araújo R"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.75326",
+    "pmid": "39776726",
+    "pmcid": "PMC11706303"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Baptista L, Viana L, Almeida C et al. An Unexpected Case of Generalized Tetanus. Cureus. 2024. doi:10.7759/cureus.75326. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The authors present the case of a 79-year-old woman, previously independent with unremarkable medical history. The patient sought attention in the emergency room (ER) in May 2021 after sustaining a substantial leg wound resulting from an injury involving an iron pipe during agricultural activities. Prompt medical intervention occurred within six hours of the incident, involving wound cleaning and suturing."
+  ],
+  "reveal": [
+    "The patient's tetanus immunization status was diligently assessed, revealing a history of at least three doses, with the last administration in 2014. Subsequently, she was discharged with a prescription for amoxicillin/clavulanate. Four days later, the patient returned to the ER, reporting fever, neck pain, and an inability to open her mouth. Clinical examination revealed afebrile status, hypertension, tachycardia, and cervical and submandibular stiffness, along with the presence of a sardonic smile (Figure 1), raising suspicion of tetanus. The wound now exhibited pronounced inflammatory signs (Figure 2).",
+    "A single intramuscular dose of 500 units of human tetanus immunoglobulin (HTIG) was administered around the wound, accompanied by a 0.5 mL dose of tetanus toxoid-containing vaccine (TTV) in the left upper arm. Intravenous antibiotic therapy, consisting of metronidazole and ceftriaxone (the latter added as the mixed infection was suspected at the time), was initiated and sustained for 10 days.",
+    "Laboratory results showed elevated inflammatory markers, including leukocytosis (14.000 x 109/L) with neutrophilia and elevated reactive C-protein of 14.92mg/dL. Soon thereafter, the patient presented trismus and important cervical stiffness that hindered adequate airway management and required orotracheal intubation, profound sedation, curarization, and mechanical ventilation, and she was admitted to the intensive care unit (ICU).",
+    "During the patient’s 56-day stay in the ICU, she presented severe dysautonomia, with labile yet severe hypertension episodes, with the need for magnesium sulfate, deep sedation, labetalol perfusion, and concomitant oscillating noradrenaline doses. Intrathecal baclofen was administered for muscle spasm control and later changed to dantrolene, as sedation was weaned off. Multiple surgical wound debridements were performed during the patient's hospitalization (Figure 3), and early tracheotomy was performed due to the likelihood of prolonged mechanical ventilation.",
+    "Following this critical period, the patient was transferred to the Infectious Diseases ward where, despite a slow recovery, she exhibited favorable progress. Ultimately, she was discharged to a continuous care unit, marking a positive outcome in her protracted and intricate clinical course."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Tetanus"
+    ],
+    "icd10": [
+      "A35"
+    ],
+    "stated": "tetanus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

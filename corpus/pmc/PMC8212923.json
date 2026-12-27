@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8212923",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8212923/",
+    "title": "A Rare Case of Subacute Sclerosing Panencephalitis Presenting As Generalized Seizure.",
+    "authors": [
+      "Simkhada N",
+      "Adhikari P",
+      "Pathak BD",
+      "Dhakal B",
+      "Mahat K"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.15100",
+    "pmid": "34159008",
+    "pmcid": "PMC8212923"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Simkhada N, Adhikari P, Pathak BD et al. A Rare Case of Subacute Sclerosing Panencephalitis Presenting As Generalized Seizure. Cureus. 2021. doi:10.7759/cureus.15100. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 16-year-old male was brought to our medical center with worsening generalized weakness and urinary incontinence. His symptoms initially started four months ago with sudden onset weakness, loss of postural control, and a fall. He lost consciousness for few seconds and when he woke up, he had a severe headache. Abnormal body movement was not noticed at that time. One week later he had an episode of a generalized tonic-clonic seizure. He had a second episode of a tonic-clonic seizure two weeks after the first one and he was started on antiepileptic medication from another facility. While being on medication he had multiple episodes of sudden generalized weakness with loss of postural control, each event lasted for few seconds. His condition gradually declined with the increased frequency of such events and worsening weakness. At the time of the presentation to our center, he was not able to perform activities of daily living. Neurological examination revealed flaccid paralysis. His blood test at presentation is illustrated in Table 1.",
+    "Magnesium, phosphate, C-reactive protein, antinuclear antibody, prothrombin time, and international normalized ratio were normal. The serological tests for HIV, Hepatitis B and C were nonreactive. Lumbar puncture with CSF analysis revealed glucose 67.4 mg/dL, protein 44.4 mg/dL, total leukocyte count 2 cells/cu mm, adenosine deaminase (ADA) 4, and acetylcholine receptor antibody was negative. An MRI of the brain showed gyriform pattern of T2-weighted/FLAIR signal in bilateral frontal, right parietal, and bilateral temporal lobes, including the bilateral peri-insular cortex and subcortical white matter. The involved gyri appeared swollen with restriction of diffusion. A high FLAIR signal was evident in the interpeduncular cistern. EEG demonstrated bilaterally synchronous, high amplitude spikes."
+  ],
+  "reveal": [
+    "His measles antibody titer was positive for immunoglobulin G (IgG) (serum measles IgM: 0.20, serum measles IgG >300) which confirmed the diagnosis of SSPE. His history revealed he had measles at the age of two months and he had received measles vaccine at nine months as per the national immunization schedule.",
+    "He was initially admitted to the medical floor and managed symptomatically. Later when his condition got worse he was transferred to intensive care. He was intubated and placed on mechanical ventilation. Eventually, he passed away."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SubacuteSclerosingPanencephalitis"
+    ],
+    "icd10": [
+      "A811"
+    ],
+    "stated": "measles",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

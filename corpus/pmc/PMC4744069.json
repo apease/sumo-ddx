@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4744069",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4744069/",
+    "title": "Successful Treatment of Human Monocytic Ehrlichiosis with Rifampin.",
+    "authors": [
+      "Abusaada K",
+      "Ajmal S",
+      "Hughes L"
+    ],
+    "journal": "Cureus",
+    "year": 2016,
+    "doi": "10.7759/cureus.444",
+    "pmid": "26918212",
+    "pmcid": "PMC4744069"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Abusaada K, Ajmal S, Hughes L. Successful Treatment of Human Monocytic Ehrlichiosis with Rifampin. Cureus. 2016. doi:10.7759/cureus.444. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 64-year-old female from central Florida presented with generalized fatigue, malaise, myalgias, and arthralgias for four days. She also reported subjective fevers and a nonproductive cough for one day. She had recently gone hiking in central Florida where she was bitten by several ticks two weeks prior to presentation. She reported identifying and removing six ticks that were attached to her legs the day after her hiking trip. Two of the ticks were engorged.",
+    "Physical examination was unremarkable, apart from tender lymphadenopathy of the right anterior cervical chain. Informed patient consent was obtained for treatment.",
+    "Her white blood cell count (WBC) was 3130 /µl, with 87% neutrophils and 7.3% lymphocytes. Her hematocrit was 44.3%, and her platelet count was 144,000 /µl. Liver function tests showed a normal bilirubin of 0.3 mg/dl (normal 0.1-1.5 mg/dl) and alkaline phosphatase level of 97 units/dl (normal 14-127 units/dl). AST and ALT were both elevated with an AST of 67 units/dl (normal 5-46 units/dl) and an ALT of 63 units/dl (normal 4-51 units/dl). Influenza A and B were negative by polymerase chain reaction (PCR) testing of a nasopharyngeal swab. Her chest x-ray was normal.",
+    "On the second day of hospitalization, her WBC count decreased further to 1870/µl, with 60% bands, 16% neutrophils, 18% lymphocytes, and the patient's platelet count dropped to 91,00/µl. HME or HGA was suspected and, due to a history of doxycycline allergy, the patient was started on oral rifampin, 300 mg twice daily."
+  ],
+  "reveal": [
+    "Ehrlichia chaffeensis serology returned negative (IgM < 1:16, IgG < 1:64). Polymerase chain reaction (PCR) analysis of the patient’s blood for A. phagocytophilum was negative; however, the 16S rRNA gene of E. chaffeensis was detected by PCR.",
+    "The patient was continued on rifampin therapy for HME. She improved clinically, both by symptomatology as well as laboratory findings, and was discharged on hospital day 6, to complete a seven-day course of rifampin.",
+    "At follow-up three weeks later, she had no symptoms. Her CBC, platelet count, and hepatic transaminases were normal."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Ehrlichiosis"
+    ],
+    "icd10": [
+      "A7982"
+    ],
+    "stated": "ehrlichia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10309396",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10309396/",
+    "title": "Invasive Meningococcal Disease and COVID-19 Co-Infection: A Case Report.",
+    "authors": [
+      "Espiche C",
+      "Beltran M",
+      "Win Lei Y",
+      "Gil Castano Y",
+      "Francis-Morel G",
+      "Dahdouh M"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.39713",
+    "pmid": "37398800",
+    "pmcid": "PMC10309396"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Espiche C, Beltran M, Win Lei Y et al. Invasive Meningococcal Disease and COVID-19 Co-Infection: A Case Report. Cureus. 2023. doi:10.7759/cureus.39713. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The following is a presentation of a case involving a 53-year-old male patient with controlled asthma who presented with abdominal pain, nausea, vomiting, and diarrhea for one day after consuming pizza. The patient had also received both doses of the COVID-19 vaccine. Upon admission, the patient was alert and experienced epigastric pain.",
+    "In the emergency department, the patient developed a spike in a fever of 100.5 F degrees and diarrhea. Physical examination revealed abdominal tenderness in the epigastric area without masses or organomegaly; bowel movements were present. There were no signs of rash or nuchal rigidity without focal deficits at the neurological exam. No edema in the legs or jugular vein distention. At chest auscultations, there was wheezing in both lungs and no intercostal retractions or secondary respiratory muscle usage at the beginning. The patient's oxygen saturation was 95% in room air with no respiratory distress. The patient was admitted with the diagnosis of enteritis and brought to the general medical floor.",
+    "The patient complains of mild shortness of breath on the general medical floor with 92%-93% oxygen saturation levels. After administering Duonebs 2.5 mg/3 ml as nebulization (albuterol-Ipatropium), the patient's saturation level increased to 98%. The results of the COVID-19 test were positive. Chest radiography showed no infiltrates, mild fibrosis, or signs of effusion or pneumothorax (Figure 1).",
+    "The patient was placed in airborne contact isolation to prevent the spread of COVID-19 and started on remdesivir, vancomycin, meropenem, and azithromycin due to the concern of developing bacterial pneumonia associated with the viral infection. No systemic steroids were administered. However, the patient's oxygen saturation dropped to 85%, and tachypnea was observed at 28 respirations per minute. Their oxygen requirements increased over the following hours, and chest radiographs revealed left lower lobe consolidation and bilateral patchy infiltrates (Figure 2).",
+    "The patient was transferred to the intensive care unit due to increased oxygen requirements and new radiological findings and was diagnosed with acute respiratory distress syndrome (ARDS) due to the new radiological findings associated with a paO2/FIO2 ratio of 147.5. The medical team placed the patient on a high-flow nasal cannula with a fraction of inspired oxygen (FiO2) of 100% and 60 L/min, which only achieved a saturation of 89% and a paO2/FIO2 ratio of less than 100. Steroids were added to the treatment regimen. Initially, the patient's condition improved using bilevel-positive airway pressure (BiPAP), but later, the patient's condition worsened, and the medical team started mechanical ventilation. The patient also had decreased blood pressure, which required vasopressors like norepinephrine at a maximum rate of 32 mcg/mL."
+  ],
+  "reveal": [
+    "After intubation, blood cultures taken at admission were confirmed for gram-negative coccobacilli, specifically Neisseria meningitidis. Droplet precautions were initiated for 24 hours, and appropriate antibiotic therapy for meningococcal meningitis was administered. The patient received high doses of ceftriaxone at 2 grams every 12 hours intravenously and continued remdesivir and dexamethasone for severe COVID-19. A lumbar puncture and a brain-computer tomography were planned but not performed due to the patient's hemodynamic instability. Vancomycin, meropenem, and azithromycin were discontinued. The infection control team reported the case to the Department of Health (DOH) for chemoprophylaxis of close contacts. DOH identified the organism as serogroup C Neisseria meningitidis using a polymerase chain reaction.",
+    "Initial studies (Table 1) have demonstrated low levels of complement CH50 and C4, elevated levels of lactic acid, and procalcitonin levels exceeding one hundred. Abdominal computed tomography (CT) showed negative results, and echocardiography revealed severe global hypokinesis of the left ventricle with an estimated left ventricular ejection fraction (EF) of 20%-25%; the patient was not taking medications for this, and he had not been seen by a cardiologist before or had previous testing. Following catheterization, due to findings in the image testing that revealed nonstructural defects in the coronaries, it was suggested that the patient wear a life vest at discharge due to the high risk of ventricular arrhythmias.",
+    "Upon stabilization of the patient, a brain CT scan was performed, revealing the presence of congenital anomalies, specifically supratentorial ventriculomegaly, characterized by marked dilation of the lateral and third ventricles, as well as a cavum variant. Additionally, the scan exhibited diffuse hypoattenuation of the right cerebral hemisphere, with no apparent evidence of acute inflammatory processes or intracerebral hemorrhage. Following a four-day regimen of antibiotic therapy, the patient was cleared by neurology, and a subsequent lumbar puncture yielded negative results. The patient received a comprehensive treatment course, including seven days of ceftriaxone at 2 grams every 12 hours intravenous for meningococcemia, five days of remdesivir, and 10 days of dexamethasone treatment. Although the hospital course was complicated by methicillin-resistant Staphylococcus aureus (MRSA) pneumonia, successful extubation, and discharge were achieved. Table 2 shows the cerebrospinal fluid analysis.",
+    "To prevent infections caused by the ACWY serogroup, the MenACWY meningococcal vaccine was administered to the patient at discharge, and HIV test results were negative at that time. Despite efforts by the cardiology department to provide outpatient follow-up care, the patient encountered challenges and missed most of their scheduled appointments."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MeningococcalDisease"
+    ],
+    "icd10": [
+      "A39"
+    ],
+    "stated": "neisseria meningitidis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC3130996",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3130996/",
+    "title": "Hyperaesthesia following genital herpes: a case report.",
+    "authors": [
+      "Ooi C",
+      "Zawar V"
+    ],
+    "journal": "Dermatology research and practice",
+    "year": 2011,
+    "doi": "10.1155/2011/903595",
+    "pmid": "21747842",
+    "pmcid": "PMC3130996"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Ooi C, Zawar V. Hyperaesthesia following genital herpes: a case report. Dermatology research and practice. 2011. doi:10.1155/2011/903595. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "We present the case of a 64-year-old female teacher who presented to the sexual health clinic in Newcastle, Australia.",
+    "Six weeks previously, the patient had attended her primary care doctor (PCD) with dysuria and was treated for a urinary tract infection; however, symptoms persisted. Several days later she noticed acute onset of bilateral vulval blisters."
+  ],
+  "reveal": [
+    "She was clinically diagnosed with genital herpes and commenced on valacyclovir 500 mg bd for one week. The blisters resolved within five days; however, she developed burning and exquisite sensitivity to touch in both inner thighs and in the left buttock extending down the left leg and including the sole of the left foot and toes. She found that at times, she was unable to walk and sit. She returned to her PCD who continued valacyclovir for another week; however, the burning persisted.",
+    "On presentation to the sexual health clinic, the patient had completed six weeks of valacyclovir 500 mg bd with minimal improvement. Vulval ulcers had not recurred. The patient denied any other signs or symptoms and gave no history of prodromal symptoms. She was in a monogamous sexual relationship of four months duration with a male partner who was taking suppressive treatment for herpes simplex type 2 (HSV2) genital infection. She was unable to comment regarding her partners' adherence with this treatment. They did not use condoms consistently. Her previous sexual partner, over 12 months previously, was her husband for 20 years. The patient had no prior history of genital herpes, and her PCD was not able to be contacted to confirm swab collection or diagnosis. General history was unremarkable; she had a total hysterectomy at age 40 with sparing of the ovaries and denied history of shingles; however, she had chicken pox as a child. She had commenced escitalopram oxalate 10 mg/d at the time of her marriage breakup four months previously.",
+    "Examination of the genital area was unremarkable. Neurological examination of the lower limbs revealed hyperaesthesia in dermatomes S1, S2, and S3 on the left side. There was no other sensory abnormality or motor deficit found. A herpes virus polymerase chain reaction (PCR) swab test at the site of healed vulval blisters was negative for both varicella zoster virus and herpes simplex virus (HSV). First catch urine PCR was negative for Neisseria gonorrhoea and Chlamydia trachomatis. The patient declined serology for herpes simplex infection. Pain management options were discussed including low-dose tricyclic antidepressants, gabapentin, and simple analgesics.",
+    "The patient returned four days later and was started on amitriptyline hydrochloride 10 mg nocte increased to 20 mg nocte after two weeks. Potential interaction with escitalopram oxalate was discussed, and the patient was advised that this was low. The pain resolved after four weeks of amitriptyline hydrochloride at 20 mg, and the treatment was ceased.",
+    "The patient experienced a further episode of genital blisters three months later and self-medicated with topical acyclovir. Vulval lesions resolved within two days; however, she again experienced residual neuropathic pain in the same distribution. This episode was milder than the first and responded after three weeks of amitriptyline hydrochloride treatment.",
+    "Genital herpes is commonly due to HSV2; however, an increasing proportion of new infections are caused by HSV1, primarily responsible for orolabial infection. In fact, either HSV1 or 2 may infect genital or extra genital sites. Although unconfirmed microbiologically, this patient gives a classic history of first episode genital herpes complicated by sacral radiculopathy manifesting as hyperaesthesia. Vulval PCR swab taken at our clinic was negative. This was collected despite complete healing of lesions, as PCR testing may detect asymptomatic viral shedding although sensitivity is low. As the patient was still experiencing hyeraesthesia, and this was the first episode infection, it was postulated that she may have continued to shed virus. However, given the previous few weeks of antiviral medications, this test was predictably negative.",
+    "At 64 years, this patient is significantly older than most patients presenting to health services with first episode herpes, the median age being mid 20s . Her low-risk sexual history may be one explanation. Given her current partner is HSV2 positive, this is most likely the causative virus. Once infected, the virus establishes latency in the dorsal root ganglion, asymptomatically shedding virus, and reactivating in the form of recurrent lesions from time to time. Studies have shown that HSV2 recurs more frequently than HSV1, and although suppressive antiviral treatment will decrease frequency of recurrent infection and asymptomatic shedding, it does not prevent it. Furthermore, antiviral treatment has shown to decrease rates of partner transmission . Similarly, condoms, even if used consistently are not 100% reliable although they offer good protection . Condoms were not used consistently by our patient.",
+    "First-episode infections are associated with more extensive disease, systemic symptoms, and greater viral shedding than recurrences . Patients experiencing first episode genital herpes classically present with pain, itching, and burning, with 80% of women reporting dysuria . Although systemic symptoms are present in 70% of women, they were absent in this case.",
+    "Neurological complications are typically associated with primary infection; however, unlike aseptic meningitis and accompanying meningism which occurs commonly in an estimated 20%–30% of individuals, autonomic nervous system dysfunction and sacral radiculopathy is less common, estimated in 1%-2% of cases . Peripheral neurological complications associated with autonomic nervous system involvement have been described in the literature and vary enormously from paraesthesias, hyperaesthesias, and dysthesias to urinary retention and constipation. Transverse myelitis has also been reported, and in some cases it has been fatal . Myelitis occurring together with autonomic nervous system involvement presents as urinary retention as a result of sacral myeloradiculitis and is known as Elsberg syndrome .",
+    "Whilst most case reports are in patients diagnosed with HSV2, peripheral neurological complications may occur with either HSV type . These usually resolve gradually over days to weeks, but as demonstrated in this case, symptoms can persist for months . While case reports have suggested that effective antiviral medication provides moderate relief and speeds recovery, we did not observe a significant effect of pain moderation in our patient .",
+    "Neuropathic pain commonly occurs with recurrences in the prodromal phase of infection. Reactivation of infection results in neuropathic symptoms at the potential lesions site or along the distribution of the infected ganglia. It is uncommon to experience neurological complications of recurrent infection although these have been described . However, there are few reports describing an association of herpes simplex infection and hyperaesthesia.",
+    "Neurological complications are more frequently seen with varicella zoster virus (VZV), another alpha virus of the herpesviridae family. Although there are various definitions of post herpetic neuralgia (PHN), it is estimated that 3%–7% of patients have pain persisting for more than three months following shingles rash, 2%–5% after one year . The pathogenesis of PHN and similar neuropathic pain syndromes is due to inflammation, neuronal damage, and dysregulation of the immune system; although, the actual mechanism remains unclear. Studies have shown that the incidence and duration of PHN are associated with age . Age may have been a significant factor in our 64-year-old patient. We considered the diagnosis of PHN complicating vulval zoster in the patient. Unlike HSV, however, VZV reactivations are rare in immunocompetent individuals due to the differences in molecular mechanisms controlling latency of these viruses .",
+    "Patient clinical and medical history, together with the absence of lesions in the orolabial area and elsewhere, helped to exclude other differential diagnoses such as drug eruptions (fixed drug eruptions, erythema multiforme), pemphigus, the pemphigoid group of diseases, insect bites, and infestations. The recurrent nature patient symptoms, typical of genital herpes, helped to confirm this.",
+    "In this case, valacyclovir had minimal effect on neurological pain despite prompt resolution of vulval lesions. Antiviral medication has been shown to speed healing of the VZV rash and reduce viral shedding and new lesion formation. As a result of reduced viral replication, antiviral treatment may limit initial neuronal damage and inflammation, thereby ameliorating neuropathic complications. Antiviral influence on clinical course is unclear in this case. Valacyclovir was commenced approximately one week following symptom onset (i.e., at least one week of viral replication). We are unable to speculate as to the influence of this medication.",
+    "As hyperaesthesia prevented the patient from working we elected to treat with low-dose tricyclic antidepressants (TCAs). TCAs, at low doses, have shown to be effective in treatment of neuropathic pain by blocking the reuptake of monoamine neurotransmitters released by descending axons from the brainstem, thereby augmenting catecholamine neurotransmission. Experience is mostly with amitriptyline hydrochloride, which has been studied extensively for use in PHN. Used in combination with antiviral medication, low-dose amitriptyline hydrochloride has been shown to significantly decrease duration of PHN in patients >60 years . While TCAs use in PHN is well documented, there are no documented cases we could find for its use in hyperaesthesia complicating genital herpes. Although the patient reported an improvement in symptoms, it is unknown whether use of amitriptyline hydrochloride affected the initial clinical course; however, prompt response to recurrent hyperaesthesia is more convincing. Certainly, with treatment, she was able to return to work.",
+    "The major weakness in this case is that we were unable to make a definitive laboratory diagnosis. However, the classic and recurrent nature of the lesions, history of definite exposure to a HSV2 positive source, and prompt lesion healing with the use of antiviral medication lead us to strongly believe that the clinical diagnosis was herpes simplex infection in both the episodes.",
+    "In conclusion, sacral radiculopathy may present as troublesome hyperesthesia following primary genital herpes simplex infection. Amitriptyline may offer a therapeutic option in such patients if systemic antiviral therapy is inadequate or ineffective."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "GenitalHerpes"
+    ],
+    "icd10": [
+      "A60"
+    ],
+    "stated": "genital herpes",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

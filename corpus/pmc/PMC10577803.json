@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10577803",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10577803/",
+    "title": "Diffuse Myocardial Calcifications Caused by Leptospirosis.",
+    "authors": [
+      "Lesjak V",
+      "Pirnat M"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.45345",
+    "pmid": "37849598",
+    "pmcid": "PMC10577803"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Lesjak V, Pirnat M. Diffuse Myocardial Calcifications Caused by Leptospirosis. Cureus. 2023. doi:10.7759/cureus.45345. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 51-year-old previously healthy male was presented to the emergency department with complaints of fever, headache, myalgia, diarrhea, and shortness of breath that had persisted for three days. The patient denied recent travel, sick contacts, or participation in adventure sports. Upon admission, the patient was hypotensive (blood pressure 88/65 mmHg), tachycardic (heart rate 124 beats/min), and subfebrile (temperature 37.5°C); he was in a state of shock. The electrocardiogram showed sinus tachycardia without ST-T abnormalities. He had acute renal failure with elevated serum creatinine (505 µmol/L) and a glomerular filtration rate of 11 mL/min/1.73 m2. Laboratory results showed an elevated white blood cell count (21.5×109/L), as well as highly elevated C-reactive protein (474 mg/L) and troponins (high sensitivity troponin I (hsTNI) 9860 ng/L). He had elevated lactate levels (11.9 mmol/L), hemoglobin level was normal. At this time, a preliminary diagnosis of severe sepsis with septic cardiomyopathy was established."
+  ],
+  "reveal": [
+    "After ICU admission, a polymerase chain reaction (PCR) was positive for leptospirosis in serum and urine.",
+    "Initial transthoracic echocardiography (TTE) on admission to the ICU showed left ventricular ejection fraction (LVEF) of 25% and no pericardial effusion. A computed tomography (CT) scan performed 20 days after hospital admission revealed an increased density in the myocardium of the left ventricle with myocardial calcifications in the apex, septum, anterolateral and inferior wall, and anterior papillary muscle (Figure 1), as well as some pericardial effusion. Follow-up TTE prior to discharge showed restored systolic function with an LVEF of 55% and hemodynamically insignificant pericardial effusion. The right ventricular function remained normal. Mild aortic and mitral regurgitation were noted at baseline and at follow-up. Cardiovascular magnetic resonance (CMR) imaging was performed on a 1.5 Tesla MRI 10 weeks after admission. On cine CMR, there was mild myocardial thickening corresponding to the areas of calcification observed on the CT. CMR showed a dilated LVEF of 42%; right ventricular function was normal. Pre-contrast mapping showed higher T1 relaxation time (1254 ms) and T2 values (58 ms) on mapping sequences. Late gadolinium enhancement (LGE) imaging showed diffuse delayed enhancement corresponding to the areas of calcification observed on the CT (Figure 2).",
+    "A final diagnosis of septic cardiomyopathy caused by leptospirosis was made on the basis of a combination of clinical, laboratory, and imaging findings. This was further affirmed by the rapid appearance of myocardial calcifications and the presence of normal serum calcium levels in the course of hospital admission.",
+    "He was discharged after two months with heart failure medications, including beta-blockers and angiotensin-converting enzyme inhibitors, to manage his reduced cardiac function. The patient’s symptoms gradually improved; on follow-up 12 months after discharge, he reported a reduction in fatigue, improved exercise tolerance, and underwent an ultrasound (TTE), which showed normal LV size, restored systolic function of LV, and no pericardial effusion. The right ventricular function was normal."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Leptospirosis"
+    ],
+    "icd10": [
+      "A27"
+    ],
+    "stated": "leptospirosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

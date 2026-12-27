@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7656866",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7656866/",
+    "title": "Systemic Bartonellosis Manifesting With Endocarditis and Membranoproliferative Glomerulonephritis.",
+    "authors": [
+      "Shaikh G",
+      "Gosmanova EO",
+      "Rigual-Soler N",
+      "Der Mesropian P"
+    ],
+    "journal": "Journal of investigative medicine high impact case reports",
+    "year": 2020,
+    "doi": "10.1177/2324709620970726",
+    "pmid": "33155512",
+    "pmcid": "PMC7656866"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Shaikh G, Gosmanova EO, Rigual-Soler N et al. Systemic Bartonellosis Manifesting With Endocarditis and Membranoproliferative Glomerulonephritis. Journal of investigative medicine high impact case reports. 2020. doi:10.1177/2324709620970726. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 66-year-old male presented initially in May 2019 with acute elevation of serum creatinine from baseline 0.8 mg/dL to 1.8 mg/dL in association with dysmorphic red blood cells and proteinuria (microalbumin/creatinine ratio, 647 mg/g). Prior to that presentation, the patient reported self-limited episode of cold-like symptoms and dark brown urine. The patient’s active medical problems included well-controlled hypertension, hyperlipidemia on statin, and Barret’s esophagitis on chronic proton pump inhibitor therapy. A physical examination was normal and laboratory workup was unrevealing (Table 1) at that time. The patient underwent cystoscopy with unremarkable findings. The patient underwent extensive serological workup, which was negative for hepatitis B and C, ANCA, anti-glomerular basement membrane antibody, antinuclear antibody, and anti-ds DNA antibody were also negative. Patient was closely followed in the renal clinic, his serum creatinine spontaneously improved to 1.2 mg/dL. In February 2020, the patient was admitted to the hospital after presented with sudden painless left eye blindness and recurrent brown-colored urine. A physical examination was notable for elevated blood pressure, new lower extremity edema, and complete loss of vision in the left eye. On dilated fundus examination, macula showed cherry red spot with whitening of surrounding tissue, characteristic manifestation of retinal artery occlusion. Optical coherence tomography displayed thickening of the tissue with edema but no cystic changes. Laboratory findings revealed progressively rising serum creatinine in association with nephrotic-range proteinuria at 7 g/day on a 24-hour urine collection and glomerular hematuria on urinalysis (Table 1). An echocardiogram demonstrated vegetations on tricuspid and mitral valves (Figure 1A). Multiple blood cultures were drawn but all returned negative.",
+    "Patient was started on intravenous pulse steroids for a suspicion of rapidly progressive GN and underwent a kidney biopsy, which showed MPGN pattern of injury with 14% cellular crescents on light microscopy. Immunofluorescent staining showed 3+ intensity granular staining in the mesangium and in the capillary loops for IgG, C3, C1q, and lambda. There was 2+ intensity staining in the same distribution for IgA and kappa light chains. There was a trace staining for IgM and C4 in the same distribution, and there was 4+ staining for total immunoglobulins. Subendothelial deposits with diffuse foot processes effacement were seen on electron microscopy (Figure 1B). Although repeat blood cultures remained negative, the constellation of valvular vegetations, left retinal artery occlusion, and kidney biopsy findings of MPGN-pattern suggestive of infection-associated GN led to further investigations of culture-negative endocarditis. In fact, markedly elevated IgG titers for B henselae and B quintana were discovered. Of note, the patient had several cats at home. Initially he was treated with empiric broad spectrum antibiotics and steroids, but kidney failure rapidly progressed to require hemodialysis."
+  ],
+  "reveal": [
+    "Once the diagnosis of systemic bartonellosis was confirmed, steroids were stopped and doxycycline (for the total course of 4 months) with rifampicin (for the total course of 3 months) were initiated. After 3 months of being dialysis-dependent, the patient was able to discontinue hemodialysis due to recovery of residual renal function with resolution of hematuria. The most recent SCr (serum creatinine) was 2.4 mg/dL. Repeat echocardiogram in 3 months demonstrated a resolution of valvular vegetations; however, the left eye blindness, which was attributed to a septic valvular embolus was permanent."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bartonellosis"
+    ],
+    "icd10": [
+      "A44"
+    ],
+    "stated": "bartonellosis",
+    "mesh_major": [
+      "Bartonella Infections",
+      "Bartonella henselae",
+      "Bartonella quintana",
+      "Endocarditis, Bacterial",
+      "Glomerulonephritis, Membranoproliferative"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8947700",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8947700/",
+    "title": "Human Rabies by Secondary Transmission in Argentina, 2021.",
+    "authors": [
+      "Firpo S",
+      "Piccirilli MG",
+      "Urizar R",
+      "Vitta N",
+      "Hirmas Riade SM",
+      "Leguizamón C",
+      "Vico ML",
+      "Martínez G",
+      "Beltrán FJ",
+      "Cisterna DM"
+    ],
+    "journal": "Diseases (Basel, Switzerland)",
+    "year": 2022,
+    "doi": "10.3390/diseases10010017",
+    "pmid": "35323184",
+    "pmcid": "PMC8947700"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Firpo S, Piccirilli MG, Urizar R et al. Human Rabies by Secondary Transmission in Argentina, 2021. Diseases (Basel, Switzerland). 2022. doi:10.3390/diseases10010017. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 33 year old patient was admitted to the “Dr. Raúl Caccavo” Municipal Hospital, Coronel Suárez, Buenos Aires province, on 22 April 2021 with paresthesias and loss of strength in both hands of four days of evolution. The previous day, she began with difficulty swallowing, and with a feeling of shortness of breath. At the time of the consultation, she presented muscle spasms in the upper limbs, chest, and face with constant movements and reactions to sound and light stimuli. The patient showed gait stability, without alterations in the lower limbs, no focal deficits, no meningeal signs. She had involuntary movements of the neck of the contorting type. A simple computed tomography of the brain (CT) was performed, which did not show alterations (Figure 1a). An examination of the cerebrospinal fluid (CSF) showed a clear, colorless fluid, normal glucose, elevated protein, and a normal white cell count.",
+    "The next day, the patient presented gait disturbances, instability, urinary sphincter incontinence, and began with hypotension, intense sweating, fever and vomiting, and an episode of lividity. The patient was anuric with a need for dialysis and for the involuntary movements to be moderated. It was decided to transfer her to the Intensive Care Unit (ICU) and to perform sedation and motor respiratory assistance. Later, she began with a constant fever of 39–40 °C, and antibiotic treatment with Piperacillin-Tazobactam was indicated. Molecular tests in the CSF for herpes viruses 1, 2 and 6, cytomegalovirus, Epstein–Barr virus, and enterovirus were negative. Additionally, the culture for common bacterial pathogens in the CSF was also negative.",
+    "Twelve days after admission (4 May 2021), a second brain CT scan was performed and severe cerebral edema was observed (Figure 1b).",
+    "That same day, her husband remembers that the patient had been bitten by a street cat, which the patient wanted to feed, 42 days before the onset of symptoms (3 June 2021). The bite was on the right hand, on the index, and middle fingers. The patient did not consult the doctor for this bite because she only had signs of local phlogosis, little pain, and immediate healing."
+  ],
+  "reveal": [
+    "She did not receive post-exposure treatment for rabies, and the animal was never located. Given the suspicion of human rabies, on 05/10/21 samples of nuchal skin biopsy, CSF, saliva, and a conjunctival swab were taken to perform an LN34 pan-lyssavirus real-time assay (LN34 RT-qPCR) designed by the Centers for Disease Control and Prevention, Atlanta, USA along with a serum to search for antibodies by ELISA test (Platelia Rabies II Kit, Bio Rad, Marnes La Coquette, France), all being negative for RABV. Nineteen days after her hospitalization, the patient died (13 May 2021). Necropsy samples were taken from the brain, Ammon’s horn, and cerebellum. The RT-qPCR and direct fluorescent antibody test (dFA) confirm the presence of rabies virus. Partial genetic sequencing of the rabies virus nucleoprotein gene using primers 304 and 10G identified the variant of the insectivorous bat Tadarida brasiliensis (Figure 2) . The local and regional Zoonosis Department carried out a ring rabies vaccination on 1417 felines and canines older than three months within a radius of 500 m from the patient’s home. The timeline of the case is depicted in Supplementary Figure S1.",
+    "There are previous reports of rabies detection in insectivorous bats in the province of Buenos Aires (Figure 3). Between 2014 and September 2020, rabies was detected in approximately 6% of the total chiropterans studied. In the municipality of Coronel Suárez, cases of rabies have been detected in Tadarida brasiliensis and Myotis sp. bats without interruption since 2018 . According to available provincial information, the annual rate of veterinary rabies vaccination coverage achieved with public resources remained on average at 14.5–15.0% until 2019. In August 2020, there was a marked decrease (2.9%) attributable to movement restrictions and strict social isolation associated with the COVID-19 pandemic ."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Rabies"
+    ],
+    "icd10": [
+      "A82"
+    ],
+    "stated": "rabies",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

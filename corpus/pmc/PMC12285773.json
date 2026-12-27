@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12285773",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12285773/",
+    "title": "A Case of Graves' Disease Accompanied with Acute Hepatitis A Virus Infection.",
+    "authors": [
+      "Hong SE",
+      "Choo JW",
+      "Lim SK",
+      "Lee SJ",
+      "Park JW",
+      "Kim SE",
+      "Kim JH",
+      "Park CK"
+    ],
+    "journal": "The Korean journal of gastroenterology = Taehan Sohwagi Hakhoe chi",
+    "year": 2018,
+    "doi": "10.4166/kjg.2018.71.6.354",
+    "pmid": "29943563",
+    "pmcid": "PMC12285773"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Hong SE, Choo JW, Lim SK et al. A Case of Graves' Disease Accompanied with Acute Hepatitis A Virus Infection. The Korean journal of gastroenterology = Taehan Sohwagi Hakhoe chi. 2018. doi:10.4166/kjg.2018.71.6.354. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A previously healthy 27-year-old female presented fever, nausea, vomiting, and diarrhea on February, 2017. These symptoms had manifested 4 days prior to visiting our hospital. The medical history and family history were unremarkable. There was no change of weight, and she was not on any medication.",
+    "Her initial vital signs were as follow: Blood pressure 120/90 mmHg, heart rate 122/min, respiratory rate 24/min, and body temperature 38.7℃. The cervical mass was moderately palpated without tenderness on the midline of neck. The abdomen was soft and flat, while bowel sound was hyperactive and tenderness was identified at the epigastrium.",
+    "The initial laboratory test results were: Hemoglobin 14.7 g/dL, white blood cell count 2,000/mm3, platelet count 186,300/mm3, CRP 19.9 mg/dL, AST 3,603 U/L, ALT 2,082 U/L, ALP 247 U/L, GGT 151 U/L, total bilirubin 2.30 mg/dL, total protein 6.8 g/dL, albumin 3.7 g/dL, PT INR 1.35, BUN 10.7 mg/dL, creatinine 0.4 mg/dL (Table 1). Moreover, her thyroid function test performed just one year ago was normal, but this time, hyperthyroidism was identified, with a total T3 509 ng/dL (ref. 80-200 ng/dL), free T4 >7.77 ng/dL (ref. 0.93-1.7 ng/dL), and thyroid stimulating hormone (TSH) <0.005 μIU/mL (ref. 0.27-5.0 μIU/mL).",
+    "Further tests had shown positive IgM anti-HAV and autoantibodies for TSH receptor 10.9 IU/L (ref. <1.75 IU/L), thyroid peroxidase 381.5 IU/mL (ref. <34.0 IU/mL), and thyroglobulin 300.8 IU/mL (ref. <115.0 IU/mL). In other hepatic viral markers, HBsAg, anti-HCV, and IgM anti-HEV were all negative; anti-HBs was positive. Autoimmune markers, such as fluorescent antinuclear antibody test, anti-smooth muscle antibody, anti-mitochondrial antibody, and anti-liver/kidney microsomal antibody were all negative; Immunoglobulin G level slightly exceeded the normal upper limit (Table 2). Laboratory tests confirmed the presence of severe acute HAV infection accompanied with Graves’ disease.",
+    "Liver sonography showed normal echogenecity of the liver without focal lesion or ascites."
+  ],
+  "reveal": [
+    "However, diffuse gallbladder wall thickening without gallbladder distention or bile duct dilatation, and several enlarged lymph nodes in hepatic hilum were identified, this in turn suggested secondary findings of acute hepatitis. The most prominent lymph node is indicated by asterisk mark on figure (Fig. 1). Thyroid sonography demonstrated a moderate enlargement of both lobes of the thyroid gland with heterogeneous parenchymal echogenicity, but there was no abnormal focal lesion.",
+    "The patient underwent conservative management, including being given intravenous amino-acid, dextrose fluids, and symptom control. During the follow-up period, high fever had subsided on the third day, and not only the gastroenterological symptoms but also liver function tests showed gradual improvement.",
+    "However, thyroid dysfunction was maintained even on the day prior to discharge. Concerning about being in danger of liver failure, taking anti-thyroid drug was planned to defer until improvement of liver function by endocrinology consultation. She was discharged from the hospital at the tenth day along with hepatotonics. After 2 weeks at the second outpatient follow-up, the severity of cholestatic jaundice and high bilirubin levels resolved markedly, total bilirubin from 12.57 mg/dL to 2.42 mg/dL, direct bilirubin from 7.57 mg/dL to 1.12 mg/dL (Fig. 2). Thyroid function was also partially improved, free T4 from >7.77 ng/dL to 4.80 ng/dL, while TSH level was still maintained at <0.005 μIU/mL. Therefore, she was started on methimazole with a dose of 15 mg twice a day. She had not suffered any serious side effects, and thyrotoxic symptoms had gotten better gradually (Fig. 3)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "HepatitisA"
+    ],
+    "icd10": [
+      "B15"
+    ],
+    "stated": "hepatitis",
+    "mesh_major": [
+      "Graves Disease",
+      "Hepatitis A"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

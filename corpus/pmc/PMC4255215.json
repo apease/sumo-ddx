@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4255215",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4255215/",
+    "title": "Severe abdominal pain as the first manifestation of rabies.",
+    "authors": [
+      "Ayatollahi J",
+      "Sharifi MR",
+      "Shahcheraghi SH"
+    ],
+    "journal": "Jundishapur journal of microbiology",
+    "year": 2014,
+    "doi": "10.5812/jjm.11671",
+    "pmid": "25485053",
+    "pmcid": "PMC4255215"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Ayatollahi J, Sharifi MR, Shahcheraghi SH. Severe abdominal pain as the first manifestation of rabies. Jundishapur journal of microbiology. 2014. doi:10.5812/jjm.11671. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "On the 2nd of March 2013, a 26-year-old man resident of Rafsanjan (Kerman province, south-eastern, Iran) was admitted to Shahid Sadoughi Hospital of Yazd, Iran with symptoms of severe abdominal pain. The patient reported extensive biting on his left leg by a dog showing marked aggressiveness, on the 22nd of September 2012, eight months before symptomatic disease onset."
+  ],
+  "reveal": [
+    "The dog had bitten four people who had received rabies immune globulin (RIG) and vaccine while our study patient had not received this treatment. The dog died three days after the biting incident. On admission, our study patient stayed at the surgery unit for one day because of his severe abdominal pain followed by two days at the neurology unit because of behavioral changes. After consultation, he was transferred to the infectious diseases ward.",
+    "On the first day of hospital admission, the patient had malaise, diplopia, headache, depression, vomiting and severe abdominal pain in the hypogastria. He also had a five-year history of consumption of narcotic substances (opium) but had quit use since six months ago. Complete blood count revealed a normal count of leucocytes (9200/μL). Blood had a slight increase of glucose (111 mg/dL). Wright and Widal tests were negative. Cerebrospinal fluid (CSF) was analyzed and showed 100% lymphocytes, two white blood cells (WBC), 159 red blood cells (RBC) and protein 40 mg/dL.",
+    "On the 3rd and 4th of March 2013, the patient had a slight fever (38.1°C), malaise, headache, abdominal pain and abnormal behavior. Finally, the patient died on the 4th of March 2013. Cerebrospinal fluid sample was submitted to the Pasteur Institute of Tehran, Iran. The polymerase chain reaction (PCR) test was performed. This test was positive and proved rabies disease."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Rabies"
+    ],
+    "icd10": [
+      "A82"
+    ],
+    "stated": "rabies",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8473103",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8473103/",
+    "title": "A Case of Rubella Caused by Rubella Vaccination.",
+    "authors": [
+      "Kamada M",
+      "Kenzaka T"
+    ],
+    "journal": "Vaccines",
+    "year": 2021,
+    "doi": "10.3390/vaccines9091040",
+    "pmid": "34579277",
+    "pmcid": "PMC8473103"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kamada M, Kenzaka T. A Case of Rubella Caused by Rubella Vaccination. Vaccines. 2021. doi:10.3390/vaccines9091040. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 54-year-old man visited our hospital in Tamba city, Hyogo prefecture, with complaints of back and neck pain for a few days and presented with generalized rash and arthralgia that had persisted for two days before the visit."
+  ],
+  "reveal": [
+    "He had received the first freeze-dried live attenuated rubella vaccine manufactured by Takeda Pharmaceutical (Containing 1000 or more TO-336 STRAIN) 17 days before his visit because he was born in 1965, a generation not routinely vaccinated, as mentioned in the previous section, and had a negative status for rubella antibodies (measles, mumps, and rubella vaccine was not given because his antibody titers for measles and mumps were sufficient). In August 2019, at the time of his vaccination, rubella was prevalent in Hyogo prefecture, mainly in the urban area of the prefecture. From January to the end of August 2019, in Hyogo, the number of reported cases was 47, and the number of reported rubella cases per million people was 8.5 . He then participated in a festival 16 days before his visit and had a history of contact with an unspecified number of people, including spectators from endemic areas. He had a history of hypertension and type 2 diabetes, with a recent HbA1c level of 6.5% and no other history of immunodeficiency. He had been taking calcium antagonists and biguanides for five years. He had no history of traveling abroad.",
+    "His vital signs were normal: Body temperature, 35.2 °C; blood pressure, 138/76 mmHg; pulse rate, 87 beats/min; respiratory rate, 12 breaths/min; and peripheral capillary oxygen saturation, 99% at room air. The red spots measuring 1–2 mm were present on his entire body and were itchy. These rashes consisted of pinpoint, pink maculopapules, and did not coalesce (Figure 1). Lymphadenopathy was palpable in the left posterior neck, and no ocular conjunctival hyperemia or oral and palatal enanthem was observed. There were no abnormalities in breath sounds or heart sounds, and no hepatosplenomegaly was observed. At the time of examination, his arthralgia had disappeared.",
+    "His blood workup results were as follows: White blood cell count, 6350/µL, with 54.7% neutrophils, 30.1% lymphocytes; red blood cell count, 533 × 104/µL; hemoglobin level, 17.1 g/dL; platelet count, 12.9 × 104/µL; total bilirubin level, 0.7 mg/dL; aspartate aminotransferase level, 56 U/L; alanine aminotransferase level, 94 U/L; serum lactate dehydrogenase level, 237 U/L; γ-glutamyl transferase level, 101 U/L; blood urea nitrogen level, 14.7 mg/dL; creatinine level, 0.76 mg/dL; C-reactive protein level, 0.08 mg/dL. No increase in inflammatory response but mild liver damage was observed. Rapid plasma reagin card agglutination test and Treponema pallidum antibody hemagglutination test for syphilis were both negative, and human immunodeficiency virus antibody test was also negative. He lived in an area free of dengue epidemics and had never traveled to endemic areas. The possibility for syphilis, HIV, and dengue infection was considered low. Based on these laboratory findings, we suggested rubella and other rash-based viral infections. Subsequent additional tests were performed.",
+    "The test results are presented in Table 1. The rubella IgM antibody enzyme immunoassay (EIA) titer was 1.48, and the rubella IgG antibody EIA titer was 3.0, revealing a primary rubella infection. Polymerase chain reaction assays for rubella virus detection were performed using blood, pharyngeal swab, and urine specimens, and only the pharyngeal swab yielded a positive result. The genotype was 1a, therefore, it was identified to be a vaccine strain. Based on the results, we made a final diagnosis of rubella as an adverse reaction to rubella vaccination. His symptoms improved after a few days, with no specific treatment administered. The patient was requested to stay at home for three days until the test results were received, after which he returned to work as usual. No subsequent relapse of symptoms and no signs of immunodeficiency were observed."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Rubella"
+    ],
+    "icd10": [
+      "B06"
+    ],
+    "stated": "rubella",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

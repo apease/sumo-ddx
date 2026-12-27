@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10660153",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10660153/",
+    "title": "Pulmonary tuberculosis presenting with cluster sign and galaxy sign.",
+    "authors": [
+      "Nakamura T",
+      "Nishimura N"
+    ],
+    "journal": "BMJ case reports",
+    "year": 2023,
+    "doi": "10.1136/bcr-2023-257377",
+    "pmid": "37977833",
+    "pmcid": "PMC10660153"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Nakamura T, Nishimura N. Pulmonary tuberculosis presenting with cluster sign and galaxy sign. BMJ case reports. 2023. doi:10.1136/bcr-2023-257377. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "An asymptomatic Asian man in his 20s underwent a chest X-ray for a medical check-up, which revealed an abnormality in the left upper lung field. No abnormality was noted on his chest X-ray in the previous year. The patient had taken an overseas business trip to several countries 2 years earlier but had not gone abroad since that time. There was no family history of tuberculosis, and his medical background did not feature any distinctive occurrences."
+  ],
+  "reveal": [
+    "He had no previous history of suspected or treated sarcoidosis. He smoked several cigarettes a day for the past 5 years. The patient had an office job and rarely went out except for frequent visits to a sauna as a hobby."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PulmonaryTuberculosis"
+    ],
+    "icd10": [
+      "A15"
+    ],
+    "stated": "sarcoidosis",
+    "mesh_major": [
+      "Tuberculosis, Pulmonary",
+      "Sarcoidosis",
+      "Mycobacterium tuberculosis",
+      "Lung Diseases"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

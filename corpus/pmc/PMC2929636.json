@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC2929636",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2929636/",
+    "title": "Adult Onset Still's Disease and Rocky Mountain Spotted Fever.",
+    "authors": [
+      "Persad P",
+      "Patel R",
+      "Patel N"
+    ],
+    "journal": "Case reports in medicine",
+    "year": 2010,
+    "doi": "10.1155/2010/621046",
+    "pmid": "20811570",
+    "pmcid": "PMC2929636"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Persad P, Patel R, Patel N. Adult Onset Still's Disease and Rocky Mountain Spotted Fever. Case reports in medicine. 2010. doi:10.1155/2010/621046. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A twenty-one-year old white female was admitted to our internal medicine service for arthralgias and myalgias of two weeks duration. For the past week, she noted daily fevers and almost simultaneous rash. Associated symptoms included sore throat, nausea, and vomiting. Her arthralgias involved her wrists, ankles, and knees bilaterally. Patient stated that she had been hiking in the North Georgia Mountains in March and removed a tick from her leg and her pubis approximately three days before her joint symptoms began. She was unaware of how long the tick had been on her body. She denied noticing any rashes at the site of tick removal. After about one week's time, she noted feeling feverish and that a rash had developed on her right thigh, arm, and torso (see figure).",
+    "Past medical and surgical history was negative. Patient admitted to occasional alcohol and tobacco abuse but denied illicit drugs. She denied history of sexually transmitted diseases other than Bacterial Vaginosis but admitted to sexual abuse by recent ex-boyfriend. Current medications included metronidazole prescribed by emergency room physician, Tylenol, and Benadryl. Patient stated that penicillin caused a “bad rash” as a child. Physical exam was as follows.",
+    "Vital SignsBlood Pressure was 142/72, pulse was 81 beats per minute and regular, respiratory rate was 18 breaths per minute, and temperature was 102 degrees Fahrenheit.Oral exam revealed an erythematous pharynx without tonsillar exudate, mild conjunctival injection, mild bilateral cervical lymphadenopathy, and modestly tender abdomen with a mildly enlarged spleen. Elbows, shoulders, hips, and knee joints were tender to palpation and passive motion bilaterally. A salmon colored raised rash was noted on her trunk, arms, and legs (see Figures 1 and 2). Laboratory exam was as follows.",
+    "WBC Count13.93 K cells/mm3 with a neutrophillic predominance (83%), Hemoglobin: 11.2 gm%, Mean corpuscular volume: 89.9 fL, platelets: 233 K/mm3, AST: 134 U/L, ALT: 156 U/L, LDH: 430 U/L, CRP: 21.1 mg/dL, ESR: 119 mm/hr, ANA and Rhematoid Factors were both negative. Blood cultures were negative."
+  ],
+  "reveal": [
+    "Rocky Mountain Spotted Fever Titers measured via Latex agglutination assay were positive at 1 : 16 on admission and increased to 1 : 64 on subsequent testing. HIV test was negative. Blood and urine cultures were negative. Serology for Mycoplasma and Chlamydia was negative. Vaginal and rectal swabs for gonorrhea were negative. Computerized Tomography of the Abdomen and Pelvis was significant for moderate splenomegaly and mesenteric adenitis.",
+    "Hospital CoursePatient was admitted to the staff medicine service and received broad spectrum antibiotics including doxycycline 100 mg by mouth twice daily to cover tick borne illnesses including RMSF. This resulted in improvement in her joint symptoms but not in her fever or rash. Her rising RMSF titers, elevated liver enzymes, and symptom improvement with doxycycline were presumptive evidence that RMSF was culprit. Our patient's rash, however, was not characteristic of RMSF and its fluctuation with her fever was also suspicious. Careful evaluation of the rash and fever spikes revealed the quotidian nature of her disease (see Figures 1 and 2).",
+    "We found that our patient's current symptoms were consistent with Yamaguchi criteria for Adult Onset Still's disease. We checked her ferritin level which came back markedly elevated at 9362 ng/mL. After discussion with our Infectious disease and rheumatologic consultants we stopped antibiotics on day 7 and started the patient on naproxen 500 mg twice daily. This resulted in prompt resolution of her fevers and rash within 24 hours. Of interest, the patient refused two subsequent doses and her symptoms recurred. After reiterating the inflammatory nature of her disease, the patient resumed her naproxen with another marked abatement of her symptoms.",
+    "We feel that our patient's symptoms were not due to RMSF, because the rash was salmon colored and worsened with the fever spikes. Furthermore, her prompt improvement of all symptoms with anti-inflammatory agents and not doxycycline speaks against an infectious etiology. RMSF may have just been the trigger to this inflammatory condition."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RockyMountainSpottedFever"
+    ],
+    "icd10": [
+      "A770"
+    ],
+    "stated": "rocky mountain spotted fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

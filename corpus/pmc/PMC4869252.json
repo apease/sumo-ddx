@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4869252",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4869252/",
+    "title": "Louse-borne relapsing fever - report of four cases in Switzerland, June-December 2015.",
+    "authors": [
+      "Osthoff M",
+      "Schibli A",
+      "Fadini D",
+      "Lardelli P",
+      "Goldenberger D"
+    ],
+    "journal": "BMC infectious diseases",
+    "year": 2016,
+    "doi": "10.1186/s12879-016-1541-z",
+    "pmid": "27188655",
+    "pmcid": "PMC4869252"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Osthoff M, Schibli A, Fadini D et al. Louse-borne relapsing fever - report of four cases in Switzerland, June-December 2015. BMC infectious diseases. 2016. doi:10.1186/s12879-016-1541-z. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "LBRF patients originated from Eritrea and Somalia, respectively, with a final common travel route via Sudan, Libya and Italy before arriving in Switzerland in June to December 2015. All patients were referred to the emergency department of our three institutions with fever and other non-specific complaints shortly (one to seven days) after arrival. Interestingly, all patients reported a previous febrile episode in Italy or Libya. Important clinical characteristics of the patients are shown in the Table 1. All patients denied a significant past medical history or past/current medical treatment. With the exception of enlarged cervical and axillary lymph nodes in patient 3, physical examination was essentially non-specific and consistent with sepsis of unknown origin in the context of fever, tachycardia and hypotension. Routine blood tests were significant for mild to moderate thrombocytopenia, mild anaemia and markedly elevated inflammatory markers in all cases (Table 1). In addition, one patient showed evidence of haemolysis with an increased LDH and bilirubin. Differential diagnosis entertained by the treating clinicians included bacterial sepsis of unknown origin, typhoid fever and malaria in all patients, and primary EBV infection in patient 3. Two sets of blood cultures, stained blood smears and a malaria rapid diagnostic test were ordered in all patients."
+  ],
+  "reveal": [
+    "Diagnosis of Borrelia-associated relapsing fever was established by demonstration of abundant extracellular spirochetes in stained blood films (Fig. 1). Additional work-up including blood cultures and malaria tests was negative in patients 1 and 3, and positive for Mycobacterium tuberculosis lymphadenitis (lymph node biopsy demonstrating acid fast bacilli on auramine staining and isolation of M. tuberculosis from culture) and Plasmodium falciparum malaria (P. falciparum parasites were observed concomitantly with spirochetes in stained blood films) in patients 2 and 4, respectively. The first two patients were admitted to the intensive-care unit for supportive treatment of sepsis-related hypotension and were started on intravenous ceftriaxone, whereas the last two patients received doxycycline (in addition to standard first-line anti-tuberculous treatment in patient 2 and artemether/lumefantrine in patient 4 for concurrent Plasmodium falciparum malaria) and were admitted to the general medical ward after fluid resuscitation. All patients rapidly recovered after antibiotic treatment. Treatment duration was longer than necessary for LBRF to cover for potential tick-borne relapsing fever, as confirmation of LBRF by PCR was not available immediately. A Jarisch-Herxheimer reaction including aggravated hypotension, tachycardia and high-grade fever was only observed in patient 2.",
+    "Subsequently, diagnosis of LBRF was confirmed in all cases by broad-range bacterial PCR followed by sequencing of the first half of the 16S rRNA gene using EDTA blood specimens that were positive for spirochetes on microscopy (100 % identity to B. recurrentis reference sequence). Based on this result we analysed the entire 16S rRNA gene in two patients, which yielded 1475- (patient 1) and 1480-bp-long (patient 3) sequences (GenBank accession no. KT221542 and KU308247), respectively, with 100 % identity each to B. recurrentis reference strain A1 (using the Basic Local Alignment Search Tool (BLAST), National Library of Medicine) .",
+    "LBRF was once a major epidemic disease in many parts of the world . Lack of an animal reservoir, exclusive transmission of the infectious agent B. recurrentis via the human body louse and the association of the latter with poor hygienic conditions during war and destitution are obvious explanations for the fact that LBRF has been rarely encountered in Europe since World War II.",
+    "Interestingly, this almost forgotten disease has re-emerged in Europe in the context of the ongoing migration from East Africa. Since July 2015, 26 cases of LBRF in migrants from the Horn of Africa have been reported from four European countries including the Netherlands (two refugees from Eritrea), Germany (15 refugees from Somalia (12), Eritrea (2) and Ethiopia (1)) , Italy (eight refugees from Somalia) and Switzerland (one refugee from Eritrea) . Herein, we report four additional cases of LBRF in refugees from Eritrea and Somalia. As symptoms of LBRF are non-specific and a blood-smear is required to diagnose LBRF, these cases may only represent the tip of the iceberg and further cases are expected. The fact that our last patient was only diagnosed in December 2015 confirms ongoing transmission of LBRF in migrants from East Africa and underscores the requirement for continuous vigilance and surveillance for this disease in the future months or even years.",
+    "Given the long duration of travel and the short incubation period (2–15 days), infection with B. recurrentis did most likely not occur in the country of origin, but along migration routes. All our patients reported a previous febrile episode while travelling through Libya or Italy, which might or might not have been related to LBRF, and one patient even remembered an infestation with body lice during a prison stay in Libya. While most previously reported cases travelled via Sudan and Libya to Italy, the exact mode and location of transmission remains to be determined, but might include spread of Ethiopian foci of LBRF infection into neighbouring countries such as Sudan or introduction of LBRF into camps and shelters in Sudan, Libya or even Italy by migrants after transit of LBRF-endemic Ethiopia. Joint travel of refugees with body lice infested migrants in confined spaces on boats across the Mediterranean Sea might facilitate the spread of LBRF to camps in Europe. This hypothesis is underscored by a recent Italian report of LBRF in two Somalian refugees, who had not travelled outside of Italy for several years, but had resided in the same facility as three recently arrived asylum seekers who were diagnosed with LBRF during the same period of time (July-September 2015) . Hence, introduction and autochthonous transmission of infected body lice and consequently LBRF in asylum seeker facilities in North African or European transit countries seem possible and may pose a challenge for the near future. Nevertheless, it is intriguing, that LBRF infections have not yet been reported in asylum seekers from other parts of Africa, although migration routes partially overlap and often converge in Sudan, Libya or Italy, or from the Middle East (including refugees from Syria). In conclusion, transmission of body lice infected with B. recurrentis along migration routes, in particular in Libya, during the passage of the Mediterranean Sea and in Italy seems most likely, in our opinion, but future epidemiological studies are necessary to determine the exact location of transmission.",
+    "Given the ongoing migration of asylum seekers from East Africa into Europe, physicians should be vigilant and consider the possibility of LBRF, other louse-transmitted diseases such as epidemic typhus and trench fever, and non-louse-transmitted diseases such as malaria, tuberculosis and typhoid fever when assessing febrile migrants . Concomitant serious, non-louse-transmitted diseases were diagnosed in half of our patients.",
+    "As diagnosis of LBRF is established by demonstration of spirochetes in stained blood films during febrile episodes, haematologists need to be aware of this “forgotten” disease. Immediate treatment with procaine penicillin, an intravenous cephalosporin or an oral tetracycline is mandatory. In addition, infection control and prevention measures are crucial to prevent lice transmission in asylum seeker camps in North Africa and Europe. These may include hot washing (60 °C) or preferably exchange of clothes in addition to screening for lice infestation at arrival and preventive delousing of individuals living in close proximity with a case. Complete exchange of clothes is particularly effective, as body lice live in garments (and not on the human skin) and do not survive unless they feed on the blood of human beings every single day . The European Centre for Disease Prevention and Control has issued guidance for infection control measures that should be implemented in the case of LBRF diagnosis ."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RelapsingFever"
+    ],
+    "icd10": [
+      "A68"
+    ],
+    "stated": "relapsing fever",
+    "mesh_major": [
+      "Borrelia",
+      "Pediculus",
+      "Relapsing Fever"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

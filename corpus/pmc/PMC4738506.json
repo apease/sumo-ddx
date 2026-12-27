@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4738506",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4738506/",
+    "title": "Malignant Mediterranean spotted fever.",
+    "authors": [
+      "Lunge SB",
+      "Patil V",
+      "Ambar S",
+      "Naik V"
+    ],
+    "journal": "Indian dermatology online journal",
+    "year": 2015,
+    "doi": "10.4103/2229-5178.171050",
+    "pmid": "26904440",
+    "pmcid": "PMC4738506"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Lunge SB, Patil V, Ambar S et al. Malignant Mediterranean spotted fever. Indian dermatology online journal. 2015. doi:10.4103/2229-5178.171050. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "This patient presented with acute onset of breathlessness along with fever and was admitted in cardiac intensive care unit with an initial diagnosis of pulmonary edema secondary to severe left ventricular dysfunction. Dermatology consult was asked for in view of fever with rash.",
+    "A 76-year-old Tibetan male, farmer by occupation, hailing from Mungod in North Karnataka presented fever of nine days and skin rash of four days duration. Fever was intermittent in nature associated with malaise. He went on to develop a skin rash over his hands, legs, and face, four days prior to admission. Lesions initially appeared as flat reddish lesions, which gradually increased in size and number and later became hemorrhagic with associated swelling of both hands and feet. He denied any history of joint pains or swelling of any specific joint.",
+    "He was not a known diabetic or hypertensive individual, and had no significant medical or surgical history. On general examination, he was found to be well built and nourished, also well oriented to time, place, and person. He was febrile, with a pulse rate was 110/min, irregular, and a blood pressure of 100/70 mmHg. On systemic examination, cardio-vascular system-S1 was variable, S2 was normal, there were no murmurs; respiratory system—bilateral basal crepitations were present. There were no significant findings on per abdomen and central nervous system examination. Cutaneous examination revealed multiple petechiae and palpable pupura with hemorrhagic bullae localized to extensor and flexor aspect of both hands and feet along with involvement of the tip of nose. The oral and genital mucosa were not affected.",
+    "Routine investigations were done. Complete blood count showed neutrophilia and LFT showed mild elevation of liver enzymes. Echocardiography (ECG) showed atrial fibrillation. Echocardiography revealed severe LV dysfunction with ejection fraction (EF) of 25% (Normal: 55%–70%), and LV global hypokinesia. Tests for dengue, malaria, leptospirosis, and typhoid were negative."
+  ],
+  "reveal": [
+    "Weil–Felix test showed OX 2 positive in high titers (1:160) favoring a diagnosis of spotted fever group rickettsia. The rickettsial immunofluorescence assay (IFA) and PCR could not be done due to financial constraints.",
+    "He was given oral doxycycline 100 mg twice a day for 15 days along with supportive treatment for LV dysfunction and atrial fibrillation. He showed a remarkable improvement clinically within a week of initiating treatment, with regression of rashes (pretreatment images: Figures 1 and 2 and posttreatment images: Figures 3 and 4).",
+    "He was discharged on diuretics, rate limiting and bathmotropic agents, and advised bed rest in view of his LV dysfunction. A follow-up ECG done at 4 weeks post-discharge revealed marked improvement in ejection fraction to 40%. Atrial fibrillation persisted with controlled ventricular rate. Weil–Felix test was repeated and the titers had decreased to 1:40."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SpottedFever"
+    ],
+    "icd10": [
+      "A77"
+    ],
+    "stated": "spotted fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

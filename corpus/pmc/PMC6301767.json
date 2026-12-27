@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6301767",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6301767/",
+    "title": "Concomitant Plasmodium vivax malaria and murine typhus infection with pulmonary involvement.",
+    "authors": [
+      "Mansanguan C",
+      "Phumratanaprapin W"
+    ],
+    "journal": "BMJ case reports",
+    "year": 2018,
+    "doi": "10.1136/bcr-2018-226139",
+    "pmid": "30567216",
+    "pmcid": "PMC6301767"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Mansanguan C, Phumratanaprapin W. Concomitant Plasmodium vivax malaria and murine typhus infection with pulmonary involvement. BMJ case reports. 2018. doi:10.1136/bcr-2018-226139. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 30-year-old woman presented with intermittent, high-grade fever with chills for 5 days prior to admission associated with headache, myalgia and nausea. With the high frequency of fever, leucopenia and thrombocytopenia during rainy season, a provisional diagnosis of dengue infection was made at a nearby hospital. The patient started on intravenous fluids and supportive treatment, and was then referred to the Bangkok Hospital for Tropical Diseases, a referral centre for tropical diseases, for further investigations and management.",
+    "On the first day of admission to the hospital, she was mildly pale, febrile (37.8°C), with the heart rate of 84 beats/min and respiratory rate of 20 breaths/min without hepatosplenomegaly. Other examinations were unremarkable. P. vivax was detected in her peripheral blood smear."
+  ],
+  "reveal": [
+    "She was diagnosed as P. vivax infection and chloroquine was thus given.",
+    "On the fourth day of admission, although malaria peripheral blood smear was negative, she still had an intermittent, high-grade fever, and developed dyspnoea and oxygen desaturation (O2sat=91% on room air)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MurineTyphus"
+    ],
+    "icd10": [
+      "A752"
+    ],
+    "stated": "chloroquine",
+    "mesh_major": [
+      "Anti-Bacterial Agents",
+      "Antimalarials",
+      "Chloroquine",
+      "Malaria, Vivax",
+      "Primaquine",
+      "Typhus, Endemic Flea-Borne"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11585395",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11585395/",
+    "title": "Genital Herpes Zoster: A Report of a Rare Case.",
+    "authors": [
+      "Kalantzi S",
+      "Alexakis C",
+      "Anagnostaki ME",
+      "Anagnostaki I",
+      "Zacharis K"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.72290",
+    "pmid": "39583349",
+    "pmcid": "PMC11585395"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kalantzi S, Alexakis C, Anagnostaki ME et al. Genital Herpes Zoster: A Report of a Rare Case. Cureus. 2024. doi:10.7759/cureus.72290. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 51-year-old woman presented to the gynecology emergency department with a one-day history of vulvar pain and burning sensation."
+  ],
+  "reveal": [
+    "She did not have an immune deficiency disorder and reported no history of herpes simplex virus (HSV) or prior sexually transmitted infections. No sexual risk behavior was reported. Gynecologic examination in the lithotomy position revealed unilateral vesicular lesions on an erythematous base on her left labium majus, the perianal area, the medial thigh surface, and the gluteal region (Figure 1). There was no associated lymphadenopathy.",
+    "The eruption extended along the second sacral (S2) and third sacral (S3) dermatomes, and no associated localized lymphadenopathy was detected. The physical examination of the patient did not reveal any abnormalities. Temperature and vital signs were normal. A pelvic abdominal ultrasound was ordered, which was also normal. Complete blood count, urinalysis, and liver function tests were all within the normal range. Several serological markers were ordered to exclude conditions from the differential diagnosis. Anti-human immunodeficiency virus (HIV) antibodies, hepatitis B surface antigen, anti-hepatitis C virus antibodies, and the Venereal Disease Research Laboratory (VDRL) test were all negative. Molecular testing of the blister fluid with polymerase chain reaction (PCR) analysis was negative for HSV types 1 and 2 and positive for VZV. The bacterial culture was also negative. The patient had a history of chickenpox in childhood, was not vaccinated for it, and had not experienced any subsequent episodes of varicella, making this her first reported episode since childhood. Hence, the patient was diagnosed with genital HZ, and she was immediately treated with brivudine 125 mg once daily for seven days along with local mupirocin application and analgesic drugs. After one week, the follow-up assessment showed significant improvement in symptoms. Upon examination, the lesions were in various stages of healing, and no new ulcerative or vesicular lesions were observed. The patient was advised to be vaccinated for varicella and was referred to an infectious disease specialist for further information."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "GenitalHerpes"
+    ],
+    "icd10": [
+      "A60"
+    ],
+    "stated": "herpes simplex virus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

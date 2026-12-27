@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11338173",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11338173/",
+    "title": "Congenital Rubella Syndrome: A Case Report from Somalia.",
+    "authors": [
+      "Ismail FA",
+      "Ali YK",
+      "Ali AM",
+      "Hirsi IM",
+      "Ali NA",
+      "Kassim MM",
+      "Ahmed FA",
+      "Ali MN"
+    ],
+    "journal": "International medical case reports journal",
+    "year": 2024,
+    "doi": "10.2147/IMCRJ.S472306",
+    "pmid": "39171203",
+    "pmcid": "PMC11338173"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "attribution": "Ismail FA, Ali YK, Ali AM et al. Congenital Rubella Syndrome: A Case Report from Somalia. International medical case reports journal. 2024. doi:10.2147/IMCRJ.S472306. Licensed under CC-BY-NC-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A full-term 35-day-old male infant was referred to us complaining of convulsions, fever, and bilateral congenital cataracts (Table 1).",
+    "Although not a high grade fever, the fever persisted and subsided after taking an antipyretic. In addition, he experiences episodes of clonic movement in his right leg, facial twitching, and abnormal body movements. Congenital cataracts and these complaints were since birth.",
+    "The baby was born by a 33 years old multigravida mother via a spontaneous vaginal delivery at a different hospital. The newborn was admitted to the neonatal intensive care unit after requiring oxygen therapy and resuscitation on delivery. On the thirty-fifth day, the patient was referred to us for an additional assessment and treatment.",
+    "No vaccinations or prenatal care were given to the mother during her pregnancy. The mother experienced skin rashes, headaches, and fever during the initial months of her pregnancy, but she did not seek medical attention at a hospital. She is the mother of three other healthy children. The mother’s drug history was limited to analgesics. The baby’s parents, who are consanguineous, had no record of inherited medical disorders. Upon examination, the baby appeared ill with generalized hypotonia, respiratory distress, and no signs of cyanosis.",
+    "The patient’s vitals are: HR — 150 bpm, RR — 60 bpm, T — 37.6 OC, SPO2 — 94% in room air, blood sugar — 82 mg/dl, birth weight — 3.55 kg, height — 55 cm, and head circumference — 35.8 cm. The patient exhibited a pink conjunctiva, an anterior fontanel of 1.5×1.5 cm, bilateral cataractous lenses (Figure 1), and involuntary rolling of the eyes. His Chest or respiratory system: Intercostal retractions but has good air entry. Cardiovascular system: Continues machine like murmur at upper left sternal border. Abdomen: no abdominal distension and hepato-splenomegaly. Nervous system: baby was hypotonic but alert, had convulsions, and all of his reflexes were intact except the imperfect moro-reflex. According to the Investigations his full blood count (FBC) of the patient showed WBCs 9×1000/mm3, HB 16.6 g/dl and platelet count 181×1000/mm3, no thrombocytopenia was seen in all tests. The biochemical analysis revealed normal tests for the renal, liver, and thyroid functions, normal calcium, potassium, magnesium, and glucose levels but a slight decrease in sodium levels (129 mmol/l) and albumin (2.7g/dl). The C-reactive protein (CRP) measured 29 mg/l. The coagulation test results were unremarkable."
+  ],
+  "reveal": [
+    "The rubella IgM antibody level in the TORCH infections serology test was found to be elevated at 50.2 AU/mL (Table 1). The serology results were all negative for HSV, CMV, and toxoplasma. Unfortunately, we could not carry out PCR tests at our facility. The chest x-ray of the baby showed Cardiomegaly and mild bilateral lung infiltrates (Figure 2). An echocardiogram detected a low ejection fraction of 40% and a patent ductus arteriosus (PDA). The brain CT scan revealed periventricular calcifications (Figure 3) that were properly symmetric on both sides. Additionally, there was hypodensity in the white and grey matter of both hemispheres, which was related to a loss of differentiation between them. There was no significant meningeal or parenchymal enhancement.",
+    "The ophthalmoscope reveals bilateral congenital cataracts. There was also bilateral sensorineural hearing loss. Initially, we began empiric intravenous antibiotics (ampicillin and cefotaxim). For the low EF of the previous echocardiography, he was given an enalapril tab and furosemide; however, we stopped after the patient’s ejection fraction (EF) improved. Since birth, he has been taking phenobarbital, which was prescribed at the time of discharge. The ophthalmology department suggested an upper level clinic for the operation of the congenital cataract.",
+    "After six days of clinical improvement and satisfactory oral intake, the patient was discharged home with surgical arrangements for treating congenital cataracts and Patent ductus arteriosus (PDA)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Rubella"
+    ],
+    "icd10": [
+      "B06"
+    ],
+    "stated": "rubella",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,38 @@
+# Evaluation corpus
+
+> **Research use only.** These are published case reports, collected to
+> evaluate a research program. They are not clinical guidance.
+
+Each `*.json` file is one case in the format of `schema/case.schema.json`.
+
+## Licences
+
+The case files are **not** under the repository's GPL-3.0 licence. Each file
+keeps its source's licence in its `license` field, with the attribution that
+licence requires. A case is included only if its licence allows both the
+text and an adaptation of it (our encoding) to be published:
+
+| Allowed | Excluded |
+|---|---|
+| US government works, CC0, CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA | any NoDerivatives (ND) licence, any other or unclear licence |
+
+Text marked CC BY-NC or CC BY-NC-SA may not be used commercially and is
+never merged into SUMO. Text taken from the sources has been shortened to
+the case section, with citations and figures removed; nothing else in it
+has been changed.
+
+## Files
+
+| Directory | Source |
+|---|---|
+| `pmc/` | PubMed Central open-access case reports, collected by `tools/collect_pmc.py`. `index.tsv` lists the cases kept; `rejected.tsv` lists the articles examined and why each was left out |
+| `dpdx/` | CDC DPDx monthly case studies (not yet collected) |
+
+## Case fields that matter for evaluation
+
+- `presentation`: the case text before the first paragraph that names the
+  diagnosis, its MeSH major topic or its pathogen. This is all the encoder
+  sees.
+- `reveal`: the rest of the case section.
+- `final_diagnosis.reviewed`: `false` until a person has checked the
+  diagnosis and the split. Unreviewed cases are reported separately.

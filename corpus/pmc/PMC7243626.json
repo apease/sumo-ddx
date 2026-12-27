@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7243626",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7243626/",
+    "title": "Bilateral Optic Neuritis: A Rare Complication of Mumps.",
+    "authors": [
+      "Khan B",
+      "Nasir S",
+      "Hanif S"
+    ],
+    "journal": "Cureus",
+    "year": 2020,
+    "doi": "10.7759/cureus.7768",
+    "pmid": "32461844",
+    "pmcid": "PMC7243626"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Khan B, Nasir S, Hanif S. Bilateral Optic Neuritis: A Rare Complication of Mumps. Cureus. 2020. doi:10.7759/cureus.7768. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 10-year-old girl brought by her mother to the emergency department presented with the complaint of sudden onset blurring of vision. She had a history of hospital admission two days before this episode and was admitted for the management of viral meningitis. The patient at the time presented with a history of fever and bilateral swelling of the parotid region for a week with associated headache and vomiting. Pertinent examination findings included bilateral parotid gland swelling accompanied by cervical lymphadenopathy. On central nervous system examination, signs of meningeal irritation were positive. Cerebrospinal fluid (CSF) analysis was subsequently done, and it showed increased white blood cell count, normal glucose, and slightly increased protein levels, which were consistent with viral meningitis."
+  ],
+  "reveal": [
+    "Based on CSF analysis and clinical presentation, the diagnosis of mumps meningoencephalitis was confirmed. She received supportive therapy during the hospital stay and was discharged 10 days later.",
+    "The general physical examination now revealed an irritable child with intact orientation. Her vitals were normal. Ophthalmology consult was taken, which showed visual acuity of 6/6 in the right eye and 6/60 in the left eye. There was a mild relative afferent pupillary defect in the left eye, whereas the color vision of both eyes was also defective. Anterior segment examination was within the normal range. Fundoscopy revealed bilateral optic disc edema with the blurring of the optic disc margins accompanied by few splinter hemorrhages around the discs. These findings were more prominent on the left side as compared to the right side. The central nervous system examination was unremarkable. Magnetic resonance imaging (MRI) of the brain without contrast revealed thickening of both optic nerves (Figure 1). The diagnosis of bilateral optic neuritis secondary to mumps meningoencephalitis was confirmed.",
+    "The patient was immediately started on intravenous methylprednisolone 750 mg/day for three days, followed by oral prednisolone 5 mg at a dose of 1 mg/kg. Her follow-up a week later showed gross vision improvement in the left eye from 6/60 to 6/6, although clinically, there were still signs of optic disc edema; in resolving stage. After 11 days of treatment, clinical signs of optic neuritis disappeared, with no residual disc pallor. Steroids were tapered gradually over the next 20 days. The patient has since recovered with no clinical signs of optic neuritis in both eyes and has resumed her routine daily life."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Mumps"
+    ],
+    "icd10": [
+      "B26"
+    ],
+    "stated": "mumps",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

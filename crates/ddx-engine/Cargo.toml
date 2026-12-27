@@ -1,0 +1,12 @@
+[package]
+name        = "ddx-engine"
+description = "Case model and differential diagnosis engine over SUMO (research use only)"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+serde      = { workspace = true }
+serde_json = { workspace = true }
+thiserror  = { workspace = true }

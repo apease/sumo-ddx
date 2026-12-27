@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4448534",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4448534/",
+    "title": "Imported Lassa fever: a report of 2 cases in Ghana.",
+    "authors": [
+      "Kyei NN",
+      "Abilba MM",
+      "Kwawu FK",
+      "Agbenohevi PG",
+      "Bonney JH",
+      "Agbemaple TK",
+      "Nimo-Paintsil SC",
+      "Ampofo W",
+      "Ohene SA",
+      "Nyarko EO"
+    ],
+    "journal": "BMC infectious diseases",
+    "year": 2015,
+    "doi": "10.1186/s12879-015-0956-2",
+    "pmid": "26022703",
+    "pmcid": "PMC4448534"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kyei NN, Abilba MM, Kwawu FK et al. Imported Lassa fever: a report of 2 cases in Ghana. BMC infectious diseases. 2015. doi:10.1186/s12879-015-0956-2. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 32 year old male Ghanaian soldier on UN peacekeeping mission in Liberia who resided under remote rural conditions at a new position in Zorzor, Lofa County, in Northwestern Liberia for three and half months, reported to the Company Aid Post (CAP) on 15th May, 2013 with complains of fever, chills, malaise and headaches. He was started on empirical treatment for malaria and then referred to the UN Level 1 hospital for further evaluation based on the suspicion of a possible viral hemorrhagic fever considering the clinical course of a previous case with who he shared the same living accommodation. The index case had died 4 days earlier with hemorrhagic signs following a febrile illness for which he was being managed as a case of confirmed malaria and a possible enteric fever. After 3 days at the level 1 hospital being managed as a case of confirmed malaria, his fever persisted and he also started passing dark urine. He was then referred and admitted at the UN level II hospital on the 22nd May, 2013 for further evaluation and management. He was managed as a case of acute renal failure due to black water fever (severe Falciparum malaria). Patient’s condition however failed to improve with a progressively deteriorating renal and liver function as well as a low platelet count. He was thus air-lifted using an air ambulance in a critical condition from Liberia to the 37 Military Hospital in Accra, Ghana on the 26th of May 2013 at around 23:00 h. On arrival the patient was alert and able to give a clear report of his medical history complaining however of vomiting and severe epigastric pain.",
+    "Physical examination showed a very ill looking young man who was fully conscious but tachypnoeic (respiratory rate: 36 cycles per minute), febrile with axillary temperature of 38 °C, not pale but with a tinge of jaundice and mildly dehydrated. His blood pressure was 120/90 mmHg and his pulse rate was 68 beats per minute. The chest examination was unremarkable. However, there was moderate general abdominal tenderness with no rebound tenderness. Bowel sounds were present and of normal frequency."
+  ],
+  "reveal": [
+    "An initial diagnosis of viral haemorrhagic fever, probably Lassa fever to rule out septicaemia was made.",
+    "Initial laboratory results showed haemoglobin of 12.8 g/dL, white cell count of 44.2 × 109/L and a platelet count of 695 × 109/L. His ESR was 17 mm/h. Blood film for malaria parasite was negative. His renal function was impaired with urea of 27.5 mmol/L and creatinine of 637ummol/L. His electrolytes were however normal. His liver function was also impaired with total bilirubin of 50 μmol/L and AST and ALT of 1321 IU/L and 1060 IU/L respectively. Blood samples were sent to the Noguchi Memorial Institute for Medical Research (NMIMR) for laboratory testing of typical Viral Haemorrhage Fevers (VHFs) the same night.",
+    "Application of Reverse Transcriptase-Polymerase Chain Reaction (RT-PCR) assay on blood sample confirmed the presence of Lassa fever virus on 27th May, 2013. The patient was commenced on ribavirin regimen; 30 mg/kg IV (maximum, 2 g) loading dose to be followed by 17 mg/kg IV (maximum, 1 g/dose) 6 hourly for 4 days, then 8 mg/kg IV (maximum, 500 mg/dose) 8 hourly for 6 days in addition to other supportive treatment. Despite intensive nursing and medical care, the patient’s condition deteriorated rapidly on the second day of admission and was later pronounced dead at 17:35 h on the 27th May, 2013. No post-mortem examination was undertaken. Blood culture results received later did not show any bacterial growth.",
+    "A 27 year-old male soldier on the same air ambulance as Case 1 from Liberia also arrived at the 37 Military Hospital on the 26th of May 2013 with a 5 days history of fever, headache and 3 days history of diarrhea, vomiting, severe epigastric pain and passage of dark urine. His urine output had also deceased over the period. He shared living accommodation with case 1 and the index case at their position in Zorzor, Lofa County, Liberia and was also on admission at the UN Level II Hospital in Liberia where he was also being managed as a case of Black water fever due to severe falciparum malaria.",
+    "Physical examination showed an ill-looking young man who was not pale or jaundiced but febrile with a temperature of 39.2 °C. His pulse rate was 72 beats per minute with a blood pressure of 110/70 mmHg. His respiratory system was normal but had marked epigastric tenderness. His central nervous system was grossly intact. An initial diagnosis of complicated malaria with gastritis to rule out Lassa fever was made. Blood sample was also sent to NMIMR for confirmation of suspected viral hemorrhagic fever using RT-PCR. Initial laboratory investigations showed reduced hemoglobin of 9.3 g/dL, low platelet count of 5.5 × 109/L, and white cell count of 5 × 109/L. Blood film for malaria parasites was negative. His urea was 8.5 mmol/L and creatinine was 136 mmol/L, his electrolytes were normal. His liver function test and chest x-ray were normal. Results received on 27th May, 2013 from NMIMR confirmed Lassa fever infection. Blood culture did not grow any organism. Patient was commenced on IV ribavirin 2 g loading dose, then 1 g 6 hourly for 4 days followed by 500 mg 8 hourly for 6 days alongside other supportive treatment.",
+    "The patient’s urine output improved within the first week of admission and his epigastric pain gradually resolved. He however continued to have loose stools and occasional vomiting. During the second week of admission he was transfused with four pints of packaged cells as his hemoglobin dropped to 6.8 g/dL with evidence of hemolysis. The patient gradually regained his strength and completed 10 days of ribavirin. Supportive treatment with appropriate nutrition continued until he was discharged without any obvious sequelae of Lassa fever infection after 22 days of admission in the hospital with instructions to avoid unprotected sexual intercourse for 2 months to reduce the risk of transmission of the virus through sex.",
+    "In view of previous reported outbreaks of Lassa fever in Liberia , there was a high index of suspicion for the imported cases. Consequently, In the UN level IV hospital in Accra, the recommended barrier nursing techniques were fully deployed to receive and admit the patients into the holding rooms. The patients were isolated and managed with strict infection control measures including full body protection using personal protective equipment. There were three levels of decontamination before any medical personnel were allowed to attend to the patient(s) with full protective measures including the use of N95 respiratory masks, disposable protective body gowns, shoe covers, eye goggles, headgear, and gloves. All medical waste from the ward was incinerated daily. Attending medical, nursing, pathology and allied health professionals who were categorized as low risk were made to monitor their own body temperature and report this to the disease control officer by noon each day for 21 days following their last contact with a case or specimen. None of the personnel developed a fever or any other symptoms suggestive of Lassa fever over the observation period.",
+    "Facts about the cases were communicated to relevant local, national and international authorities including the World health Organization (WHO), the United Nations Mission in Liberia (UNMIL) Headquarters and the air ambulance crew. The WHO was informed under the International Health Regulations , through the WHO Country Office, while the Ministry of Health was notified through the disease surveillance unit of the Ghana Health Service (GHS). The GHS responded appropriately to media inquiries, confirming that there was no risk to the general public resulting from the case. Health talks on Lassa fever were organized for the troops in Liberia and information sheets on Lassa fever and the process of monitoring were made available to the contacts and remaining contingent in Liberia.",
+    "All individuals with potential direct exposure to Lassa virus through contact with any of the three cases or exposure to bodily fluids required risk assessment. A five-member Ghanaian medical team from the Battalion headquarters in Liberia headed by a senior medical officer was assisted by the UNMIL medical unit and the public health division of the Level IV hospital in Ghana, to begin control measures in the Zorzor camp through identification and categorization of personal contacts of the cases, institution of daily temperature surveillance for isolated close personal contacts and improving general sanitation and hygiene in the camp. All contacts were assigned to one of three categories depending on their level of risk as no risk, low risk and high risk as reported elsewhere and managed accordingly. The 11 soldiers who shared living accommodation with the 3 cases were classified as potential high risk and evacuated to a new room and quarantined for 21 days with twice daily temperature surveillance and monitoring for signs consistent with Lassa fever. The medical team donned the appropriate personal protective equipment (PPE) and observed standard infection prevention and control measures. The remaining 66 soldiers who either had no direct contact or only casual contact with the cases were informed of the minimal risk and were provided with adequate information about Lassa fever and advised to monitor their own temperature and report any fever to the medical team for further evaluation. Movements into and out of the camp were also restricted. Samples were later taken from the 11 isolated close contacts and the 5 member onsite medical team by the UNMIL medical unit’s investigative team for testing. Results from the enzyme-linked immunosorbent assays (ELISA) performed on the samples detected anti-Lassa fever IgM and IgG antibodies in 4 out of the eleven close contacts. These four new cases were further isolated and commenced on a course of IV ribavirin for 10 days. None of the isolated close-contacts or those who subsequently tested positive showed any overt signs of Lassa fever and were thus discharged after completing the 21-day follow up period. All international contacts including the UN air ambulance crew and the Level II medical team were followed up by the UNMIL medical unit’s incident control team and appropriately managed."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LassaFever"
+    ],
+    "icd10": [
+      "A962"
+    ],
+    "stated": "lassa fever",
+    "mesh_major": [
+      "Antiviral Agents",
+      "Contact Tracing",
+      "Lassa Fever",
+      "Military Personnel",
+      "Ribavirin",
+      "Travel"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

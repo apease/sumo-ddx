@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10343134",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10343134/",
+    "title": "Bilateral Tyson's abscess as a complication of acute gonorrhea.",
+    "authors": [
+      "Sankaranantham M"
+    ],
+    "journal": "Indian journal of sexually transmitted diseases and AIDS",
+    "year": 2023,
+    "doi": "10.4103/ijstd.ijstd_97_22",
+    "pmid": "37457517",
+    "pmcid": "PMC10343134"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Sankaranantham M. Bilateral Tyson's abscess as a complication of acute gonorrhea. Indian journal of sexually transmitted diseases and AIDS. 2023. doi:10.4103/ijstd.ijstd_97_22. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 36-year-old promiscuous married man, separated from his wife, had an exposure with a sex worker 10 days back and came with complaints of pain and swelling of genitals for the past 4 days. He accepted that he was having a burning sensation during micturition and discharge per urethra on interrogation. The patient's marital contact was 1 year back as his wife was away from him (Separated?).",
+    "On examination, the patient was having profuse, purulent white discharge per urethra. He was an uncircumcised individual who was having marked swelling and edema of the prepuce on the ventral aspect from 3 to 9 'O' clock position. Apart from this, he was also having two reddish and tender swellings, which emitted pus and situated on either side of the frenum of the prepuce [Figure 1]. No history of previous sexually transmitted infection was present with him.",
+    "His serological test for Syphilis and HIV were nonreactive. Gram-negative intracellular diplococci were present in the Gram stain preparation from the urethral smear [Figure 2]."
+  ],
+  "reveal": [
+    "As the patient was having complicated gonorrhea, an injection of ceftriaxone 500 mg was given intramuscularly for 5 days along with tablet azithromycin 1 g statum, followed by 500 mg once daily for 4 days as it was not possible to rule out chlamydial co-infection. When the patient was reviewed on the 6th day, there was no urethral discharge or meatal inflammation. There was no discharge as well from Tyson's opening. There was no sign of inflammation on both sides except a very minimal swelling on the left side of the frenum [Figure 3]. The patient was asked to take the tablet of cefixime 200 mg twice daily and tablet of azithromycin 1 g for another 3 days as per the CDC (Centers for disease control and prevention) guidelines to continue the treatment till 2 days after it becomes normal in cases of complicated Gonorrhea. As there was no recent marital contact and the patient's wife separated and lives away from him; partner treatment was not advocated. Otherwise, partner treatment is very important in such cases."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Gonorrhea"
+    ],
+    "icd10": [
+      "A54"
+    ],
+    "stated": "gonorrhea",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

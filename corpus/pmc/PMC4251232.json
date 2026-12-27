@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4251232",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4251232/",
+    "title": "Chikungunya fever in Los Angeles, California.",
+    "authors": [
+      "Harter KR",
+      "Bhatt S",
+      "Kim HT",
+      "Mallon WK"
+    ],
+    "journal": "The western journal of emergency medicine",
+    "year": 2014,
+    "doi": "10.5811/westjem.2014.8.23062",
+    "pmid": "25493131",
+    "pmcid": "PMC4251232"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Harter KR, Bhatt S, Kim HT et al. Chikungunya fever in Los Angeles, California. The western journal of emergency medicine. 2014. doi:10.5811/westjem.2014.8.23062. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "On June 13, 2014, a 33-year-old Caucasian woman presented to the ED. She complained of one week of fever, joint pain and rapid development of a total body rash."
+  ],
+  "reveal": [
+    "She did note recent travel to visit friends in Port au Prince, Haiti from May 29, 2014, to June 7, 2014. During her trip she noted multiple mosquito bites, and while she had initially been taking antimalarials, due to nausea she stopped taking them shortly after her arrival. Her vaccination history included immunizations to typhoid, hepatitis B and tetanus. On June 6, 2014, she began to feel nonspecific malaise. Concerned about her symptoms, she decided to leave earlier than previously planned. Prior to departure she noted that her friends, now local to Haiti, were having similar symptoms of malaise and fever.",
+    "On June 7, 2014, she returned to the United States and noted a fever of 102.0°F. Additionally, she noted a rash over her trunk and extremities. She was initially evaluated at an outside ED on day 2 of her illness. At that time her laboratory workup revealed a leukocyte count of 5900, hemoglobin 12.8 g/dL, hematocrit of 37.1%, and platelet count of 148000/m3. The remainder of her laboratory work-up, including basic metabolic panel, hepatic function panel and coagulation studies, were all within normal limits. She was diagnosed with cellulitis and sent home on trimethoprim/sulfamethoxazole and clindamycin. After one day of antibiotics, due to nausea she discontinued her medications. She also noted that her fever began to improve. On day 6 of her illness, she noted a returning fever, further spread and intensification of her rash, and diffuse joint pain.",
+    "She presented to our ED on day 7 of her illness with a temperature of 100.3°F, a heart rate between 110 and 120 beats per minute, and was otherwise hemodynamically stable and well appearing. Her physical exam was notable for a diffuse blanching maculopapular rash covering her trunk, extremities and face. She complained of joint pain and swelling but had no appreciable effusions; she had full active strength and range of motion in all extremities, with otherwise benign neurologic, cardiopulmonary and abdominal exams.",
+    "Given her recent travel history, thick and thin malaria smears were sent along with basic laboratory studies. Her leukocyte count resulted as 3400 (neutrophils= 76.1%, lymphocytes= 10.9%, eosinophils= 2.8%, monocytes= 10.1%), hemoglobin 13.8 g/dL, hematocrit of 39%, and platelet count 139000/mm3. Her urinalysis, basic metabolic panel, and hepatic function panel were also within normal limits. Her human immunodeficiency virus (HIV) screen was negative. She remained stable throughout the ED course and was placed in the ED observation unit for further monitoring. There, her BinaxNow malaria antigen detection test and Giemsa stain thin and thick smears were reported negative.",
+    "While in the ED observation unit she remained hemodynamically stable. The Centers for Disease Control (CDC) was contacted for further recommendations and for disease reporting. Serologic studies were sent for the evaluation of both dengue and Chikungunya viruses. Additional sets of labs were obtained as shown in table below. She was discharged later that afternoon.",
+    "The Chikungunya IgG and IgM serologic studies were reported positive. These positive serology studies were reported to the California Department of Public Health who responded with a notification bulletin to local health facilities and vector control in the patient’s neighborhood, which included spraying her neighborhood for Aedes mosquitoes. On follow-up one week after discharge, our patient reported that the majority of her symptoms had resolved by day 10 of her illness. She did endorse persistent mild joint pain in her extremities, much improved from her initial presentation to our ED. Three weeks following her return from Haiti, she endorsed complete resolution of all symptoms, including cessation of arthralgia."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Chikungunya"
+    ],
+    "icd10": [
+      "A920"
+    ],
+    "stated": "travel",
+    "mesh_major": [
+      "Chikungunya Fever",
+      "Travel"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

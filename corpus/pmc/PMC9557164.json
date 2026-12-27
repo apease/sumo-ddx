@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9557164",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9557164/",
+    "title": "Grisel's syndrome associated with mumps: A case report.",
+    "authors": [
+      "Shen Y",
+      "Yang L",
+      "Liu X",
+      "Xie Y",
+      "Dai X",
+      "Wang C"
+    ],
+    "journal": "Frontiers in pediatrics",
+    "year": 2022,
+    "doi": "10.3389/fped.2022.916538",
+    "pmid": "36245735",
+    "pmcid": "PMC9557164"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Shen Y, Yang L, Liu X et al. Grisel's syndrome associated with mumps: A case report. Frontiers in pediatrics. 2022. doi:10.3389/fped.2022.916538. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 6-year-old boy who had cervical pain and torticollis for 2 weeks was admitted to the unit of the pediatric trauma department in our hospital. There was no history of trauma or ENT surgeries."
+  ],
+  "reveal": [
+    "However, 2 weeks previously he had been diagnosed with mumps due to swelling of the left cheek and cervical lymph node. The serum mumps virus-specific IgM antibody test was positive. He then received ibuprofen and intravenous rehydration therapy in a local hospital for 3 days. The swelling was relieved, but the torticollis and neck pain continued. He did not develop a fever either at the beginning or after torticollis emerged. A physical examination revealed stable vital signs on admission. He suffered from torticollis toward the left side and severe pain on attempted reduction, with limited motion of the neck, which had 30 degrees flexion, 20 degrees extension, and 25 degrees active right rotation. No eyelid edema was observed. Tonsils showed no swelling and there were no purulent secretions on the surface. No congestion or redness was found in the pharynx. No rash or hepatosplenomegaly was observed. Other physical signs included severe tenderness in the left neck and shoulder. A neurological examination revealed no positive signs. Bilateral cervical lymph nodes showed no swelling. Blood examination demonstrated the following: white blood cells, 7.52 × 109/L; neutrophils, 61.5%; lymphocytes, 32.2%; hemoglobin, 122 g/L; platelets, 629 × 109/L; C-reactive protein (CRP), 2.3 mg/L. Atypical lymphocytes were not found in the peripheral blood of the patient. A computed tomography (CT) scan confirmed the atlantoaxial rotary subluxation, with an increase in the atlanto-dens interval of 1.6 mm, corresponding to a Type I GS (Figures 1A,B).",
+    "According to clinical presentations and CT images, the patient was diagnosed with Grisel's syndrome. Other causes, such as tonsillitis, infectious mononucleosis, and Kawasaki disease were excluded since no related symptoms and signs were found. He was treated with occipito-mandibular traction for 6 days. He retrieved complete movement of the neck and significant pain relief. He was then discharged with a cervical collar and asked to sleep in a pillow-free position for 1 month. During 1 year's follow-up, no recurrence or complications were observed, and X-ray confirmed a complete recovery."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Mumps"
+    ],
+    "icd10": [
+      "B26"
+    ],
+    "stated": "mumps",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8985341",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8985341/",
+    "title": "First glanders cases detected in Nepal underscore the need for surveillance and border controls.",
+    "authors": [
+      "P K",
+      "M M",
+      "S M",
+      "Kr P",
+      "T D",
+      "G W",
+      "Ma V",
+      "K L"
+    ],
+    "journal": "BMC veterinary research",
+    "year": 2022,
+    "doi": "10.1186/s12917-022-03233-4",
+    "pmid": "35387664",
+    "pmcid": "PMC8985341"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "P K, M M, S M et al. First glanders cases detected in Nepal underscore the need for surveillance and border controls. BMC veterinary research. 2022. doi:10.1186/s12917-022-03233-4. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "In November 2020, equids in Banke district of mid-western Nepal developed clinical signs and symptoms like high grade fever (up to 40-410C), labored breathing, dry cough, loss of appetite, lameness, thick mucopurulent yellowish nasal discharge, pus filled nodules on different parts of body, especially on thigh area. Later, in December 2020, similar clinical symptoms and signs were observed in mules in Dhading and Lalitpur districts of the Bagmati Province. The death of several equids was also reported in Nepalgunj, Lumbini province (Fig. 1). Available clinical surveillance data are reported in Table 1. Sticky yellowish pus discharge from ulcerated nodules and scabs was noticed on some of the infected equids (Fig. 2). Mules showed more severe symptoms than horses. All the infected animals were isolated and given symptomatic treatment. In most cases, symptoms relapsed after some time, became more severe and animals died of the disease."
+  ],
+  "reveal": [
+    "There is no policy to euthanize glanders infected animals in Nepal.",
+    "For diagnosis and further investigations, sera and tissue samples were collected from three horses and two mules, each from different owners. One horse (L/157) came from the Lalitpur district, while the four other equids came from the Banke district (B/113, B/115, B/117 and B/120).",
+    "Sera from these five equids were analyzed with five different serological tests: (i) CFT , (ii) ID Screen® Glanders indirect ELISA (IdVet, France) , (iii) GLANDA ELISA (IdVet, France) based on two recombinant proteins , (iv) Luminex® bead-based assay targeting Hcp1 and GroEL proteins , and (v) ELISA based on a glycoengineered protein of Burkholderia recently validated for glanders diagnosis (Glyco ELISA) . Two horses (L/157, B/120) and one mule (B/113) were positive by all tests and positive or undetermined results were obtained for all animals with ID Screen® Glanders indirect ELISA, GLANDA ELISA and Luminex® tests. The CFT and the ELISA test based on a glycoengineered protein identified fewer positive samples (Table 2).",
+    "In parallel, nasal or pus swabs were collected from these five animals. Samples were submitted to DNA extraction and PCR amplifications as previously described . Briefly, after DNA extraction with the High Pure PCR Template Preparation Kit (Roche, Meylan, France), DNA was amplified by real-time PCR using four different PCR systems: fliP (specific for B. mallei), orf11 (specific for B. pseudomallei), and aroA (specific for the B. pseudomallei complex). All samples with a quantification cycle (Cq) over 39 were considered as negatives. Both aroA and fliP PCR detected a positive signel for the three equids (L/157, B/113, B/120) that were positive by all serological tests (Table 3).",
+    "We further genotyped the B. mallei strain from these three PCR positive samples. After a pre-amplification step to increase the amount of template (using the Perfecta® pre-amplification kit (Quantabio) and the corresponding set of primers), DNA samples were analyzed by PCR-HRM . The panel of 15 markers was used to classify the B. mallei strains into one of the three lineages (L1 to L3) and the branches, sub-branches, and groups to which they relate. All samples corresponded to the L2B2sB2branch, which includes B. mallei strains circulating in India and Pakistan. A recent study, using four new SNP markers, classified B. mallei strains from India and Pakistan into two small and large subgroups . This new set of markers were investigated in the three positive Nepalese samples from Lalitpur (L/157) and Banke (B/113 and B/120). The results indicated that all samples clustered in the India_group 2 (large), which includes most of the Indian strains typed so far with this new set , all originating from the states of Uttar Pradesh and Haryana, in Northern India (Fig. 3). The origin of the India_group 1 (small) strains is not clearly defined at this time."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Glanders"
+    ],
+    "icd10": [
+      "A240"
+    ],
+    "stated": "glanders",
+    "mesh_major": [
+      "Burkholderia mallei",
+      "Glanders",
+      "Horse Diseases"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

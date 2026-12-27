@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12716660",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12716660/",
+    "title": "Ulcero-granulomatous donovanosis in a HIV positive male.",
+    "authors": [
+      "Mendiratta V",
+      "Yadav D",
+      "Sinha S",
+      "Malik S",
+      "Rawat D"
+    ],
+    "journal": "Indian journal of sexually transmitted diseases and AIDS",
+    "year": 2025,
+    "doi": "10.4103/ijstd.ijstd_93_24",
+    "pmid": "41425017",
+    "pmcid": "PMC12716660"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Mendiratta V, Yadav D, Sinha S et al. Ulcero-granulomatous donovanosis in a HIV positive male. Indian journal of sexually transmitted diseases and AIDS. 2025. doi:10.4103/ijstd.ijstd_93_24. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "We report a case of an uncommon STI in a 29-year-old HIV-positive male on antiretroviral therapy (ART). He presented with multiple pinhead-sized papules progressing into varying-sized ulcers over the penile shaft and glans penis. The patient had a history of multiple protected and unprotected sexual encounters with known partners. Recent contact tracing was conducted, and whereas some partners were successfully treated, a few could not be traced due to their distant locations. Investigations and treatment were recommended for all partners. The patient also had a history of recurrent herpes genitalis over the last 4–5 years, with outbreaks occurring every 2–3 months. These outbreaks were moderate to severe, lasting around 10–14 days. Each episode was managed with acyclovir, but the patient experienced frequent relapses, particularly during periods of stress or when coinfections were present.",
+    "On examination, multiple nontender, erythematous, indurated, and discrete ulcers with everted edges of size ranging from 1.5 cm × 2.5 cm to 2.2 cm × 2.5 cm were present over the penile shaft and glans penis. Slight bleeding was present on manipulation [Figure 1a and b]. Bilateral discrete, firm, and tender inguinal lymph nodes of size approximately 1.5 × 2–2.2 cm × 2.5 cm were present. Other cutaneous examinations were within normal limits."
+  ],
+  "reveal": [
+    "Based on the patient’s history and examination, clinical differentials of atypical herpes genitalis, donovanosis, and histoplasmosis were considered. The patient was given initial treatment for herpes genitalis but lesions failed to show any improvement. Blood tests, including complete blood count, liver, and kidney function tests, were normal. The patient was HIV positive with a CD4 count of 677 cells/cm. Hepatitis B, C, VDRL, and TPHA were negative. Tzanck smear showed no multinucleated giant cells but immunoglobulin (Ig) G herpes simplex virus (HSV) serology was positive. Giemsa stain revealed Donovan bodies in tissue smear [Figure 2]. Periodic acid-Schiff (PAS) and Grocott’s methenamine silver (GMS) were negative for fungus. A Final diagnosis of donovanosis was made on the basis of clinical features and investigations. The patient was treated with oral doxycycline for 8 weeks after which 90% of ulcers healed in 3 weeks; doxycycline was continued for 8 weeks until all lesions resolved. Biweekly follow-up showed no recurrence up to 2 months posttreatment."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "GranulomaInguinale"
+    ],
+    "icd10": [
+      "A58"
+    ],
+    "stated": "donovanosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

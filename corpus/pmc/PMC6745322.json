@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6745322",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6745322/",
+    "title": "Rare spontaneous intrahepatic portosystemic shunt in hepatitis B-induced cirrhosis: A case report.",
+    "authors": [
+      "Tan YW",
+      "Sheng JH",
+      "Tan HY",
+      "Sun L",
+      "Yin YM"
+    ],
+    "journal": "World journal of clinical cases",
+    "year": 2019,
+    "doi": "10.12998/wjcc.v7.i17.2573",
+    "pmid": "31559295",
+    "pmcid": "PMC6745322"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Tan YW, Sheng JH, Tan HY et al. Rare spontaneous intrahepatic portosystemic shunt in hepatitis B-induced cirrhosis: A case report. World journal of clinical cases. 2019. doi:10.12998/wjcc.v7.i17.2573. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 66-year-old woman was admitted to our hospital with the complaint of a 1-mo history of abdominal distention and decreased appetite.",
+    "She had no history of ascites, gastrointestinal bleeding, or hepatic encephalopathy. She had no history of alcohol abuse or hepatitis C.",
+    "The patient also had a 20-year history of HBsAg positivity and had been treated with Chinese herbal medicine for a long time."
+  ],
+  "reveal": [
+    "In the past 5 years, she had been diagnosed with cirrhosis induced by hepatitis B by a rural doctor.",
+    "No alcohol abuse and no other drug and herbal used. No additional family history. While her daughter had history of HBsAg positivity but no history of hereditary diseases.",
+    "A physical examination revealed a blood pressure of 135/82 mmHg, heart rate of 78 beats/min, temperature of 36.8°C, and breathing rate of 18 times/min. Her skin was dark and gloomy; no yellowing of the skin and mucosa was evident; visible liver palms and spider angioma, an abdominal bulge, and visible abdominal wall vein exposure were evident, and splenomegaly (4 cm below the left midclavicular line–left ribs junction) were evident; no abdominal pain was reported; and the ascites buckle sign was positive.",
+    "Routine bloodwork revealed the following: red blood cell count, 2.13 × 109/L; hemoglobin, 6.12 g/L; white blood cell count, 2.43 × 109/L; neutrophil count, 1.86 × 109/L; and platelet count, 5.25 × 1012/L. Liver function test results were as follows: alanine aminotransferase, 35 U/L (10-40 U/L); aspartate aminotransferase, 42 U/L (10-40 U/L); serum total bilirubin, 17.2 µmol/L (1.71-17.1 µmol/L); direct bilirubin, 4.26 µmol/L (0-6.8 µmol/L); serum albumin (ALB), 32.2 g/L (35-53 g/L); serum globulin 28 g/L (20-40 g/L); alkaline phosphatase, 89 U/L (40-120 U/L); glutamide transphthalase, 63 U/L (10-40 U/L); and serum ammonia, 45 µmol/L (27-82 µmol/L). Hepatitis B virus (HBV) markers were as follows: HBsAg, 26 IU/mL (< 0.05 IU/mL); anti-HBs, 0.001 mIU/mL (< 10 mIU/mL); anti-hepatitis B e antigen, 2.143 Paul Ehrlich international units (PEIU)/mL (< 0.2 PEIU/mL); anti-hepatitis B core antigen, 3.221 PEIU/mL (< 0.9 PEIU/mL).",
+    "Other results were as follows: HBV DNA, not detected (< 20 IU/mL); alpha fetoprotein, 4.25 µg/L (< 20 ng/mL); ascites examination, clear; Li Fanta test, negative; nucleated cell count, 0.82 × 109/L; monocyte ratio, 55%; polymorphonuclear cell ratio, 45%; and serum ascites ALB gradient, 25.2 g/L.",
+    "Antinuclear antibody, anti-smooth muscle antibody, anti-liver/kidney microsome antibody type 1, anti-nuclear glycoprotein antibody, anti-soluble acid nucleoprotein antibody, soluble acidic nucleoprotein antibody, anti-hepatocyte cytoplasmic antigen type 1 antibody, anti-soluble liver antigen/hepatopancreatic antigen antibody, and other tests were negative. Other levels were: immunoglobulin G (IgG), 13.1 g/L (7.11-16 g/L); IgG4, 0.08 g/L (≤ 2.01 g/L); and ceruloplasmin, 0.33 g/L (0.2-0.6 g/L).",
+    "Abdominal ultrasonography revealed that echoes of the liver showed dense thickening and an uneven intrahepatic structure disorder; the liver capsule was unclear and irregular. The right branch of the PV showed obvious dilatation (local dilatation, up to 48 mm), was connected with the IVC, and showed a turbulent local spectrum, as shown in Figure 1.",
+    "Abdomen enhanced computed tomography (CT) revealed that the left branch of the PV was thin and occluded, while the right branch of the PV was thick, showed a vermicular dilatation vein cluster, branched out, and converged into the IVC from the bare area of the lower right posterior lobe of the liver, forming a venous dilatation vein cluster in the upper pole of the right kidney (Figure 2 and 3). In addition, a vermicular dilatation vein shadow was seen in the inner wall of the lower esophagus, perineural space, and hepatic-gastric space and the splenic vein diameter was increased to 1.7 cm. A portion of the liver lobe was disordered and the hepatic fissure was widened. The spleen was enlarged and numerous liquid shadows were visible in the abdominal cavity."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "HepatitisB"
+    ],
+    "icd10": [
+      "B16"
+    ],
+    "stated": "hepatitis b",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

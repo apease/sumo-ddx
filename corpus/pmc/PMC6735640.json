@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6735640",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6735640/",
+    "title": "Chronic meningococcemia: a rare presentation of meningococcal disease: case report.",
+    "authors": [
+      "Brandão AAGS",
+      "Prokopowitsch AS",
+      "de Campos FPF",
+      "Yoshihara LAK"
+    ],
+    "journal": "Autopsy & case reports",
+    "year": 2012,
+    "doi": "10.4322/acr.2012.005",
+    "pmid": "31528559",
+    "pmcid": "PMC6735640"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "attribution": "Brandão AAGS, Prokopowitsch AS, de Campos FPF et al. Chronic meningococcemia: a rare presentation of meningococcal disease: case report. Autopsy & case reports. 2012. doi:10.4322/acr.2012.005. Licensed under CC-BY-NC-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 54-year-old female patient sought medical attention complaining of sore throat and fever for five days. Concomitantly, she experienced painful swelling of both ankles and similar, but less intense, symptoms involving wrist and metacarpophalangeal joints, bilaterally. These complaints revealed progressive worsening. She had a history of hypertension, diabetes mellitus, and dyslipidemia, and was taking captopril, atenolol, glibenclamide, simvastatin, and aspirin. She had a myomectomy 15 years ago and surgical treatment of lumbar herniated intervertebral discs four years ago. The patient was a moderate smoker and used to drink about 40 -en.jpg-en.jpgg of alcohol per week, but quit both more than 10 years ago. On initial examination, the patient showed good clinical status, and was ruddy and hydrated. Edema was detected on the lower limbs. Her respiratory rate -en.jpg-en.jpg= -en.jpg-en.jpg22 respiratory movements per minute, pulse -en.jpg-en.jpg= -en.jpg-en.jpg100 beats per minute, blood pressure -en.jpg-en.jpg= -en.jpg-en.jpg112 -en.jpg-en.jpg× -en.jpg-en.jpg84 -en.jpg-en.jpgmmHg, axillary temperature -en.jpg-en.jpg= -en.jpg-en.jpg36.5 -en.jpg-en.jpg°C. The Glasgow coma scale was 15, and no nuchal rigidity was found. Physical examination of the lungs and heart was unremarkable, whereas percussion of the abdomen showed dullness over Traube’s semilunar space. The joint examination revealed signs of joint effusion in the right knee with limited range of motion and local heat, and swelling and heat in the dorsal region of the left hand. Her skin was free of lesions. Initial laboratory tests are shown in Table -en.jpg-en.jpg1.",
+    "Transthoracic echocardiography showed LVEF -en.jpg-en.jpg= -en.jpg-en.jpg64%, aorta -en.jpg-en.jpg= -en.jpg-en.jpg31 -en.jpg-en.jpgmm, AE -en.jpg-en.jpg= -en.jpg-en.jpg33 -en.jpg-en.jpgmm, septum -en.jpg-en.jpg= -en.jpg-en.jpg9 -en.jpg-en.jpgmm, posterior wall -en.jpg-en.jpg= -en.jpg-en.jpg8 -en.jpg-en.jpgmm, normal right ventricle performance, and absence of vegetation or thrombi, confirmed by transesophageal echocardiogram. Ultrasonography of the abdomen revealed an enlarged liver and the presence of an oval image located in segment -en.jpg-en.jpgIII, which was suggestive of hemangioma.",
+    "On the first day of hospitalization, besides the persistence of fever, violaceous maculae suggestive of purpura lesions appeared over the swollen and hyperemic lower limbs. Oxacillin had been started since the patient’s admission, followed by the association of ceftriaxone. Further laboratory investigation included determinations of serology for HIV, hepatitis B and C, and syphilis, which were negative. Vasculitis associated with rheumatic diseases were ruled out with the negative results for rheumatoid factor, ANF, anti-ds DNA, anti Ro, anti-Sm, and normal levels of C3 and C4.",
+    "The clinical progression was characterized by the worsening of skin lesions, which became necrotic (Figures -en.jpg-en.jpg1–2), and arthritis of the left knee and left ankle (Figure -en.jpg-en.jpg3) ensued. The synovial effusion of the knee was punctured and its analysis showed an inflammatory pattern with negative culture. The gram stain also failed to demonstrate any bacterial presence.",
+    "Because of the advanced necrotic stage of the skin lesions, it was decided not to perform a biopsy."
+  ],
+  "reveal": [
+    "On the fourth day of hospitalization, blood cultures from two different samples showed the growth of Gram negative bacillus further identified as Neisseria -en.jpg-en.jpgmeningitides serogroup -en.jpg-en.jpgC.",
+    "The patient was prescribed 14 days of Oxacillin and 15 days of ceftriaxone. Despite the antimicrobial regimen, fever persisted in the absence of identifiable infectious focci. Her clinical status was favorable allowing corticotherapy with prednisone once the possibility of a post meningococcal reactional status was considered. The patient became afebrile on the eighteenth day of treatment, was discharged with normalization of laboratory tests (CRP -en.jpg-en.jpg= -en.jpg-en.jpg15 -en.jpg-en.jpgmg/dL) and healed skin lesions and decreased joint swelling."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MeningococcalDisease"
+    ],
+    "icd10": [
+      "A39"
+    ],
+    "stated": "neisseria",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

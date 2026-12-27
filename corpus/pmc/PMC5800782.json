@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5800782",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5800782/",
+    "title": "Case of Enteric Fever with Bicytopenia.",
+    "authors": [
+      "Subhan M",
+      "Sadiq W"
+    ],
+    "journal": "Cureus",
+    "year": 2017,
+    "doi": "10.7759/cureus.1910",
+    "pmid": "29441245",
+    "pmcid": "PMC5800782"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Subhan M, Sadiq W. Case of Enteric Fever with Bicytopenia. Cureus. 2017. doi:10.7759/cureus.1910. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A previously healthy 20-year-old man presented to the hospital with a one-week history of remittent high-grade fever (103°F) associated with rigors and chills. The fever cycled daily; it was gradual in onset, settling with antipyretics, but was followed by profuse sweating. Nausea was present, but no episode of vomiting, diarrhea or constipation occurred. The patient provided a history of two weeks with a sore throat. He is a non-alcoholic and nonsmoker with access to clean water. He denied any recent history of contacts with the sick, travel, mosquito bites, weight loss, headache, body aches or pains, bleeding, urinary complaints, or jaundice. On examination, he was febrile and tachycardic, had pale skin, and appeared toxic. Results from his neurological and cardiovascular exams were normal. On abdominal exam, bowel sounds were audible. The abdomen was soft and non-tender, and no hepatosplenomegaly was appreciated. Since there was no localization of infection on history or physical exam, an extensive laboratory workup was done. Only the results of the Typhidot® (immunoglobulin G and M) (Reszon Diagnostics International Sdn. Bhd., Selangor, Malaysia) were positive."
+  ],
+  "reveal": [
+    "Additionally, the test results indicated a very low platelet count of 5,000/µL and a white blood cell (WBC) count of 3,700/µL; it is unusual for enteric fever to cause thrombocytopenia and leukopenia. He was started on antipyretics, antibiotics (azithromycin and meropenem), a proton pump inhibitor, platelet replacement therapy, and packed red blood cells. After treatment, his platelet levels improved to 25,300/µL, and his hemoglobin improved from 7.4 g/dL to 11.3 g/dL in seven days. His complete blood count and complete metabolic profile are shown in Tables 1-2 below."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "EntericFever"
+    ],
+    "icd10": [
+      "A01"
+    ],
+    "stated": "enteric fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12565060",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12565060/",
+    "title": "Chlamydia Pneumoniae Pericarditis Complicated with Guillain-Barré Syndrome.",
+    "authors": [
+      "Ćosić V",
+      "Pojatić Đ",
+      "Bakalar I",
+      "Moser N",
+      "Miškić K",
+      "Miškić B"
+    ],
+    "journal": "Life (Basel, Switzerland)",
+    "year": 2025,
+    "doi": "10.3390/life15101532",
+    "pmid": "41157205",
+    "pmcid": "PMC12565060"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Ćosić V, Pojatić Đ, Bakalar I et al. Chlamydia Pneumoniae Pericarditis Complicated with Guillain-Barré Syndrome. Life (Basel, Switzerland). 2025. doi:10.3390/life15101532. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The focus of our case is a 61-year-old man who underwent multiple hospitalizations during the autumn and winter of 2024 due to recurrent pericarditis.",
+    "His past medical history is notable for long-standing hypertension, hyperlipidemia, and atherosclerotic disease of the arterial vasculature at multiple sites. Prior to admission, non-obstructive atherosclerotic disease of the epicardial coronary arteries and obstructive atherosclerotic disease of the right internal carotid artery were diagnosed, and right internal carotid artery endarterectomy was performed. The patient also has chronic post-traumatic stress disorder (PTSD) consequent to trauma sustained during the Homeland War (Croatian War of Independence), for which he has been treated for many years with a combination of antidepressant therapies—escitalopram and mirtazapine.",
+    "On 6 September 2024, Mr. J.S. presented to the emergency department of General Hospital Vinkovci with fever (38.5 °C), dry cough, a maculopapular rash of the trunk, and a sense of general weakness within a two-day history of systemic infectious symptoms. Laboratory tests showed elevated C-reactive protein (158 mg/L), a left shift in the differential blood count (neutrophils, 91.5% by relative proportion; absolute count, 7.03 × 109/L), signs of dehydration (creatinine 187 μmol/L, eGFR = 33 mL/min/1.73 m2), and hepatic enzyme elevations (AST 43 U/L, ALT 83 U/L, GGT 223 U/L) (Figure 1). A chest radiograph showed three nodular lesions of the pulmonary parenchyma measuring 3, 5, and 9 mm adjacent to the lateral thoracic wall, of indeterminate etiology. A diagnosis of acute tracheobronchitis was made, with a plan for diagnostic clarification of the nodular lesions. Abdominal ultrasonography excluded pathology of the hepatic parenchyma and of the other examined abdominal structures.",
+    "Parenteral therapy with amoxicillin/clavulanic acid and azithromycin was initiated immediately, alongside intravenous and oral rehydration, after which the patient became afebrile, with improvement in general condition and laboratory parameters. Computed tomography (CT) of the chest showed thin bilateral pleural effusions up to 10 mm and a pericardial effusion up to 7 mm, together with several non-specific subpleural nodules in both lungs measuring up to 10 mm in diameter. In view of convex ST-segment elevation in the lateral leads on electrocardiography, together with an echocardiographic finding of a hyperechoic pericardium and the presence of pericardial effusion, a diagnosis of pericarditis was established. Owing to his good general condition and regression of electrocardiographic and clinical signs of pericarditis, the patient was discharged on 11 September 2024 with a recommendation for outpatient follow-up and treatment with ibuprofen and colchicine.",
+    "Readmission occurred on 28 October 2024. Two weeks earlier, the patient had, on his own initiative, discontinued colchicine and ibuprofen, after which he again became febrile and exhausted, with typical pericarditic chest pain that was less pronounced in the sitting position. Outpatient therapy with levofloxacin together with amoxicillin/clavulanic acid was commenced, but without improvement, and he re-presented for inpatient admission.",
+    "On admission, convex ST-segment elevation in the lateral leads was again documented, without reciprocal depression, together with a pericardial effusion and a hyperechoic pericardium. Laboratory tests again showed elevated inflammatory markers—131.2 mg/L of C-reactive protein—and a left shift in the differential blood count (neutrophils, 82.4% by relative proportion; absolute count, 8.7 × 109/L); there were no signs of dehydration, myocardial injury (hsTnI 9 ng/L), or other pathology (Figure 1). As there was no improvement on the instituted antibiotic regimen, we reintroduced azithromycin together with colchicine and ibuprofen at therapeutic doses, after which the patient again became afebrile with a favorable regression of laboratory parameters.",
+    "Between the two hospitalizations, positron emission tomography (PET-CT) showed regression of the subpleural nodules in the pulmonary parenchyma, and tumor markers were within the reference range. PET-CT of the whole body was performed to exclude any malignant nature of subpleural nodules and to show the regressive or progressive dynamics of the nodules. The work-up identified an enlarged cervical lymph node for which fine-needle aspiration was planned; evaluation for possible tuberculosis and sarcoidosis was also scheduled. Given the presence of recurrent pericarditis, at the start of the second hospitalization, laboratory tests were conducted to investigate the immunological and microbiological etiology (Figure 2). The patient was discharged on 5 November 2024 with a plan for continued outpatient follow-up.",
+    "Despite regular adherence to therapy, owing to an exacerbation of fever, recurrence of dry cough, and a generalized maculopapular rash, Mr. J.S. re-presented on 26 November for repeat cardiology assessment at General Hospital Vinkovci. The clinical picture was again dominated by pericarditic chest pain, with clear ST-segment elevation in the lateral leads and the presence of pericardial effusion. Laboratory tests again showed rising inflammatory markers (C-reactive protein = 52.9 mg/L) and a left shift in the differential blood count (neutrophils, 90.0% by relative proportion; absolute count, 9.82 × 109/L), with other laboratory parameters within normal limits (Figure 1).",
+    "Guided by prior experience and the favorable response to azithromycin, the patient was administered azithromycin as parenteral monotherapy on the first day of hospitalization, leading to prompt defervescence. Over the following days, under azithromycin monotherapy, there was regression of the other symptoms as well, including the rash, dry cough, and pericarditic chest pain.",
+    "The previously requested laboratory, microbiological, and serological results are presented in Table 1. Fine-needle aspiration of the cervical lymph node showed features of a reactive inflammatory process, with no malignant cells identified.",
+    "Immediately prior to initiation of azithromycin therapy, four sets of blood cultures were obtained in accordance with endocarditis diagnostic guidelines; all remained sterile (no growth) . Transesophageal echocardiography was performed and revealed no vegetations on the aortic or mitral valve leaflets."
+  ],
+  "reveal": [
+    "Serology results were positive for Chlamydia pneumoniae in the form of positive IgA and IgG titers.",
+    "In view of the serological findings supporting chronic Chlamydia pneumoniae infection and the favorable clinical response to azithromycin, we elected to continue with oral doxycycline as the drug of choice, as recommended in the rare cases of chronic C. pneumoniae infection described to date.",
+    "The patient again became afebrile on the above treatment; however, owing to the onset of lower-limb muscle weakness, we deferred discharge. He refused the recommended neurology consultation and requested discharge on 3 December 2024, which he acknowledged by signing the designated form after the risks and rationale had been clearly explained.",
+    "On 8 December 2024, Mr. J.S. presented to the emergency department of General Hospital Vinkovci with worsening of previously noted lower-limb weakness. Since discharge from the Internal Medicine Department, his condition had continued to deteriorate.",
+    "On admission, neurological examination showed that he was alert, well oriented, and with normal speech; he understood and followed commands. The neck was supple, and he was negative for meningeal signs. Cranial-nerve assessment revealed reduced wrinkling of the right side of the forehead, incomplete closure of the right eye, a shallower right nasolabial fold, and lag of the right oral commissure on smiling—consistent with right-sided peripheral facial palsy (House–Brackmann grade III). He maintained both arms in an antigravity position, but gross muscle strength in both hands was reduced (4/5 on the Medical Research Council Scale (MRC scale)). He flexed both legs at the knees and, with effort, could lift each individually off the bed and briefly maintain it in the Mingazzini position, after which it sank back onto the surface. Plantar and dorsiflexion of both feet were preserved. Myotatic reflexes were absent in the lower limbs, with normal reflexes in the upper limbs, and there was no pathological plantar response. He reported no sensory disturbances, and there was no sensory-level deterioration. He could be brought to a standing position with the assistance of two people but was unstable on his feet; with effort, he walked with a wide-based gait, dragging his feet along the floor. Independent walking was not possible. No neurological deficit was found on coordination testing.",
+    "Urgent laboratory tests were performed, and the results were within reference ranges.",
+    "As part of the emergency work-up at General Hospital Vinkovci, an urgent computed tomography (CT) scan of the brain was performed, which showed no signs of demarcated acute ischemia, hemorrhage, suspicious expansions, or extra-axial collections.",
+    "On the second day of hospitalization, electroneuromyography (ENMG) was performed, supporting a diagnosis of acute polyradiculoneuritis—Guillain–Barré syndrome.",
+    "Subsequently, during hospitalization in the Neurology Department, magnetic resonance imaging (MRI) of the brain was performed, demonstrating chronic gliotic changes of vascular etiology, and MRI of the cervical spine showed absolute stenosis of the spinal canal from levels C3–4 to C6–7.",
+    "As part of the neurological work-up for acute polyradiculoneuritis, a lumbar puncture was performed, yielding clear, colorless cerebrospinal fluid (CSF) with albuminocytologic dissociation (protein 1796 mg/L) and no significant cellular content (leucocytes 2.0; erythrocytes 1.0). The Pandy test was positive (2+). Chloride and glucose levels were 127 mmol/L and 4.0 mmol/L, respectively. CSF cytology, microbiological, and serological analysis results were unremarkable (Table 2).",
+    "Among other laboratory findings, we noted a normal serum protein electrophoresis (total protein, 69.9 g/L; electrophoretic fractions: Alb, 46.4%; EF A1, 4.3%; EF A2, 9%; EF ß, 13%; EF GG, 27.3%). The levels of thyroid hormones, vitamins B12 and B9, and serum immunoglobulins (IgG, IgA, IgM) were within normal limits.",
+    "During hospitalization in the Neurology Department, there was a mild progression of motor weakness in the left leg. The patient reported numbness throughout the limb; he only minimally dragged it along the bed surface, was unable to lift it, and reported worsening pain in the lumbosacral spine. The remainder of the neurological examination was unchanged. Following consultation with an infectious diseases specialist and a cardiologist, it was concluded that, in this case, the benefits of intravenous immunoglobulin outweighed the potential risks; a total dose of 160 g was administered over five days. The therapy was well tolerated, without significant adverse effects, and an initially improving trend in the neurological deficit was documented (improved mobility of the left leg). Intensive physiotherapy was conducted during the hospital stay. The patient declined inpatient or spa rehabilitation.",
+    "On discharge, neurological examination showed residual right-sided peripheral facial palsy (House–Brackmann grade II). He maintained both arms in an antigravity position; he held the right leg in the Mingazzini position with mild oscillations, whereas he could only briefly lift the left leg, maintaining it for 2–3 s before it dropped back onto the bed. Plantar and dorsiflexion of both feet were preserved. The examination was dominated by reduced global muscle strength in the proximal muscle groups of the legs, with absent deep tendon (myotatic) reflexes in the lower limbs. At discharge, he was able to stand independently and walk with the aid of a walker.",
+    "It was recommended that he undergo further investigations, a neurosurgical evaluation, as well as follow-up electroneuromyography (ENMG) of the upper and lower extremities.",
+    "At subsequent outpatient neurology follow-ups, the patient showed satisfactory recovery to independent mobility, with no cranial nerve deficits and no motor weakness of the limbs; residual subjective symptoms were limited to mild numbness of the fingertips and toes. Electroneuromyography did not show any significant changes compared with the initial study. In monitoring his known atherosclerotic disease, follow-up color Doppler ultrasound of the carotid arteries showed an unchanged, previously known moderate stenosis of the left internal carotid artery (40–50%), while the right internal carotid artery was satisfactory, with no signs of postoperative restenosis."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ChlamydialInfection"
+    ],
+    "icd10": [
+      "A56"
+    ],
+    "stated": "chlamydia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

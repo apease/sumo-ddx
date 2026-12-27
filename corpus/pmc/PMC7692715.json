@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7692715",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7692715/",
+    "title": "Erysipelas Complicated with Acute Exudative Pericarditis.",
+    "authors": [
+      "Gečaitė A",
+      "Vainalavičiūtė A",
+      "Rekienė DE",
+      "Jankauskienė L",
+      "Naudžiūnas A"
+    ],
+    "journal": "Medicina (Kaunas, Lithuania)",
+    "year": 2020,
+    "doi": "10.3390/medicina56110571",
+    "pmid": "33138010",
+    "pmcid": "PMC7692715"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Gečaitė A, Vainalavičiūtė A, Rekienė DE et al. Erysipelas Complicated with Acute Exudative Pericarditis. Medicina (Kaunas, Lithuania). 2020. doi:10.3390/medicina56110571. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 75-year-old female was admitted to the emergency room because of an oedema on the left side of her face, erythema, extreme fatigue, and fever. The patient had a temperature of up to 40 °C along with chills, but only on the first day of the hospitalisation. The patient also felt persistent chest pain behind the sternum and in the epigastric area, especially during breathing, as well as dyspnoea. During the examination, the heart activity was rhythmic—100 bpm—the blood pressure measured 142/70 mmHg. The respiration rate was 25 breaths per minute, SpO2—99%. There was an erythematous skin lesion with a sharply demarcated edge, haemorrhages, and hard, infiltrated skin on the left side of the face. Swollen left submandibular lymph nodes were palpable. During auscultation, pericardial friction rub was heard over the left sternal border, and breathing was vesicular. The woman had no comorbidities, allergies, nor had she been taking any medications regularly. In general, there were no notable alterations in any other systems. ECG showed 1.5 mm concave ST segment elevation in leads II, III, and aVF, which was observed for the first five days of hospitalisation (Figure 1).",
+    "Regarding laboratory tests, the following values were observed: CRP—286 mg/l; WBC—20 × 109/L; troponin I—0.012 mIU/mL (norm < 0.034 mIU/mL); other laboratory blood test results are presented in the table below (Table 1). No bacterial growth was detected in the blood culture. The chest radiograph was performed, but it did not show any abnormalities; the QuantiFERON test for tuberculosis was negative. Echocardiography showed a moderate amount (1.8 cm) of pericardial fluid in pericardial cavity, without any signs of cardiac tamponade. The ejection fraction of the heart was 55%. During hospitalisation, no troponin I elevation was identified, and considering the pericardial fluid, the possibility of the acute coronary syndrome was not further considered. Therefore, our patient was not referred for coronary angiography. Other tests (CT, MRI, nuclear scintigraphy) were not performed because our patient refused to undergo them."
+  ],
+  "reveal": [
+    "The woman was hospitalised to Kaunas Clinical Hospital with erysipelas of the face and its complication—acute exudative pericarditis. Antibacterial treatment was initiated—the patient was treated with ceftazidime 2 g × 3 intravenously for the first 5 days of the treatment (thus the total dose was 30 g). Then, due to a shortage of ceftazidime, cefotaxime 1 g × 2 was administered for the next 14 days (the total dose was 28 g). The patient was also treated with ibuprofeni 400 mg × 2 orally, metoprololi 50 mg × 1 on days 5–7 and 50 mg × 2 on days 8–19, ketonali 2 mL × 1 intramuscularly, and sol. Ringeri 500 mL intravenously. The management of pericardial effusion was conservative, with clinical and echocardiographic surveillance.",
+    "In addition, during the hospitalisation (on hospitalisation days 6, 7, 8, and 13), the patient experienced recurrent atrial fibrillation (Figure 2) episodes, which were treated with intravenous amiodarone.",
+    "After the treatment, the patient’s condition improved, erythema and oedema diminished, and inflammatory parameters decreased (CRP—27.8 mg/L). In the ECG, the return of the ST segment to the isoline was observed (Figure 3). Pericardial fluid disappeared, and the patient was released."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Erysipelas"
+    ],
+    "icd10": [
+      "A46"
+    ],
+    "stated": "pericarditis",
+    "mesh_major": [
+      "Erysipelas",
+      "Pericarditis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

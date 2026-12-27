@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5604400",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5604400/",
+    "title": "A childhood-onset intestinal toxemia botulism during chemotherapy for relapsed acute leukemia.",
+    "authors": [
+      "Ohyama N",
+      "Torio M",
+      "Nakashima K",
+      "Koga Y",
+      "Kanno S",
+      "Nishio H",
+      "Nishiyama K",
+      "Sasazuki M",
+      "Kato H",
+      "Asakura H",
+      "Akamine S",
+      "Sanefuji M",
+      "Ishizaki Y",
+      "Sakai Y",
+      "Ohga S"
+    ],
+    "journal": "Annals of clinical microbiology and antimicrobials",
+    "year": 2017,
+    "doi": "10.1186/s12941-017-0240-y",
+    "pmid": "28923072",
+    "pmcid": "PMC5604400"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Ohyama N, Torio M, Nakashima K et al. A childhood-onset intestinal toxemia botulism during chemotherapy for relapsed acute leukemia. Annals of clinical microbiology and antimicrobials. 2017. doi:10.1186/s12941-017-0240-y. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The child here described was born to healthy, non consanguineous parents. His postnatal development in motor, cognitive and language skills were normal."
+  ],
+  "reveal": [
+    "At 3 years of age, he was diagnosed as having acute myeloid leukemia, M5. Although he obtained a complete remission after combined chemotherapy, he had a recurrence with the same type of leukemia at 5 years of age. Induction therapy was initiated with the standard regimen in Japan . He received a combination of intravenous antibiotics (piperacillin, tazobactam, meropenem and teicoplanin) for the treatment of transient bacteremia with Streptococcus species. After the clinical resolution, he was discharged from the hospital for 13 days. On his return to our hospital, he underwent the third course of chemotherapy (Fig. 1). His mother noted bilateral ptosis, dysarthria and walking difficulty on the 2nd day of admission. Motor disability rapidly progressed. He was unable to sit up alone or roll over within a next few days. Urinary retention and constipation also developed during these days, whereas cognitive functions and sensory system were spared.",
+    "On neurological examination, general muscular hypotonia with facial weakness was prominent. Pupils were bilaterally dilated to 5 mm with sluggish light reflexes. Vertical ocular movements were restricted. Deep tendon reflexes were weakly evoked at biceps and ankles while pathological reflexes were absent. Blood tests showed unremarkable results. Anti-acetylcholine receptor and P/Q-type voltage-gated calcium channel antibodies were negative. The lumbar puncture excluded inflammatory conditions in the central nervous system. Magnetic resonance imaging studies revealed no parenchymal lesions in the brain and spinal cord. Electrophysiological tests showed marginally decreased motor nerve conduction velocity to 40.7 m/s and apparently decreased compound muscle action potential to 2.9 mV at the right median nerve. Electromyograms did not induce waxing and waning signs when stimulated at 3 and 10 Hz.",
+    "Clostridium botulinum was isolated from his stools at days 17, 21 and 23 of illness (Fig. 1). PCR detected both BoNT/A and B genes, and the virulence tests for mice showed the presence of BoNT/A. From these results, the diagnosis was confirmed as botulism caused by BoNT/A. Neither C. botulinum nor BoNT were detected from the same lot of suspected causative food product (vacuum-packaged boiled rice) that he had eaten 1 month before the onset. He was therefore diagnosed as having intestinal toxemia botulism. His parents reported that his family members have safely taken the untreated, private well water for more than 30 years. Bacterial tests of the well water were not performed because the reginal public health department considered the case as a non-familial, sporadic case of intestinal toxemia botulism. Thus, this case was not indicated for the mandated examination, and his family refused to take the voluntary survey for the contamination of botulinum spores in the well water. Therefore, the route of infection remained unknown.",
+    "His neurological symptoms began to remit from day 14 of illness without the administration of human anti-botulinum immunoglobulin. Urinary retention, constipation and dysphagia disappeared by day 40, whereas the mydriasis and muscle weakness lasted until day 90. He successfully underwent bone marrow transplantation on day 49. The neurological symptoms were not exacerbated during the conditioning therapy and after the transplantation. Complete engraftment was obtained on day 65. He was able to walk independently at the hospital discharge on day 90 of illness."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Botulism"
+    ],
+    "icd10": [
+      "A051"
+    ],
+    "stated": "leukemia",
+    "mesh_major": [
+      "Botulism",
+      "Clostridium botulinum",
+      "Intestines",
+      "Leukemia",
+      "Toxemia"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

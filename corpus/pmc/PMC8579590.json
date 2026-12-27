@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8579590",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8579590/",
+    "title": "Bipolar herpes simplex infection in an human immunodeficiency virus-infected individual.",
+    "authors": [
+      "Raghukumar S",
+      "Ravikumar CB"
+    ],
+    "journal": "Indian journal of sexually transmitted diseases and AIDS",
+    "year": 2021,
+    "doi": "10.4103/ijstd.IJSTD_43_17",
+    "pmid": "34765942",
+    "pmcid": "PMC8579590"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Raghukumar S, Ravikumar CB. Bipolar herpes simplex infection in an human immunodeficiency virus-infected individual. Indian journal of sexually transmitted diseases and AIDS. 2021. doi:10.4103/ijstd.IJSTD_43_17. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 35-year-old femalepresented with widespread painful crusted skin lesions over both palms and digits [Figure 1]. The largest lesion ranged from 3 cm × 5 cm and the smallest from 2 cm × 2 cm. They were preceded by discrete deep-seated vesicles 2 weeks earlier, which ruptured within a day or two and coalesced to form plaques with minimal discharge. On examination, well-demarcated plaques were present, associated with thick, adherent reddish yellow crusts, accompanied by a foul-smelling odor and tenderness. Contracture of the middle finger of the right hand was observed owing to similar lesions in the past.",
+    "Further, genital examination revealed numerous painful genital ulcers over the labia majora, labia minora, and inner aspect of the thigh covered with a pale creamy discharge [Figure 2]. The inguinal lymph nodes were enlarged and tender. The lesions over the hand and genitalia appeared simultaneously.",
+    "The history of a similar episode was present 2 years ago; however, the treatment details could not be traced. She was diagnosed to be HIV positive 10 years ago and has been on regular “highly active antiretroviral treatment” since then. Her CD4 count at the time of presentation to us was 236 cells/mm.",
+    "Bacterial and fungal cultures failed to show any growth. Biopsy displayed nonspecific features and the laboratory parameters were unremarkable except for hemoglobin of 9.2 g%. The serological test for HSV IgM was strongly positive. Polymerase chain reaction and viral cultures could not be carried out due to unavailability and cost constraints.",
+    "Episodic treatment with tablet acyclovir 400 mg per oral, 5 times daily, was started for 2 weeks until the lesions healed completely.",
+    "One month later, she presented again with vesicles over the palms and with genital ulcers, and contractures from the previous episode were evident [Figure 1]."
+  ],
+  "reveal": [
+    "Biopsy of the vesicle for histopathological examination was consistent with herpes virus infection revealing an intraepidermal vesicle containing balloon cells, neutrophils, nuclear debris, and fibrin strands. Balloon cells were noted to have pale gray nuclei, some being multinucleated. Dense mononuclear infiltrate was present in the upper dermis [Figure 3].",
+    "The patient was commenced on suppressive therapy with tablet acyclovir 400 mg orally, 2 times daily, to which she responded satisfactorily. Follow-up at 6 months showed no new lesions."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "HerpesSimplexInfection"
+    ],
+    "icd10": [
+      "B00"
+    ],
+    "stated": "herpes",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

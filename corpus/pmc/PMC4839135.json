@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4839135",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4839135/",
+    "title": "Reactivation of occult hepatitis B virus infection under treatment with abatacept: a case report.",
+    "authors": [
+      "Talotta R",
+      "Atzeni F",
+      "Sarzi Puttini P"
+    ],
+    "journal": "BMC pharmacology & toxicology",
+    "year": 2016,
+    "doi": "10.1186/s40360-016-0060-2",
+    "pmid": "27098382",
+    "pmcid": "PMC4839135"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Talotta R, Atzeni F, Sarzi Puttini P. Reactivation of occult hepatitis B virus infection under treatment with abatacept: a case report. BMC pharmacology & toxicology. 2016. doi:10.1186/s40360-016-0060-2. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "The patient, 66 years old, was diagnosed with RA in November 2010 according to the new European League Against Rheumatisms (EULAR)/American College of Rheumatology (ACR) 2010 criteria . At baseline clinical examination showed 23 swollen joints and 26 tender joints, increased values of Erythrocyte Sedimentation Rate (ESR), C-Reactive Protein (CRP) and of Rheumatoid Factor (RF) (15 mg/L) and anti-citrullinated peptides antibodies (ACPA). Complete blood count, serum amino-transferases and creatinine were within the range of normality. X-rays of both hands and feet showed juxta articular osteoporosis but no bone erosions.",
+    "In December 2010 he started a treatment with prednisone 5 mg/day plus subcutaneous MTX 10 mg/week, which was increased up to 15 mg/week in February 2011. Due to persistent disease activity (DAS28 = 4.16), in October 2011 the patient was considered candidate to a biologic agent according to the Italian guidelines and therefore a screening for opportunistic infections was required . Tuberculosis screening assessed by interferon-gamma release assay (IGRA) proved negative. Thorax X-rays showed no pleural or pulmonary lesion. Hepatitis screening showed a positivity for HBcAb IgG and HBeAb IgG, while HBsAg, HBsAb, HBcAb IgM, HBeAg and HCV-Ab were negative. HBV DNA was negative (<20 IU/mL), AST and ALT value were within the normal range (20 and 27 IU/L respectively). In November 2011 a therapy with golimumab 50 mg every month was started, but it was permanently discontinued after three weeks due to adverse effects (cough and tachycardia)."
+  ],
+  "reveal": [
+    "In January 2012 the patient was swapped to a treatment with abatacept (ABA) e.v. 750 mg monthly. At baseline DAS28 was 4.85; CRP value was 19 mg/L (normal values < 1 mg/L), ESR 21 mm (normal values < 27 mm), AST 18 IU/L (normal values < 40 IU/L) and ALT 30 IU/L (normal values < 40 IU/L).",
+    "HBV DNA, AST and ALT were evaluated every three months, and remained within the normal range. The response to ABA therapy was good with DAS28 achieving the score of 2.31 after 3 months. The patient maintained a clinical remission at the follow-up visits despite the tapering and the definitive discontinuation of corticosteroids.",
+    "However, in November 2013 laboratory reports showed a positivity in HBcAb with a negativity in the remaining HBV serologic markers (HBsAg, HBcAb, HBeAg, HBeAb, HCV-Ab) and a mild increase in the value of AST (41 IU/L). Furthermore, in December 2013 HBV DNA turned positive with a level of 326 IU/mL (normal range <20 IU/mL). In January 2014, a subsequent control of HBV-DNA revealed a further increase up to 1416 IU/mL. ABA was then stopped maintaining MTX, and the patient referred to a hepatologist. A liver examination by means of abdominal ultrasound was done, resulting into normal findings. However, since January 2014 a treatment with lamivudine 100 mg/day was started.",
+    "After 1 month of lamivudine, HBV DNA became undetectable (<10 IU/mL) and liver functionality was normal (AST 29 IU/L, ALT 38 IU/L); on the contrary CRP values were greatly increased (42.4 mg/L) and RA reactivated (DAS28 = 5.53); therefore the treatment with ABA was reintroduced. The patient experimented a rapid benefit on the rheumatic symptoms reaching a good EULAR response after 3 months. In April 2014 liver functionality was good (AST 29 IU/L, ALT 31 IU/L), HBV-DNA was <10 IU/mL and an assessment through Fibroscan showed an index of stiffness of 3.9 kPA.",
+    "The patient is currently treated with lamivudine 100 mg/day, i.v. abatacept 750 mg every month and MTX 15 mg/week with a good response (DAS28 = 2.27 in October 2015). Figure 1 illustrates the time-course of DAS28, AST, ALT and HBV DNA levels."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "HepatitisB"
+    ],
+    "icd10": [
+      "B16"
+    ],
+    "stated": "abatacept",
+    "mesh_major": [
+      "Abatacept",
+      "Antirheumatic Agents",
+      "Arthritis, Rheumatoid",
+      "Asymptomatic Infections",
+      "Hepatitis B virus",
+      "Hepatitis B, Chronic",
+      "Virus Activation"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

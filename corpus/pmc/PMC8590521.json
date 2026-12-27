@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8590521",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8590521/",
+    "title": "Bone Marrow Granulomatosis in Acute Q Fever.",
+    "authors": [
+      "Carvalho JA",
+      "Pereira S",
+      "Boavida L",
+      "Gião N",
+      "Bastos Furtado A"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.18782",
+    "pmid": "34796070",
+    "pmcid": "PMC8590521"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Carvalho JA, Pereira S, Boavida L et al. Bone Marrow Granulomatosis in Acute Q Fever. Cureus. 2021. doi:10.7759/cureus.18782. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 56-year-old man presented to the emergency department with a two-week history of fever with rigors, night sweats, myalgia, asthenia, and anorexia. The fever had a partial response to acetaminophen one gram every eight hours. The patient had a history of hypertension and diabetes mellitus type II, with optimal control with oral medication. He was a sportive hunter that lived in a Portuguese rural area, had a vaccinated dog, and had no recent travel history. There was no family or sexual history of note.",
+    "Physical examination was unremarkable except for a slight increase in heart rate (108 bpm). Laboratory investigation revealed a serum C-reactive protein of 30.36mg/dL without leukocytosis, elevated erythrocyte sedimentation rate (ESR) of 101mm/h, an acute liver injury with normal bilirubin (AST 223U/L, ALT 224U/L, GGT 737U/L, FA 303.01U/L, total bilirubin 1.09mg/dL) with a spontaneous elevation of INR of 1.4 and hypoosmolar hyponatremia (Na 130mmol/L) - (Table 1). Viral serologies including HIV, hepatitis A, B, C, cytomegalovirus, and SARS-CoV-2 were negative. A false positivity for EBV (IgM and IgG VCA) was confirmed by a blood polymerase chain reaction (PCR) assay. Blood and urine cultures were negative. Thoracic radiography showed a diffuse interstitial infiltrate and the thoracoabdominal computed tomography (CT) scan showed diffuse bronchial thickening and hepatosplenomegaly associated with light pleural and peritoneal serositis. Small adenopathies (periaortic and in the hepatic hilus) with the largest diameter of 11mm were also reported.",
+    "The patient was admitted to an internal medicine department for further investigation. Empirical antibiotic therapy with IV ceftriaxone was started with no response and the patient maintained fatigue and daily high-grade fever (maximum temperature 39.1ºC).",
+    "Multiple infectious causes were excluded by serology and/or urinary antigen tests, such as Mycoplasma pneumoniae, Legionella pneumophila, Rickettsia spp, Brucella, Leptospira, Bartonella, Borrelia burgdorferi Franciella tularensis, Ehrlicia chanffensis and Chlamydia pneumoniae. PCR for Mycobacterium tuberculosis in the bronchoalveolar lavage and interferon-gamma release assay was also negative. C. burnetii serologies were inconclusive due to the low title of phase I IgM with a negative phase II IgM and IgG. Cardiac vegetations were excluded by transthoracic echocardiogram.",
+    "Further blood tests revealed a low title of anti-nuclear antibodies (ANA) (1/160) with a fine speckled pattern, low title of anti-dsDNA, low levels of C4 (3.8mg/dL) with normal levels of C3, elevated serum angiotensin-converting enzyme (ACE) levels of 163.72U/L and high levels of ferritin (7,662ng/mL). No other autoantibodies related to lupus, autoimmune hepatitis, or vasculitis were positive. Thoracic CT scan excluded hilar or mediastinal lymphadenopathies. Prostatic-specific antigen and alpha-fetoprotein were normal.",
+    "Bone marrow cultures were sterile. Myelogram and bone marrow biopsy revealed a population of 10% of polyclonal CD138+ plasma cells associated with diffuse granulomas with a central lipid vacuole (Figures 1, 2).",
+    "Empirical doxycycline was started due to the suspicion of zoonosis. The patient's condition evolved with hypercalcemia (11.5mg/dL) and persistent inflammation with high ESR and ferritin (3,240ng/mL). Dexamethasone 8mg/day was administered for three days followed by slow tapering for two weeks, with rapid normalization of calcium levels and reduction of the inflammatory parameters and ACE (84.95U/L). C. burnetii serologies were repeated."
+  ],
+  "reveal": [
+    "The diagnosis of acute Q fever was confirmed by elevated titers of IgG phase II (3,200), IgM phase II titer (50), and IgM phase I (100). Doxycycline therapy was continued for a total of 14 days. The patient’s condition improved progressively and normalization of inflammatory parameters, ACE levels, and liver function tests was achieved. After three months, the patient was asymptomatic and the 18-F-FDG PET-CT scan excluded potential vascular or cardiac involvement."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "QFever"
+    ],
+    "icd10": [
+      "A78"
+    ],
+    "stated": "q fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10676268",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10676268/",
+    "title": "Listeriosis in Pregnancy: A Rare but High-Risk Infection.",
+    "authors": [
+      "Correia de Sá A",
+      "Casanova D",
+      "Ferreira AL",
+      "Fernandes C",
+      "Cotter J"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.47748",
+    "pmid": "38021504",
+    "pmcid": "PMC10676268"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Correia de Sá A, Casanova D, Ferreira AL et al. Listeriosis in Pregnancy: A Rare but High-Risk Infection. Cureus. 2023. doi:10.7759/cureus.47748. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 30-year-old pregnant woman in the second trimester (23 weeks + 4 days) presented in the emergency department with fever (maximum of 38,9°C) in the last three days, vomits, abdominal pain in the epigastric and upper right quadrant regions, and choluria within the last 24 hours. She had no headache, syncope, seizures, or any respiratory and genitourinary issues. Her medical history included class III obesity.",
+    "On examination, she had jaundice, fever of 38°C, a blood pressure of 110/64 mmHg, and a cardiac frequency of 77 bpm. Her abdomen was soft, with pain on palpation in the upper right quadrant, without rebound or guarding. Blood analysis highlighted direct hyperbilirubinemia, elevated transaminases, and an elevated C-reactive protein level (Table 1). Abdominal ultrasonography was reported as normal, with specific reference to the liver, gallbladder and appendix.",
+    "Obstetrics consultation ruled out obstetric pathology. Physical evaluation and vaginal speculum exam were reported as normal. The fundal exam didn't reveal tenderness, and fetal and vaginal ultrasonography were reported as normal. The patient was admitted to the Internal Medicine Department and prescribed 1g/day of ceftriaxone, 1g 8/8h of paracetamol if fever, and 40mg of subcutaneous venous thrombosis prophylaxis.",
+    "On the first day of hospitalization, the patient had a remission of abdominal pain. Vomits and fever persisted with two to three spikes a day. The patient was apyretic after the third day, but on the fifth day, there was a deterioration in laboratory test results. Both transaminases and bilirubin were still increasing (Table 1), and the protein/creatinine ratio was 0.86. The blood pressure remained normal. A second abdominal ultrasonography did not reveal any abnormalities."
+  ],
+  "reveal": [
+    "Listeria monocytogenes was isolated in blood cultures and confirmed by a polymerase chain reaction (PCR) panel. Antibiotic therapy was changed to 2g intravenous ampicillin, 4/4h for 14 days. Upon review of the epidemiological context, the pregnant reported the ingestion of uncooked processed meats.",
+    "Obstetrics consultation was obtained concerning potential fetal complications. Reassessment with physical evaluation and fetal and vaginal ultrasonography was reported as normal. The association of gentamicin was considered, but dismissed due to potential fetal ototoxicity and nephrotoxicity risks and uncertain synergy with ampicillin.",
+    "During the etiological investigation, hemolysis was documented. The initial haptoglobin measurement was decreased (<7,1 mg/dL) without a decrease in hemoglobin levels. Direct and indirect antiglobulin tests were negative, and peripheral blood smear was reported as normal. The test for glucose-6-phosphate dehydrogenase deficiency was negative. Thrombocytopenia was also observed. The blood pressure was always normal, and no proteinuria was documented. A HELLP syndrome (hemolysis, elevated liver enzymes, and low platelet count) was considered, but this hemolysis was interpreted in a non-immune context, likely attributed to the infection, given that it is one of the main characteristics of Listeria monocytogenes virulence.",
+    "Over the next eight days of treatment with ampicillin, the patient´s condition improved, with sustained apyrexy, decreasing transaminases levels, and decreasing cholestasis markers. However, by day nine of treatment, transaminases, and cholestasis markers worsened (increased to aspartate aminotransferase of 363 UI/liter, alanine aminotransferase of 281 UI/liter, and alkaline phosphatase 226 UI/liter), while bilirubin levels continued to decrease, suggesting probable hepatic toxicity due to ampicillin. Antibiotic therapy was switched to 480mg of intravenous trimethoprim-sulfamethoxazole every six hours for the remaining treatment duration.",
+    "The patient´s clinical condition continued to improve while transaminases started to decrease. Blood cultures set collected on the 10th day of targeted antibiotic therapy were negative, and the treatment was completed within 14 days of targeted antibiotic therapy. A second haptoglobin measurement conducted at the end of the hospitalization showed normalization. The patient was discharged asymptomatic 18 days after admission. Reinforcement of dietary restrictions during pregnancy was provided upon discharge.",
+    "A follow-up Internal Medicine evaluation in the first and second weeks after discharge indicates sustained improvement in transaminase levels and normalization of bilirubin (Table 1). The patient continued to be followed up by obstetrics appointments due to her class III obesity. Her pregnancy proceeded without complications with appropriate fetal development. At the time of labor, transaminase levels and bilirubin were normal. The woman delivered spontaneously into labor at 37 weeks by cephalic eutocic delivery, delivering a live female newborn weighing 2740g, with Apgar scores of 8/9/10 at 1st, 5th, and 10th minutes, respectively. The newborn exhibited a favorable evolution within the first week of life and during the following three months, without complications up to the current point."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Listeriosis"
+    ],
+    "icd10": [
+      "A32"
+    ],
+    "stated": "listeria monocytogenes",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

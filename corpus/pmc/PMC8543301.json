@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8543301",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8543301/",
+    "title": "Cutaneous Anthrax on the Upper Eyelid.",
+    "authors": [
+      "Celik E",
+      "Gonen T"
+    ],
+    "journal": "Case reports in ophthalmology",
+    "year": 2021,
+    "doi": "10.1159/000519051",
+    "pmid": "34720986",
+    "pmcid": "PMC8543301"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Celik E, Gonen T. Cutaneous Anthrax on the Upper Eyelid. Case reports in ophthalmology. 2021. doi:10.1159/000519051. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 46-year-old female patient was referred to the clinic with a 1-cm-diameter round, blackish, ulcerated, and crusted surface lesion on the left upper eyelid that started 5 days ago."
+  ],
+  "reveal": [
+    "In the regional anthrax endemic period in 2018, the patient had contact with the meat she bought from a butcher and had no direct contact with an infected animal. Visual acuity was normal in both eyes, and there were no ophthalmic findings other than swelling, redness, and a black, dry ulcerated lesion on the upper eyelid (shown in Fig. 1a). Body temperature and hemogram values were within normal limits. There was no growth in the blood culture. Gram(+) bacilli compatible with B. anthracis were observed in Gram staining performed with the wound culture taken from the lesion. For oral treatment, ciprofloxacin 500 mg every 8 h and amoxicillin 875 mg + clavulanic acid 125 mg every 12 h were started. For topical treatment, chloramphenicol ointment was started twice daily. A slight increase in eyelid edema was observed 1 day after the treatment (shown in Fig. 1b). A sample was taken from the wound again on the second day, and this time no growth was observed due to antibiotic use. On the seventh day of treatment, healing zones were seen in the middle of the crust and on the intact skin border. Eyelid edema and redness regressed (shown in Fig. 2a). On the 16th day, the antibiotic treatment was stopped, based on signs of significant improvement in the lesion (shown in Fig. 2b)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Anthrax"
+    ],
+    "icd10": [
+      "A22"
+    ],
+    "stated": "anthrax",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

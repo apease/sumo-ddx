@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8313323",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8313323/",
+    "title": "An Interesting Case of Isolated False-Reactive Hepatitis B Surface Antigen.",
+    "authors": [
+      "Costa V",
+      "Zhao Z",
+      "Racine-Brzostek SE",
+      "Lalazar G",
+      "Yang HS"
+    ],
+    "journal": "Case reports in hepatology",
+    "year": 2021,
+    "doi": "10.1155/2021/9928098",
+    "pmid": "34336313",
+    "pmcid": "PMC8313323"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Costa V, Zhao Z, Racine-Brzostek SE et al. An Interesting Case of Isolated False-Reactive Hepatitis B Surface Antigen. Case reports in hepatology. 2021. doi:10.1155/2021/9928098. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 77-year-old female with a past medical history significant for type 2 diabetes mellitus, hypertension, ischemic heart disease status after percutaneous intervention with stent placement, and cardiac ablation presented for evaluation of a positive HBsAg blood test. Several months prior to her presentation, the patient developed a basal cell carcinoma (BCC) of her right lower eyelid. During the patient's Mohs surgery, a common type of procedure performed in stages for carcinoma of the skin, to remove the BCC, a healthcare provider experienced a needle stick injury, which prompted infectious disease testing."
+  ],
+  "reveal": [
+    "The patient's postexposure laboratory testing revealed a positive hepatitis B surface antigen (HBsAg), a negative hepatitis B surface antibody (HBsAb), a negative hepatitis B core antibody (HBcAb), and an undetectable hepatitis B viral load (lower limit of detection 20 IU/mL), as well as a negative hepatitis A antibody and a negative hepatitis C antibody. The hepatitis panel was performed on the ADVIA Centaur XP analyzer (Siemens Healthineers, Erlangen, Germany). The HBsAg index value (IV) of this sample was 76.4 (cutoff IV = 1.0), considered to be reactive and above the threshold for confirmatory testing (IV = 50), so further testing was not performed. Hepatitis B e-antigen and antibody were sent out to a reference laboratory, and results were also negative. A rapid screening test for human immunodeficiency virus (HIV)1/2 antibodies and p24 antigen was positive (IV = 8.5, cutoff IV = 1) on the Siemens ADVIA Centaur XP, whereas the confirmatory assay (Geenius HIV 1-2 Supplemental Assay, Biorad, Hercules, CA, USA) for both HIV-1 and 2 was negative. The HIV-1 RNA qualitative test was sent out to a reference lab, and the result was negative. Liver function testing of this patient was within the normal range, including an alanine aminotransferase of <9 U/L, aspartate aminotransferase of 14 U/L, alkaline phosphatase of 80 U/L, and total bilirubin of 0.5 mg/dL.",
+    "Upon further review of the patient's history, no recognized, self-reported risk factors for viral hepatitis including unprotected sex, blood transfusions, tattoos, or intravenous drug abuse were reported. Furthermore, the patient denied personal or family history of liver disease or jaundice. Physical examination did not reveal stigmata of liver disease. Considering the patient's low risk for blood-borne infections, it was suspected that the HBsAg and HIV screening results might be false positives due to an unknown interference with the analytical assays.",
+    "The patient underwent repeat testing on the same instrument three weeks later. Both HBsAg and HIV screening tests remained positive, excluding accidental lab error or a transient contaminant as the cause of her positive results. Other hepatitis B antigens and antibodies remained negative. Both the HBsAg neutralization test and HIV 1-2 supplemental assay were negative.",
+    "Two- and four-fold dilutions of the new specimen were performed for the HBsAg. The HBsAg initial IV was 49.1 and then 19.7 with a two-fold dilution and 8.6 with a four-fold dilution. These nonlinear readings indicated the presence of an interfering substance in the specimen. Due to a suspicion of a heterophile antibody causing the interference, the samples were rerun in tubes containing a heterophilic antibody blocking reagent (Scantibodies Laboratory Inc., lot number LSFF0041B), resulting in negative HBsAg (IV < 0.10) and HIV (IV = 0.84) results. Our investigation led to the conclusion that heterophilic antibody interference may be the root cause of the false-positive HBsAg and HIV screening, especially since this antibody did not interfere with the HBsAg neutralization test and the HIV 1-2 confirmatory assay.",
+    "In order to better understand the interference of the heterophilic antibody with different testing platforms, the patient's serum specimens, with and without treatment with the heterophilic antibody blocking reagent, were sent to another laboratory which uses the Abbott Architect i2000 immunoassay analyzers (Abbott Park, Illinois, USA). Both HBsAg and HIV screening results were negative on Architect i2000, even in the absence of the heterophilic antibody blocking reagent.",
+    "The patient was retested 3 months after her Mohs surgery. The HBsAg and HIV screening tests remained positive. This study has been approved by the institutional review board (19-10020914) of Weill Cornell Medicine."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "HepatitisB"
+    ],
+    "icd10": [
+      "B16"
+    ],
+    "stated": "hepatitis b",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

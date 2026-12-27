@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11470969",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11470969/",
+    "title": "Acute Hemophagocytic Lymphohistiocytosis Due to Tularemia.",
+    "authors": [
+      "Brahmbhatt NK",
+      "Pinson-Hilkemeyer A",
+      "Narang S",
+      "Patel TM",
+      "Bhojwani D",
+      "Patil SM",
+      "Roland W"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.69294",
+    "pmid": "39398688",
+    "pmcid": "PMC11470969"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Brahmbhatt NK, Pinson-Hilkemeyer A, Narang S et al. Acute Hemophagocytic Lymphohistiocytosis Due to Tularemia. Cureus. 2024. doi:10.7759/cureus.69294. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-26",
+  "presentation": [
+    "A 63-year-old female with a prior medical history of hyperlipidemia, depression, and morbid obesity presented to an outside hospital (OSH) emergency department (ED) with fever, chills, dyspnea, nausea, vomiting, diarrhea, lethargy, and myalgia gradually worsening over the last four to five days. Approximately a week prior to the presentation, she admitted to a bug bite over the left thigh, followed by left groin swelling in three to four days, along with myalgia. Clinical examination at the ED revealed a respiratory rate of 18/minute, borderline low blood pressure of 95/62 mmHg with a normal oxygen saturation. Bilateral lung faint inspiratory crackles and tenderness in the left groin were noted. Lab findings disclosed leukopenia, thrombocytopenia, hyponatremia, hypokalemia, transaminitis, lactic acidosis, elevated creatinine, D-dimer, procalcitonin, LDH, and pro-BNP (Table 1).",
+    "Viral serology for coronavirus 2019 and human immunodeficiency virus returned negative. Blood cultures, stool studies, pathogen panel, and TBD serologies were sent. She was initiated on intravenous (IV) ceftriaxone and given a liter (L) of normal saline (NS). She became hypotensive (71/60 mmHg) and improved with 2 L of NS, and antimicrobials were escalated to vancomycin and zosyn.",
+    "On day two, the patient continued to be dyspneic, and computed tomography (CT) of the chest, abdomen, and pelvis revealed left groin extreme fat stranding extending into the pelvis with multiple enlarged left groin and iliac chain lymph nodes (Figure 1).",
+    "General surgery was consulted, a bedside excisional debridement of the left groin region was performed, and tissue cultures were obtained, which resulted in mixed growth. Given leukopenia and thrombocytopenia, doxycycline was initiated to cover TBD. A ventilation-perfusion scan done due to elevated D-dimer and acute kidney injury (AKI) was negative for acute pulmonary embolism. The nephrology team consulted for AKI, and worsening metabolic acidosis recommended vigorous fluid hydration and strict monitoring of input and output with Foley catheter insertion with a concern for a need for hemodialysis in the next few days. On day three, she became hypotensive with cold limbs and hypoxic and developed atrial fibrillation with rapid ventricular response. She was initiated on amiodarone, vasopressors (norepinephrine and vasopressin), and stress dose steroids and transferred to the medical intensive care unit (MICU), where she was placed on mechanical ventilatory support on sedation after intubation. Chest X-ray done post-intubation revealed the appropriate position of the endotracheal tube, orogastric tube, and retrocardiac consolidation with progressive perihilar pulmonary edema (Figure 2).",
+    "Due to her persistent acidosis and AKI stage three, she was initiated on a bicarbonate drip and subsequently on temporary intermittent hemodialysis (HD) via a right femoral HD catheter. Peripheral smear revealed pancytopenia with megakaryoblasts, Döhle bodies, and toxic vacuolation with no schistocytes or pathogens. The stool workup was negative (Table 2) and serum ferritin returned was elevated (Table 1), suggesting HLH. Hemoncology team consult recommended considering etoposide and dexamethasone for HLH with no clinical improvement, and a stat soluble interleukin 2 receptor levels (sIL-2R) were sent. Piperacillin-tazobactam was changed to ertapenem.",
+    "On day four, labs revealed elevated sIL-2R and pancytopenia (Table 1). Due to no clinical improvement, she was started on the first dose of IV etoposide and dexamethasone 20 mg as malignancy-induced HLH was suspected. Due to a bad sample, the fibrinogen level could not be determined. Fluconazole and acyclovir were added, and ertapenem was switched to imipenem for pseudomonas coverage. On day five, intermittent HD was continued along with vasopressors, and the bicarbonate drip was stopped. Repeat blood cultures were sent. Oozing from the peripheral, central, and arterial lines seen on day four stopped, and the patient was weaned off the vasopressors. On day six, pancytopenia was persistent, and blood cultures obtained at admission returned positive for F. tularensis. The sample was forwarded to the state lab for confirmation. Vancomycin was stopped, doxycycline was continued, and gentamicin was initiated after the HD session. A second dose of etoposide was administered while waiting for blood culture confirmation. She also received two units of packed red blood cells (PRBCs) and platelets. By day eight, serum ferritin, liver, and kidney functions improved, and pancytopenia worsened. TBD serologies returned negative (Table 2). Blood cultures obtained on day five returned positive for F. tularensis. The state lab confirmed the positive blood cultures, and the patient was transferred from the OSH to a tertiary academic institution (University of Missouri Healthcare, Columbia) MICU, for a higher level of care.",
+    "At our MICU, the patient was continued on mechanical ventilatory support, antimicrobials (imipenem was changed to meropenem), and dexamethasone. Her arial fibrillation was well controlled on amiodarone. Serum triglycerides and fibrinogen obtained after transfer were abnormal (Table 1). A natural killer (NK) cell functional assay returned low (Table 1). Ultrasound of the abdomen revealed hepatosplenomegaly (Figures 3, 4) (Table 2).",
+    "CT of the chest revealed bilateral moderate pleural effusions with adjacent compressive atelectasis and inflammatory multifocal ground-glass opacities (Figure 5).",
+    "Due to transient confusion, brain imaging done was within normal limits (Table 2). The hematology team recommended transfusing irradiated PRBC and platelets to maintain target hemoglobin >7.5 gm/dl and a platelet count >50,000/mL."
+  ],
+  "reveal": [
+    "The hematology team agreed with the diagnosis of HLH disease due to acute tularemia with septic shock and recommended no etoposide and gradual tapering of dexamethasone. She was positive for seven of the eight HLH 2004 criteria except for the histopath biopsy confirmation (Table 3) .",
+    "The HSCORE was 260 with a >99% probability of HLH. The heparin-induced thrombocytopenia panel returned negative, as did the autoimmune workup for AKI (Table 2). Over the next week, the intermittent HD sessions were gradually stopped as the patient entered the polyuric phase of acute tubular necrosis. The infectious disease (ID) team recommended continuing the gentamicin plus meropenem, and doxycycline was stopped. Intermittent PRBC and platelets were administered as needed. She was then extubated to room air approximately seven days prior to discharge. Due to pancytopenia, the ID team recommended switching fluconazole to posaconazole. Her pancytopenia resolved during the last week of hospitalization, and antimicrobials (meropenem, acyclovir, and posaconazole) were stopped. She completed a 10-day course of gentamicin. Dexamethasone was switched to prednisone 50 mg daily with a gradual taper over the next four weeks. A repeat NK cell functional assay returned normal, and an F. tularensis serology returned positive (Tables 1, 2). She improved clinically along with her mentation and was resumed on an oral diet. She was eventually discharged to an acute rehab facility for a few weeks due to deconditioning on a prednisone taper and oral amiodarone. No residual deficits on examination were noted when she followed up with her primary care physician five weeks after discharge."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Tularemia"
+    ],
+    "icd10": [
+      "A21"
+    ],
+    "stated": "tularemia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}
