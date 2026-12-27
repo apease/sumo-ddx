@@ -9,7 +9,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use serde::{Deserialize, Serialize};
 
 /// The only matrix version this crate reads.
-pub const MATRIX_VERSION: u32 = 1;
+pub const MATRIX_VERSION: u32 = 2;
 
 /// What a row says about its condition.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
@@ -123,6 +123,9 @@ pub struct Matrix {
     pub files: Vec<String>,
     pub conditions: Vec<Condition>,
     pub rows: Vec<Row>,
+    /// English `termFormat` names of every row value.
+    #[serde(default)]
+    pub labels: BTreeMap<String, Vec<String>>,
 }
 
 impl Matrix {
@@ -260,16 +263,12 @@ pub fn baseline_hypothesis() -> String {
 /// for: a patient with the condition carries the pathogen, or has a part of
 /// the site's kind.
 pub fn patient_query(row: &Row) -> Option<PatientQuery> {
-    let p = PATIENT;
-    let v = &row.value;
-    let conjecture = match row.kind {
-        Kind::Pathogen => format!("(exists (?X) (and (instance ?X {v}) (located ?X {p})))"),
-        Kind::Site => format!("(exists (?X) (and (instance ?X {v}) (part ?X {p})))"),
-        _ => return None,
-    };
+    if !matches!(row.kind, Kind::Pathogen | Kind::Site) {
+        return None;
+    }
     Some(PatientQuery {
         hypothesis: patient_hypothesis(&row.condition),
-        conjecture,
+        conjecture: crate::facts::Fact::of_row(row)?.kif(),
     })
 }
 
@@ -416,6 +415,7 @@ mod tests {
             files: vec![],
             conditions: vec![cond("A", &[]), cond("B", &[])],
             rows: vec![row("A", Kind::Finding, "Fever")],
+            labels: BTreeMap::new(),
         };
         let c = counts(&m);
         assert_eq!(c["A"][&Kind::Finding], 1);

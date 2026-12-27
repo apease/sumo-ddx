@@ -186,6 +186,37 @@ impl Case {
         Self::from_json(&text)
     }
 
+    /// Every case file in a corpus: `root/<source>/*.json`, sorted.
+    pub fn corpus_files(root: &Path) -> Result<Vec<std::path::PathBuf>, CaseError> {
+        let io = |path: &Path| {
+            let path = path.display().to_string();
+            move |source| CaseError::Io { path, source }
+        };
+        let mut out = Vec::new();
+        for sub in std::fs::read_dir(root).map_err(io(root))? {
+            let sub = sub.map_err(io(root))?.path();
+            if !sub.is_dir() {
+                continue;
+            }
+            for f in std::fs::read_dir(&sub).map_err(io(&sub))? {
+                let f = f.map_err(io(&sub))?.path();
+                if f.extension().is_some_and(|e| e == "json") {
+                    out.push(f);
+                }
+            }
+        }
+        out.sort();
+        Ok(out)
+    }
+
+    /// Read and validate every case in a corpus.
+    pub fn load_corpus(root: &Path) -> Result<Vec<Self>, CaseError> {
+        Self::corpus_files(root)?
+            .iter()
+            .map(|p| Self::load(p))
+            .collect()
+    }
+
     /// Check the invariants the evaluator relies on.
     pub fn validate(&self) -> Result<(), CaseError> {
         if self.schema_version != SCHEMA_VERSION {

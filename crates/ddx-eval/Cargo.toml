@@ -1,0 +1,12 @@
+[package]
+name        = "ddx-eval"
+description = "Run the sumo-ddx case corpus and report diagnostic accuracy (research use only)"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+ddx-engine = { path = "../ddx-engine", features = ["prover"] }
+serde      = { workspace = true }
+serde_json = { workspace = true }

@@ -3,4 +3,10 @@
 //! This is not a medical device and gives no medical advice.
 
 pub mod case;
+pub mod exclude;
+pub mod extract;
+pub mod facts;
 pub mod matrix;
+#[cfg(feature = "prover")]
+pub mod prover;
+pub mod score;

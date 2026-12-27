@@ -102,7 +102,17 @@ version = "0.1.0"
 dependencies = [
  "serde",
  "serde_json",
+ "sigmakee-rs-sdk",
  "thiserror",
+]
+
+[[package]]
+name = "ddx-eval"
+version = "0.1.0"
+dependencies = [
+ "ddx-engine",
+ "serde",
+ "serde_json",
 ]
 
 [[package]]

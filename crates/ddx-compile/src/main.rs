@@ -7,15 +7,12 @@ mod extract;
 
 use std::path::PathBuf;
 use std::process::ExitCode;
-use std::time::Instant;
 
 use ddx_engine::matrix::{
     baseline_hypothesis, control_query, generalize_routes, inherit, patient_query, Basis, Matrix,
-    PatientQuery, ProofSummary, MATRIX_VERSION,
+    PatientQuery, MATRIX_VERSION,
 };
-use sigmakee_rs_sdk::prover::external::backends::VampireRunner;
-use sigmakee_rs_sdk::prover::{ExternalOpts, Prover};
-use sigmakee_rs_sdk::{ExternalProverLayer, Session, Source};
+use ddx_engine::prover::{load, opts, prove};
 
 /// SUMO files loaded when `--files` is not given.
 const DEFAULT_FILES: &[&str] = &[
@@ -141,74 +138,11 @@ fn sumo_revision(dir: &std::path::Path) -> Option<String> {
         .then(|| String::from_utf8_lossy(&out.stdout).trim().to_string())
 }
 
-/// Prove `query.conjecture` from the KB plus `query.hypothesis`.
-fn prove(
-    session: &mut Session<ExternalProverLayer>,
-    query: PatientQuery,
-    opts: &ExternalOpts,
-) -> ProofSummary {
-    let t = Instant::now();
-    let result = session
-        .tell(&query.hypothesis)
-        .and_then(|open| open.ask(&query.conjecture, Some(opts.clone())));
-    let millis = t.elapsed().as_millis() as u64;
-    match result {
-        Ok(result) => ProofSummary {
-            hypothesis: query.hypothesis,
-            conjecture: query.conjecture,
-            status: format!("{:?}", result.status),
-            baseline: None,
-            millis,
-            steps: result
-                .proof_kif
-                .iter()
-                .map(|s| format!("[{}] {}", s.rule, s.formula))
-                .collect(),
-        },
-        Err(errs) => ProofSummary {
-            hypothesis: query.hypothesis,
-            conjecture: query.conjecture,
-            status: format!(
-                "Error: {}",
-                errs.iter()
-                    .map(|e| e.to_string())
-                    .collect::<Vec<_>>()
-                    .join("; ")
-            ),
-            baseline: None,
-            millis,
-            steps: vec![],
-        },
-    }
-}
-
-/// A session over `files` in `args.sumo`.
-fn load(args: &Args, name: &str, files: &[String]) -> Session<ExternalProverLayer> {
-    let prover = Prover::VampireSubprocess(VampireRunner {
-        vampire_path: args.vampire.clone(),
-        tptp_dump_path: None,
-        portfolio: false,
-    });
-    let mut session = Session::<ExternalProverLayer>::new(name.to_string(), prover);
-    let paths: Vec<PathBuf> = files.iter().map(|f| args.sumo.join(f)).collect();
-    let started = Instant::now();
-    let errors = session.ingest(Source::Local(paths));
-    let serious = errors.iter().filter(|e| e.is_err()).count();
-    eprintln!(
-        "{name}: loaded {} files in {:.1}s ({} diagnostics, {} errors)",
-        files.len(),
-        started.elapsed().as_secs_f64(),
-        errors.len(),
-        serious
-    );
-    session
-}
-
 fn run(args: Args) -> Result<(), String> {
     // sigma-rs v2.4.5 finds no `termFormat` facts in the second session of a
     // process, so the names KB must be loaded first.
-    let names = extract::names(load(&args, "names", &args.name_files).kb());
-    let mut session = load(&args, "ddx-compile", &args.files);
+    let names = extract::names(load("names", &args.sumo, &args.name_files, &args.vampire).kb());
+    let mut session = load("ddx-compile", &args.sumo, &args.files, &args.vampire);
     let kb = session.kb();
     let facts = extract::extract(kb, names);
     let mut rows = facts.direct;
@@ -225,10 +159,7 @@ fn run(args: Args) -> Result<(), String> {
     rows.extend(routes);
 
     if args.prove != ProveMode::None {
-        let opts = ExternalOpts {
-            timeout_secs: args.timeout,
-            ..ExternalOpts::default()
-        };
+        let opts = opts(args.timeout);
         let targets: Vec<usize> = rows
             .iter()
             .enumerate()
@@ -249,10 +180,7 @@ fn run(args: Args) -> Result<(), String> {
                 ));
             }
         }
-        let baseline_opts = ExternalOpts {
-            timeout_secs: args.baseline_timeout,
-            ..opts.clone()
-        };
+        let baseline_opts = ddx_engine::prover::opts(args.baseline_timeout);
         let mut baselines: std::collections::HashMap<String, String> = Default::default();
         eprintln!("proving {} rows", targets.len());
         for (n, i) in targets.iter().enumerate() {
@@ -294,12 +222,17 @@ fn run(args: Args) -> Result<(), String> {
         }
     }
 
+    let labels = rows
+        .iter()
+        .filter_map(|r| Some((r.value.clone(), facts.names.get(&r.value)?.clone())))
+        .collect();
     let matrix = Matrix {
         matrix_version: MATRIX_VERSION,
         sumo_revision: sumo_revision(&args.sumo),
         files: args.files.clone(),
         conditions: facts.conditions,
         rows,
+        labels,
     };
     if let Some(parent) = args.out.parent() {
         std::fs::create_dir_all(parent).map_err(|e| format!("{}: {e}", parent.display()))?;

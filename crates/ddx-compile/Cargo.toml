@@ -7,6 +7,6 @@ authors.workspace = true
 license.workspace = true
 
 [dependencies]
-ddx-engine = { path = "../ddx-engine" }
+ddx-engine = { path = "../ddx-engine", features = ["prover"] }
 serde_json = { workspace = true }
-sigmakee-rs-sdk = { git = "https://github.com/ontologyportal/sigma-rs", tag = "sigmakee-v2.4.5", default-features = false, features = ["ask", "native-prover", "parallel", "lexicon"] }
+sigmakee-rs-sdk = { workspace = true }

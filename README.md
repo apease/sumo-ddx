@@ -11,12 +11,14 @@ medical and pharmacology ontologies, using
 
 ## Status
 
-Phase 1: the findings matrix. Phase 0 (the case model and corpus) is done.
+Phase 2: ranking and evaluation. Phases 0 (the case model and corpus) and 1
+(the findings matrix) are done.
 
 | Path | Content |
 |---|---|
-| `crates/ddx-engine` | Case model (`case.rs`) and findings matrix (`matrix.rs`) |
+| `crates/ddx-engine` | Case model, findings matrix, patient-level facts, lexical extraction, scoring and exclusion |
 | `crates/ddx-compile` | Builds the matrix from SUMO, proves its patient-level rows with Vampire, and reports coverage |
+| `crates/ddx-eval` | Ranks every corpus case against the matrix and reports top-k accuracy |
 | `schema/case.schema.json` | The case file format, for tools outside Rust |
 | `tools/collect_pmc.py` | Collects open-access case reports from PubMed Central |
 | `corpus/` | Published cases, one JSON file each; see `corpus/README.md` |
@@ -49,12 +51,23 @@ condition, and is also tried without the condition; a row whose proof does
 not need the condition is marked trivial. Before proving, it checks that
 `DdxPatient` cannot be proved to be a plant.
 
+```bash
+cargo run --release -p ddx-eval -- --matrix build/matrix.json --corpus corpus --out build/eval
+```
+
+`ddx-eval` writes `build/eval/metrics.md`, `results.json`, and one report per
+case under `cases/` with every term of every top candidate's score. A case
+file with no `findings` is read lexically: the English names of matrix
+values in its presentation, with negation and "normal" cues. Add
+`--exclude-top N --sumo ../sumo` to check the top N candidates of each case
+for consistency with the case, with Vampire.
+
 English names are read from a separate KB: the proving files plus
 `domainEnglishFormat.kif` (`--name-files`), which slows every proof.
 
 `.cargo/config.toml` copies the compile-time settings sigma-rs keeps in its
-own `.cargo/config.toml`; keep it in step with the sigma-rs tag in
-`crates/ddx-compile/Cargo.toml`.
+own `.cargo/config.toml`; keep it in step with the sigma-rs tag in the
+workspace `Cargo.toml`.
 
 ## Licence
 

@@ -16,28 +16,6 @@ fn basis_label(row: &Row) -> &'static str {
     }
 }
 
-/// Load every case under `dir`, recursively one level (`dir/<source>/*.json`).
-fn load_cases(dir: &Path) -> Result<Vec<Case>, String> {
-    let mut cases = Vec::new();
-    let mut paths = Vec::new();
-    for sub in std::fs::read_dir(dir).map_err(|e| format!("{}: {e}", dir.display()))? {
-        let sub = sub.map_err(|e| e.to_string())?.path();
-        if sub.is_dir() {
-            for f in std::fs::read_dir(&sub).map_err(|e| e.to_string())? {
-                let f = f.map_err(|e| e.to_string())?.path();
-                if f.extension().is_some_and(|e| e == "json") {
-                    paths.push(f);
-                }
-            }
-        }
-    }
-    paths.sort();
-    for p in paths {
-        cases.push(Case::load(&p).map_err(|e| format!("{}: {e}", p.display()))?);
-    }
-    Ok(cases)
-}
-
 /// Whether any English name of `term` occurs in `text` (case-insensitive).
 pub fn named_in(term: &str, names: &BTreeMap<String, Vec<String>>, text: &str) -> bool {
     names
@@ -147,7 +125,7 @@ pub fn report(
         let _ = writeln!(w, "| {ch} | {n} | {d} | {a} |");
     }
 
-    let cases = load_cases(corpus)?;
+    let cases = Case::load_corpus(corpus).map_err(|e| e.to_string())?;
     let known: BTreeSet<&str> = matrix.conditions.iter().map(|c| c.term.as_str()).collect();
     let mut no_findings: BTreeMap<String, usize> = BTreeMap::new();
     let (mut in_matrix, mut with_any, mut matched_total, mut stated_total) = (0, 0, 0, 0);
