@@ -9,7 +9,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use serde::{Deserialize, Serialize};
 
 /// The only matrix version this crate reads.
-pub const MATRIX_VERSION: u32 = 2;
+pub const MATRIX_VERSION: u32 = 3;
 
 /// What a row says about its condition.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
@@ -48,6 +48,10 @@ pub const RELATIONS: &[(&str, Kind)] = &[
     ("diseaseGene", Kind::Gene),
 ];
 
+/// The ternary relation that states a finding with its HPO frequency band;
+/// its rows are [`Kind::Finding`] rows with [`Row::band`] set.
+pub const FREQUENCY_RELATION: &str = "diseaseSymptomFrequency";
+
 /// The kind a relation gives, if it is one of [`RELATIONS`].
 pub fn kind_of(relation: &str) -> Option<Kind> {
     RELATIONS
@@ -76,6 +80,9 @@ pub struct Row {
     pub relation: String,
     pub value: String,
     pub basis: Basis,
+    /// For a [`FREQUENCY_RELATION`] row, the `FindingFrequencyAttribute`.
+    #[serde(default)]
+    pub band: Option<String>,
     /// The prover's verdict on the patient-level reading of this row, when
     /// one was asked.
     #[serde(default)]
@@ -186,6 +193,7 @@ pub fn inherit(conditions: &[Condition], direct: &[Row]) -> Vec<Row> {
                         relation: r.relation.clone(),
                         value: r.value.clone(),
                         basis: Basis::Inherited { from: a.clone() },
+                        band: None,
                         proof: None,
                     });
                 }
@@ -224,6 +232,7 @@ pub fn generalize_routes(
                         rule: rule.to_string(),
                         from: r.value.clone(),
                     },
+                    band: None,
                     proof: None,
                 });
             }
@@ -320,6 +329,7 @@ mod tests {
                 file: "f.kif".into(),
                 kif: String::new(),
             },
+            band: None,
             proof: None,
         }
     }

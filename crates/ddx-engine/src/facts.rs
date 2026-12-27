@@ -2,7 +2,7 @@
 //! one patient, [`PATIENT`].
 
 use crate::case::{Finding, FindingStatus};
-use crate::matrix::{Kind, Row, PATIENT};
+use crate::matrix::{Kind, Row, FREQUENCY_RELATION, PATIENT};
 
 /// The shape of a fact's KIF, which follows from the relation of the row it
 /// matches.
@@ -31,7 +31,7 @@ impl Fact {
     /// for the kinds a case can report.
     pub fn of_row(row: &Row) -> Option<Self> {
         let shape = match (row.kind, row.relation.as_str()) {
-            (Kind::Finding, "diseaseSymptom") => Shape::Attribute,
+            (Kind::Finding, "diseaseSymptom" | FREQUENCY_RELATION) => Shape::Attribute,
             (Kind::Finding, _) => Shape::Process,
             (Kind::Site | Kind::Tissue, _) => Shape::Part,
             (Kind::Pathogen, _) => Shape::Located,
@@ -124,6 +124,7 @@ mod tests {
             relation: relation.into(),
             value: value.into(),
             basis: Basis::Inherited { from: "P".into() },
+            band: None,
             proof: None,
         }
     }
@@ -132,6 +133,7 @@ mod tests {
     fn shapes_follow_the_relation() {
         let f = |k, r| Fact::of_row(&row(k, r, "T")).map(|f| f.shape);
         assert_eq!(f(Kind::Finding, "diseaseSymptom"), Some(Shape::Attribute));
+        assert_eq!(f(Kind::Finding, FREQUENCY_RELATION), Some(Shape::Attribute));
         assert_eq!(f(Kind::Finding, "pathologicSymptom"), Some(Shape::Process));
         assert_eq!(f(Kind::Site, "diseaseSite"), Some(Shape::Part));
         assert_eq!(f(Kind::Pathogen, "diseasePathogen"), Some(Shape::Located));

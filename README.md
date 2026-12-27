@@ -11,8 +11,8 @@ medical and pharmacology ontologies, using
 
 ## Status
 
-Phase 2: ranking and evaluation. Phases 0 (the case model and corpus) and 1
-(the findings matrix) are done.
+Phase 3: findings content and frequencies. Phases 0 (the case model and
+corpus), 1 (the findings matrix) and 2 (ranking and evaluation) are done.
 
 | Path | Content |
 |---|---|
@@ -21,6 +21,7 @@ Phase 2: ranking and evaluation. Phases 0 (the case model and corpus) and 1
 | `crates/ddx-eval` | Ranks every corpus case against the matrix and reports top-k accuracy |
 | `schema/case.schema.json` | The case file format, for tools outside Rust |
 | `tools/collect_pmc.py` | Collects open-access case reports from PubMed Central |
+| `tools/import_hpo.py` | Writes SUMO's `HPOFindings.kif` from HPO's Orphanet annotations, mapped through MONDO; `tools/hpo-sumo.tsv` is its reviewed table of HPO to SUMO terms |
 | `corpus/` | Published cases, one JSON file each; see `corpus/README.md` |
 
 ## Sources
@@ -61,6 +62,21 @@ file with no `findings` is read lexically: the English names of matrix
 values in its presentation, with negation and "normal" cues. Add
 `--exclude-top N --sumo ../sumo` to check the top N candidates of each case
 for consistency with the case, with Vampire.
+
+```bash
+python3 tools/import_hpo.py --sumo ../sumo --sources build/sources --out build/hpo
+```
+
+`import_hpo.py` reads `phenotype.hpoa`, `hp.obo` and `mondo.obo` from
+`build/sources/` (download them from the HPO GitHub releases and
+purl.obolibrary.org) and writes `HPOFindings.kif` with review lists of the
+diseases and findings it could not map. Only Orphanet's rows are used, and
+its NOT rows are held for review rather than stated as excluded.
+
+The matrix reads every relation SUMO declares a `subrelation` of one it
+knows, so `diseaseProcess` facts are findings. A finding with an HPO band
+weighs as the band's midpoint; a `diseaseProcess` finding weighs as
+obligate, but a case that does not mention one is no evidence against it.
 
 English names are read from a separate KB: the proving files plus
 `domainEnglishFormat.kif` (`--name-files`), which slows every proof.

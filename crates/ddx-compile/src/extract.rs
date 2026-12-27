@@ -2,7 +2,7 @@
 
 use std::collections::{BTreeMap, BTreeSet};
 
-use ddx_engine::matrix::{Basis, Condition, Row, RELATIONS};
+use ddx_engine::matrix::{Basis, Condition, Kind, Row, FREQUENCY_RELATION, RELATIONS};
 use sigmakee_rs_sdk::{KnowledgeBase, TopLayer};
 
 /// The rule `generalize_routes` applies, as it appears in
@@ -93,28 +93,83 @@ pub fn names<L: TopLayer>(kb: &KnowledgeBase<L>) -> BTreeMap<String, Vec<String>
     names
 }
 
+/// [`RELATIONS`] plus every relation the KB declares a `subrelation` of one
+/// of them, at any depth, with the kind of the relation it specializes. A
+/// fact of a subrelation is a fact of its parent by entailment, so a reader
+/// of the parent's facts must read the subrelation's too.
+pub fn relations<L: TopLayer>(kb: &KnowledgeBase<L>) -> Vec<(String, Kind)> {
+    let mut sub: BTreeMap<String, Vec<String>> = BTreeMap::new();
+    for (parts, _, _) in ground(kb, "(subrelation ?A ?B)") {
+        if let [_, child, parent] = parts.as_slice() {
+            sub.entry(parent.clone()).or_default().push(child.clone());
+        }
+    }
+    close_under_subrelation(&sub)
+}
+
+/// [`RELATIONS`] closed under `sub` (parent -> its direct subrelations).
+fn close_under_subrelation(sub: &BTreeMap<String, Vec<String>>) -> Vec<(String, Kind)> {
+    let mut out: Vec<(String, Kind)> = RELATIONS.iter().map(|(r, k)| (r.to_string(), *k)).collect();
+    let mut i = 0;
+    while i < out.len() {
+        let (parent, kind) = out[i].clone();
+        for child in sub.get(&parent).into_iter().flatten() {
+            if !out.iter().any(|(r, _)| r == child) {
+                out.push((child.clone(), kind));
+            }
+        }
+        i += 1;
+    }
+    out
+}
+
 /// Read conditions, direct rows and the `subAttribute` taxonomy; `names`
 /// supplies each condition's English names.
 pub fn extract<L: TopLayer>(kb: &KnowledgeBase<L>, names: BTreeMap<String, Vec<String>>) -> Facts {
     let mut direct = Vec::new();
-    for (relation, kind) in RELATIONS {
+    for (relation, kind) in relations(kb) {
         for (parts, file, kif) in ground(kb, &format!("({relation} ?A ?B)")) {
             if let [_, condition, value] = parts.as_slice() {
                 direct.push(Row {
                     condition: condition.clone(),
-                    kind: *kind,
+                    kind,
                     relation: relation.to_string(),
                     value: value.clone(),
                     basis: Basis::Direct {
                         file: file_name(&file),
                         kif,
                     },
+                    band: None,
                     proof: None,
                 });
             }
         }
     }
-    direct.sort_by(|a, b| (&a.condition, a.kind, &a.value).cmp(&(&b.condition, b.kind, &b.value)));
+    for (parts, file, kif) in ground(kb, &format!("({FREQUENCY_RELATION} ?A ?B ?C)")) {
+        if let [_, condition, value, band] = parts.as_slice() {
+            direct.push(Row {
+                condition: condition.clone(),
+                kind: Kind::Finding,
+                relation: FREQUENCY_RELATION.to_string(),
+                value: value.clone(),
+                basis: Basis::Direct {
+                    file: file_name(&file),
+                    kif,
+                },
+                band: Some(band.clone()),
+                proof: None,
+            });
+        }
+    }
+    // A banded row sorts first, so dedup keeps it over a plain diseaseSymptom.
+    direct.sort_by(|a, b| {
+        (&a.condition, a.kind, &a.value, a.band.is_none()).cmp(&(
+            &b.condition,
+            b.kind,
+            &b.value,
+            b.band.is_none(),
+        ))
+    });
     direct.dedup_by(|a, b| a.condition == b.condition && a.kind == b.kind && a.value == b.value);
 
     let mut icd10: BTreeMap<String, Vec<String>> = BTreeMap::new();
@@ -206,6 +261,32 @@ mod tests {
         assert!(atom("(termFormat E X \"unterminated)").is_none());
         assert!(atom("no parens").is_none());
         assert_eq!(atom("()").unwrap(), Vec::<String>::new());
+    }
+
+    #[test]
+    fn subrelations_take_their_parent_kind_at_any_depth() {
+        let sub = BTreeMap::from([
+            (
+                "processSymptom".to_string(),
+                vec!["diseaseProcess".to_string()],
+            ),
+            (
+                "diseaseProcess".to_string(),
+                vec!["diseaseOnlyProcess".to_string()],
+            ),
+            ("unrelated".to_string(), vec!["other".to_string()]),
+            ("diseaseSite".to_string(), vec!["diseaseSite".to_string()]),
+        ]);
+        let all = close_under_subrelation(&sub);
+        let kind = |r: &str| all.iter().find(|(x, _)| x == r).map(|(_, k)| *k);
+        assert_eq!(kind("diseaseProcess"), Some(Kind::Finding));
+        assert_eq!(kind("diseaseOnlyProcess"), Some(Kind::Finding));
+        assert_eq!(kind("other"), None);
+        assert_eq!(all.len(), RELATIONS.len() + 2);
+        assert_eq!(
+            close_under_subrelation(&BTreeMap::new()).len(),
+            RELATIONS.len()
+        );
     }
 
     #[test]

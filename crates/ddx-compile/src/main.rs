@@ -29,6 +29,7 @@ const DEFAULT_FILES: &[&str] = &[
     "WMD.kif",
     "Medicine.kif",
     "MedicalConditions.kif",
+    "HPOFindings.kif",
     "Pharmacology.kif",
 ];
 

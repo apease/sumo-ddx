@@ -64,7 +64,7 @@ impl Lexicon {
                 continue;
             };
             for name in matrix.labels.get(&row.value).into_iter().flatten() {
-                let name = name.to_lowercase();
+                let name = without_article(&name.to_lowercase());
                 if name.len() >= MIN_NAME {
                     by_name.entry(name).or_insert_with(|| fact.clone());
                 }
@@ -82,6 +82,16 @@ impl Lexicon {
     pub fn is_empty(&self) -> bool {
         self.entries.is_empty()
     }
+}
+
+/// A name without a leading article: SUMO writes some `termFormat`s as noun
+/// phrases ("a fever") that a case never uses in that form.
+fn without_article(name: &str) -> String {
+    ["a ", "an ", "the "]
+        .iter()
+        .find_map(|a| name.strip_prefix(a))
+        .unwrap_or(name)
+        .to_string()
 }
 
 /// Byte offsets of whole-word occurrences of `word` in `text`, allowing a
@@ -245,6 +255,7 @@ mod tests {
                 relation: relation.to_string(),
                 value: value.to_string(),
                 basis: Basis::Inherited { from: "P".into() },
+                band: None,
                 proof: None,
             })
             .collect();
@@ -271,7 +282,7 @@ mod tests {
 
     fn lex() -> Lexicon {
         lexicon(&[
-            ("Fever", Kind::Finding, "diseaseSymptom", "fever"),
+            ("Fever", Kind::Finding, "diseaseSymptom", "a fever"),
             ("Diarrhea", Kind::Finding, "diseaseSymptom", "diarrhea"),
             ("Lung", Kind::Site, "diseaseSite", "lung"),
             ("Ear", Kind::Site, "diseaseSite", "ear"),
@@ -349,6 +360,14 @@ mod tests {
         let got = statuses("A history of yellow fever.", &lex());
         assert_eq!(got.len(), 1);
         assert!(got[0].0.contains("YellowFever"));
+    }
+
+    #[test]
+    fn articles_are_dropped_from_names() {
+        assert_eq!(without_article("a fever"), "fever");
+        assert_eq!(without_article("the plague"), "plague");
+        assert_eq!(without_article("anemia"), "anemia");
+        assert_eq!(without_article("an"), "an");
     }
 
     #[test]

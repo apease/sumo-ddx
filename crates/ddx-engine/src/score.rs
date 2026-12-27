@@ -2,8 +2,10 @@
 //! matrix, with every term kept so the score can be explained.
 //!
 //! For a fact `f`, the background rate `q(f)` is the share of conditions
-//! with a row giving `f`, smoothed. `P(f | C)` is [`STATED`] when the matrix
-//! has such a row of `C` (or `q(f)` if that is higher), and `q(f)` otherwise, so a common finding a
+//! with a row giving `f`, smoothed. `P(f | C)` is the midpoint of the row's
+//! frequency band when it has one ([`band_probability`]), that of an obligate
+//! finding for the [`OBLIGATE_RELATIONS`], [`STATED`] (or
+//! `q(f)` if that is higher) for a row with no band, and `q(f)` with no row, so a common finding a
 //! condition does not list is no evidence against it and a rare one it does
 //! list is strong evidence for it. An observed fact adds
 //! `ln(P(f | C) / q(f))`, a ruled-out fact `ln((1 - P(f | C)) / (1 - q(f)))`,
@@ -23,6 +25,41 @@ use crate::matrix::{Basis, Matrix, Row};
 pub const STATED: f64 = 0.5;
 /// The chance that a case report mentions a finding the patient has.
 pub const MENTIONED: f64 = 0.5;
+/// Bounds on `P(f | C)`, so that an obligate or excluded band weighs heavily
+/// against a contradicting observation without being infinite.
+const P_BOUNDS: (f64, f64) = (0.001, 0.999);
+
+/// Relations whose SUMO axiom gives the finding to every patient with the
+/// condition: `diseaseProcess` says the condition consists in the process.
+/// Their rows weigh as an `ObligateFinding` when the case reports the process
+/// present or absent. What they name is a mechanism (inflammation, necrosis,
+/// ulceration) that a case report seldom names even when it is there, so a
+/// case that does not mention one is no evidence either way.
+pub const OBLIGATE_RELATIONS: &[&str] = &["diseaseProcess"];
+
+/// What a model knows of one fact of one condition.
+#[derive(Debug, Clone, Copy, PartialEq)]
+struct Stated {
+    /// The matrix row giving the fact.
+    row: usize,
+    /// `P(f | C)` from the row's band or relation, when it has one.
+    p: Option<f64>,
+    /// Whether a case that does not mention the fact counts against `C`.
+    counts_unmentioned: bool,
+}
+
+/// `P(f | C)` for a `FindingFrequencyAttribute`: the midpoint of its range.
+pub fn band_probability(band: &str) -> Option<f64> {
+    Some(match band {
+        "ObligateFinding" => 1.0,
+        "VeryFrequentFinding" => 0.895,
+        "FrequentFinding" => 0.545,
+        "OccasionalFinding" => 0.17,
+        "VeryRareFinding" => 0.025,
+        "ExcludedFinding" => 0.0,
+        _ => return None,
+    })
+}
 
 /// Which matrix rows a model uses.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Serialize)]
@@ -65,8 +102,9 @@ impl RowSet {
 #[derive(Debug, Clone)]
 pub struct Model {
     pub rows: RowSet,
-    /// Condition -> fact -> index of the first matrix row giving it.
-    facts: BTreeMap<String, BTreeMap<Fact, usize>>,
+    /// Condition -> fact -> the matrix row giving it, and `P(f | C)` from
+    /// its band when it has one.
+    facts: BTreeMap<String, BTreeMap<Fact, Stated>>,
     /// How many conditions have each fact.
     prevalence: BTreeMap<Fact, usize>,
     conditions: usize,
@@ -74,17 +112,32 @@ pub struct Model {
 
 impl Model {
     pub fn new(matrix: &Matrix, rows: RowSet) -> Self {
-        let mut facts: BTreeMap<String, BTreeMap<Fact, usize>> = BTreeMap::new();
+        let mut facts: BTreeMap<String, BTreeMap<Fact, Stated>> = BTreeMap::new();
         for (i, row) in matrix.rows.iter().enumerate() {
             if !rows.admits(row) {
                 continue;
             }
             if let Some(fact) = Fact::of_row(row) {
-                facts
+                let mechanism =
+                    row.band.is_none() && OBLIGATE_RELATIONS.contains(&row.relation.as_str());
+                let p = match &row.band {
+                    Some(band) => band_probability(band),
+                    None if mechanism => band_probability("ObligateFinding"),
+                    None => None,
+                };
+                let stated = Stated {
+                    row: i,
+                    p,
+                    counts_unmentioned: !mechanism,
+                };
+                let slot = facts
                     .entry(row.condition.clone())
                     .or_default()
                     .entry(fact)
-                    .or_insert(i);
+                    .or_insert(stated);
+                if slot.p.is_none() && p.is_some() {
+                    *slot = stated;
+                }
             }
         }
         let mut prevalence: BTreeMap<Fact, usize> = BTreeMap::new();
@@ -150,10 +203,10 @@ pub fn rank(model: &Model, observations: &[Observation]) -> Vec<Ranked> {
         }
         let mut terms = Vec::new();
         for (o, q) in &observed {
-            let Some(row) = facts.get(&o.fact).copied() else {
+            let Some(Stated { row, p: band, .. }) = facts.get(&o.fact).copied() else {
                 continue;
             };
-            let p = STATED.max(*q);
+            let p = band.unwrap_or(STATED.max(*q)).clamp(P_BOUNDS.0, P_BOUNDS.1);
             let weight = match o.status {
                 FindingStatus::Present => (p / q).ln(),
                 FindingStatus::Absent => ((1.0 - p) / (1.0 - q)).ln(),
@@ -165,13 +218,14 @@ pub fn rank(model: &Model, observations: &[Observation]) -> Vec<Ranked> {
                 row: Some(row),
             });
         }
-        for (fact, row) in facts {
-            if !observed.iter().any(|(o, _)| &o.fact == fact) {
+        for (fact, stated) in facts {
+            if stated.counts_unmentioned && !observed.iter().any(|(o, _)| &o.fact == fact) {
+                let p = stated.p.unwrap_or(STATED).clamp(P_BOUNDS.0, P_BOUNDS.1);
                 terms.push(Term {
                     fact: fact.kif(),
                     reason: Reason::Unmentioned,
-                    weight: (1.0 - STATED * MENTIONED).ln(),
-                    row: Some(*row),
+                    weight: (1.0 - p * MENTIONED).ln(),
+                    row: Some(stated.row),
                 });
             }
         }
@@ -210,6 +264,7 @@ mod tests {
             relation: "diseaseSymptom".into(),
             value: value.into(),
             basis,
+            band: None,
             proof: proof.map(|status| ProofSummary {
                 hypothesis: String::new(),
                 conjecture: String::new(),
@@ -341,6 +396,111 @@ mod tests {
         assert_eq!(rank_of(&r, &["Malaria".into()]), Some(2));
         assert_eq!(rank_of(&r, &["Typhoid".into()]), Some(2));
         assert_eq!(rank_of(&r, &["Cholera".into()]), None);
+    }
+
+    fn banded(condition: &str, value: &str, band: &str) -> Row {
+        Row {
+            relation: crate::matrix::FREQUENCY_RELATION.into(),
+            band: Some(band.into()),
+            ..row(condition, value, direct(), None)
+        }
+    }
+
+    #[test]
+    fn bands_set_the_likelihood() {
+        let mut rows = vec![
+            banded("Cholera", "Diarrhea", "VeryFrequentFinding"),
+            banded("Cholera", "Fever", "VeryRareFinding"),
+            banded("Typhoid", "Fever", "VeryFrequentFinding"),
+            row("Typhoid", "Diarrhea", direct(), None),
+        ];
+        rows.extend((0..20).map(|i| row(&format!("Other{i:02}"), "Itch", direct(), None)));
+        let m = Model::new(&matrix(rows), RowSet::All);
+        let fever = rank(&m, &[obs("Fever", FindingStatus::Present)]);
+        let cholera = fever.iter().find(|r| r.condition == "Cholera").unwrap();
+        let typhoid = fever.iter().find(|r| r.condition == "Typhoid").unwrap();
+        assert!(
+            cholera.terms[0].weight < 0.0,
+            "a very rare finding counts against"
+        );
+        assert!(typhoid.score > cholera.score);
+        assert_eq!(band_probability("FrequentFinding"), Some(0.545));
+        assert_eq!(band_probability("Often"), None);
+    }
+
+    #[test]
+    fn a_missing_obligate_finding_weighs_heavily() {
+        let mut rows = vec![
+            banded("A", "Rash", "ObligateFinding"),
+            row("A", "Fever", direct(), None),
+            row("B", "Fever", direct(), None),
+        ];
+        rows.extend((0..20).map(|i| row(&format!("Other{i:02}"), "Itch", direct(), None)));
+        let m = Model::new(&matrix(rows), RowSet::All);
+        let r = rank(
+            &m,
+            &[
+                obs("Fever", FindingStatus::Present),
+                obs("Rash", FindingStatus::Absent),
+            ],
+        );
+        assert_eq!(r[0].condition, "B");
+        let a = r.iter().find(|c| c.condition == "A").unwrap();
+        assert!(a.score.is_finite() && a.score < r[0].score - 5.0);
+    }
+
+    #[test]
+    fn a_disease_process_weighs_as_obligate() {
+        let process = |c: &str, relation: &str| Row {
+            relation: relation.into(),
+            ..row(c, "Colitis", direct(), None)
+        };
+        let mut rows = vec![
+            process("A", "diseaseProcess"),
+            process("B", "processSymptom"),
+            row("A", "Fever", direct(), None),
+            row("B", "Fever", direct(), None),
+        ];
+        rows.extend((0..20).map(|i| row(&format!("Other{i:02}"), "Itch", direct(), None)));
+        let m = Model::new(&matrix(rows), RowSet::All);
+        let colitis = |status| Observation {
+            fact: Fact {
+                shape: Shape::Process,
+                term: "Colitis".into(),
+            },
+            status,
+        };
+        let seen = rank(&m, &[colitis(FindingStatus::Present)]);
+        assert_eq!(seen[0].condition, "A");
+        let ruled_out = rank(
+            &m,
+            &[
+                colitis(FindingStatus::Absent),
+                obs("Fever", FindingStatus::Present),
+            ],
+        );
+        assert_eq!(ruled_out[0].condition, "B");
+        let score = |c: &str| ruled_out.iter().find(|r| r.condition == c).unwrap().score;
+        assert!(score("A") < score("B") - 5.0);
+        let silent = rank(&m, &[obs("Fever", FindingStatus::Present)]);
+        let a = silent.iter().find(|r| r.condition == "A").unwrap();
+        assert!(
+            a.terms.iter().all(|t| t.reason != Reason::Unmentioned),
+            "an unmentioned mechanism costs nothing"
+        );
+    }
+
+    #[test]
+    fn a_banded_row_wins_over_a_plain_one() {
+        let m = Model::new(
+            &matrix(vec![
+                row("A", "Fever", direct(), None),
+                banded("A", "Fever", "VeryRareFinding"),
+            ]),
+            RowSet::All,
+        );
+        let r = rank(&m, &[obs("Fever", FindingStatus::Present)]);
+        assert_eq!(r[0].terms[0].row, Some(1));
     }
 
     #[test]

@@ -1,0 +1,15 @@
+# Reviewed HPO -> SUMO finding terms, applied before matching by name.
+# A "-" rejects a name match that means something else in SUMO.
+# hpo_id	sumo_term	note
+HP:0000365	-	hearing impairment is wider than Deaf
+HP:0002321	-	vertigo is a symptom of a VestibularDisorder, not one
+HP:0033430	-	non-infectious meningitis is not ViralMeningitis
+HP:0000155	-	an oral ulcer is wider than an AphthousUlcer
+HP:0002094	RespiratoryDistress	documented as difficulty breathing
+HP:0002383	Encephalitis	infectious encephalitis
+HP:0001259	Coma	SUMO names it "in a coma"
+HP:0009830	Neuropathy	peripheral neuropathy is a neuropathy
+HP:0001892	Hemorrhage	abnormal bleeding
+HP:0002017	Nausea	nausea and vomiting; Vomiting is annotated on its own where it matters
+HP:0002039	LossOfAppetite	HPO anorexia is loss of appetite
+HP:0001254	Fatigue	HPO lethargy is a state of fatigue, lacking energy

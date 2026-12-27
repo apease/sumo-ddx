@@ -120,9 +120,13 @@ fn row_basis(matrix: &Matrix, row: usize) -> String {
         Basis::Inherited { from } => format!("inherited from {from}"),
         Basis::Rule { from, .. } => format!("by rule from {from}"),
     };
+    let relation = match &r.band {
+        Some(band) => format!("{} {band}", r.relation),
+        None => r.relation.clone(),
+    };
     match &r.proof {
-        Some(p) => format!("{} {}; proof {}", r.relation, basis, p.status),
-        None => format!("{} {}", r.relation, basis),
+        Some(p) => format!("{relation} {basis}; proof {}", p.status),
+        None => format!("{relation} {basis}"),
     }
 }
 
