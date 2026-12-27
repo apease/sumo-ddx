@@ -3,3 +3,4 @@
 //! This is not a medical device and gives no medical advice.
 
 pub mod case;
+pub mod matrix;
