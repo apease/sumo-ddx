@@ -64,12 +64,12 @@ How to read the counts:
 - The counts overlap, because most sentences show several issues.
 - "Cases" is the number of cases with at least one such sentence.
 
-The per-sentence detail is in nl2kif-rs `report-clinical-cases-sentences.tsv`. It has one row per unique sentence, with:
+The per-sentence detail is in nl2kif-rs `doc/report-clinical-cases-sentences.tsv`. It has one row per unique sentence, with:
 - whether it translated;
 - the finding terms it names;
 - its issue tags (I1 to I13);
 - nl2kif's reason;
-- the cases it occurs in.
+- the cases it occurs in, and the licences of their sources.
 
 ## What was run
 
@@ -89,7 +89,7 @@ nl2kif translate ddx.grammar --no-frontier --process-types none \
 nl2kif status ddx.grammar tests/clinical-tests.txt --process-types none
 ```
 
-- **Settings:** the same as nl2kif-rs's OMCS run, for the same reasons:
+- **Settings:** the same as nl2kif-rs's OMCS run (`doc/report.md`), for the same reasons:
   - The ProcessTypes sheet only removes readings.
   - The LLM simplifier is off.
   - `--tense ignore` is the default.
@@ -447,13 +447,16 @@ These are SUMO content issues that the tests above depend on. They are not nl2ki
 
 ## Files
 
-The tests and the sentence table are in the nl2kif-rs repository, commit
-`1b45cb1`:
+The tests and the sentence table are in the nl2kif-rs repository
+(https://github.com/apease/nl2kif-rs), as of commit `24318d7`:
 
 | File | What it is |
 |---|---|
 | `docs/report-clinical-cases.md` (here) | this report |
 | nl2kif-rs `tests/clinical-tests.txt` | 97 tests in 14 categories, in the order of the issues above, in the format of nl2kif-rs `tests/nl2kif-tests.txt` |
-| nl2kif-rs `report-clinical-cases-sentences.tsv` | every unique corpus sentence with its result, finding terms, issue tags, reason and case ids |
+| nl2kif-rs `doc/report-clinical-cases-sentences.tsv` | every unique corpus sentence with its result, finding terms, issue tags, reason, case ids and source licences |
+| nl2kif-rs `doc/report-clinical-cases.md` | a version of this report about English-to-SUO-KIF translation only, without sumo-ddx |
+| nl2kif-rs `doc/report.md` | the earlier OMCS run that the settings and unknown-word comparison refer to |
+| nl2kif-rs `LICENSE.md` | the licences of the quoted case sentences, with the 498 PMC articles |
 
 Written with the help of a Frontier model LLM.
