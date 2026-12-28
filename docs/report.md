@@ -225,9 +225,9 @@ SUMO holds 69 drug facts, so this measures the content, not the check.
    check something to work with.
 6. **Next PRs.** With PR 803 merged, the HPO facts for chapters C-N and the
    neck-stiffness and myalgia findings for meningitis and viral pneumonia
-   follow as their own PRs. `COVID19` (chapter U) duplicates the existing
-   `Covid19`, and 58 of ICD-10's 1,921 three-character categories are still
-   unformalized in `MedicalConditions.kif`.
+   follow as their own PRs. `MedicalConditions.kif` now formalizes all 1,921
+   three-character ICD-10 categories; COVID-19 is the single term `Covid19`,
+   which carries both its code and its findings.
 
 ## Reproducing
 
