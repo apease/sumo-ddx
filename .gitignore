@@ -1,3 +1,6 @@
 /target
 __pycache__/
 /build
+# bench aids whose licence is not yet cleared (see sources/cdc-dpdx-bench-aids/README.md)
+sources/cdc-dpdx-bench-aids/*_who.pdf
+sources/cdc-dpdx-bench-aids/Congo_Bench_Aid_vF.pdf
