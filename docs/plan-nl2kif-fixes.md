@@ -80,29 +80,54 @@ unique sentences that name a finding and show the issue. The counts overlap.
 | D8 | Class-shaped conditions (influenza, myocarditis, otitis media, anaphylaxis) cannot be `(attribute P X)` | SUMO, Medicine.kif design |
 | D9 | DDXPlus evidence is written as questions | sumo-ddx `tools/ddxplus.py` |
 
-## 2. Decisions to make first
+## 2. Goal and decisions
+
+**Goal (stated 2026-12-28): extend the existing nl2kif-rs grammar, not
+replace it.** After every phase nl2kif-rs must still translate every
+sentence it translates correctly today, in the same way, and in addition
+handle the sentences sumo-ddx needs. Every change below is therefore an
+addition (a new construction, a new lexical preference, a new reading) or a
+narrowing that removes only readings that were wrong. A changed translation
+of a sentence that is right today is a regression, whatever the phase.
+
 
 1. **Java parity.** nl2kif-rs was built to give output identical to the Java
    nl2kif, byte for byte (`doc/design-decisions.md`, section 7). Every fix
    below changes output. **Decided 2026-12-28: nl2kif-rs leaves parity and
    becomes the reference.** The fixes are made in nl2kif-rs only, and
-   `tools/compare.sh` is kept only as a record of the port.
+   `tools/compare.sh` is kept only as a record of the port. Leaving parity
+   means new output for sentences nl2kif gets wrong or cannot read; it does
+   not permit changing output it gets right (see the goal).
 2. **Where the work is done.** nl2kif-rs has so far been developed in a
-   claude.ai conversation and applied with `update.sh` from a zip. The fixes
-   can continue there, with this plan and `tests/clinical-tests.txt` as the
-   brief, or move to a Claude Code session in `~/workspace/nl2kif-rs`.
+   claude.ai conversation and applied with `update.sh` from a zip.
+   **Decided 2026-12-28: the fixes are made in a Claude Code session in the
+   nl2kif-rs repository**, with this plan and `tests/clinical-tests.txt` as
+   the brief. Commits go to the repository directly; `update.sh` is no
+   longer the route for these changes.
 3. **Rejecting versus ranking.** A2 can make type violations fatal or only
-   rank them last. Recommended: fatal for relation arguments with a declared
-   `domain`, so a wrong reading is never the only one returned. This will
-   lower coverage on general text before it raises accuracy.
+   rank them last. **Decided 2026-12-28: readings with wrong argument types
+   are thrown out**, for every relation argument with a declared `domain`, so
+   a wrong reading is never returned. Under the goal this is a narrowing that
+   may remove only wrong readings: a reading that a passing test expects, or
+   that the reference set (phase 0) holds as right, must never be thrown out.
+   If one breaks a declared `domain`, that is a finding about the test or
+   about SUMO's `domain` statement, to be resolved case by case, not a
+   reason to drop the reading. Sentences whose only reading was ill-typed
+   lose a translation that was wrong anyway; phase 1 reports how many.
 
 ## 3. The plan
 
 Each phase ends with `nl2kif status` on `tests/clinical-tests.txt`, the
 general suite `tests/nl2kif-tests.txt` and `selftest`, compared against the
-previous phase. The general suite (204 of 220) and the round trips (2,287 of
-2,340) must not drop without a stated reason. Each phase also reruns the
-corpus and reports the finding-sentence numbers from section 1.
+previous phase. Non-regression is a hard gate, not a target:
+- every general test that passes today (204 of 220) still passes;
+- every template round trip that passes today (2,287 of 2,340) still passes;
+- every clinical test that passes still passes;
+- every translation in the reference set (phase 0) is unchanged, or the
+  change is reviewed and shown to correct a wrong translation.
+
+Each phase also reruns the corpus and reports the finding-sentence numbers
+from section 1.
 
 ### Phase 0: baseline and harness (small)
 - Build the grammar from current SUMO master (D1), and have `build.sh`
@@ -110,13 +135,20 @@ corpus and reports the finding-sentence numbers from section 1.
 - Add a script that runs a sentence file through `translate --kif-out` and
   tallies translated / correct-shape / failure reasons, so every phase
   reports the same numbers.
-- Done when: the baseline is recorded (6 of 97 clinical tests pass).
+- Record a reference set of today's translations: every sentence of
+  `tests/nl2kif-tests.txt`, `tests/temporal-tests.txt`, the selftest round
+  trips and the 2,932 sentences of `tests/data/batch-sentences.txt`, with their current best
+  readings. A second script diffs a later build against it, listing each
+  changed translation for review.
+- Done when: the baseline and reference set are recorded (6 of 97 clinical
+  tests pass).
 
 ### Phase 1: lexical priority and type rejection (A2, A4, A5, A9; fixes most of A1)
 - Code: `parser/terms.rs` (`accept`, `head_classes`, `noun_phrase`),
   `grammar.rs` (`add_term_prior`, `prefer_term`), `taxonomy.rs` (`fit`).
 - In `accept`, drop a reading whose argument fails `taxonomy.fit` for a
-  relation with a declared `domain`, not only for wordless templates.
+  relation with a declared `domain`, not only for wordless templates
+  (decision 3). Report how many general tests and round trips change.
 - Give a phrase that is a SUMO `termFormat` of a symbol a higher prior than
   any WordNet-mapped sense of the same phrase (`prefer_term` at build time).
 - Prefer the longest known phrase: a multiword `termFormat` beats a reading
