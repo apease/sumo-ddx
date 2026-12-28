@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9428414",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9428414/",
+    "title": "Bilateral Keratomalacia From Vitamin A Deficiency in Pancreatic Insufficiency.",
+    "authors": [
+      "Bijan S",
+      "Filutowski OR",
+      "Safari S"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.27569",
+    "pmid": "36059339",
+    "pmcid": "PMC9428414"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Bijan S, Filutowski OR, Safari S. Bilateral Keratomalacia From Vitamin A Deficiency in Pancreatic Insufficiency. Cureus. 2022. doi:10.7759/cureus.27569. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 32-year-old African American male with a history of a prior abdominal gunshot wound that did not require a gastrointestinal tract repair presented to the emergency room with two weeks of bilateral vision loss. Prior to presentation, he had been experiencing months of unintentional weight loss (60lbs) and orthostatic hypotension in the setting of profuse diarrhea. At that time, he did not report night vision difficulties. His visual acuity was count fingers in both eyes and intraocular pressures via Tonopen were 9 mmHg in the right eye and 5 mmHg in the left eye. Slit lamp examination revealed left greater than right corneal stromal opacities involving the inferior 60-80% of the corneas with epithelial defects in the same distribution and associated stromal edema in both eyes (Figure 1). Mild corneal thinning was noted in the left eye. The conjunctiva were quiet, yet xerotic with no Bitot spots in either eye. Direct visualization of the posterior segment was obscured by the opacifications. B-scan ultrasound was unremarkable."
+  ],
+  "reveal": [
+    "In this patient with profound weight loss and symmetric corneal opacities and epithelial defects in quiet and xerotic eyes, vitamin A deficiency was suspected from his significant malnourishment. Corneal bacterial cultures, gram stain, and herpes simplex virus (HSV) swabs were obtained. Topical moxifloxacin drops six times daily and erythromycin ointment three times daily was initiated in both eyes. Serum vitamin A levels were obtained and empiric vitamin A and zinc supplementation were advised. Corneal microbial testing returned negative. Vitamin A, C, D, and zinc levels were all low with a vitamin A level of 22 mcg/dL (normal >28 mcg/dL).",
+    "Three days later, the patient's visual acuity was stable in the right eye and light perception in the left eye. Slit lamp examination revealed severe thinning with a new central microperforation and flat anterior chamber in the left eye and progression of the corneal opacification with new thinning in the right eye (Figures 2, 3, 4). Pachymetry was unavailable. The microperforation was glued and a Kontur lens (Kontur Kontact Lens Co., Inc., Hercules, California, United States) was placed on the left eye. A bandage contact was also placed on the right eye. The previously prescribed moxifloxacin drops and erythromycin ointment were stopped. Tobramycin drops four times daily and cyclopentolate drops twice daily were initiated in both eyes in addition to oral doxycycline 100 mg twice daily and oral vitamin C 1 g twice daily. Oral vitamin A supplementation (25,000 U) was continued while the patient remained hospitalized. Intramuscular and intravenous vitamin A were unavailable as they were not on the formulary at our institution.",
+    "The patient underwent an upper and lower endoscopy in the workup for his diarrhea, which revealed Helicobacter pylori gastritis and candida esophagitis. Stool studies were positive for Plesiomonas shigelloides. HIV testing was negative. He was treated with a host of antibiotics and antifungals with modest improvement. Additional labs revealed pancreatic insufficiency with a low fecal elastase. Although uncommon in African Americans, the patient had a brother with cystic fibrosis. A sweat chloride test was attempted but he was unable to perspire sufficiently to complete the test. Over the course of the hospitalization, the patient’s vision modestly improved. Once his microperforation closed, epithelial defects and corneal opacities improved, and normal vitamin A levels were achieved, the patient was discharged with outpatient follow-up.",
+    "A few days after discharge, the patient returned to the hospital after a syncopal episode related to orthostatic hypotension from dehydration. His anterior segment examination was unchanged. The patient's vision in the right eye was 20/160 and 20/500 in the left eye, which had improved since his first admission. A second sweat chloride test was performed and yielded intermediate results. Genetic testing for cystic fibrosis was negative. After a short hospitalization, he was discharged home where, a few days later, he suffered a cardiac arrest and passed away."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "VitaminADeficiency"
+    ],
+    "icd10": [
+      "E50"
+    ],
+    "stated": "vitamin a deficiency",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8272419",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8272419/",
+    "title": "Ceftaroline-related acute eosinophilic pneumonia.",
+    "authors": [
+      "Min Z",
+      "Elrufay R",
+      "Cho CY",
+      "Elapavaluru S",
+      "Bhanot N"
+    ],
+    "journal": "Lung India : official organ of Indian Chest Society",
+    "year": 2021,
+    "doi": "10.4103/lungindia.lungindia_908_20",
+    "pmid": "34259178",
+    "pmcid": "PMC8272419"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Min Z, Elrufay R, Cho CY et al. Ceftaroline-related acute eosinophilic pneumonia. Lung India : official organ of Indian Chest Society. 2021. doi:10.4103/lungindia.lungindia_908_20. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 65-year-old female presented with a 3-day history of progressive shortness of breath, productive cough, and fever. The patient did not have history of asthma or chronic obstructive pulmonary disease and did not smoke. She had been receiving intravenous ceftaroline 600 mg every 12 h for sternal osteomyelitis and ascending aortic graft infection due to methicillin-resistant Staphylococcus aureus (MRSA). About 1 year prior, she had undergone coronary bypass graft, repair of ascending aortic aneurysm, and bioprosthetic aortic valve replacement. Three months after surgery, unfortunately, the patient developed MRSA deep sternal surgical wound infection, sternal bone osteomyelitis, and mediastinitis, resulting in MRSA bacteremia. The minimal inhibitory concentration (MIC) of vancomycin to the MRSA isolate was 0.5 µg/mL (interpreted as susceptible on the VITEK®2 system, bioMérieux). Transesophageal echocardiogram showed well-seated prosthetic aortic valve with normal leaflet movement and transprosthetic gradients. The patient had extensive sternal wound and bone debridement. Intraoperatively, the sternal wound dehiscence was tracked deep down to the ascending aortic graft, but the aortic graft was not excised or resected. The patient was initially placed on a 6-week course of intravenous vancomycin and rifampin. As the retained ascending aortic graft was deemed to be infected with MRSA, a lifelong suppressive oral antibiotic (trimethoprim/sulfamethoxazole) was planned after completing IV vancomycin therapy to prevent relapse of MRSA infection.",
+    "The patient completed IV vancomycin therapy as planned. It was then transitioned to indefinite oral trimethoprim/sulfamethoxazole, but that was prematurely discontinued 2 months later due to miscommunication. The patient was then readmitted for recurrent MRSA bacteremia. The sternal surgical incision was well healed without drainage or swelling. Computed tomography (CT) of the chest did not show fluid collection within the mediastinum or sternum bone, and there was no evidence of mycotic aortic aneurysm. A repeat transesophageal echocardiogram again described well-seated aortic valve prosthesis without vegetation. The aortic graft was presumed to be infected given recurrent MRSA bacteremia. The cardiothoracic surgery team elected for medical therapy as repeat major aortic graft surgery was regarded as a very high-risk procedure. The vancomycin MIC of that MRSA isolates had increased to 2 µg/mL (susceptible on the VITEK®2 system, bioMérieux), that of trimethoprim/sulfamethoxazole was <0.5/9.5 µg/mL (susceptible on the VITEK®2 system, bioMérieux), that of linezolid was 2 µg/mL (susceptible on the VITEK®2 system, bioMérieux), and that of ceftaroline was 0.5 µg/mL (susceptible on the VITEK®2 system, bioMérieux). Given reported incidents of failure of vancomycin therapy in patients with MRSA infection with vancomycin MIC breakpoint of 2 µg/mL, the decision was made to use intravenous ceftaroline 600 mg every 12 h for an additional 6 weeks, followed by indefinite oral suppressive with trimethoprim/sulfamethoxazole.",
+    "Five weeks into ceftaroline therapy, the patient presented with progressive shortness of breath both at rest and exertion, productive cough, and a fever of 103ºF for 3 days. The patient appeared dyspneic, tachypneic, as well as orthopneic. There was no skin rashes or hives on cutaneous examination. There were no other new medications prescribed. The patient lived at home with her husband who denied similar symptoms. The patient did not have pets, birds, history of water damage at home or mold exposure, did not use hot tub or Jacuzzi, or did not have contact with farm animals. On examination, diffuse inspiratory crackles were heard throughout all lung fields. The patient was hypoxemic with partial pressure of oxygen (PaO2) of 64.8 mmHg on 8 L (liter) of oxygen through a nasal cannula. The patient was then placed on nasal high-flow oxygen therapy (Optiflow™), and oxygenation improved to 98%. Laboratory studies showed leukocytosis of 23,000/mm3 (normal 4000–11,000) with elevated high absolute eosinophil count of 3200/mm3 (normal <350/mm3). Renal and hepatic function panels were within the normal range. Serum procalcitonin was normal. Chest X-ray showed bilateral multifocal pneumonic infiltrates. CT chest demonstrated extensive bilateral pulmonary infiltrates involving all lung segments without evidence of pulmonary embolism [Figure 1]."
+  ],
+  "reveal": [
+    "Ceftaroline was discontinued due to the concern for either ceftaroline-resistant bacterial pneumonia or ceftaroline-related acute eosinophilic pneumonia. Linezolid was substituted for ceftaroline, and levofloxacin was added for empiric coverage against Pseudomonas aeruginosa and atypical bacterial pneumonia pathogens, such as Legionella pneumophila, Mycoplasma pneumoniae, and Chlamydia pneumoniae.",
+    "The patient denied sick contacts with suspected respiratory tract infections. Nasopharyngeal swab for Influenza A and B PCR was negative. Nasal swab for respiratory virus panel (RVP) multiplex nucleic acid assay (GenMarkDx®, Carlsbad, California, USA; Food and Drug Administration [FDA] approved), that detects 14 different respiratory viruses, M. pneumoniae, and C. pneumoniae, was also tested and returned negative. This case occurred far before the severe acute respiratory syndrome coronavirus-2 (SARS-CoV-2) global pandemic. Sputum cultures revealed no bacterial growth. Sputum for Legionella culture and urine L. pneumophila antigen were negative. Levofloxacin was then discontinued since the workup for L. pneumophila, M. pneumoniae, and C. pneumoniae was negative.",
+    "Urine for pneumococcal antigen was negative. Blood cultures had no growth. Thus, ceftaroline-resistant bacterial pneumonia was less likely. HIV serology was nonreactive, which made opportunistic fungal or Pneumocystis jirovecii pneumonia improbable. Investigations for parasitic infestation and autoimmune disease were not performed as there was no evidence on clinical history or physical examination to suggest these pathologies. There was no history or clues of extrinsic allergen exposure, and hypersensitivity pneumonitis was thus less likely. A high clinical suspicion of acute eosinophilic pneumonia from ceftaroline was entertained.",
+    "We monitored the patient's respiratory status after discontinuation of ceftaroline in the hope of avoiding the use of steroid administration. Following 5 days after withdrawal of ceftaroline and negative infectious workups, the patient's respiratory status did not improve, and the patient continued to require high supplemental oxygen with bi-level positive airway pressure (BiPAP). Peripheral blood absolute eosinophil count was still elevated (>2000/mm3). Bronchoscopy and bronchoalveolar lavage (BAL) for eosinophil percentage was considered, but not pursued by the intensivist due to tenacious respiratory status with the concern of mechanical intubation and prolonged respiratory ventilator support after bronchoscopy. Instead, a therapeutic trial of high-dose intravenous methylprednisolone 60 mg every 6 h was initiated. Within 24 h, supplemental oxygen requirement was down to 4 L from 10 L high-flow nasal cannula. A complete wean off of supplemental oxygen was achieved on day 5 of steroid therapy. Peripheral blood eosinophilia also resolved after a day of intravenous methylprednisolone therapy. Methylprednisolone therapy was continued for 5 days until complete weaning off of supplemental oxygen therapy and was then transitioned to oral prednisone taper over 10 days. Linezolid was changed to oral sulfamethoxazole-trimethoprim (800 mg–160 mg) one tablet every 12 h as lifelong oral suppressive antibiotic therapy due to retained infected aortic graft. The repeat CT chest in 4 weeks and 12 weeks revealed near-complete resolution of pulmonary infiltrates [Figure 2] and complete resolution [Figure 3], respectively. There was no recurrence of respiratory symptoms and peripheral blood eosinophilia in 1-month, 3-month, 6-month, and 12-month clinic follow-up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pneumonia"
+    ],
+    "icd10": [
+      "J18"
+    ],
+    "stated": "pneumonia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

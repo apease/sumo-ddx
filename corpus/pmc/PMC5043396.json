@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5043396",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5043396/",
+    "title": "Extensive subclinical sinusitis leading to Moraxella osloensis meningitis.",
+    "authors": [
+      "Fox-Lewis A",
+      "Coltart G",
+      "Rice S",
+      "Sen R",
+      "Gourtsoyannis Y",
+      "Hyare H",
+      "Gupta RK"
+    ],
+    "journal": "IDCases",
+    "year": 2016,
+    "doi": "10.1016/j.idcr.2016.08.007",
+    "pmid": "27695673",
+    "pmcid": "PMC5043396"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fox-Lewis A, Coltart G, Rice S et al. Extensive subclinical sinusitis leading to Moraxella osloensis meningitis. IDCases. 2016. doi:10.1016/j.idcr.2016.08.007. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 31 year old male with no significant past medical history presented to the emergency department with rapid onset confusion, neck stiffness and headache. There was no history of recent travel outside the UK, and no drug use or alcohol intake. Initial assessment revealed normal vital signs and an unremarkable physical examination with no focal neurology. There was no neck stiffness or photophobia. Abbreviated mental test score was 6/10 and Glasgow Coma Score was 13/15. The patient was agitated, confused and disoriented in time and place. Inflammatory markers, renal and liver function, and a chest radiograph were all normal.",
+    "CT Head showed extensive polyp disease in the paranasal sinuses with expansion of the left frontal sinus. ENT review found mild erythema only in the oropharynx, with erythematous and rhinitic polypoid mucosa in the nasal cavity. A subsequent CT Sinuses revealed an area of low attenuation in the left aspect of the cribriform plate consistent with bony erosion (Fig. 1a and b). MRI Head showed thick loculated sinus inflammation (Figs. 2a–4b ). Lumbar puncture yielded colorless CSF with an opening pressure of 18 cm H2O, a white cell count of 92 cells/cu.mm ( >95% mononuclear cells) and no visible organisms. CSF protein was elevated at 90 mg/dL (0.9 g/L), and CSF glucose was normal at 59.5 mg/dL (3.3 mmol/L), compared with a contemporaneous capillary blood glucose of 104.5 mg/dL (5.8 mmol/L). Blood cultures, HIV serology, treponemal serology and enterovirus serology (IgM) were negative. CSF PCR was negative for meningococcus, pneumococcus, enteroviruses and herpesviruses (including HSV1, HSV2, EBV, CMV and VZV). Given the lack of microbiological diagnosis at this point, the CSF was sent for 16S rDNA PCR screening, which identified the rDNA of Moraxella osloensis."
+  ],
+  "reveal": [
+    "Due to ceftriaxone allergy the patient was treated with two weeks of chloramphenicol followed by two weeks of doxycycline to clear residual sinus infection. He made an excellent recovery, being well at three month follow up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Sinusitis"
+    ],
+    "icd10": [
+      "J01"
+    ],
+    "stated": "sinus infection",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

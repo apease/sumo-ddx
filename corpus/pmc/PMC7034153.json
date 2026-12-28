@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7034153",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7034153/",
+    "title": "Natural Honey-Induced Acanthamoeba keratitis.",
+    "authors": [
+      "Peyman A",
+      "Pourazizi M",
+      "Peyman M",
+      "Kianersi F"
+    ],
+    "journal": "Middle East African journal of ophthalmology",
+    "year": 2019,
+    "doi": "10.4103/meajo.MEAJO_56_18",
+    "pmid": "32153338",
+    "pmcid": "PMC7034153"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Peyman A, Pourazizi M, Peyman M et al. Natural Honey-Induced Acanthamoeba keratitis. Middle East African journal of ophthalmology. 2019. doi:10.4103/meajo.MEAJO_56_18. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 32-year-old male came to our ophthalmology emergency department due to red eye, photophobia, and blurred vision in his left eye for 1 week.",
+    "He did not have any notable condition in his medical or ocular history at the first visit. He did not recall any trauma to the eyes, had never used contact lenses, and had no history of swimming for at least a year.",
+    "The best-corrected visual acuity at the first visit was 20/20 and 20/40 in the right and left eyes, respectively. Slit-lamp examination revealed conjunctival hyperemia, ciliary injection, and cornea epithelial irregularity in his left eye.",
+    "Treatment initiated with topical lubricant and antibiotic drops with presumed diagnosis of epidemic keratoconjunctivitis. After 1 week, the symptoms of decreased vision and pain exacerbated, and in slit-lamp evaluation, a dendritic form cornea epithelial defect became visible.",
+    "The treatment plan changed to topical acyclovir 3% ointment every 5 h for the treatment of possible epithelial herpes infection. The pain became more severe after the 1st week, and conjunctival hyperemia was worse. No therapeutic response was observed after initiating acyclovir.",
+    "A watchful highly magnified slit-lamp examination of the cornea revealed radial perineuritis at the cornea [Figure 1]."
+  ],
+  "reveal": [
+    "A repeated comprehensive meticulous interview revealed that 1 week before appearance of ocular symptoms, the patient had instilled a drop of natural honey in the left eye according to the prescription of a traditional medical therapist to improve the strength of his eyes. He told that he was reluctant to talk about utilizing traditional medicine with the visiting doctors, with fear of being blamed to follow obsolete directions, and supposed that this event was irrelevant to his current eye problem.",
+    "We did not have disclosed any risk factor for AK at first visit, but after history of use of natural honey in the eyes and radial perineuritis at the cornea, with high suspicion for AK, a scanning confocal microscopic cornea imaging was requested.",
+    "The confocal scan of the left cornea revealed areas of hyperreflectivity with infiltration of inflammatory cells and many hyperreflective cystic structures measuring up to 19.3 μm together with hyperreflective trophozoite like structures measuring up to 31.3 μm [Figure 2]. According to the clinical and imaging data, the patient underwent treatment for AK.",
+    "Treatment with topical polyhexamethylene biguanide 0.02% and chlorhexidine 0.02% drops hourly during waking hours and every 4 h during sleep time for the first 3 days was initiated. Thereafter, the treatment sustained with the frequency of every 4 h for 1 week and subsequently tapered to every 6 h and continued for 1 month.",
+    "The topical treatment targeted at Acanthamoeba led to gradual improvement of the condition [Figure 3]. There was no recurrence during 6-month follow-up after cessation of therapy."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Keratitis"
+    ],
+    "icd10": [
+      "H16"
+    ],
+    "stated": "honey",
+    "mesh_major": [
+      "Acanthamoeba Keratitis",
+      "Honey"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

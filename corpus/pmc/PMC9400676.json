@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9400676",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9400676/",
+    "title": "Disseminated Kaposi Sarcoma.",
+    "authors": [
+      "Ma JY",
+      "Liu JW"
+    ],
+    "journal": "Clinical, cosmetic and investigational dermatology",
+    "year": 2022,
+    "doi": "10.2147/CCID.S376060",
+    "pmid": "36032412",
+    "pmcid": "PMC9400676"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "attribution": "Ma JY, Liu JW. Disseminated Kaposi Sarcoma. Clinical, cosmetic and investigational dermatology. 2022. doi:10.2147/CCID.S376060. Licensed under CC-BY-NC-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 40-year-old man who have sex with man (MSM) presented with a purple ulcerated plaque 2cm × 2cm in diameter on the left side of his hard palate which started a month before presentation. He had been diagnosed with human immunodeficiency virus (HIV) infection on the basis of serum antibodies 3 years before presentation with a marked reduction in the T4:T8 lymphocyte ratio. His CD4 count was 250 cells per microlitre at the time of diagnosis. He was under treatment with antiretroviral therapy (ART-Stavudine/Lamivudine/Efavirenz) for five months. He denied any history of trauma or injury in his mouth. On physical examination, slightly tender lymphadenopathies were found on both sides of the neck and groins. Another non-ulcerated nodule 1cm × 1cm in diameter was present on the hard palate. A small patch of violet plaque was visible behind the ulcerated plaque (Figure 1A). Several purple papules and nodules were visible on his left groin and anus. Upper gastrointestinal endoscopy revealed multiple violaceous plaques on the esophagus and gastric fundus (Figure 2). Lab test revealed his CD4 count was 70 (normal 500–1400) cells per microlitre, and his viral load in plasma was 44,913 copies per milliliter.",
+    "Biopsies of the ulcerated palatal lesion and left groin lesion were performed. Histopathology revealed proliferating spindle cells with atypia, and irregular vascular slits filled with blood cells (Figure 3). Immunohistochemistry is positive for HHV-8."
+  ],
+  "reveal": [
+    "The diagnosis of AIDS-associated disseminated Kaposi sarcoma was confirmed. Chemotherapy with doxorubicin 40mg on a 3-weekly schedule was started, performing 5 cycles. The patient’s lesions steadily improved from the first cycle of doxorubicin. After five cycles of doxorubicin, his oral, skin, and esophagus lesions had regressed considerably (Figure 1B)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "KaposiSarcoma"
+    ],
+    "icd10": [
+      "C46"
+    ],
+    "stated": "kaposi sarcoma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

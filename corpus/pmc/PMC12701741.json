@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12701741",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12701741/",
+    "title": "Dupilumab-Induced Myalgia and Enthesitis in a Pediatric Patient Treated for Severe Atopic Dermatitis.",
+    "authors": [
+      "Sabsabee M",
+      "Salman A",
+      "Alketbi S",
+      "Al Hamdani M",
+      "Nasreldien A"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.96773",
+    "pmid": "41393577",
+    "pmcid": "PMC12701741"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Sabsabee M, Salman A, Alketbi S et al. Dupilumab-Induced Myalgia and Enthesitis in a Pediatric Patient Treated for Severe Atopic Dermatitis. Cureus. 2025. doi:10.7759/cureus.96773. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Initial presentation",
+    "The patient was a 10-year-old male with a three-year history of severe AD (Figure 1). He was initially started on cyclosporine 50 mg twice daily, which was gradually tapered and discontinued after two months due to adverse effects, including aggressive behavior, agitation, and anxiety, as well as hypertension that was unresponsive to medication. Hence, dupilumab injections were initiated at a loading dose of 600 mg, followed by 300 mg every two weeks."
+  ],
+  "reveal": [
+    "After four weeks, when the fourth dose was due, his eczematous rash had improved. Nonetheless, he continued to experience severe pruritus, along with agitation, aggressive behavior, arthralgia, and myalgia. He was therefore admitted for further evaluation and management.",
+    "Hospital course",
+    "During hospital admission, the pruritus and pain were so severe that he refused to wear clothes or be touched by anyone. He was kept on antihistamines, skin emollients, and IV midazolam for sedation. On another note, he complained of increasing thigh pain (over the area seen in Figure 2). The pain prevented him from standing or getting up to use the bathroom. Pelvic MRI findings were unremarkable, and bilateral knee extension casts were applied due to bilateral contractures. Investigations for rheumatological disorders were negative (Table 1). A skin biopsy was performed and showed psoriasiform dermatitis with superficial and deep perivascular Inflammation. Hyper IgE syndrome was initially suspected; however, immunoglobulin levels were within normal limits, and genetic testing was negative. He was assessed by a psychiatry team who advised psychotherapy alone with “as needed” anxiolytics. Brain MRI was unremarkable apart from nonspecific T2/FLAIR hyperintensity foci in the white matter. At the time of discharge, his symptoms had improved, and lower limb strength was normal. Dupilumab was discontinued, and he was discharged with bilateral removable casts and topical treatments for eczema.",
+    "Follow-up",
+    "The patient continued following up with the mental health team, who assessed him again and decided to start fluoxetine 5 mg OD given his persistent depressed mood and impaired concentration; at a later follow-up, his mother noted improvement with the medication. He was not compliant with physiotherapy and casting due to pain. Four months later, he was seen in the allergy clinic as his eczema had flared up again. At this point, he was brought in a wheelchair. While his myalgia and arthralgia had resolved, residual effects remained. Bilateral contractures of elbows, knees, and ankles were present and more prominent on the left side. He could not stand without support and could not walk properly. Serial CPK measurements were within normal limits.",
+    "The management was overseen by a multidisciplinary team. For contractures, the patient underwent serial casting with release procedures. Even though he regained the ability to walk independently, increased lower limb tone with exaggerated reflexes was noted. He underwent an MRI of the brain and spine, which revealed a tiny syringomyelia in the cervical cord (Figure 3), which did not account for the lower limb findings and did not require intervention according to the neurologist and neuroradiologist.",
+    "On subsequent follow-ups, the patient had returned to normal activities, including walking, running, and jumping. His myalgia had resolved; however, his eczema continued to flare, suggesting dupilumab as the underlying cause."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Eczema"
+    ],
+    "icd10": [
+      "L20"
+    ],
+    "stated": "eczema",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

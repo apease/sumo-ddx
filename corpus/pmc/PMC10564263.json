@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10564263",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10564263/",
+    "title": "Pericarditis of Polyarteritis Nodosa.",
+    "authors": [
+      "Ambrogetti R",
+      "Taha O",
+      "Awan B",
+      "Memon A",
+      "Sunmboye KO"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.46717",
+    "pmid": "37822689",
+    "pmcid": "PMC10564263"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Ambrogetti R, Taha O, Awan B et al. Pericarditis of Polyarteritis Nodosa. Cureus. 2023. doi:10.7759/cureus.46717. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A woman in her 60s was transferred to the coronary care unit (CCU) from the local accident and emergency department with a three-day history of pleuritic central chest pain, which was positional in nature with associated intermittent palpitations. She denies previous similar episodes and reports no syncope, pre-syncope, recent illness, or shortness of breath. The patient has a past medical history of Raynaud’s phenomenon, gastroesophageal reflux, and mild sleep apnoea for which she uses nocturnal continuous positive airway pressure. At the time, the patient was not taking any regular medications and reported no known allergies. The patient is a retired, independent, non-smoker with minimal alcohol consumption. The patient's mother passed away from aortic dissection, and one of the patient's children has a diagnosis of ulcerative colitis.",
+    "Her ECG on presentation in Figure 1 showed an irregularly irregular rhythm with a lack of P waves, widespread ST-segment elevation with concave morphology, no reciprocal changes, subtle PR elevation in lead aVR, and PR depression in leads aVF and 2. These ECG features in the clinical context are highly suggestive of pericarditis with concurrent atrial fibrillation.",
+    "During the evening of admission, the patient complained of chest pain radiating to the back during an episode of hypotension (BP 80/45). Hence, a CT aorta was performed, which excluded aortic dissection. Instead, the CT aorta showed aneurysms throughout the mesenteric vascular system (Figure 2). Aneurysmal coronary arteries, diffusely aneurysmal right hepatic artery, axillary aneurysms, bi-apical pulmonary fibrosis, and shallow pericardial effusion were also noted.",
+    "The patient was treated for pericarditis with colchicine and ibuprofen, anticoagulated for atrial fibrillation with rivaroxaban (initiated one-week post-discharge), and rate-controlled with bisoprolol. Based on the CT findings and presentation, an underlying aetiology of vasculitis was suspected. As a result, the patient was reviewed by the rheumatology service, who advised on vasculitis and infectious screenings. The results of which are seen in Table 1.",
+    "Good clinical and biochemical improvement was seen in response to this treatment (Table 1). The patient was discharged and followed up in the rheumatology clinic several days after discharge.",
+    "Following this, 15 days after the initial discharge, the patient represented to the hospital with pre-syncope and shortness of breath. Her ECG at the time showed electrical alternans consistent with significant pericardial effusion.",
+    "Her echocardiogram confirmed a large pericardial effusion with features of incipient cardiac tamponade, as seen in Figure 3. Her pericardial effusion progressed, and right ventricular collapse developed, causing haemodynamic compromise. As a result, a pericardial drain was placed, and 450 ml of slight pink straw-coloured pericardial fluid was drained. The drain was removed two days later with a resolution of the pericardial effusion.",
+    "After removing the pericardial drain, the patient had an uneventful stay free of complications."
+  ],
+  "reveal": [
+    "A diagnosis of polyarteritis nodosa was made on the basis of the clinical features and angiographic findings. As a result, the patient was started on prophylactic Co-trimoxazole, a reducing prednisolone dose and bone protection medication. The patient was discharged with the plan to start cyclophosphamide as an outpatient with rheumatology follow-up. The patient has since reported intermittent episodes of asymptomatic low blood pressure, palpitations, and chest discomfort. Hence, she has remained under cardiology and rheumatology follow-up as an outpatient."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PolyarteritisNodosa"
+    ],
+    "icd10": [
+      "M30"
+    ],
+    "stated": "polyarteritis nodosa",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

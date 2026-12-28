@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-460",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 460",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 93-year-old female patient.",
+    "Do you have Rheumatoid Arthritis? Have you been coughing up blood? Do you suffer from Crohn\u2019s disease or ulcerative colitis (UC)? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Are you immunosuppressed?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bronchiectasis"
+    ],
+    "icd10": [
+      "J47"
+    ],
+    "stated": "Bronchiectasis",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Bronchitis', 0.1412239769084755], ['Pulmonary neoplasm', 0.12478412514495546], ['Tuberculosis', 0.1105274271696768], ['Bronchiectasis', 0.0982354532503963], ['Acute pulmonary edema', 0.09562513136298276], ['Guillain-Barr\u00e9 syndrome', 0.08740694018859457], ['Bronchospasm / acute asthma exacerbation', 0.08482203145568536], ['Atrial fibrillation', 0.08348943386591211], ['Acute dystonic reactions', "
+  ]
+}

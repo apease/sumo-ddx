@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6077531",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6077531/",
+    "title": "Extreme and Cyclical Blood Pressure Elevation in a Pheochromocytoma Hypertensive Crisis.",
+    "authors": [
+      "Larouche V",
+      "Garfield N",
+      "Mitmaker E"
+    ],
+    "journal": "Case reports in endocrinology",
+    "year": 2018,
+    "doi": "10.1155/2018/4073536",
+    "pmid": "30112225",
+    "pmcid": "PMC6077531"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Larouche V, Garfield N, Mitmaker E. Extreme and Cyclical Blood Pressure Elevation in a Pheochromocytoma Hypertensive Crisis. Case reports in endocrinology. 2018. doi:10.1155/2018/4073536. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "We report the case of a 65-year-old man known for hypertension, cholelithiasis, and panic disorder with no personal or family history of pheochromocytoma, paraganglioma, Multiple Endocrine Neoplasia Type 2 syndrome, Von Hippel Lindau syndrome, Neurofibromatosis Type 1, or Succinyl Dehydrogenase mutations. He is a past smoker who quit 5 years prior to presentation and cumulated a 20-pack-year smoking history with no history of dyslipidemia or diabetes. The patient described a two-year history of frequent episodes of flushing, diaphoresis, systolic blood pressure surges up to 200 mmHg, loss of vision, headaches, palpitations, and tremors. He also complained of more frequent episodes of presyncope up to 6 times a day in the few weeks prior to seeking medical attention. The patient denied pallor, weight loss, weakness, or abdominal pain. His blood pressure was episodically elevated with only a moderately elevated baseline blood pressure. His only antihypertensive therapy at his first visit to our Endocrinology clinic was terazosin 1 mg once daily with only partial relief of his paroxysmal symptoms.",
+    "The patient was initially diagnosed with panic disorder and treated with cognitive-behavioural therapy. On physical exam, the patient's weight was 92 kg, his height was 1.77 m, and his BMI was 29.4 kg/m2. His blood pressure was 168/100 mmHg; his heart rate was regular between 90 and 100 bpm. His abdominal exam, however, revealed an obese nontender abdomen with a palpable right-sided suprarenal mass of 6-7 cm diameter, which was soft and mobile.",
+    "Two 24h urine collections for metanephrines and catecholamines were performed (c.f. Table 1) and confirmed hypersecretion. No plasma aldosterone or renin levels were drawn, and no Cushing syndrome screening test was performed.",
+    "An MRI of the adrenals (c.f. Figure 1) reported a large right adrenal mass measuring 7.6 x 7.6 x 7.2 cm with T2 hyperintensity centrally and no loss of signal in T1. It was reported as highly suspicious for pheochromocytoma with a normal left adrenal gland, liver, and pancreas and no evidence of metastasis. Of note, the patient was not known for any underlying cardiac arrhythmia and had a normal baseline electrocardiogram in sinus rhythm at 95 bpm. No echocardiogram was ordered preoperatively.",
+    "The patient was referred to a urologist at an academic centre. He was then seen by Endocrinology one month prior to surgery. At his first visit to our clinic, he was counselled to have a high-salt diet and oral hydration was encouraged. The dose of terazosin was increased to 1 mg po bid x 1 week and then 2 mg po bid. Chromogranin A was elevated: 274 ng/mL (N < 82 ng/mL). An MIBG Scan was ordered, but the radiotracer was unavailable.",
+    "The patient was closely followed up by phone every week. Terazosin was increased to 2 mg po bid and metoprolol was added and increased to a maximal dose of 25 mg tid until he demonstrated orthostatic hypotension. The patient was admitted one day prior to surgery with a well-controlled blood pressure of 112/70 mmHg.",
+    "In the operating room, shortly after intubation and Foley catheter insertion and prior to surgical incision, the patient's blood pressure rose to 350/180 mmHg without improvement despite intravenous phentolamine boluses. Given the inability to control the patient's labile blood pressure, a decision was made to abort the operation and transfer the patient to the intensive care unit while remaining intubated."
+  ],
+  "reveal": [
+    "In the intensive care unit, the patient required massive doses of intravenous phentolamine, nitroprusside, and nicardipine as well as intravenous hydration, as these are the main options for management of a pheochromocytoma hypertensive crisis as per current clinical practice guidelines . Interestingly, his blood pressure would oscillate between 60/34 and 350/186 mmHg within a matter of 2-3 minutes in a cyclical pattern (c.f. Figure 2). A nasogastric tube was inserted, and the patient was started on phenoxybenzamine per tube. After 72 hours in ICU, he was weaned off intravenous antihypertensives and sedatives and extubated.",
+    "He was transferred back to the surgical ward, while gradually having his blood pressure medications uptitrated to phenoxybenzamine 120 mg po bid, metoprolol 100 mg po bid, and nifedipine XL 60 mg once daily. His blood pressure was then well controlled. The patient underwent successful open right adrenalectomy three weeks later. He was hypotensive intraoperatively, requiring vasopressors. He had an uncomplicated postoperative course.",
+    "Further investigations in hospital during his stay included free plasma normetanephrine 14.44 nmol/L (N<1.2 nmol/L) and metanephrine 6.09 nmol/L (N< 0.48 nmol/L), a negative cerebral CT scan, and an Octreoscan showing no site of extra-adrenal uptake. An Octreoscan was performed as a surrogate functional imaging modality given the unavailability of MIBG (recommended functional imaging modality) radiotracer at our centre around the time of this patient's admission. Pathology confirmed an 8 cm right adrenal pheochromocytoma without angioinvasion, extra-adrenal extension, or necrosis.",
+    "One month postoperatively, the patient was seen in the Endocrinology clinic and reported feeling overall well with no documented hypertension. He stopped all antihypertensive medications and had no palpitations, diaphoresis, flushing, headaches, or other symptoms of catecholamine excess. His 24h urine metanephrines and catecholamines normalized during follow-up (c.f. Table 1). The patient has not undergone genetic analysis during follow-up.",
+    "Unfortunately, the patient sustained a ST-elevation myocardial infarction three months postoperatively, requiring urgent percutaneous coronary intervention and stent placement. Unfortunately, he was treated at another hospital and results from his coronary angiogram were not available to authors. He survived this acute cardiac event and continues to be followed closely by Cardiology. His longstanding elevated blood pressure secondary to his pheochromocytoma and his prior smoking history were significant risk factors for his myocardial infarction."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "HypertensiveCrisis"
+    ],
+    "icd10": [
+      "I16"
+    ],
+    "stated": "hypertensive crisis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

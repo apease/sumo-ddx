@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8483824",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8483824/",
+    "title": "Systemic lupus erythematosus presenting as hyponatremia-associated rhabdomyolysis: A case report.",
+    "authors": [
+      "Lee IH",
+      "Cho S",
+      "Ahn DJ",
+      "Kim MK"
+    ],
+    "journal": "Medicine",
+    "year": 2021,
+    "doi": "10.1097/MD.0000000000027390",
+    "pmid": "34596163",
+    "pmcid": "PMC8483824"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Lee IH, Cho S, Ahn DJ et al. Systemic lupus erythematosus presenting as hyponatremia-associated rhabdomyolysis: A case report. Medicine. 2021. doi:10.1097/MD.0000000000027390. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 44-year-old woman visited our emergency department with complaints of altered consciousness and generalized myalgia that first appeared three days prior. The patient had intermittent low-grade fever, general weakness, and decreased food intake for the past 10 days due to nausea, vomiting, and loss of appetite. At admission, her blood pressure (120/90 mm Hg), heart rate (80 beats/min), respiration rate (20 breaths/min), and body temperature (36.8°C) were assessed. She was diagnosed with hypothyroidism 10 years prior to admission but did not have diabetes mellitus, hypertension, tuberculosis, or kidney disease. The patient was taking levothyroxine (88 μg) and calcium carbonate (1,250 mg) daily with no history of other specific medications. There were no recent episodes of trauma, seizures, tremors, or muscle stiffness. While the oral mucosa was not dry, the patient had decreased skin turgor. The patient was lethargic but showed normal pupillary reflexes. No localized neurological deficits were observed. The Glasgow Coma Scale score was 13 points (E3M6V4)."
+  ],
+  "reveal": [
+    "Peripheral blood examinations performed at admission showed mild leukocytosis, hypoalbuminemia, elevated levels of muscle enzymes creatine kinase (CK) and lactate dehydrogenase (LDH), and severe hyponatremia (111 mEq/L). Azotemia was not present (Tables 1 and 2). Urine was grossly dark-brown in color, and routine urinalysis confirmed hematuria (dysmorphic red blood cells [RBCs] > 90%), leukocyturia, non-nephrotic albuminuria, RBC casts, and myoglobinuria (Table 1). Blood coagulation profiles (prothrombin time, activated partial thromboplastin time, fibrinogen levels) were all within normal ranges. Venereal disease tests, viral serologies (influenza A/B, hepatitis B surface antigen, hepatitis C antibody, and anti-HIV antibody), and SARS-CoV-2 PCR test from a nasopharyngeal swab were all negative. The fractional excretion of filtered sodium (FENa), urea (FEUrea), and uric acid (FEUA) in spot urine were 0.03%, 7.1%, and 2.69%, respectively. Brain magnetic resonance imaging revealed no abnormal findings. Based on these findings, the patient was suspected to have acute hypovolemic hyponatremia, hyponatremic encephalopathy, and rhabdomyolysis.",
+    "A bolus of 100 mL 3% NaCl (1.5 mL/kg) was administered twice for 20 min at 2 h intervals. Subsequently, fluid therapy was maintained via continuous intravenous (IV) administration of 0.9% NaCl at a rate of 150–250 mL/h, and IV administration of ceftriaxone (2.0 g/day) was prescribed for the treatment of a suspected urinary tract infection. The serum sodium concentration gradually increased after fluid and electrolyte supplementation but the muscle aches persisted. Serum levels of muscle enzymes and myoglobin were higher than those measured at admission (Table 2). Despite treatment with antipyretics, several episodes of intermittent high fever (body temperature > 38.3°C) occurred daily.",
+    "When the patient regained consciousness on day five of hospitalization, a 99mTc-HDP whole-body bone scintigraphy was performed and showed increased soft tissue uptake of radiotracer in the both upper and lower extremities (Fig. 1). Urine and blood cultures revealed no microbial infection. Serological assessment for glomerular disease showed the presence of anti-nuclear antibodies (speckled pattern, 1:640) along with elevated serum immunoglobulin (Ig) G and decreased serum complement (C) 3 (Tables 1 and 3). Urinary protein excretion and creatinine (Cr) clearance in a 24-h urine study were 0.978 g/d and 113.7 mL/min/1.73 m2, respectively.",
+    "A peripheral blood test performed on day seven showed white blood cell counts of 1,700/μL (neutrophils 81.9%), hemoglobin of 7.6 g/dL, and platelet counts of 72,000/μL. Serological screening for autoimmune disease revealed the presence of all autoantibodies except anti-Jo-1 antibody (Table 3). Consequently, the patient was diagnosed with SLE based on the Systemic Lupus International Collaborating Clinics classification criteria. The calculated SLE disease activity index (SLEDAI) was 23 points after excluding scores corresponding to myositis, which suggested high immunologic activity. Accordingly, IV methylprednisolone (1 g/day) was administered for three consecutive days, followed by a switch to oral prednisolone (60 mg; 1 mg/kg/d).",
+    "On day 10 of hospitalization, blood urea nitrogen and serum Cr levels were 23.7 and 1.2 mg/dL, respectively. A percutaneous kidney biopsy was performed to assess renal lesions associated with SLE. Light microscopic examination of the kidney specimen revealed 38 glomeruli, of which two exhibited segmental glomerulosclerosis. There were no other significant pathologies (crescent formation, tubulointerstitial fibrosis), inflammatory cell infiltration, or proliferation (Fig. 2A, B). Immunofluorescence microscopy showed IgG, IgA, C3, C1q, kappa, and lambda fluorescence depositions in the glomerular basement membrane and mesangium (Fig. 2C, D). Electron microscopy revealed local loss of foot processes and electron-dense deposits in the subendothelial regions and mesangium (Fig. 3). The patient was diagnosed with mesangial proliferative (class II) LN based on the microscopic findings. After renal biopsy confirmation, oral administration of mycophenolate mofetil (2 g/d) and hydroxychloroquine (200 mg/d) was included. Oral prednisolone was tapered each fortnight. After initiating combined immunosuppressive therapy, a gradual improvement in clinical symptoms (fever, generalized ache) and laboratory findings (muscle enzyme levels, urinalysis results) occurred.",
+    "On day 28 of hospitalization, anti-double stranded DNA antibody and serum C3 levels were 15 IU/mL (reference: <10 IU/mL) and 71.3 mg/dL, respectively, with a significant improvement from levels at the time of admission. Accordingly, the patient was discharged. At 6 months after hospital discharge, the patient showed serum Cr of 0.3 mg/dL, spot urine protein-to-Cr of 0.133 g/g, RBC 1–4/high-power field, and white blood cell 1–3/ high-power field. Currently, the patient is under follow-up observation with maintenance of oral medications (10 mg/day prednisolone, 200 mg/day hydroxychloroquine)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SystemicLupusErythematosus"
+    ],
+    "icd10": [
+      "M32"
+    ],
+    "stated": "hyponatremia",
+    "mesh_major": [
+      "Hyponatremia",
+      "Lupus Nephritis",
+      "Rhabdomyolysis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

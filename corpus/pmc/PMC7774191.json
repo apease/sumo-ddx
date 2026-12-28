@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7774191",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7774191/",
+    "title": "Burkholderia cenocepacia keratitis.",
+    "authors": [
+      "Behera G",
+      "Sugumar R",
+      "Sistla S",
+      "Stephen M",
+      "Kaliaperumal S",
+      "Babu KR"
+    ],
+    "journal": "Indian journal of ophthalmology",
+    "year": 2020,
+    "doi": "10.4103/ijo.IJO_1905_20",
+    "pmid": "33120688",
+    "pmcid": "PMC7774191"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Behera G, Sugumar R, Sistla S et al. Burkholderia cenocepacia keratitis. Indian journal of ophthalmology. 2020. doi:10.4103/ijo.IJO_1905_20. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 33-year-old lady presented with redness, watering, pain, and discharge in her right eye (RE) following foreign body trauma of 1 week. The trauma was with cement mix at a construction site. Her vision in RE was hand movements (HM) with accurate projection of light. The RE had prior diagnosis of failed keratoplasty for decompensated cornea due to childhood trauma and secondary glaucoma, post glaucoma drainage implant (AADI; Aurolab, Madurai, India), and pseudophakia. The RE had poor vision (HM), prior to trauma, and the patient was on long-term topical steroids. On examination, she had a central ulcer of size 4.1 mm × 2.6 mm in a slightly superior part of the corneal graft with surrounding infiltrate extending to 12 o'clock suture, forming an abscess, with diffuse graft edema [Fig. 1a and b]. The graft host junction was well apposed and sutures intact. There was no hypopyon and anterior chamber reaction could not be determined. She was advised eyedrops moxifloxacin 0.5% hourly round the clock, pending microbiological evaluation.",
+    "Corneal scrapings were inoculated on 5% sheep blood agar and MacConkey medium, which grew gray moist and nonlactose fermenting colonies, respectively, after 24 h of aerobic incubation. Gram staining showed slender gram-negative bacilli, motile, and oxidase-positive [Fig. 2a and b]."
+  ],
+  "reveal": [
+    "It was identified as Burkholderia cenocepacia by matrix-assisted laser desorption ionization-time of flight mass spectrometry system (MALDI-TOF- MS, bioMerieux, France) in our laboratory. In vitro susceptibility was carried out using VITEK-2 (bioMerieux, France). The organism was found susceptible to ceftazidime, ciprofloxacin, meropenem, minocycline, and cotrimoxazole. The VITEK-2 AST card does not have moxifloxacin and the susceptibility of the organism to ciprofloxacin cannot be extrapolated for moxifloxacin. As there are no CLSI breakpoints for moxifloxacin against Burkholderia cepacia complex (BCC), the susceptibility to this drug cannot be reported. However, it can be used for treatment. The ulcer decreased to less than half its original size with partial resolution of infiltrates after 1 week of treatment. So, treatment was continued and tapered to two hourly after 2 weeks and three hourly after 3 weeks. The ulcer healed completely after 1 month [Fig. 1c]. Her vision in RE remained HM with accurate projection of light."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Keratitis"
+    ],
+    "icd10": [
+      "H16"
+    ],
+    "stated": "burkholderia cenocepacia",
+    "mesh_major": [
+      "Burkholderia cenocepacia",
+      "Eye Infections, Bacterial",
+      "Keratitis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

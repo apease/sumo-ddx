@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6682235",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6682235/",
+    "title": "Polymethylmethacrylate Pulmonary Embolism Following Kyphoplasty.",
+    "authors": [
+      "Morris O",
+      "Mathai J",
+      "Weller K"
+    ],
+    "journal": "Clinical practice and cases in emergency medicine",
+    "year": 2019,
+    "doi": "10.5811/cpcem.2019.4.42324",
+    "pmid": "31403097",
+    "pmcid": "PMC6682235"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Morris O, Mathai J, Weller K. Polymethylmethacrylate Pulmonary Embolism Following Kyphoplasty. Clinical practice and cases in emergency medicine. 2019. doi:10.5811/cpcem.2019.4.42324. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 43-year-old male construction worker with a history of chronic back pain and recent kyphoplasty two days prior, presented to the emergency department (ED) for the second time that day for dyspnea. The patient had been seen in the ED earlier in the day by another provider for nonspecific lower back and flank pain that was medically treated with improvement of symptoms. A few hours after arriving home, the patient became dyspneic and returned to the ED for evaluation.",
+    "On physical examination, he appeared to be mildly tachypneic. His blood pressure was 105/71 millimeters of mercury, pulse 86 beats per minute (BPM), respiratory rate 20 breaths per minute, and oxygen saturation of 95% on room air. He did not appear to be in respiratory distress with no accessory muscle use. Lungs were clear to auscultation but mildly diminished. He exhibited no wheezing, rhonchi, or rales. The heart sounds were regular, with no audible murmur. Abdomen was soft and nontender, with positive bowel sounds. There was no midline spinal tenderness. He had several well-healing, non-erythematous paraspinal puncture wounds from the kyphoplasty procedure two days prior. The rest of his physical exam was unremarkable.",
+    "Initial workup consisted of basic metabolic panel, complete blood count, troponin, electrocardiogram (ECG) and a chest radiograph (CXR). When we applied the Wells criteria for PE, the patient scored 1.5 for having had a surgery in the previous four weeks. This score put him in the low-risk group with a 1.3% chance of PE. The ECG showed a normal sinus rhythm at 85 BPM. The CXR revealed pulmonary cement embolism with mild vascular crowding and atelectasis at the lung bases (Image 1). With this finding, a computed tomography angiography of the chest was ordered, which revealed cement in distal pulmonary arteries consistent with cement emboli along with patchy, ground-glass opacity worrisome for infiltrate (Image 2). The patient was immediately treated with heparin and admitted to the hospital for continued management. While there, he was treated according to guidelines for thrombotic PEs and started on six-month warfarin therapy. He was discharged home two days later.",
+    "What do we already know about this clinical entity?"
+  ],
+  "reveal": [
+    "Polymethymethacrylate pulmonary embolism is a rare but known complication of kyphoplasty. It has been reported in orthopaedic literature but rarely in emergency medicine.",
+    "What makes this presentation of disease reportable?",
+    "There have been very few reports of this disease entity in emergency medicine literature, so increasing awareness of post-kyphoplasty complications is essential.",
+    "What is the major learning point?",
+    "The novelty of this disease, along with the morbidity and mortality if left untreated, makes early recognition important.",
+    "How might this improve emergency medicine practice?",
+    "Early recognition of polymethylmethacrylate pulmonary embolism can lead to better patient outcomes."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PulmonaryEmbolism"
+    ],
+    "icd10": [
+      "I26"
+    ],
+    "stated": "pulmonary embolism",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

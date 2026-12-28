@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-239",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 239",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 61-year-old female patient.",
+    "Do you have chronic pancreatitis? Have you had diarrhea or an increase in stool frequency? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: a cramp. Do you feel pain somewhere? flank(L). Do you feel pain somewhere? belly. Does the pain radiate to another location? thoracic spine. Do you have diabetes? Do you constantly feel fatigued or do you have non-restful sleep? Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? yellow. Do your lesions peel off? N. Where is the affected region located? epigastric. Is the lesion (or are the lesions) larger than 1cm? Y. Are you feeling nauseous or do you feel like vomiting? Have you had an involuntary weight loss over the last 3 months? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PancreaticCancer"
+    ],
+    "icd10": [
+      "C25"
+    ],
+    "stated": "Pancreatic neoplasm",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pancreatic neoplasm', 0.6503587788704873], ['Anemia', 0.3496412211295128]]"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9946759",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9946759/",
+    "title": "Campylobacter fetus Cellulitis.",
+    "authors": [
+      "Bastos L",
+      "Gomes R",
+      "Pocinho S",
+      "Baptista T",
+      "Mansinho K"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.35328",
+    "pmid": "36846634",
+    "pmcid": "PMC9946759"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Bastos L, Gomes R, Pocinho S et al. Campylobacter fetus Cellulitis. Cureus. 2023. doi:10.7759/cureus.35328. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 81-year-old male living in an urban environment spent his weekends in a country house where he usually consumed fresh cheese and was evaluated in the hematooncology consultation complaining of pain, rubor and edema in the left leg that appeared suddenly and without trauma."
+  ],
+  "reveal": [
+    "After medical evaluation and the diagnosis of cellulitis, he was treated in ambulatory with flucloxacillin 2 g daily orally for 14 days. He presented with ischemic cardiomyopathy, diabetes mellitus, peripheral artery disease and monoclonal gammopathy of undetermined significance as underlying medical conditions, and due to a recently diagnosed non-Hodgkin B-cell lymphoma, he was on a regimen with prednisolone 30 mg on alternated days for two months and completed two cycles of rituximab in the previous two months.",
+    "Without clinical improvement after antimicrobial therapy and maintaining elevated inflammatory parameters, ambulatory blood cultures were collected that revealed C. fetus. The patient was then admitted to the hospital and started on ertapenem and gentamicin intravenously and completed a total of 14 days of ertapenem and seven days of gentamicin combined therapy in the second week with clinical improvement in a hospital-at-home setting. The intravenous therapy was administered by peripheral venous catheter, and the patient received medical care at home allowing for a more personal and caring environment. The cellulitis was treated, and the patient was discharged.",
+    "Two weeks later, he went to the emergency department because of a recurrence of pain, rubor and edema on his left leg diagnosed as cellulitis. Blood work showed anemia (hemoglobin (Hg) 7.8 g/dL), thrombocytopenia (platelets 87,000) and elevated C-reactive protein (22.2 mg/dL). The patient was admitted to the hospital, empiric therapy with amoxicillin/clavulanate 1,200 mg thrice a day was initiated and the patient was transferred to the Infectious Diseases ward.",
+    "Other than cellulitis, the patient presented with acute heart failure (peripheral edemas and asthenia) and aggravated cytopenia, and new positive blood cultures were collected isolating C. fetus (sensible to ciprofloxacin and doxycycline and resistant to erythromycin). Stool cultures were negative. He was started on meropenem to which, after one week, gentamicin was added and completed a total of four weeks of meropenem and three weeks of gentamicin. Diuretic therapy and transfusion of 2 units of erythrocytes were performed, and the patient improved significantly solving the peripheral edema and asthenia. Prednisolone (previously prescribed by hematooncology as a treatment for non-Hodgkin lymphoma) was suspended until further evaluation by this medical specialty. Improved clinical response was observed as documented in Figures 1-3.",
+    "Given this agent tropism for endovascular territory, we performed lower limbs Doppler echography; angiography of the lower limbs, abdomen and chest; and positron emission tomography (PET) scan which excluded disseminated disease or localized abscesses. The patient was discharged and returned home after complete treatment in the hospital ward. At the six-, 12- and 18-month follow-ups, the patient showed no relapsing disease."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Cellulitis"
+    ],
+    "icd10": [
+      "L03"
+    ],
+    "stated": "cellulitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

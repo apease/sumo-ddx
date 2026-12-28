@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5299812",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5299812/",
+    "title": "Occupational bronchiolitis induced by cotton dust exposure in a nonsmoker.",
+    "authors": [
+      "Mittal R",
+      "Gupta P",
+      "Chhabra SK"
+    ],
+    "journal": "Indian journal of occupational and environmental medicine",
+    "year": 2016,
+    "doi": "10.4103/0019-5278.197550",
+    "pmid": "28194087",
+    "pmcid": "PMC5299812"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Mittal R, Gupta P, Chhabra SK. Occupational bronchiolitis induced by cotton dust exposure in a nonsmoker. Indian journal of occupational and environmental medicine. 2016. doi:10.4103/0019-5278.197550. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 63-year-old nonsmoker male presented with 10-year complaints of recurrent dry cough and progressive exertional dyspnoea, limiting his activities severely at present. There was no history of hemoptysis, joint pains, fever, chest pain, or any constitutional symptoms. Past and family histories were unremarkable. He had worked in the textile industry processing raw cotton for 35 years, but had quit following the development of symptoms. The intensity of symptoms at work and on off-days was similar. The symptoms had continued to worsen progressively even after leaving the job. Examination revealed prolonged expiration and expiratory wheeze.",
+    "Chest radiography showed bilateral hyperinflated lung fields with low flat diaphragms [Figure 1]. The electrocardiogram showed a north-west axis with a right bundle branch block and poor progression of R waves. Lung function study revealed severe airflow limitation with hyperinflation and air trapping and impaired diffusion capacity. The forced vital capacity (FVC) was 1.64 L (68% of predicted), forced expiratory volume in 1 second (FEV1) was 0.41 L (21% of predicted) with an FEV1 /FVC ratio of 25%. Post-bronchodilator, the FVC showed a 300 ml and 18% increase over the baseline and FEV1 increased by 110 ml and 26%. Lung volumes measurement by closed-circuit multiple-breath Helium dilution showed a residual volume (RV) of 2.74 L (148% of predicted), functional residual capacity (FRC) of 3.68 L (140% of predicted), and a total lung capacity (TLC) of 4.49 L (105% of predicted). The RV/TLC ratio was 61% (179% of predicted). Single breath diffusion capacity for carbon monoxide (DLCO) was 14.3 ml/min/mmHg (69% of predicted). Pulse oximetry showed a saturation of 90% on room air at rest. Arterial blood gas analysis showed moderate hypoxaemia and mild metabolic alkalosis (pH 7.45, PCO2 45.9 mmHg, PO2 58.6 mmHg and HCO3 − 33.6 meq/L). A six-minute walk test resulted in further desaturation to 84% within 1 minute. Serum rheumatoid factor, antinuclear antibodies and cross-reactive protein (CRP) were in the normal range.",
+    "A high resolution computed tomogram (HRCT) of the chest showed bilateral centrilobular nodules with tree-in-bud pattern and areas of air trapping [Figure 2]."
+  ],
+  "reveal": [
+    "A diagnosis of cotton exposure-associated obliterative bronchiolitis was established based on clinical features and occupational history, a highly characteristic HRCT picture and supportive evidence on lung function testing. The patient was advised treatment with inhaled corticosteroids, inhaled long acting bronchodilators (formoterol and tiotropium) and pulmonary rehabilitation."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bronchiolitis"
+    ],
+    "icd10": [
+      "J21"
+    ],
+    "stated": "bronchiolitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

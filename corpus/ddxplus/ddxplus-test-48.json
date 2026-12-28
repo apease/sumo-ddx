@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-48",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 48",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 34-year-old male patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: a cramp. Do you feel pain somewhere? flank(L). Do you feel pain somewhere? hypochondrium(L). Do you feel pain somewhere? belly. Does the pain radiate to another location? nowhere. Do you have diabetes? Do you constantly feel fatigued or do you have non-restful sleep? Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? yellow. Do your lesions peel off? N. Where is the affected region located? epigastric. Is the lesion (or are the lesions) larger than 1cm? Y. Have you had an involuntary weight loss over the last 3 months? Do you have pale stools and dark urine? Have you traveled out of the country in the last 4 weeks? N. Are there members of your family who have been diagnosed with pancreatic cancer?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PancreaticCancer"
+    ],
+    "icd10": [
+      "C25"
+    ],
+    "stated": "Pancreatic neoplasm",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pancreatic neoplasm', 0.2785326726107881], ['Anaphylaxis', 0.1939147835582976], ['GERD', 0.19323675577545973], ['Scombroid food poisoning', 0.12925518384560003], ['Anemia', 0.1116270981675929], ['Chagas', 0.09343350604226161]]"
+  ]
+}

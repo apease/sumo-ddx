@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6649886",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6649886/",
+    "title": "A Case of Prostate Cancer Presenting with Rash.",
+    "authors": [
+      "Albawaliz A",
+      "Bahaj W",
+      "Abughanimeh OK",
+      "Noman A",
+      "Kujtan L"
+    ],
+    "journal": "Cureus",
+    "year": 2019,
+    "doi": "10.7759/cureus.4734",
+    "pmid": "31355093",
+    "pmcid": "PMC6649886"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Albawaliz A, Bahaj W, Abughanimeh OK et al. A Case of Prostate Cancer Presenting with Rash. Cureus. 2019. doi:10.7759/cureus.4734. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 66-year-old male with history significant for coronary artery disease, presented with an erythematous rash on his back, myalgia, fever, and confusion. On presentation, his temperature was 38.5°C, but the rest of vitals signs were normal. Labs were notable for creatinine of 1.4 mg/dL, alanine aminotransferase of 153 IU/L, aspartate aminotransferase of 207 IU/L, and lactate of 3.8 mmol/L. The patient was admitted for further workup and he was started on ceftriaxone and doxycycline to cover for meningitis and tick-borne illness respectively. Infectious disease team was consulted and he underwent extensive infectious evaluation which was negative for viral, bacterial or fungal infections. MRI of the brain revealed patchy restricted diffusion and acute infarction concerning for central nervous system (CNS) vasculitis (Figure 1).",
+    "Rheumatology team was consulted giving the MRI findings and autoimmune workup was sent including antinuclear antibodies, anti-double stranded DNA antibodies, serum protein electrophoresis, CH50, C3, C4, and cryoglobulin levels. In the following days, his creatinine got worse gradually reaching 5.8 mg/dL on hospital day four, so he was started on hemodialysis. By that time, his autoimmune workup was remarkable for positive cryoglobulin test, C3 of 70 mg/dl, C4 of <8 mg/dl, and the rest was negative. Testing for hepatitis C antibody and polymerase chain reaction were negatives. He was started on intravenous methylprednisolone 60 mg. The patient underwent kidney biopsy which showed acute interstitial nephritis and immune complex deposits suggestive of MPGN. The patient was transitioned to oral prednisone 60 mg daily, and underwent plasma exchange every other day for five sessions. Steroids were tapered and he was started on weekly rituximab for four weeks. His creatinine returned to baseline and hemodialysis was stopped. He was discharged later with a plan to follow up with his primary care physician (PCP) and rheumatologist."
+  ],
+  "reveal": [
+    "One week after discharge, he followed up with his PCP who ordered prostate specific antigen (PSA) for prostate cancer screening. The level came back elevated of 22.60. He underwent prostate biopsy which showed prostatic adenocarcinoma with Gleason Score 3+4. Further workups including computed tomography of the abdomen/pelvis and bone scan were negative for metastatic disease. After discussing the options of treatment, he chose external beam radiation therapy."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ProstateCancer"
+    ],
+    "icd10": [
+      "C61"
+    ],
+    "stated": "prostate cancer",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

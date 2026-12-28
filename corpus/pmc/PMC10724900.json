@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10724900",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10724900/",
+    "title": "Cotyledonoid dissecting leiomyoma of the uterus: a case report and review of the literature.",
+    "authors": [
+      "Chahkandi M",
+      "Ataei M",
+      "Bina AR",
+      "Mozayani F",
+      "Fanoodi A"
+    ],
+    "journal": "Journal of medical case reports",
+    "year": 2023,
+    "doi": "10.1186/s13256-023-04271-8",
+    "pmid": "38102631",
+    "pmcid": "PMC10724900"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Chahkandi M, Ataei M, Bina AR et al. Cotyledonoid dissecting leiomyoma of the uterus: a case report and review of the literature. Journal of medical case reports. 2023. doi:10.1186/s13256-023-04271-8. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 55-year-old Iranian woman with a history of two pregnancies and two deliveries presented with postmenopausal vaginal bleeding, which began 4 months after menopause and lasted for 10 days. Laboratory tests showed moderate normochromic normocytic anemia (hemoglobin 9.8 g/dL, Mean Corpuscular Volume (MCV) 85 fl, Mean Corpuscular Hemoglobin (MCH) 27 pg, and Mean Corpuscular Hemoglobin Concentration (MCHC) 31.6 g/dL). On pelvic physical examination, a mass in the uterus was detected. The transabdominal ultrasound scan demonstrated two solid heterogeneous hypoechoic masses (141 mm × 110 mm and 81 mm × 61 mm) in the myometrium of the uterine fundus. No cystic lesion or mass was found in the adnexa. Hence, for evaluation of malignancy, the patient underwent an endometrial pipelle biopsy, which was normal. Finally, the patient underwent a total abdominal hysterectomy and bilateral salpingo-oophorectomy, and macroscopic and microscopic evaluations were performed.",
+    "One tumoral tissue (140 mm × 120 mm × 120 mm) in the uterine fundus was found, originating from the myometrium, compressing the endometrial cavity. The tumor (measuring 35 mm × 30 mm × 30 mm) showed a multinodular appearance, which dissects the myometrium to the serosal surface and makes grape-like projections on the serosal surface of the uterine fundus (Fig. 1).",
+    "The boundary between the tumor and the myometrium was unclear. No necrosis was found in the tumor. One polypoid lesion (15 mm × 10 mm × 20 mm) in the endometrial cavity was also seen."
+  ],
+  "reveal": [
+    "Two separated small intramural leiomyomas (15 and 10 mm) were seen in the left uterus wall. No pathologic findings were seen in the bilateral adnexa.",
+    "The tumor showed multiple nodules composed of smooth muscle fibers arranged in fascicular and whorling structures. Cells showed eosinophilic cytoplasm and bland-looking plump nuclei. A significant stromal edema was seen. No necrosis was noted in the tumor. An intravascular growth was absent (Fig. 2). Mitotic activity was low (Ki-67 index < 5%) (Fig. 3). According to the above description, we came into the conclusion that the tumor was a cotyledonoid dissecting leiomyoma. An additional pathologic finding, in this case, was an endometrial polyp.",
+    "It should be noted that in 1-year follow-up period, no recurrence or any other related complications were found in the patient."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "UterineLeiomyoma"
+    ],
+    "icd10": [
+      "D25"
+    ],
+    "stated": "leiomyoma",
+    "mesh_major": [
+      "Uterine Neoplasms",
+      "Leiomyoma",
+      "Muscle Neoplasms"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

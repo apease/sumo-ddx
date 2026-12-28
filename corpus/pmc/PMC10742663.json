@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10742663",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10742663/",
+    "title": "Bacterial Pneumonia and Cryptogenic Pleuritis after Probable Monkeypox Virus Infection: A Case Report.",
+    "authors": [
+      "Ciepłucha HD",
+      "Bożejko M",
+      "Piesiak P",
+      "Serafińska S",
+      "Szetela B"
+    ],
+    "journal": "Infectious disease reports",
+    "year": 2023,
+    "doi": "10.3390/idr15060071",
+    "pmid": "38131884",
+    "pmcid": "PMC10742663"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Ciepłucha HD, Bożejko M, Piesiak P et al. Bacterial Pneumonia and Cryptogenic Pleuritis after Probable Monkeypox Virus Infection: A Case Report. Infectious disease reports. 2023. doi:10.3390/idr15060071. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 34-year-old man, identified as a member of the MSM (men having sex with men) community, with a history of syphilis and circuit party involvement, visited an outpatient clinic on 15 June 2022 after a short visit to Berlin. The timeline of case is presented in Figure 1 and general information about patient is in Table 1. He complained of malaise, fever, and sore throat and exhibited umbilicated vesicles on an erythematous surface, mainly in the genital area, with isolated vesicles present on the trunk and extremities and soft large vesicles on his face (Figure 2). He also experienced redness and tenderness of the mouth and pharynx mucosa. The previous day, the patient developed a fever of 38 degrees Celsius, malaise, muscle pain, and headache with neck, axillary, and inguinal lymphadenopathy. The patient reported that he had a regular partner but, at the same time, reported risky sexual contact with other partners and daily use of HIV pre-exposure prophylaxis (PrEP). He had not been vaccinated against smallpox. A probable diagnosis of monkeypox was made based on the epidemiological situation at the time (height of MPOX epidemics in Poland/Europe) and the characteristic clinical picture (patient belonging to the MPOX risk group, characteristic skin lesions with central and then distal dissemination, characteristic lymphadenopathy, mucosa involvement, self-limiting course with characteristic scabbing, no other pathogens confirmed). All these elements indicated that the diagnosis of monkeypox was very probable. Virological confirmation was not possible as the patient decided to rest and isolate at home. Symptoms resolved in two weeks. Despite close contact, the patient’s regular partner did not develop symptoms of the disease, which could be explained by childhood vaccination against smallpox.",
+    "On 15 August 2022, the same patient was urgently hospitalized due to suspected community-acquired pneumonia, the basic information about this hospitalization are presented in Table 2. He reported malaise, cold symptoms, and a productive cough (lasting about a week), in addition to a fever exceeding 39 degrees Celsius, hemoptysis (pink-colored sputum), chest pain, and dyspnea. Physical examination revealed moist skin, tachypnea (about 35 breaths/min), and muted alveolar murmur over the base of the left lung and crackles over the right lung. Peripheral oxygen saturation without supplemental oxygen therapy was 94%. Laboratory tests showed elevated levels of C-reactive protein (280.76 mg/L), procalcitonin (10.002 ng/mL), creatinine (1.24 mg/dL), and urea (72.5 mg/dL). The white blood cell count on the day of admission was normal at 7.45 × 103/μL, with an increased percentage of neutrophils (82.8%) and decreased lymphocytes (10.5%). Sepsis was suspected, prompting empirical intravenous antibiotic therapy with ceftriaxone (2 g per day until discharge home, that is, for eight days) and vancomycin (1 g every twelve hours for eight days) was started."
+  ],
+  "reveal": [
+    "Ceftriaxone was used as a broad-spectrum beta-lactam antibiotic active against Streptococcus pneumoniae and other bacteria that are the most common causes of community-acquired pneumonia, and vancomycin as an antibiotic also active against MRSA.",
+    "X-ray and CT scans of the chest were performed. The left lung’s lower lobe infiltrates and the right lung’s upper lobe interstitial changes (most probably of an inflammatory nature) were shown, as well as a small amount of fluid in the left pleural cavity (Figure 3 and Figure 4). Several tests were also performed to determine the etiology of the pneumonia. However, blood cultures, an antigen test for SARS-CoV-2, urine tests for Streptococcus pneumoniae, Legionella pneumophila, Cryptococcus sp., and Mycobacterium tuberculosis antigens, and an HIV screening test were all negative. In the following days, empirical antibiotic therapy with ceftriaxone and vancomycin was continued. A rapid improvement in the patient’s clinical condition was observed, as well as a significant decrease in the levels of inflammatory markers. On 22 August 2022, the patient was discharged home in good general condition.",
+    "On August 27th, the patient again presented to an outpatient clinic because of stabbing pain on the left side of the chest. Information about the second hospitalization is available in Table 3. Due to a dull percussion sound over the left lung, a chest X-ray was taken and revealed fluid in the left pleural cavity reaching the third rib (Figure 5). The patient was readmitted to the hospital. On admission, a slightly elevated C-reactive protein level (11.51 mg/L) and a normal procalcitonin level (0.036 ng/mL) were found. Empirical intravenous antibiotic therapy with ceftriaxone (2 g per day for 10 days) and amikacin (500 mg twice per day for 10 days; used in addition to a broad-spectrum beta-lactam because of suspected bacteremia and broad-spectrum activity against Gram-negative bacteria) was implemented.",
+    "A series of diagnostic tests was performed. Blood cultures, PCR for Mycobacterium tuberculosis in pleural fluid, antinuclear antibody and rheumatoid factor tests, and antigen test for SARS-CoV-2 were all negative. Thoracocentesis was performed twice, one week apart. The fluid obtained was an exudate with a predominance of polymorphonuclears over mononuclears (the first time, PMNs accounted for 55.7% and MNs 44.3%; the second time, PMNs were 65.3% and MNs were 34.7%).",
+    "Despite thoracocentesis, a further increase in fluid in the left pleural cavity and an increase in the level of C-reactive protein to 67.70 mg/L (with a simultaneous decrease in the level of procalcitonin to 0.021 ng/mL) were observed, and the treatment seemed ineffective. Therefore, on the tenth day of hospitalization, the patient was transferred to the pulmonology department. A pleural ultrasound exam revealed fluid and numerous adhesions in the pleural cavity. Percutaneous Abrams pleural biopsy was performed, and a pleural drain was inserted (six days after the last thoracocentesis). The fluid was exudate again, this time with a predominance of lymphocytes (85%) over neutrophils (7%); no malignant cells were found in the fluid. Histopathological examination of the pleural sample was inconclusive, with fragments of necrotic tissue and lymphocytic exudate with dispersed diffuse atypical cells of pan Ck (+), Ck 7 (+), Ck 20 (−), WT-1 (−), calretinin (−), TTF-1 (−), p63 (−), LCA (−), and CD68 (−) phenotypes. This histopathological picture may indicate both inflammatory and neoplastic processes. PCR, culture, and bacterioscopy for Mycobacterium tuberculosis in the pleural fluid, pleural specimen and bronchial lavage, pleural fluid culture, bacteriological culture and mycological examination of bronchial lavage, antigen test for Chlamydophila pneumoniae, HIV screening, anti-myeloperoxidase IgG, and anti-proteinase 3 IgG were all negative.",
+    "Despite the use of only symptomatic treatment (pleural drainage and analgesics), a gradual improvement in the patient’s general condition and a decrease in the level of C-reactive protein were observed. Due to the reduction in the amount of fluid in the left pleural cavity, the drain was removed. On September 16th, the patient was discharged in good condition with a planned follow-up chest CT scan and a whole-body PET-CT to exclude the neoplastic etiology of pleuritis. One month after discharge, a chest CT scan showed a minimal amount of fluid in the left pleural cavity (almost complete regression compared to the previous month) and a regression of the infiltrates in the lungs. The patient’s condition remained good, with no recurrence of symptoms. The PET-CT scan showed no active process, which might be considered malignant. The etiology of the pleuritis remains unconfirmed."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "BacterialPneumonia"
+    ],
+    "icd10": [
+      "J15"
+    ],
+    "stated": "streptococcus pneumoniae",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12479385",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12479385/",
+    "title": "Long-Lasting Seborrheic Dermatitis Associated With Human Immunodeficiency Virus.",
+    "authors": [
+      "Mima Y",
+      "Yamamoto M",
+      "Nonogaki A",
+      "Iozumi K"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.91308",
+    "pmid": "41035583",
+    "pmcid": "PMC12479385"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Mima Y, Yamamoto M, Nonogaki A et al. Long-Lasting Seborrheic Dermatitis Associated With Human Immunodeficiency Virus. Cureus. 2025. doi:10.7759/cureus.91308. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 44-year-old man presented with a six-month history of persistent facial erythema accompanied by pruritus, lichenification, and scaling (Figure 1).",
+    "Topical treatment with mild-class corticosteroids and ketoconazole had yielded insufficient improvement. The patient had a past history of syphilis, which had resolved five years earlier with prolonged amoxicillin therapy. He had no notable history of diabetes or other immune-related disorders, was not on any immunosuppressive medications, and had no prior episodes of photosensitivity. Histopathological examination of the facial lesion revealed hyperkeratosis, parakeratosis, acanthosis, and spongiosis. In the dermis, dilated capillaries and perivascular inflammatory infiltrates were observed (Figure 2).",
+    "However, Munro microabscesses or atypical lymphoid infiltrates were not detected. Fungal culture of the facial lesion was negative. Serological testing indicated past syphilis infection, while HIV testing revealed a markedly reduced CD4-positive T cell count of 27/μL and an HIV ribonucleic acid (RNA) load of 5.9 × 10⁶ copies/mL, confirming a diagnosis of HIV infection. All laboratory results are summarized in Table 1.",
+    "The patient initiated antiretroviral therapy (ART) consisting of bictegravir sodium, emtricitabine, and tenofovir alafenamide fumarate. Three months later, CD4 T cell count increased to 343/μL, and the HIV RNA load decreased to 714 copies/mL. Concomitantly, the facial skin lesions responded well to topical prednisolone valerate and ketoconazole.",
+    "The absence of Munro microabscesses and restriction of lesions to the face made psoriasis unlikely. No evidence of atypical lymphoid proliferation was observed to suggest cutaneous lymphoma. The patient had no history of regular medications or photosensitivity before the onset, and after ART-induced remission, sun exposure did not trigger recurrence, making photosensitive dermatitis unlikely."
+  ],
+  "reveal": [
+    "The clinical content and the histopathological findings were consistent with an HIV-associated seborrheic dermatitis. The facial lesions have since resolved, dermatologic follow-up has been completed, and the patient has remained on ART."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SeborrheicDermatitis"
+    ],
+    "icd10": [
+      "L21"
+    ],
+    "stated": "seborrheic dermatitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

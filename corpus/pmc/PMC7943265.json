@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7943265",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7943265/",
+    "title": "Croup Is One of the Clinical Manifestations of Novel Coronavirus in Children.",
+    "authors": [
+      "Kamali Aghdam M",
+      "Shabani Mirzaee H",
+      "Eftekhari K"
+    ],
+    "journal": "Case reports in pulmonology",
+    "year": 2021,
+    "doi": "10.1155/2021/8877182",
+    "pmid": "33747592",
+    "pmcid": "PMC7943265"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kamali Aghdam M, Shabani Mirzaee H, Eftekhari K. Croup Is One of the Clinical Manifestations of Novel Coronavirus in Children. Case reports in pulmonology. 2021. doi:10.1155/2021/8877182. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 3-year-old boy was brought to the emergency department due to cough, hoarseness, and evident stridor."
+  ],
+  "reveal": [
+    "He was hospitalized with a diagnosis of croup and treated with nebulized adrenaline and dexamethasone. The condition improved after few hours and was then discharged. He is the third child of nonconsanguineous parents, without a history of any underlying disease. Soon after discharge, he returned due to exacerbation of cough, respiratory distress, generalized seizures, and an upwards gaze. The seizure lasted about ten minutes. There was no previous history of seizures in him and his relatives. At first, the child was fully conscious, but after a short time he developed severe cough, shortness of breath, and toxicity. He was then intubated and transferred to the Pediatric Intensive Care Unit (PICU). His treatment was started with vancomycin (45 mg/kg/day divided into 4 doses—made by Exir Pharmaceutical Co., Iran), meropenem (120 mg/kg/day divided into three doses—made by Dana Pharmaceutical Co., Iran), and phenytoin. The necessary paraclinical tests were sent. PCR test for coronavirus was taken from pharyngeal secretions because of the coronavirus epidemic and a history of attending a party a few days before admission. The child's family did not have symptoms of COVID-19 and all of them Coronavirus PCR tested negative. He had a history of being in a group of children, and the disease probably spreads from there. The results of the lab test were as follows:",
+    "WBC = 7 × 103/μL (L: 19%, N: 75%), (normal range: 4 − 10 × 103/μL), Hb = 11.3 g/dl, PLT = 168 × 103/μL (normal range: 150 − 450 × 106/μL), BS = 110 mg/dl (normal range: 50-115 mg/dl), BUN = 16 mg/dl (normal range: 5-18 mg/dl), Cr = 0.4 mg/dl (normal range: 0.3-0.7 mg/dl), Ca = 8.5 mg/dl (normal range: 8-13 mg/dl), Na = 140 mEq/L (normal range: 136-146 mEq/L), K = 4.5 mEq/L (normal range: 3.5-5.1 mEq/L), CRP = 48 mg/dl (normal range: < 5 negative), AST = 40 U/L (normal range: up to 41 U/L), ALT = 22 (normal range: up to 41 U/L), PT = 12 seconds (normal range: 11-13.5 seconds), INR = 1 (normal range: 0.8-1.1), PTT = 30 seconds (normal range: 25-35 seconds), LDH = 1677 U/L (normal range: 230-460 U/L), ESR = 30 mm/hr (normal range: < 10 mm/hr), blood culture = negative.",
+    "Contact isolation was initiated, but his condition gradually worsened, as stridor and respiratory discharge increased. Chest X-ray showed bilateral peribronchial cuffing at the parahilar region and consolidation at the right upper lobe (Figure 1).",
+    "Bronchoscopy was performed quickly. A lot of thick and purulent discharge was found in the trachea and bronchi, suggesting bacterial tracheitis. A sample of this purulent discharge was sent for culture, which was positive for Staphylococcus aureus. Several generalized seizures occurred during hospitalization that were controlled with phenobarbital. Coronavirus PCR test was positive; therefore, although the treatment of coronavirus in children is mostly based on symptomatic, supportive, and complication treatment, Kaletra (Ritonavir/lopinavir) (made by HETERO Pharmaceutical Co., India) was started with a dose of 12 mg/kg/12 h (lopinavir component). The decision was taken according to the protocol of the Iran Ministry of Health. He was under mechanical ventilation for 17 days, receiving supportive care and parenteral nutrition. Gradually, his general condition improved and was finally discharged. In the follow-up, the patient was completely well without any complaint."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Croup"
+    ],
+    "icd10": [
+      "J05"
+    ],
+    "stated": "croup",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

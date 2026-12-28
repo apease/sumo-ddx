@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7704017",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7704017/",
+    "title": "A Rare Congenital Cause of Epilepsy.",
+    "authors": [
+      "Gopal N",
+      "Jain A",
+      "Sandhu SJS",
+      "Bhatt AA",
+      "Middlebrooks EH"
+    ],
+    "journal": "Cureus",
+    "year": 2020,
+    "doi": "10.7759/cureus.11204",
+    "pmid": "33269135",
+    "pmcid": "PMC7704017"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Gopal N, Jain A, Sandhu SJS et al. A Rare Congenital Cause of Epilepsy. Cureus. 2020. doi:10.7759/cureus.11204. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 12-year-old girl presented to the emergency department with new-onset grand mal seizure. The mother reports that she has had episodes in the past with staring or inattentiveness, but never convulsions."
+  ],
+  "reveal": [
+    "There was a family history of epilepsy and “brain problems.” On exam, she was developmentally delayed, but the neurological exam was otherwise normal. MRI of the brain was performed revealing large, bilateral parietal bone defects with an underlying cortical malformation (polymicrogyria and ulegyria), large posterior fossa with a high insertion of the tentorium cerebri, and vascular abnormalities (persistent falcine sinus) (Figure 1)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Epilepsy"
+    ],
+    "icd10": [
+      "G40"
+    ],
+    "stated": "epilepsy",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5088677",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5088677/",
+    "title": "Hyperkalemia and acute kidney failure associated with preoperative uterine artery embolization for a large uterine fibroid: a case report.",
+    "authors": [
+      "Tanaka K",
+      "Koizumi T",
+      "Higa T",
+      "Imai N"
+    ],
+    "journal": "Journal of medical case reports",
+    "year": 2016,
+    "doi": "10.1186/s13256-016-1092-3",
+    "pmid": "27799061",
+    "pmcid": "PMC5088677"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Tanaka K, Koizumi T, Higa T et al. Hyperkalemia and acute kidney failure associated with preoperative uterine artery embolization for a large uterine fibroid: a case report. Journal of medical case reports. 2016. doi:10.1186/s13256-016-1092-3. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 48-year-old Japanese woman with a medical history of multiple sclerosis presented to our hospital complaining of compression in her abdomen and an abdominal mass. Magnetic resonance imaging revealed a uterine fibroid measuring 37.5×27×13.5 cm along with some small fibroids (Figs. 1 and 2). We planned total abdominal hysterectomy and bilateral salpingo-oophorectomy 3 days after UAE.",
+    "Embolization of her bilateral uterine arteries and selective embolization of her left bladder artery were performed using a gelatin sponge (Figs. 3 and 4), because her left bladder artery (Fig. 3, arrow) supplied the uterine fibroid."
+  ],
+  "reveal": [
+    "However, 12 hours after embolization, she experienced cold sweats and vomiting, and 15 hours after embolization, hyperkalemia was noted on venous blood analysis and acute kidney failure was identified (Table 1). Arterial blood gas analysis showed compensated metabolic acidosis: pH, 7.368; partial pressure of carbon dioxide (pCO2), 27.3 mmHg; base excess, −8.2; and bicarbonate (HCO3), 15.4 mmol/L. Glucose-insulin therapy was administered; however, it was not successful in resolving her condition. She then received continuous hemodiafiltration in our intensive care unit; however, her hyperkalemia and kidney failure did not improve. Therefore, she underwent emergency surgery. Total abdominal hysterectomy and bilateral salpingo-oophorectomy were performed, and her intraoperative blood loss was 105 g (Figs. 5, 6, and 7). The weight of her uterus was 10.8 kg and the volume was 9964 cm3. The volume was calculated using the formula: volume = length (cm) × width (cm) × diameter (cm) × 0.5233 (Fig. 8). She underwent autotransfusion (800 mL) and received 1200 mL of packed red blood cells. Her uterus had necrotic tissue, and the pathological finding was uterine fibrosis with necrosis (Figs. 9 and 10). Following surgery, her hyperkalemia and kidney failure resolved."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AcuteKidneyFailure"
+    ],
+    "icd10": [
+      "N17"
+    ],
+    "stated": "acute kidney failure",
+    "mesh_major": [
+      "Acute Kidney Injury",
+      "Hyperkalemia",
+      "Leiomyoma",
+      "Preoperative Care",
+      "Uterine Artery Embolization",
+      "Uterine Neoplasms"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

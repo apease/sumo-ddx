@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11470757",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11470757/",
+    "title": "Streptococcus pyogenes: An Unusual Cause of Urethritis.",
+    "authors": [
+      "Bartilotti Matos F",
+      "Ribeirinha M",
+      "Salvador R",
+      "Fragoso J",
+      "Malheiro L"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.69267",
+    "pmid": "39398849",
+    "pmcid": "PMC11470757"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bartilotti Matos F, Ribeirinha M, Salvador R et al. Streptococcus pyogenes: An Unusual Cause of Urethritis. Cureus. 2024. doi:10.7759/cureus.69267. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 31-year-old man with no past medical history presented to the emergency department with a one-week history of purulent urethral exudate associated with several small painful genital ulcers. He denied testicular or perineal pain. Regarding his recent sexual history, he mentioned having unprotected sexual intercourse with a new male sexual partner two weeks prior. On physical examination, he was afebrile with normal vital signs. There were two white-bottomed small painful carbuncles (3 mm) on the base of the glans of his penis and one on the internal leaflet of the foreskin. A purulent urethral discharge was also described.",
+    "At the emergency department, initial blood tests showed a normal full blood count with a mildly raised C-reactive protein (3.5 mg/dL, normal < 0.5 mg/dL), urinary microscopy with 34 leucocytes/field, negative antigen/antibody HIV test, and negative syphilis screening (electrochemiluminescence immunoassay analyzer). With these preliminary results, he was medicated empirically with acyclovir, ceftriaxone 500 mg (single dose, intramuscular injection), and doxycycline (100 mg, orally, twice a day, for seven days) and discharged for follow-up in the infectious diseases outpatient clinic. Other pending tests requested at the emergency department included urinary nucleic acid amplification testing (NAAT) for Chlamydia trachomatis and Neisseria gonorrhoeae, urine and urethral exudate culture, and an Allplex genital ulcer real-time polymerase chain reaction (PCR) multiplex assay (Seegene Inc, Seoul, Republic of Korea) of a swab of the base of the ulcer for common sexually transmitted agents.",
+    "These results were available the week after presentation and showed a negative urine NAAT for C. trachomatis and N. gonorrhoeae. Gram stain of the urethral exudate revealed Gram-positive cocci-shaped bacteria in pair and chain arrangement (Figure 1).",
+    "The urethral exudate culture was incubated using Columbia agar with 5% sheep blood (bioMérieux SA, Marcy-l’Etoile, France) at 35ºC in 5% CO2 and urine culture was incubated using Columbia CNA agar with 5% sheep blood (bioMérieux SA, Marcy-l’Etoile, France) at 37ºC. After 24 hours of incubation, small grey β-hemolytic round-shaped colonies were visible on both cultures, which were catalase and coagulase-negative (Figure 2). Both isolates were subjected to automated mass spectrometry microbial identification using the VITEK® MS (bioMérieux, Inc., Durham, NC) and were identified as Streptococcus pyogenes. Antibiotic susceptibility testing was conducted in both isolates using the VITEK®2 Streptococci Card. Both urine urethral exudate culture isolates were sensitive to penicillin, erythromycin, and clindamycin (Table 1). PCR testing of the basis of the ulcer was positive for HSV-2."
+  ],
+  "reveal": [
+    "Based on his symptoms and test results, he was diagnosed with S. pyogenes urethritis and with HSV-2 infection and medicated with amoxicillin for seven days, completing also a seven-day course of acyclovir that had been commenced at the emergency department. He had full resolution of symptoms. On his wish, and after confirming he fulfilled the referral criteria, he was also referred to start the pre-exposure prophylaxis clinic."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Urethritis"
+    ],
+    "icd10": [
+      "N34"
+    ],
+    "stated": "urethritis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

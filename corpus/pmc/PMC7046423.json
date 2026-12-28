@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7046423",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7046423/",
+    "title": "Mobile health application platform 'Corrie' personalises and empowers the heart attack recovery patient experience in the hospital and at home for an underserved heart attack survivor.",
+    "authors": [
+      "Hung G",
+      "Yang WE",
+      "Marvel FA",
+      "Martin SS"
+    ],
+    "journal": "BMJ case reports",
+    "year": 2020,
+    "doi": "10.1136/bcr-2019-231801",
+    "pmid": "32071124",
+    "pmcid": "PMC7046423"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Hung G, Yang WE, Marvel FA et al. Mobile health application platform 'Corrie' personalises and empowers the heart attack recovery patient experience in the hospital and at home for an underserved heart attack survivor. BMJ case reports. 2020. doi:10.1136/bcr-2019-231801. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 55-year-old woman with undiagnosed familial hypercholesterolaemia, pre-diabetes, tobacco use, physical inactivity, diet consisting of fried and processed foods, and morbid obesity was admitted with chest pain. She was diagnosed with an inferior ST-elevation MI and two drug-eluting stents were placed in her right coronary artery. She had previously been incarcerated, earned US$31 000 annually working at a retail store, and had been uninsured for several years. She had never received preventive care to reduce her cardiac risk factors."
+  ],
+  "reveal": [
+    "While hospitalised, she was enrolled in Corrie Myocardial infarction, Combined-device, Recovery Enhancement (MiCORE) study, which was a trial primarily aimed to determine if type I MI patients using Corrie have lower all-cause unplanned 30-day hospital readmissions and related healthcare costs compared with a historical comparison group. Corrie consists of (1) a smartphone application for medication management, education, vitals and care coordination, (2) cooperative sensors including an Apple Watch and an iHealth wireless blood pressure cuff and (3) a data backend platform. This intervention engages patients early during the hospitalisation and facilitates adoption of guideline-directed medical treatment and lifestyle modifications known to improve health outcomes. At the time of enrolment, the patient owned a flip phone and had never used a smartphone. She was provided with an iPhone preloaded with the Corrie app and Apple Watch and wireless blood pressure monitor to participate in the study. She was briefly trained for 30 min on how to use the app, and was provided with an orientation packet highlighting key features of the app."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MyocardialInfarction"
+    ],
+    "icd10": [
+      "I21"
+    ],
+    "stated": "myocardial infarction",
+    "mesh_major": [
+      "Mobile Applications",
+      "Monitoring, Physiologic",
+      "Myocardial Infarction",
+      "Secondary Prevention",
+      "Telemedicine"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

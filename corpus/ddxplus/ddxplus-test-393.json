@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-393",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 393",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 26-year-old female patient.",
+    "Have you had significantly increased sweating? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: tedious. Characterize your pain: exhausting. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? upper chest. Do you feel pain somewhere? breast(R). Do you feel pain somewhere? breast(L). Do you feel pain somewhere? epigastric. Does the pain radiate to another location? biceps(R). Does the pain radiate to another location? biceps(L). Does the pain radiate to another location? thyroid cartilage. Does the pain radiate to another location? thoracic spine. Does the pain radiate to another location? shoulder(R). Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have diabetes? Are you significantly overweight compared to people of the same height as you? Do you have high cholesterol or do you take medications to treat high cholesterol? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you have high blood pressure or do you take medications to treat high blood pressure? Have you ever had a heart attack or do you have angina (chest pain)? Do you exercise regularly, 4 times per week or more? Have you traveled out of the country in the last 4 weeks? North America. Do you have symptoms that are increased with physical exertion but alleviated with rest? Do you have close family members who had a cardiovascular disease problem before the age of 50?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AnginaPectoris"
+    ],
+    "icd10": [
+      "I200"
+    ],
+    "stated": "Unstable angina",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Unstable angina', 0.15418650133762501], ['Possible NSTEMI / STEMI', 0.14833597614210972], ['Stable angina', 0.13668383547906568], ['Atrial fibrillation', 0.10833392922497061], ['Myocarditis', 0.10300923816626241], ['GERD', 0.09889622950683344], ['Panic attack', 0.07534425105763594], ['Acute dystonic reactions', 0.06577209988344355], ['Guillain-Barr\u00e9 syndrome', 0.05557601783356437], ['Sarcoidosi"
+  ]
+}

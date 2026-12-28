@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7372242",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7372242/",
+    "title": "Systemic Lupus Erythematosus Presenting as Alopecia Areata.",
+    "authors": [
+      "Forouzan P",
+      "Cohen PR"
+    ],
+    "journal": "Cureus",
+    "year": 2020,
+    "doi": "10.7759/cureus.8724",
+    "pmid": "32699719",
+    "pmcid": "PMC7372242"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Forouzan P, Cohen PR. Systemic Lupus Erythematosus Presenting as Alopecia Areata. Cureus. 2020. doi:10.7759/cureus.8724. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 36-year-old woman presented with an eight-month history of asymptomatic, patchy hair loss. Her history revealed gestational diabetes and iron-deficiency anemia for which she was taking iron supplements.",
+    "Cutaneous examination, as per patient request, was restricted to above the neck. Annular patches of non-scarring hair loss of the left temporal scalp (posteriorly and above the ear), frontal scalp, and right eyebrow were observed (Figures 1, 2). A biopsy of the affected area of hair loss was declined; therefore, a diagnosis of alopecia areata was established based on the cutaneous evaluation.",
+    "Intralesional injections, 2.8 mL of triamcinolone acetonide (3 mg/mL), were administered into both sites of hair loss on the scalp and on the right eyebrow. Near complete regrowth of hair was observed after two treatments of corticosteroid injections that were separated by one month. Her hair loss has not recurred after 12 months of follow up.",
+    "Alopecia areata has been associated with other diseases; therefore, laboratory evaluation was performed. Double-stranded DNA (dsDNA) antibody, fasting blood sugar (glucose), rheumatoid factor, SCL70 antibody, Sjogren’s syndrome A (SSA, also referred to as Ro) antibody, Sjogren’s syndrome B (SSB, also referred to as La) antibody, thyroid antibodies (microsomal antibody, peroxidase antibody, and thyroglobulin antibody), and thyroid function tests [thyroid stimulating hormone (TSH), triiodothyronine (T3), and thyroxine (T4)] were in the normal range or negative. However, she was found to have a 1:160 titer of antinuclear antibodies (ANA) with a nuclear dot pattern (normal, less than 1:40), 5.5 antibody index Smith/ribonucleoprotein (Sm/RNP) antibodies (normal, less than 1.0 antibody index), and 29 mg/dL dipstick proteinuria (normal, 5-24 mg/dL). Additional history revealed that she also had photosensitivity and joint pain of her hands and shoulders."
+  ],
+  "reveal": [
+    "Correlation of the history, clinical features, and laboratory findings were suggestive of systemic lupus erythematosus. The patient was referred to a rheumatologist who confirmed the diagnosis of systemic lupus erythematosus. The patient is planning to begin treatment with hydroxychloroquine."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SystemicLupusErythematosus"
+    ],
+    "icd10": [
+      "M32"
+    ],
+    "stated": "systemic lupus erythematosus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

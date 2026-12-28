@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-2911",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 2911",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 51-year-old male patient.",
+    "Do you have chest pain even at rest? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: heartbreaking. Characterize your pain: a knife stroke. Characterize your pain: violent. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? breast(R). Do you feel pain somewhere? breast(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you smoke cigarettes? Have any of your family members ever had a pneumothorax? Have you traveled out of the country in the last 4 weeks? N. Do you have pain that is increased when you breathe in deeply?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pneumothorax"
+    ],
+    "icd10": [
+      "J93"
+    ],
+    "stated": "Spontaneous pneumothorax",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Spontaneous pneumothorax', 0.12602902551417758], ['Pulmonary embolism', 0.12425797206714567], ['Possible NSTEMI / STEMI', 0.11604920407676171], ['Panic attack', 0.0879566559661133], ['Pericarditis', 0.08611942323151364], ['Unstable angina', 0.08110146142443721], ['Guillain-Barr\u00e9 syndrome', 0.07861124013493288], ['Atrial fibrillation', 0.07508794976922467], ['GERD', 0.07034434831658895], ['Acute"
+  ]
+}

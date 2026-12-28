@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-2095",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 2095",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 39-year-old female patient.",
+    "Do you have chest pain even at rest? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: heartbreaking. Characterize your pain: a knife stroke. Characterize your pain: violent. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? upper chest. Do you feel pain somewhere? breast(R). Do you feel pain somewhere? breast(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you smoke cigarettes? Do you have a chronic obstructive pulmonary disease (COPD)? Have any of your family members ever had a pneumothorax? Have you traveled out of the country in the last 4 weeks? N. Do you have symptoms that are increased with physical exertion but alleviated with rest? Do you have pain that is increased when you breathe in deeply?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pneumothorax"
+    ],
+    "icd10": [
+      "J93"
+    ],
+    "stated": "Spontaneous pneumothorax",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Unstable angina', 0.10739844506914525], ['Spontaneous pneumothorax', 0.10131283677699206], ['Stable angina', 0.09216288959354962], ['Pulmonary embolism', 0.08856130548346251], ['Possible NSTEMI / STEMI', 0.0845929394583092], ['Atrial fibrillation', 0.07110676723367879], ['Panic attack', 0.06859141884723188], ['Myocarditis', 0.067611818140523], ['Pericarditis', 0.06715868588763278], ['Acute pulm"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-462",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 462",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 65-year-old male patient.",
+    "Have you recently had a viral infection? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you feel weakness in both arms and/or both legs? Do you have numbness, loss of sensation or tingling in the feet? Have you had weakness or paralysis on one side of the face, which may still be present or completely resolved? Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth? Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face? Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body? Have you traveled out of the country in the last 4 weeks? North America."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "InflammatoryPolyneuropathy"
+    ],
+    "icd10": [
+      "G610"
+    ],
+    "stated": "Guillain-Barr\u00e9 syndrome",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Guillain-Barr\u00e9 syndrome', 0.1682499079464254], ['Panic attack', 0.1315404397592199], ['Myasthenia gravis', 0.12599272660129698], ['Pulmonary embolism', 0.10353755131864335], ['Acute pulmonary edema', 0.09698405190792335], ['Atrial fibrillation', 0.08467589505397764], ['Acute dystonic reactions', 0.06242759722158919], ['Anemia', 0.06242759722158919], ['Anaphylaxis', 0.06242759722158919], ['Scomb"
+  ]
+}

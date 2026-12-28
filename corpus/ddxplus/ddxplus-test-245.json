@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-245",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 245",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 75-year-old male patient.",
+    "Do you have a poor diet? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: tugging. Characterize your pain: exhausting. Do you feel pain somewhere? back of head. Do you feel pain somewhere? forehead. Do you feel pain somewhere? temple(R). Do you feel pain somewhere? temple(L). Does the pain radiate to another location? nowhere. Do you feel slightly dizzy or lightheaded? Do you feel lightheaded and dizzy or do you feel like you are about to faint? Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long? Do you constantly feel fatigued or do you have non-restful sleep? Do you have chronic kidney failure? Have you recently had stools that were black (like coal)? Are you taking any new oral anticoagulants ((NOACs)? Is your skin much paler than usual? Have you noticed light red blood or blood clots in your stool? Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Anemia"
+    ],
+    "icd10": [
+      "D649"
+    ],
+    "stated": "Anemia",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Anemia', 0.38290318827663367], ['HIV (initial infection)', 0.17573650038957114], ['Cluster headache', 0.13946904080029185], ['PSVT', 0.11892199211220218], ['Atrial fibrillation', 0.11429017158202878], ['Possible NSTEMI / STEMI', 0.06867910683927253]]"
+  ]
+}

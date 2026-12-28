@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6936744",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6936744/",
+    "title": "Congenital right diaphragmatic hernia in an adult.",
+    "authors": [
+      "Al-Zayer F",
+      "Aljaroof AH",
+      "Al-Marhoun M",
+      "Abualsaud B",
+      "Al-Zaher M",
+      "Meshikhes AW"
+    ],
+    "journal": "Journal of surgical case reports",
+    "year": 2019,
+    "doi": "10.1093/jscr/rjz371",
+    "pmid": "31908759",
+    "pmcid": "PMC6936744"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Al-Zayer F, Aljaroof AH, Al-Marhoun M et al. Congenital right diaphragmatic hernia in an adult. Journal of surgical case reports. 2019. doi:10.1093/jscr/rjz371. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 27-year-old female patient was referred from another facility with the suspicion of pulmonary embolism 48-hours post elective Caesarean section. She denied any history of chest pain or haemoptysis. She also denied any recent or past history of chest trauma and was not known to have any past medical illnesses.",
+    "Upon arrival, she was in respiratory distress with tachypnea (RR: 25/min) and tachycardia (116/min), but normal blood pressure (130/80). Chest examination revealed diminished air entry and dull percussion on the right side. Abdominal examination was unremarkable.",
+    "Her routine laboratory investigations including white cell count were normal. Electrocardiogram showed sinus tachycardia. Chest x-ray showed homogeneous opacity occupying the right hemi-thorax, and bowel loops were seen above the right chest with obvious mediastinal shift to the left side (Fig. 1). Abdominal computed tomography (CT) scan with contrast",
+    "showed the entire liver and some bowel loops in the right hemi-thorax (Fig. 2)."
+  ],
+  "reveal": [
+    "The impression was right diaphragmatic herniation, although ruptured right hemidiaphragm was entertained despite the negative history of chest trauma.",
+    "The patient was prepared for surgery. The chest was opened through a right posterolateral thoracotomy. The right hemi-diaphragm was found to be absent and the liver was lying high up in the right thorax with its inferior surface adherently facing the pericardium. The right lung was collapsed, and the transverse colon and the stomach were also found in the right hemi-thorax inferiorly. The liver was carefully mobilized from the pericardium and the herniated organs were successfully reduced into the abdomen. After excision of the thin hernia sac, the right diaphragm was reconstructed using a polypropylene mesh. The right lung expanded well at the end of the procedure. Postoperative chest x-ray showed full inflation of the right lung (Fig. 3).",
+    "The postoperative recovery was uneventful and the intra-abdominal pressure remained within the normal range during monitoring for 24 hours. The patient was discharged on the tenth postoperative day and remained well with no evidence of recurrence at 18-month follow-up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "DiaphragmaticHernia"
+    ],
+    "icd10": [
+      "K44"
+    ],
+    "stated": "diaphragmatic hernia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

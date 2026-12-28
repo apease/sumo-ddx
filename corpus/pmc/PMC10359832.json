@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10359832",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10359832/",
+    "title": "Remote Recurrent Primary Hyperparathyroidism in Auto-Transplanted Tissue.",
+    "authors": [
+      "Esposito M",
+      "Koroscil T"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.40715",
+    "pmid": "37485129",
+    "pmcid": "PMC10359832"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Esposito M, Koroscil T. Remote Recurrent Primary Hyperparathyroidism in Auto-Transplanted Tissue. Cureus. 2023. doi:10.7759/cureus.40715. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 51-year-old male with multiple endocrine neoplasia type 2A (MEN2A) presented with concerns for new-onset hypocalcemia."
+  ],
+  "reveal": [
+    "Relevant medical and surgical history included medullary thyroid cancer status post total thyroidectomy (on levothyroxine), bilateral pheochromocytomas status post bilateral adrenalectomy (on prednisone and fludrocortisone), and primary hyperparathyroidism status post parathyroidectomy. The patient had undergone total parathyroidectomy with cryopreservation of parathyroid tissue 18 years prior. Following initial surgery, the patient was severely hypocalcemic, with labs revealing serum calcium as low as 6.0 mg/dL (reference range (RR) 8.5-10.5 mg/dL), phosphorous 3.9 mg/dL (RR 2.2-4.5 mg/dL), albumin 3.0 g/dL (RR 3.2-4.4 g/dL), and creatinine 0.93 mg/dL (RR 0.7-1.3 mg/dL). Given no evidence of parathyroid hormone (PTH) production for several months following surgery, the patient ultimately underwent auto-transplantation of cryopreserved tissue into the left forearm. The auto-transplanted parathyroid tissue slowly began to function and the patient's calcium gradually increased to normal limits. The patient underwent regular surveillance labs and calcium levels remained stable for several years following auto-transplantation. On presentation to the office, the patient was noted to have serum calcium of 11.2 mg/dL with intact PTH of 128 pg/mL (RR 18-65pg/mL). 25-hydroxy vitamin D of 32 ng/mL (RR 30-100 ng/mL), and renal function was otherwise within normal limits, suggesting primary hyperparathyroidism. Most recent labs three years prior revealed normal serum calcium of 8.5 mg/dL with PTH of 20 pg/mL. The patient was asymptomatic on presentation and denied kidney stones, difficulty concentrating, abdominal pain, reflux, arthralgias/myalgias, increased urination, or any other concerns. Physical examination revealed a nontender area of fullness over the left forearm. Ultrasound of the left forearm transplant site revealed three discrete isoechoic areas representative of parathyroid tissue, the largest of which measured approximately 10x7.5x20 mm (normal size 3x5x7 mm) (Figures 1, 2). The neck ultrasound was unrevealing. Subsequent dual X-ray absorptiometry (DEXA) scan was consistent with osteopenia, with T-scores of -1.6 in the right femoral neck, -1.5 in the left femoral neck, and -1.1 in bilateral hips. This reflected a 4.4% bone mineral density loss in the left total hip and a 4.5% loss in the right total hip as compared to a previous study two years prior, prompting consultation with endocrine surgery. Further workup included a sestamibi scan, which revealed no evidence of parathyroid tissue in the neck, and differential intact PTH measurement, which yielded a value of 1,771.7 pg/mL in the left arm and 171.8 pg/mL in the right. The patient consequently underwent redo subtotal parathyroidectomy with the removal of the largest mass and half of a second mass, leaving additional residual tissue in place so as to prevent iatrogenic post-surgical hypoparathyroidism. Surgical pathology revealed hyperplastic parathyroid tissue, confirming the diagnosis of recurrent primary hyperparathyroidism in auto-transplanted tissue."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hyperparathyroidism"
+    ],
+    "icd10": [
+      "E21"
+    ],
+    "stated": "hyperparathyroidism",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

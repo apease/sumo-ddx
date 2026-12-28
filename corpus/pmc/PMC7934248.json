@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7934248",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7934248/",
+    "title": "Vaping-associated esophagitis.",
+    "authors": [
+      "Pasricha TS",
+      "Kochar B"
+    ],
+    "journal": "BMC gastroenterology",
+    "year": 2021,
+    "doi": "10.1186/s12876-021-01695-8",
+    "pmid": "33663409",
+    "pmcid": "PMC7934248"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Pasricha TS, Kochar B. Vaping-associated esophagitis. BMC gastroenterology. 2021. doi:10.1186/s12876-021-01695-8. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 25-year-old male with a history of well-controlled gastro-esophageal reflux disease (GERD) presented to the emergency room for evaluation of one week of severe odynophagia and inability to tolerate po. He had been treated with a proton-pump inhibitor (PPI) for several years with good effect."
+  ],
+  "reveal": [
+    "Approximately 2 months prior to presentation, he started vaping tetrahydrocannabinol (THC) and nicotine with recent heavy daily use. He denied any alcohol or NSAID intake. On physical exam, the patient was non-toxic appearing with a soft abdomen.",
+    "We performed esophagogastroduodenoscopy that revealed Los Angeles Grade C esophagitis (involving ≥ 1 mucosal breaks continuous between tops of ≥ 2 mucosal folds, < 75% circumferential) (Fig. 1). Histopathological analysis of esophageal biopsies demonstrated granulation tissue with acute and chronic inflammation (Fig. 2). Periodic acid-Schiff-diastase staining was negative and immunohistochemical stains for herpes simplex virus and cytomegalovirus were negative. There was no evidence of eosinophilic esophagitis. He was diagnosed with esophagitis secondary to vaping. We treated him with intravenous 40 mg twice daily PPI and analgesics until he was able to tolerate oral intake. He was counseled extensively on vaping cessation. The patient reported complete resolution of symptoms after 2 months of PPI therapy and vaping cessation."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Esophagitis"
+    ],
+    "icd10": [
+      "K20"
+    ],
+    "stated": "vaping",
+    "mesh_major": [
+      "Electronic Nicotine Delivery Systems",
+      "Esophagitis",
+      "Vaping"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

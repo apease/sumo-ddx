@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-7766",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 7766",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 2-year-old female patient.",
+    "Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a fever (either felt or measured with a thermometer)? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Are your symptoms more prominent at night?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Croup"
+    ],
+    "icd10": [
+      "J050"
+    ],
+    "stated": "Croup",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Croup', 0.18220534958928894], ['HIV (initial infection)', 0.13770198782614446], ['Atrial fibrillation', 0.11099423127902845], ['Guillain-Barr\u00e9 syndrome', 0.08183088185592922], ['Acute dystonic reactions', 0.08183088185592922], ['Myocarditis', 0.08183088185592922], ['Myasthenia gravis', 0.08183088185592922], ['Pneumonia', 0.0720298733417678], ['Chagas', 0.06175220569197124], ['URTI', 0.056230122"
+  ]
+}

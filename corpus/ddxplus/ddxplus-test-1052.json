@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-1052",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 1052",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 27-year-old male patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: tugging. Characterize your pain: a cramp. Characterize your pain: exhausting. Do you feel pain somewhere? top of the head. Do you feel pain somewhere? forehead. Do you feel pain somewhere? temple(R). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you feel lightheaded and dizzy or do you feel like you are about to faint? Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long? Do you constantly feel fatigued or do you have non-restful sleep? Are you taking any new oral anticoagulants ((NOACs)? Have you noticed light red blood or blood clots in your stool? Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Anemia"
+    ],
+    "icd10": [
+      "D649"
+    ],
+    "stated": "Anemia",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Anemia', 0.17746921554417475], ['Myocarditis', 0.12735655403533735], ['Acute pulmonary edema', 0.12397242346430377], ['Panic attack', 0.12209260211723436], ['Guillain-Barr\u00e9 syndrome', 0.11331801638679095], ['HIV (initial infection)', 0.09823215655035182], ['Acute dystonic reactions', 0.07979972342217193], ['Myasthenia gravis', 0.07979972342217193], ['Cluster headache', 0.07795958505746313]]"
+  ]
+}

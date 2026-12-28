@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4777935",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4777935/",
+    "title": "Vitamin A Deficiency Presenting with 'Itchy Eyes'.",
+    "authors": [
+      "Lee MH",
+      "Sarossy MG",
+      "Zamir E"
+    ],
+    "journal": "Case reports in ophthalmology",
+    "year": 2015,
+    "doi": "10.1159/000441969",
+    "pmid": "26955344",
+    "pmcid": "PMC4777935"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Lee MH, Sarossy MG, Zamir E. Vitamin A Deficiency Presenting with 'Itchy Eyes'. Case reports in ophthalmology. 2015. doi:10.1159/000441969. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 88-year-old woman with a history of chronic lymphocytic leukaemia presented for routine ophthalmologic examination. She complained of ‘itchy, burning eyes’ and general visual decline. Her past ocular history included uneventful bilateral cataract surgery.",
+    "On examination, her initial Snellen visual acuity was 6/12 on the right and 6/9 on the left. Her intraocular pressure was 11 mm Hg on the right and 10 on the left. Ishihara colour vision test was normal. Slit lamp examination of the eyes revealed frothy, dry-looking patches on the temporal bulbar conjunctiva bilaterally (fig. 1). The intraocular lenses were well placed bilaterally with slight posterior capsular opacification. The fundi were morphologically unremarkable."
+  ],
+  "reveal": [
+    "The appearance of the ocular surface raised the suspicion of Bitot's spots from vitamin A deficiency. On further questioning, the patient reported ‘food intolerance’ for over 20 years. She had undergone extensive and unrevealing investigations but said she was intolerant to ‘anything oily or fatty’, and kept a strict diet limited to rice porridge, canned tuna and vitamin B supplements. A serum vitamin A level test was ordered, revealing vitamin A deficiency at a level of 0.1 μmol/l (normal: 1.6-2.3 μmol/l). The patient was not aware of any problems with her night vision (nyctalopia).",
+    "Goldmann visual field testing showed full visual fields when tested with the larger III4e target but showed constriction to approximately 30° on both sides when tested with the smaller Ie target (normal: 100°). This suggested a relative scotoma likely related to rod photoreceptor deficiency (fig. 2). An electroretinogram (ERG) was then performed; this test records the mass electrical activity from the retina when stimulated by various flash intensities in both dark-adapted (scotopic) and light-adapted (photopic) conditions. The scotopic rod-specific responses were grossly reduced whilst the cone ERGs (photopic, 30-Hz flicker) had less severely affected amplitudes but demonstrated increased latency (fig. 3). These findings, suggesting more severely affected rods than cones, are consistent with vitamin A deficiency.",
+    "Our patient was commenced on 100,000 IU of oral vitamin A supplements for 3 days, then 50,000 IU daily for 2 weeks (50,000 IU is equivalent to 15,000 μg of vitamin A palmitate) . She showed rapid resolution of symptoms and reported marked improvement in vision within 24 h. A repeat ERG 5 months later (fig. 4) showed normalisation of scotopic responses and a mild improvement in photopic responses compared to the initial test."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "VitaminADeficiency"
+    ],
+    "icd10": [
+      "E50"
+    ],
+    "stated": "vitamin a deficiency",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

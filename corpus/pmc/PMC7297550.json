@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7297550",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7297550/",
+    "title": "Incarcerated femoral hernia treated with elective totally extraperitoneal repair: a case report.",
+    "authors": [
+      "Ninomiya S",
+      "Fujita S",
+      "Ogawa T",
+      "Ueda Y",
+      "Shiraishi N",
+      "Inomata M",
+      "Shimoda K"
+    ],
+    "journal": "Journal of surgical case reports",
+    "year": 2020,
+    "doi": "10.1093/jscr/rjaa158",
+    "pmid": "32577212",
+    "pmcid": "PMC7297550"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Ninomiya S, Fujita S, Ogawa T et al. Incarcerated femoral hernia treated with elective totally extraperitoneal repair: a case report. Journal of surgical case reports. 2020. doi:10.1093/jscr/rjaa158. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 62-year-old woman visited our hospital with a 1-day history of lower abdominal pain and bulging from a right groin lesion. Her physical examination showed a right inguinal bulge and pain. Her abdomen was not distended and was without rebound tenderness and muscular defense. However, the bulge in the right groin lesion could not be reduced manually. Contrast-enhanced computed tomography showed a hypodense rounded lesion medial to the right femoral vessels (Fig. 1A) with fluid collection (Fig. 1B), with no intestinal obstruction or ischemia."
+  ],
+  "reveal": [
+    "Based on these physical and radiological findings, the patient was diagnosed as having a right incarcerated femoral hernia containing fat tissue. As there were no clear findings of intestinal obstruction, elective TEP repair was performed 1 day after admission following preoperative evaluation of her general condition. An infra-umbilical incision was made under general anesthesia. The preperitoneal space was created with blunt dissection with the aid of CO2 gas insufflation to a pressure of 12 mmHg. Two 5-mm trocars were inserted into the left mid-abdomen. The hernia sac had herniated into the right femoral canal (Fig. 2A). Therefore, we diagnosed a right incarcerated femoral hernia containing greater omentum. However, there were no findings of abscess formation or small bowel necrosis. We were able to release the hernia sac using laparoscopic forceps (Fig. 2B). After reduction of the hernia sac, 10.3 × 15.7 cm polypropylene mesh was placed in the preperitoneal space and fixed to Cooper’s ligament with a fixation device (ProTack™, COVIDIEN) (Fig. 3). Intraperitoneal observation was not performed because we considered it unnecessary to confirm the presence of intestinal damage. The patient’s postoperative course was uneventful, and she was discharged from our hospital 3 days after surgery. Presently, at 1 month after surgery, the patient is doing well without recurrence or mesh infection."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "FemoralHernia"
+    ],
+    "icd10": [
+      "K41"
+    ],
+    "stated": "femoral hernia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

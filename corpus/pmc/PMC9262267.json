@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9262267",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9262267/",
+    "title": "Chiropractic care of Parkinson's disease and deformity.",
+    "authors": [
+      "Chu EC",
+      "Chen AT",
+      "Chiang R"
+    ],
+    "journal": "Journal of medicine and life",
+    "year": 2022,
+    "doi": "10.25122/jml-2021-0418",
+    "pmid": "35815091",
+    "pmcid": "PMC9262267"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Chu EC, Chen AT, Chiang R. Chiropractic care of Parkinson's disease and deformity. Journal of medicine and life. 2022. doi:10.25122/jml-2021-0418. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 68-year-old Asian woman presented with idiopathic PD and associated neck pain, bilateral hand resting tremor and cogwheel type rigidity for 6 years. Initially, she was treated with Levodopa/carbidopa, but the cogwheel rigidity persisted. Pramipexole was initiated to alleviate the remaining rigidity, but the symptoms became worse. She gradually could not open and close her palms due to stiffness, rigidity, and pain. In the past 2 years, the pain in her neck and rigidity of her hands gradually worsened, limiting her daily activity and negatively impacting her sleeping quality. Her orthopedic, rheumatology, and neurology examinations revealed left-side dominated tenderness in the neck, wrists, and hands. The brain magnetic resonance image (MRI), brain positron emission tomography (PET) scan, electrophysiological examinations of bilateral upper limbs, and blood tests were normal except for diminished rostrocaudal gradient in both posterior putamen at the brain PET scan. The radiological findings are consistent with the diagnosis of idiopathic PD. She received steroid treatment for 6 months and botulinum toxin injection for 1 time and only achieved minimal improvement. The neck pain and striatal hand (SH) deformities had progressively worsened."
+  ],
+  "reveal": [
+    "She was referred to chiropractic rehabilitation for posture-related musculoskeletal pain.",
+    "Investigation: She presented with a stoop and drop-head posture but with no symptoms of autonomic dysfunction, cognitive deterioration, or cerebellar abnormalities on examinations. The muscular palpation revealed stiffness in the bilateral upper trapezius, scalene, and paraspinal muscle in the cervical region. Contractures and subluxations were observed in both hands of the patient who could not open and close the palms, more severely in the left hand (Figure 1). Severe bone scintigraphy showed her left metacarpal phalangeal (MCP) at 100° hyperextension, proximal interphalangeal (PIP) at 30° hyperextension, and swan neck deformity of the fingers. Her right hand showed PIP at 20° hyperextension and swan neck deformity of phalanges. Her motor strength in the hands was diminished, and atrophy was observed in her left hand. A full-spine EOS radiograph (Figure 2) in the weight-bearing position revealed typical PD characteristics, including a forward head, stooped posture, reduced lumbar lordosis, flexed hips and knees joints, and the center of gravity (COG) of the head shifted anteriorly.",
+    "Diagnosis: With a positive finding of the diminished rostrocaudal gradient in both posterior putamen, the patient was diagnosed with idiopathic PD.",
+    "Treatment: A series of multimodal chiropractic rehabilitation therapies were performed, including electromagnetic stimulation therapy to hypertonic muscles, spinal manipulation (NYMG® Scoliosis Technique) to alleviate intervertebral and synovial joint restrictions, and high-frequency transcranial magnetic stimulation (TrMS) at 18,000–20,000 pulses over the primate cerebral cortex that contributes to the control of movement to stimulate motor strength. After six consecutive days of daily treatment, the patient's neck pain, upper limb pain, finger movement, and insomnia symptoms have improved significantly. As part of the second phase of treatment, intermittent robotic spinal decompression (WIZ Medical Co., Korea) was applied as vertebral traction. Custom-orthotics were prescribed to stabilize the deformity, and she received therapy three times weekly.",
+    "Outcome: At 9 months after the first consultation, most of her symptoms had significantly improved, including pain relief (numeric pain scale decreased from 8 to 2 on a 0 to 10 scale), PD Questionnaire (PDQ) scores (scores 68 reduced to 32 from 0 to 100 scale), improved left-hand deformity (Figure 3) and postural stability (Figure 4). Although the striatal deformity of the hands was significantly improved, the pain symptoms were reduced without any side effects associated with the treatment. No adverse effect was reported during the treatments."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ParkinsonsDisease"
+    ],
+    "icd10": [
+      "G20"
+    ],
+    "stated": "chiropractic",
+    "mesh_major": [
+      "Chiropractic",
+      "Neurodegenerative Diseases",
+      "Parkinson Disease"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5788397",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5788397/",
+    "title": "Conjunctival Capillary Hemangioma.",
+    "authors": [
+      "Nattis A",
+      "Perry HD",
+      "Rosenberg ED",
+      "Cocker R"
+    ],
+    "journal": "Cureus",
+    "year": 2017,
+    "doi": "10.7759/cureus.1892",
+    "pmid": "29392104",
+    "pmcid": "PMC5788397"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Nattis A, Perry HD, Rosenberg ED et al. Conjunctival Capillary Hemangioma. Cureus. 2017. doi:10.7759/cureus.1892. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 68-year-old male presented with a ‘blood filled cyst’ in his right eye of three months duration. The patient denied pain, change in vision, size, or color of the lesion over this time period. He denied eye trauma, allergy, or use of medications (including) blood thinners and non-steroidal anti-inflammatory drugs (NSAIDS). His past medical history was significant for trans-sphenoidal surgery for pituitary macroadenoma two years prior. His best-corrected visual acuity was 20/25 in both eyes. The ophthalmic evaluation including a dilated fundus examination was unremarkable except for the slit lamp exam of the right eye which revealed a 2.5 mm, partially mobile, solid conjunctival hemorrhagic lesion with well-defined borders, without feeder vessels or overlying lissamine green stain. The tumor is demonstrated in Figures 1a-1b."
+  ],
+  "reveal": [
+    "The clinical diagnosis at that time was conjunctival varix or conjunctival hemangioma. We suggested observation as the lesion did not appear suspicious of malignancy (or growth per the patient), and followed up six weeks later.",
+    "On return, the lesion appeared to have grown in size by approximately 0.5 mm. This is demonstrated in Figures 1c-1d.",
+    "The lesion was excised completely and sent for histopathologic analysis. The patient was treated with a course of topical antibiotic and steroids and healed well.",
+    "The conjunctival biopsy showed subepithelial proliferation of variably thin-walled vascular channels, lined by a single layer of endothelial cells; some filled with blood. Extravasated red blood cells were also identified; trichrome stain revealed prominent stromal collagen and minimal fibrosis within the walls of only a few of the lesional vessels. The lesion was negative for desmin stain (no muscle differentiation in the vessel walls), and positive for CD31 and CD34 stains, confirming the presence of vascular endothelial elements. The final pathologic diagnosis was conjunctival capillary hemangioma. Photos of the histology slides are shown in Figures 2a-2d."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hemangioma"
+    ],
+    "icd10": [
+      "D18"
+    ],
+    "stated": "hemangioma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

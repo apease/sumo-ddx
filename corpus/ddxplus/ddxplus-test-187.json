@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-187",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 187",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 70-year-old male patient.",
+    "Do you feel pain somewhere? nowhere. Does the pain radiate to another location? nowhere. Do you consume energy drinks regularly? Do you regularly take stimulant drugs? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ParoxysmalTachycardia"
+    ],
+    "icd10": [
+      "I471"
+    ],
+    "stated": "PSVT",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['PSVT', 0.19590045234061185], ['Atrial fibrillation', 0.17318579153389846], ['Myocarditis', 0.16528735972974254], ['Panic attack', 0.15104064986986518], ['Myasthenia gravis', 0.13257400708945244], ['Guillain-Barr\u00e9 syndrome', 0.11202220083177224], ['Possible NSTEMI / STEMI', 0.03990149522806171], ['Pulmonary neoplasm', 0.030088043376595475], ['Pulmonary embolism', 0.0]]"
+  ]
+}

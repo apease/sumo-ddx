@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-111073",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 111073",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 12-year-old female patient.",
+    "Have you felt confused or disorientated lately? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a sore throat? Do you have diffuse (widespread) muscle pain? Have you noticed any unusual bleeding or bruising related to your consultation today? Have you traveled out of the country in the last 4 weeks? West Africa."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "EbolaVirusDisease"
+    ],
+    "icd10": [
+      "A984"
+    ],
+    "stated": "Ebola",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Ebola', 0.2678831212724724], ['Guillain-Barr\u00e9 syndrome', 0.16130343544199877], ['Atrial fibrillation', 0.1540739496957755], ['Pulmonary embolism', 0.12887978426332708], ['Acute dystonic reactions', 0.11359155362710799], ['Myocarditis', 0.11359155362710799], ['PSVT', 0.06067660207221028]]"
+  ]
+}

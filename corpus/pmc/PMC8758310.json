@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8758310",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8758310/",
+    "title": "Occult Untreated Alcohol Use Disorder in a Patient with Recurrent Pituitary Macroadenoma.",
+    "authors": [
+      "Rowe MP",
+      "Balasanova AA"
+    ],
+    "journal": "Case reports in psychiatry",
+    "year": 2022,
+    "doi": "10.1155/2022/6825941",
+    "pmid": "35036018",
+    "pmcid": "PMC8758310"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Rowe MP, Balasanova AA. Occult Untreated Alcohol Use Disorder in a Patient with Recurrent Pituitary Macroadenoma. Case reports in psychiatry. 2022. doi:10.1155/2022/6825941. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 36-year-old Black woman was brought to the emergency department for agitation and alcohol intoxication. Family had called 911 due to what they described as a “nervous breakdown” by the patient. Additionally, they reported agitation in the preceding weeks, such as “meanness” and irritability not characteristic of the patient's baseline demeanor. Pertinent findings on arrival included a blood alcohol level of 255 and urine drug screen positive for cannabinoids. The patient was admitted for medical management of alcohol withdrawal.",
+    "The patient's past medical history included AUD, nonfunctional pituitary macroadenoma, adrenal insufficiency, and hypothyroidism. The patient was status post-transsphenoidal pituitary tumor resection surgery in 2014 with multiple repeat resections, the most recent of which (her fourth resection) was 5 months prior to hospitalization and followed by a course of postoperative radiation therapy. The patient's medical record revealed “heavy alcohol use” was noted two years previously but was not followed. “Alcohol Abuse” was added to the patient's problem list six months prior to admission though no counseling or recommendations were made, nor was this addressed in subsequent follow-up appointments with the various healthcare providers she encountered spanning from primary care to a variety of surgical and medical specialists.",
+    "During hospitalization, the patient was initiated on the Clinical Institute Withdrawal Assessment Alcohol Scale with oral lorazepam. The addiction psychiatry team was also consulted to evaluate the patient's alcohol use and psychiatric symptoms. On interview, the patient reported a long history of social alcohol use but noted that her intake had sharply increased and became “a problem” 5 months prior, immediately following her most recent operation. She described her mood as depressed and anxious during those months due to ongoing postoperative medical needs that required her to take time off work, contributing to social isolation. Since that time, the patient reported drinking 1 pint of vodka on most days of the week and reported distress and guilt about her drinking."
+  ],
+  "reveal": [
+    "The patient's reported distress and impairment from alcohol use met the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition criteria for moderate alcohol use disorder, and her mood and personality changes preceding admission were thought to be substance-induced from the central nervous system effects of acute alcohol intoxication superimposed on chronic excessive alcohol use. The differential diagnoses considered also included abnormal hormone levels status postpartial pituitary resection, medication nonadherence for hormone replacement, adjustment disorder, major depressive disorder, and substance-induced depressive disorder. The patient did not demonstrate agitation or aggressive behaviors during her hospitalization, and per collateral sources, the personality changes she had exhibited at home had resolved with cessation of alcohol use and treatment of withdrawal.",
+    "The patient expressed a desire for sobriety and interest in pursuing multimodal treatment. She requested information about community mutual-aid groups and help setting up individual psychotherapy. The patient was amenable to initiating pharmacotherapy for AUD with extended-release naltrexone and received her first intramuscular injection prior to discharge from the hospital. The patient voiced optimism about her treatment plan and was discharged on hospital day 3 after an uncomplicated withdrawal course. One month later at her primary care visit, the patient reported ongoing abstinence from alcohol and requested a second injection of extended-release naltrexone. Two months later, the patient endorsed continued sobriety. The patient did not report any depressive mood symptoms at that visit, and the previously noted personality changes had not recurred."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AlcoholUseDisorder"
+    ],
+    "icd10": [
+      "F10"
+    ],
+    "stated": "alcohol use disorder",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

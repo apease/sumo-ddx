@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6822071",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6822071/",
+    "title": "Intracranial abscess from facial cellulitis.",
+    "authors": [
+      "Park J",
+      "Kim WS",
+      "Kim HK",
+      "Bae TH"
+    ],
+    "journal": "Archives of craniofacial surgery",
+    "year": 2019,
+    "doi": "10.7181/acfs.2019.00374",
+    "pmid": "31658800",
+    "pmcid": "PMC6822071"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Park J, Kim WS, Kim HK et al. Intracranial abscess from facial cellulitis. Archives of craniofacial surgery. 2019. doi:10.7181/acfs.2019.00374. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "The patient described in this report provided written consent for publication of anonymized case details and images. A 77-year-old male patient was admitted to the emergency department for swelling in the right cheek and temporal areas. He underwent acupuncture therapy 1 week previously on his right cheek for occasional headache, which the patient had over the past several years. On physical examination, he exhibited erythematous skin color, mild heat, and tenderness (Fig. 1). There were no signs of fluctuation or pus formation. Laboratory results revealed a C-reactive protein (CRP) level of 96.3 mg/L, a white blood cell (WBC) count of 8.95×109/L, neutrophil percentage of 81.9%, and erythrocyte sedimentation rate (ESR) of 25 mm/hr."
+  ],
+  "reveal": [
+    "The patient was diagnosed with cellulitis and underwent intravenous antibiotic therapy with cefazolin. One week later, laboratory results improved (CRP, 2.0 mg/L; ESR, 7 mm/hr), with no signs of infection on physical examination. After an additional week of therapy, treatment concluded.",
+    "The patient returned 3 months after his last visit complaining of recurrent cellulitis. On physical examination, the patient exhibited erythematous swelling in the same area. Laboratory investigations revealed a CRP level of 72.7 mg/L, a WBC count of 10.5×109/L, and an ESR of 39 mm/hr. In addition, the patient complained of blunt headache in the right temporal area with no other neurological symptoms. On further history taking, the patient reported that he sustained a cranial injury 20 years previously and had undergone a craniectomy. Given the patient’s surgical history, brain computed tomography (CT) was promptly performed considering the risk for brain infection.",
+    "CT revealed a bone defect in the right parietal area of the skull from the previous surgery (Fig. 2). There was heterogeneous fluid collection in the subgaleal and epidural spaces, with right cerebral convexity and dural thickening and enhancement. There was no significant midline shifting of the brain (Fig. 3A). He was started on ceftriaxone as empirical broad-spectrum therapy, and was transferred to the operating room for source control and specimen sampling as soon as general anesthesia was available. An incision was made on the scar from the previous craniectomy and an additional craniotomy was performed adjacent to the bone defect to approach the suspicious infection source. Purulent fluid collection was present in the subgaleal and epidural spaces, which was sent for culture of aerobic and anaerobic organisms. All purulent collection was removed, and massive irrigation was performed with povidone-iodine solution and normal saline. The cutaneous flap was closed and a drain was left in situ.",
+    "Postoperative brain CT revealed no evidence of residual fluid collection (Fig. 3B). The patient’s laboratory results 6 days postoperatively improved (CRP, 0.5 mg/L; WBC, 3.75×109/L), with no clinical complications.",
+    "The specimens sent for culture grew Staphylococcus aureus and the patient underwent additional 3 weeks of intravenous antibiotic treatment before being discharged.",
+    "On clinical and radiological follow-up (1 month after surgery), there were no neurological symptoms or complications, and CT revealed complete resolution of the disease (Fig. 3C)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Cellulitis"
+    ],
+    "icd10": [
+      "L03"
+    ],
+    "stated": "cellulitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

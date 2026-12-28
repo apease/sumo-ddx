@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7879288",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7879288/",
+    "title": "Posterior Uveal Effusion after Cataract Surgery.",
+    "authors": [
+      "Abaza A",
+      "Dikmetas Ö",
+      "Neuhann I",
+      "Gelisken F"
+    ],
+    "journal": "Case reports in ophthalmology",
+    "year": 2021,
+    "doi": "10.1159/000510390",
+    "pmid": "33613252",
+    "pmcid": "PMC7879288"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Abaza A, Dikmetas Ö, Neuhann I et al. Posterior Uveal Effusion after Cataract Surgery. Case reports in ophthalmology. 2021. doi:10.1159/000510390. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 64-year-old woman presented in February 2014 with a painless loss of vision of the right eye (RE) 3 weeks after uncomplicated phacoemulsification and posterior chamber intraocular lens implantation by her local physician. Application of pilocarpine or systemic carbonic anhydrase inhibitors after the operation was not reported. No information regarding the intra- or postoperative course was available. Except for a bilateral hyperopia of 4.25 dpt, the ocular history was unremarkable."
+  ],
+  "reveal": [
+    "The patient reported that the vision was good and equal between two eyes before developing cataract. General history was unremarkable, too.",
+    "The best corrected visual acuity (BCVA) of the RE was 20/50 (−1.5sph/–1.0cyl × 90°). Intraocular pressure was 12 mm Hg. Anterior chamber depth was measured as 4.59 mm and axial length 22.39 mm. Slit lamp examination was unremarkable. Cyclodialysis was excluded on gonioscopy . The intraocular lens was located endocapsular and well-centered. The posterior capsule was intact. Dilated fundoscopy revealed papillary hyperemia, macular edema and folds at the posterior pole extending to the middle periphery (Fig. 1a). Fluorescein angiography (FA) revealed staining of the optic disc on the RE and focal hyperfluorescence in the superior middle periphery (Fig. 1b). Indocyanine green angiography (ICGA) lacked signs for choroidal ischemia but showed a focal hyperfluorescence in the superior middle periphery (Fig. 1c). Optical coherence tomography (OCT) showed a cystoid macula edema, subretinal fluid in the fovea, multiple irregular elevations of the retinal pigment epithelium (RPE) and lobular swelling of the choroid (Fig. 1d). B-scan ultrasound examination revealed thickening of the uvea, but no intraocular mass or a peripheral choroidal detachment. An intraorbital or intracranial lesion was excluded by magnetic resonance tomography (MRI), but a thickening of the retina-uvea complex could be shown with staining of gadolinium. The left eye was pseudophakic and the examination was unremarkable with a BCVA of 20/20.",
+    "At the first presentation, the patient was under a local therapy with non-steroidal anti-inflammatory eye drops (Nepanfenac, qid). A systemic corticosteroid therapy (1 mg/kg) was initiated for 20 weeks and tapered in weekly intervals. Re-examination 4 weeks later showed no change of the initial findings.",
+    "Due to the temporal correlation to the cataract surgery, posterior UE was suspected to be a complication of this procedure. The local anti-inflammatory therapy was continued and systemic steroids were discontinued after a period of 2 months in absence of morphological changes.",
+    "Twenty-one months after the first presentation, the ocular findings were unchanged. Additionally, enhanced depth imaging OCT (EDI-OCT) was performed, which showed a diffuse, homogenous hypo-reflectivity of the choroid and decreased visibility of choroidal vessels and the scleral border. Another attempt of treatment by intravenous steroidal pulse therapy of 250 mg of prednisolone was done for 3 days. Three months later (24 months after the first presentation), BCVA, clinical and OCT findings did not show any improvement.",
+    "Forty-three months after the first presentation, BCVA improved to 20/25. Fundoscopy revealed a dry macula with some pigmentary changes at the RPE level. OCT showed complete resolution of the pathologies at the posterior pole.",
+    "The patient was seen last in August 2018, BCVA of the RE was 20/25. Dilated fundoscopy and OCT revealed stable clinical findings (Fig. 2a–c)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Cataract"
+    ],
+    "icd10": [
+      "H26"
+    ],
+    "stated": "cataract",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-25",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 25",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 47-year-old female patient.",
+    "Do you regularly take stimulant drugs? Have you ever felt like you were suffocating for a very short time associated with inability to breathe or speak? Do you have a hard time opening/raising one or both eyelids? Have you traveled out of the country in the last 4 weeks? N. Do you suddenly have difficulty or an inability to open your mouth or have jaw pain when opening it?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Dystonia"
+    ],
+    "icd10": [
+      "G2402"
+    ],
+    "stated": "Acute dystonic reactions",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Acute dystonic reactions', 1.0]]"
+  ]
+}

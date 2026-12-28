@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-348",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 348",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 54-year-old male patient.",
+    "Have you ever had fluid in your lungs? Do you currently undergo dialysis? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: tugging. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? breast(R). Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? biceps(L). Does the pain radiate to another location? chin. Does the pain radiate to another location? jaw. Does the pain radiate to another location? scapula(R). Does the pain radiate to another location? scapula(L). Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have bouts of choking or shortness of breath that wake you up at night? Have you ever had a heart attack or do you have angina (chest pain)? Do you have heart failure? Do you have swelling in one or more areas of your body? Where is the swelling located? ankle(R). Where is the swelling located? ankle(L). Where is the swelling located? calf(R). Where is the swelling located? calf(L). Where is the swelling located? tibia(L). Have you traveled out of the country in the last 4 weeks? N. Are your symptoms worse when lying down and alleviated while sitting up? Do you have symptoms that are increased with physical exertion but alleviated with rest?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PulmonaryEdema"
+    ],
+    "icd10": [
+      "J810"
+    ],
+    "stated": "Acute pulmonary edema",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Acute pulmonary edema', 0.08653128756006824], ['Pericarditis', 0.06963244695131811], ['Unstable angina', 0.06939326470719201], ['Pulmonary embolism', 0.06861688999387502], ['Possible NSTEMI / STEMI', 0.06408390011152729], ['Stable angina', 0.062336708745113045], ['Myocarditis', 0.06169680771193788], ['Anaphylaxis', 0.06037878638122144], ['Spontaneous pneumothorax', 0.06004194075243945], ['GERD'"
+  ]
+}

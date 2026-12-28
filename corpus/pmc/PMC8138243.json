@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8138243",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8138243/",
+    "title": "Upper Eyelid Necrosis Secondary to Hordeolum: A Case Report.",
+    "authors": [
+      "Rossetto JD",
+      "Forno EA",
+      "Morales MC",
+      "Moreira JC",
+      "Ferrari PV",
+      "Herrerias BT",
+      "Hirai FE",
+      "Gracitelli CPB"
+    ],
+    "journal": "Case reports in ophthalmology",
+    "year": 2021,
+    "doi": "10.1159/000513958",
+    "pmid": "34054469",
+    "pmcid": "PMC8138243"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Rossetto JD, Forno EA, Morales MC et al. Upper Eyelid Necrosis Secondary to Hordeolum: A Case Report. Case reports in ophthalmology. 2021. doi:10.1159/000513958. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A Caucasian 68-year-old male, without systemic diseases, was admitted in March 2020 to a tertiary care center (Hospital Vera Cruz, Campinas, São Paulo, Brazil) with history of right upper eyelid swelling and redness for 10 days, which became progressively worse. He denied fever, worsening of visual acuity, or pain due to eye movements.",
+    "At presentation, the patient's right eye was closed by erythematous and swelling of the right upper lid (Fig. 1). Vital signs at the time of hospital admission were as follows: systemic blood pressure = 130 × 70 mm Hg, cardiac frequency = 71 bpm, and body temperature = 37.1°C. The full blood count presented a white blood count of leukocytes = 6,478 mm3 (neutrophils = 4,060 mm3, eosinophils 30 mm3, basophils = 20 mm3, lymphocytes = 1,790 mm3, and monocytes = 580 mm3). All of them were within the normal range.",
+    "Ophthalmologic exam at the time of admission showed visual acuity of 0.4 logMAR in both eyes (OU) with spectacles, clear conjunctiva, clear cornea, and nuclear cataract 2+ in OU. Ocular motility and pupillary reflex were normal in OU. The intraocular pressure was 12 mm Hg in OU (with Icare tonometer, which is a rebound tonometer). Fundoscopy showed pink optic disc with sharp margins and a cup to disc ratio of 0.5 in OU.",
+    "Computerized tomography revealed preseptal and soft tissue edema with an abscess in the anterior right upper eyelid but no signs of orbital involvement or orbital fractures. Figure 2 presents the aspect of both eyelids in the tomography."
+  ],
+  "reveal": [
+    "A presumptive diagnosis of hordeolum with preseptal cellulitis and abscess was made, and intravenous amoxicillin and clavulanate potassium 500/125 mg were administrated twice a day.",
+    "The development of purulent discharge from the upper eyelid with an abscess and necrosis was evident. Therefore, the patient underwent abscess drainage and wound debridement. During the procedure, necrosis was observed involving almost the full thickness of the right upper eyelid, measuring 30 × 30 mm in the central area. The tissue surrounding the abscess was friable and necrotic and did not bleed. The necrotic tissue was debrided until healthy viable tissue appeared throughout the wound and no evidence of infection was present in the reminiscent tissue. The wound was left open to heal by secondary intension. Figure 3 presents the eyelid aspect immediately after the surgery.",
+    "Given the clinical improvement in his local and systemic condition, the patient was continued on intravenous amoxicillin and clavulanate twice a day for 48 h and was discharged with the same oral antibiotics. He also started using topical medication with retinol acetate (10,000 IU/g), amino acids (25 mg/g), methionine (5 mg/g), and chloramphenicol (5 mg/g) in the affected eyelid for 7 days, 3 times a day.",
+    "Seven days after debridement, he presented satisfactory cicatrization without any symptoms (Fig. 4). After 2 months, the eyelid was completely healed with no retraction (Fig. 5a, b)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hordeolum"
+    ],
+    "icd10": [
+      "H00"
+    ],
+    "stated": "hordeolum",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9838678",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9838678/",
+    "title": "Hypoparathyroidism and Fahr's syndrome: case series.",
+    "authors": [
+      "Arruda ACG",
+      "Guerra ACDZ",
+      "Pessoa CH",
+      "Marquezine GF",
+      "Delfino VDA"
+    ],
+    "journal": "Jornal brasileiro de nefrologia",
+    "year": 2022,
+    "doi": "10.1590/2175-8239-JBN-2020-0243",
+    "pmid": "34224552",
+    "pmcid": "PMC9838678"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Arruda ACG, Guerra ACDZ, Pessoa CH et al. Hypoparathyroidism and Fahr's syndrome: case series. Jornal brasileiro de nefrologia. 2022. doi:10.1590/2175-8239-JBN-2020-0243. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 61-year-old female with a history of multiple nodular goiter submitted to total thyroidectomy 32 years ago, developed hypothyroidism and HP after the procedure."
+  ],
+  "reveal": [
+    "Since then, she presented with chronic hypocalcemia besides adequate pharmacological therapy and medical orientations due to poor adherence to treatment. She had history of recurrent depressive disorder. She was hospitalized with acute signs of hypocalcemia as weakness, paresthesia, and presence of Chvostek sign. Laboratory evaluation showed low serum albumin‐corrected total calcium level, hyperphosphatemia, and low intact PTH (iPTH) level (Table 1). Cranial computed tomography (CT) revealed extensive bilateral symmetric supra and infratentorial calcifications (Figure 1). Hypocalcemia was corrected after administration of intravenous calcium and active vitamin D; she was discharged with oral medications."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hypoparathyroidism"
+    ],
+    "icd10": [
+      "E20"
+    ],
+    "stated": "hypocalcemia",
+    "mesh_major": [
+      "Hypocalcemia",
+      "Basal Ganglia Diseases",
+      "Hypoparathyroidism"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

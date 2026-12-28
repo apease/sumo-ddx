@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6396791",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6396791/",
+    "title": "Malignant Peritoneal Mesothelioma Without Asbestos Exposure.",
+    "authors": [
+      "Abbas H",
+      "Rodriguez JC",
+      "Tariq H",
+      "Niazi M",
+      "Alemam A",
+      "Nayudu SK"
+    ],
+    "journal": "Gastroenterology research",
+    "year": 2019,
+    "doi": "10.14740/gr1141",
+    "pmid": "30834036",
+    "pmcid": "PMC6396791"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Abbas H, Rodriguez JC, Tariq H et al. Malignant Peritoneal Mesothelioma Without Asbestos Exposure. Gastroenterology research. 2019. doi:10.14740/gr1141. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "We report a case of a 40-year-old Hispanic female who was evaluated in the emergency room (ER) for worsening abdominal pain and distension. She had been in her usual state of health until 2 months before this admission. She was initially evaluated by her primary care physician (PCP) for abdominal distension. The initial workup form PCP office showed mild anemia, hepatomegaly secondary to fatty infiltration and ascites on ultrasound of abdomen. She was referred to the outpatient gastroenterology clinic by PCP; however patient presented to ER due to worsening abdominal pain.",
+    "On admission to this hospital, she reported that her abdominal pain and distension have been worsening for the past 3 weeks. She described the pain to be sharp, diffuse, non-radiating, rated 10 on a scale of 0 to 10, with 10 indicating the most severe pain. There was no nausea, vomiting, diarrhea, constipation, weight loss or change in appetite. She had regular bowel movements but had noticed several episodes of blood while wiping herself a few weeks ago. Two weeks before this presentation she had dysuria, which had resolved spontaneously in 1 day. However, she did not have flank pain, foul-smelling urine, vaginal discharge or fever during that episode. She had not traveled outside the United States (US) recently and had not contacted any sick person. Her menstrual periods occurred in regular 30-day cycles, and her last menstrual period was 1 week before this presentation.",
+    "She had a history of beta thalassemia trait, iron deficiency anemia. She underwent tubal ligation 13 years ago. She had no known drug allergies. She was an active smoker with a 10-pack-year history of smoking. She consumed alcohol socially and reported using marijuana on a regular basis. Her active medications include omeprazole, acetaminophen, naproxen (as needed), and iron supplements. She was born and raised in the US. She lived with her husband and was sexually active. Her father had hypertension, and her aunt had breast cancer.",
+    "On initial evaluation, the temperature was 36.9 °C; the heart rate was 83 beats per minute, the blood pressure 111/59 mm Hg, the respiratory rate was 14 breaths per minute, and she was saturating 100% on room air. She was in mild distress due to pain and distension of abdomen. She was well developed and appeared in regular nutritional status. Abdominal examination revealed a distended abdomen with protruding umbilicus and positive shifting dullness suggestive of intra-abdominal fluid. Laboratory tests showed anemia, with hemoglobin of 11.3 g/dL. Her liver and renal function tests were within reasonable limits. Alpha1 anti-trypsin was marginally elevated (207 mg/dL). She was tested negative for viral hepatitis markers (Table 1). An echocardiogram was performed which did not show any signs of heart failure. Computed tomography (CT) of the abdomen with intravenous contrast revealed massive complex ascites with irregular nodular enhancement of the peritoneal wall (omental caking) suspicious of a malignant process (Fig. 1). She subsequently underwent CT-guided peritoneal tap which yielded 300 mL of serosanguinous fluid. Biochemical evaluation of the fluid showed serum ascites albumin gradient (SAAG) of 1.1 g/dL with a total protein of 5.2 g/dL pointing towards a differential diagnosis of carcinomatosis and tuberculosis (Table 2). Cytological examination of the fluid did not reveal any malignant cells."
+  ],
+  "reveal": [
+    "Considering lower yield of fluid cytology, patient was evaluated by the surgical team and underwent laparoscopic peritoneal biopsy which yielded epithelioid type malignant mesothelioma (Figs. 2-4). The patient was referred to a tertiary care oncology center for further management, where chemotherapy with cisplatin and pemetrexed was initiated. The patient has been healthy on the follow-up visits and continues to follow there for continued care."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Mesothelioma"
+    ],
+    "icd10": [
+      "C45"
+    ],
+    "stated": "mesothelioma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

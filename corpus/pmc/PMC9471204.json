@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9471204",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9471204/",
+    "title": "Reactive arthritis after SARS-CoV-2 infection.",
+    "authors": [
+      "Dombret S",
+      "Skapenko A",
+      "Schulze-Koops H"
+    ],
+    "journal": "RMD open",
+    "year": 2022,
+    "doi": "10.1136/rmdopen-2022-002519",
+    "pmid": "36096524",
+    "pmcid": "PMC9471204"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Dombret S, Skapenko A, Schulze-Koops H. Reactive arthritis after SARS-CoV-2 infection. RMD open. 2022. doi:10.1136/rmdopen-2022-002519. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "In May 2021, an otherwise healthy 30-year-old female patient presented with acute pain, swelling and redness in the second left metatarsophalangeal (MTP) joint and left ankle. Sixteen days before the onset of these symptoms, she tested positive for SARS-CoV-2 by PCR testing. She had subfebrile temperatures, cold symptoms, and loss of olfactory and gustatory function. The patient was self-isolated, and hospitalisation was not required. The patient also reported swollen, irritated and red eyes with no history of eye infections."
+  ],
+  "reveal": [
+    "COVID-19 symptoms resolved after ten days, and a nasopharyngeal swab tested negative for SARS-CoV-2, indicating that the infection had resolved and the virus had been cleared.",
+    "Physical examination revealed swelling, redness and pain in the left ankle and forefoot. The patient had no history of psoriasis or inflammatory bowel disease (IBD). Other than the pain in the right foot, there were no other complaints. The patient had no history of trauma to the foot or strenuous exercise. She had no history of joint, back or muscle pain. Deep vein thrombosis was ruled out by duplex sonography. No osseous lesions were found in radiographic imaging (figure 1).",
+    "Laboratory examination revealed elevated humoral inflammatory parameters (C-reactive protein (CRP): 1,6 mg/dL, erythrocyte sedimentation rate (ESR): 79 mm/hour). Rheumatoid factor and antibodies to cyclic citrullinated peptides were not detectable. The ANA-titre was negative. The patient was HLA-B27 positive. Serological screening for acute respiratory and gastrointestinal tract infections (including IgG and IgM antibodies to Chlamydia pneumoniae, Chlamydia trachomatis, Mycoplasma pneumoniae, Yersinia enterocolitica and Campylobacter jejuni) was negative; IgM and IgG antibodies to Borrelia spp were also not detected.",
+    "An ultrasound examination of the left foot was performed, which revealed synovitis of the upper ankle and synovitis of MTP 2 with significant joint effusion and increased power doppler signal (figure 2), as well as peritendinitis of the posterior tibialis muscle and digitorum longus muscle, flexor hallucis muscle, and peronei longus and brevis muscles.",
+    "After a diagnostic joint aspiration, the synovial fluid analysis revealed a cell count of 0.3×103 leucocytes per µL and no crystals.",
+    "The patient was initially treated with non-steroidal anti-inflammatory drugs (NSAIDs), and because symptoms did not improve, she received 30 mg/die of prednisolone. Treatment resulted in a partial response, but symptoms in the MTP2 joint persisted. Diagnostic and therapeutic arthrocentesis of the left MTP 2 joint was performed. Although no joint fluid was obtained, an injection of 12 mg triamcinolone actetonide resulted in significant clinical improvement. At a follow-up visit after discontinuation of corticosteroids, the patient was completely symptom-free. On analysis of blood tests, CRP and ESR were within the normal range."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ReactiveArthropathy"
+    ],
+    "icd10": [
+      "M02"
+    ],
+    "stated": "covid-19",
+    "mesh_major": [
+      "Arthritis, Reactive",
+      "COVID-19"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6250805",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6250805/",
+    "title": "Phobia of the Supernatural: A Distinct but Poorly Recognized Specific Phobia With an Adverse Impact on Daily Living.",
+    "authors": [
+      "de Oliveira-Souza R"
+    ],
+    "journal": "Frontiers in psychiatry",
+    "year": 2018,
+    "doi": "10.3389/fpsyt.2018.00590",
+    "pmid": "30505286",
+    "pmcid": "PMC6250805"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "de Oliveira-Souza R. Phobia of the Supernatural: A Distinct but Poorly Recognized Specific Phobia With an Adverse Impact on Daily Living. Frontiers in psychiatry. 2018. doi:10.3389/fpsyt.2018.00590. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 41-year-old physician was seen because of an episode of major depression from which he recovered in a few weeks with a daily dose of 150 mg of venlafaxine. When he returned, he casually asked whether the medication could have cured his fear of watching terror movies. He said that since he was a child he used to be “very impressed” by the supernatural. When he heard or read such tales, he could not sleep alone and went to his parents' bed. He felt ashamed and avoided being in touch with “such matters” over his entire life. After his first son was born, his wife would go to the baby's room to rock the infant to sleep. If she happened to fall asleep, he usually looked for an excuse to wake her up and bring her back to their room; otherwise, he would not fall asleep. His fears increased when he heard of supernatural themes. On these occasions, images related to the recent themes would pop up at night when he was alone; at those times, unexpected noises would bring to mind the recollection of a deceased relative or excerpts of popular terror movies or stories. When he was almost paralyzed by fear he felt as if there were someone nearby, yet he never hallucinated voices or visions. If, due to social circumstances, he could not avoid watching a horror movie at all, the most emotional scenes would later come to mind repeatedly, preventing him from sleeping. This effect persisted for a few nights and gradually returned to baseline levels. Thrillers or movies about catastrophes did not scare him the least. He only sensed that his fears could warrant professional attention after he became free of them."
+  ],
+  "reveal": [
+    "On questioning, we found that he also had a mild social phobia and that, since early childhood, his mother panicked whenever she saw a feathered bird."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PhobicAnxietyDisorder"
+    ],
+    "icd10": [
+      "F40"
+    ],
+    "stated": "phobia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

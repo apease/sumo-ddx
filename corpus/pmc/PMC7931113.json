@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7931113",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7931113/",
+    "title": "Positional Nystagmus after Acute Vertiginous Attack in Meniere's Disease.",
+    "authors": [
+      "Noh H",
+      "Lee DH",
+      "Shin JE",
+      "Kim CH"
+    ],
+    "journal": "Audiology research",
+    "year": 2021,
+    "doi": "10.3390/audiolres11010007",
+    "pmid": "33562076",
+    "pmcid": "PMC7931113"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Noh H, Lee DH, Shin JE et al. Positional Nystagmus after Acute Vertiginous Attack in Meniere's Disease. Audiology research. 2021. doi:10.3390/audiolres11010007. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 52-year-old man with diabetes mellitus first visited our clinic with a complaint of acute vertigo and aural fullness on the left side. The patient reported that he had experienced vertiginous attacks several times before. He did not complain of headache and denied a past medical history of migraine. An otoscopic examination revealed a normal tympanic membrane, and neurological examination revealed no focal neurologic deficit."
+  ],
+  "reveal": [
+    "Video-nystagmography, which was performed one day after the vertigo subsided, demonstrated weak right-beating spontaneous nystagmus (slow-phase velocity, SPV = 2°/s) without direction change on the positioning maneuvers. Pure tone audiometry showed mild low-frequency hearing loss on the left side (Figure 1A), and the bithermal caloric test revealed no canal paresis on either side (Figure 1B). The patient was treated with systemic steroids and intratympanic steroid injections during the acute stage, and then maintained with betahistine and lifestyle modification. However, after this, the patient experienced repeated vertiginous attacks lasting about 2 h each. He visited our outpatient clinic again with a complaint of acute vertigo, which had started 8 h prior and lasted for about 3 h, with an aggravation of hearing loss and tinnitus on the left side. Examination using video Frenzel goggles, which was performed 5 h after the vertigo subsided, demonstrated persistent geotropic positional direction-changing nystagmus during a head-roll test (Supplementary Video S1). Video nystagmography, which was performed one day after the vertigo subsided, showed very weak, persistent geotropic positional direction-changing right-beating nystagmus (SPV = 1°/s) in the right head-roll position (Figure 1C) and left-beating nystagmus (SPV = 2°/s) in the left head-roll position (Figure 1D). The presence of pseudo-spontaneous and positional nystagmus during head movement in the pitch plane was also investigated . The patient exhibited weakly right-beating (SPV = 1°/s) spontaneous nystagmus in a sitting position, and weakly right-beating nystagmus (SPV = 1°/s) in a bowing position and weakly left-beating nystagmus (SPV = 2°/s) in a leaning position. A bithermal caloric test revealed canal paresis of 49% on the left side. A video head impulse test revealed normal values in all the semicircular canals on both sides. The patient was treated with systemic steroids and intratympanic steroid injections. After steroid treatment, the patient did not experience an acute vertiginous attack for 22 months following the last attack, although sensorineural hearing loss on the left side did subside.",
+    "A previously healthy 53-year-old woman first visited our clinic with symptoms of acute vertigo, which started 8 h prior to her visit to our clinic and lasted for 1 h, hearing loss, tinnitus, and aural fullness on the right side. She did not complain of headache and denied a past medical history of migraine. Otoscopic examination revealed a normal tympanic membrane, and neurological examination revealed no focal neurologic deficit. Pure tone audiometry revealed sensorineural hearing loss on the right side (Figure 2A), and a bithermal caloric test revealed canal paresis of 55% on the right side (Figure 2B). Video-nystagmography (Supplementary Video S2), which was performed 23 h after the vertigo subsided, demonstrated very weak, persistent apogeotropic positional direction-changing nystagmus in the right (SPV = 2°/s, Figure 2C) and left head-roll positions (SPV = 3°/s, Figure 2D). The patient showed no spontaneous nystagmus in a sitting position, and exhibited weakly right-beating nystagmus (SPV = 1°/s) in a bowing position and weakly left-beating nystagmus (SPV = 1°/s) in a leaning position. The patient was treated with systemic steroids and intratympanic steroid injections during the acute stage, and then maintained with betahistine and lifestyle modification. After treatment, the hearing loss improved. After two months, she visited the emergency department with a complaint of acute vertigo that had started 4 h prior and lasted for 2 h. The patient reported that she had experienced repetitive vertiginous attacks during the preceding two month-period. Examination using video Frenzel goggles, which was performed 5 h after the vertigo subsided, demonstrated weak right-beating nystagmus without direction change on positioning maneuvers. The patient was treated with systemic steroids, and a recurrent vertiginous attack occurred 19 months after the last treatment."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Nystagmus"
+    ],
+    "icd10": [
+      "H55"
+    ],
+    "stated": "nystagmus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

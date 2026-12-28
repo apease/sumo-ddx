@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-63",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 63",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 21-year-old male patient.",
+    "Do you have a known issue with one of your heart valves? Do you have severe Chronic Obstructive Pulmonary Disease (COPD)? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have diabetes? Are you significantly overweight compared to people of the same height as you? Do you feel slightly dizzy or lightheaded? Have you ever had a heart attack or do you have angina (chest pain)? Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AtrialFibrillation"
+    ],
+    "icd10": [
+      "I4891"
+    ],
+    "stated": "Atrial fibrillation",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['PSVT', 0.19144234846364486], ['Anemia', 0.14140130346805618], ['Guillain-Barr\u00e9 syndrome', 0.1292490279349947], ['Myocarditis', 0.11347781559431024], ['Atrial fibrillation', 0.09978048531415688], ['Scombroid food poisoning', 0.09101850712416298], ['Acute dystonic reactions', 0.09101850712416298], ['Myasthenia gravis', 0.09101850712416298], ['Possible NSTEMI / STEMI', 0.027394318142843804], ['Pan"
+  ]
+}

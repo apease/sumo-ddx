@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12736639",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12736639/",
+    "title": "A Rare Case of Adult Acquired Flatfoot Deformity (AAFD) With Chronic Atraumatic Subtalar Dislocation: Successful Reduction and Fusion of the Talonavicular and Talocalcaneal Joints.",
+    "authors": [
+      "Fanourgiakis I",
+      "Zervos E",
+      "Mourikis A",
+      "Vossos A"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.97680",
+    "pmid": "41450400",
+    "pmcid": "PMC12736639"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fanourgiakis I, Zervos E, Mourikis A et al. A Rare Case of Adult Acquired Flatfoot Deformity (AAFD) With Chronic Atraumatic Subtalar Dislocation: Successful Reduction and Fusion of the Talonavicular and Talocalcaneal Joints. Cureus. 2025. doi:10.7759/cureus.97680. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Informed consent was obtained for the publication of this case report. A 65-year-old male patient presented with a seven-year history of progressive, non-traumatic left foot pain and progressive deformity (midfoot collapse and forefoot abduction). Despite custom orthotics and bracing, his symptoms persisted.",
+    "Clinical examination upon presentation revealed tenderness at the talonavicular joint and tautness of the skin over the medial aspect of the talar head. Diagnostic imaging confirmed lateral displacement of the calcaneus, indicative of lateral subtalar dislocation involving the talonavicular and talocalcaneal joints, secondary to PTTI (Figures 1, 2).",
+    "The preoperative Foot Function Index (FFI) score was 82 (indicating severe disability), and the visual analog scale (VAS) for pain was rated at 8 (indicating high pain intensity). These assessments underscored the need for surgical intervention to address the patient's complex foot deformity and associated symptoms.",
+    "The surgical strategy involved a two-incision approach to optimally address the deformity and facilitate joint fusion. The first incision was made laterally to access the talocalcaneal joint, followed by a medial incision for talonavicular joint preparation. A distractor facilitated full exposure of the talonavicular joint. Intraoperatively, residual cartilage was excised, and the subchondral bone was drilled, preserving the bone architecture. The talus was repositioned and reduced. The talocalcaneal joint was stabilized using three cannulated cancellous screws, while the talonavicular joint was fixed with two bone staples, ensuring robust correction of the deformity (Figures 3a, 3b).",
+    "Postoperatively, the patient's foot and ankle were immobilized in a splint for eight weeks to support healing. After removal of the splint, the patient embarked on a mobilization protocol involving progressive passive and active range of motion (ROM) exercises, subtalar-neutral gait training, and strengthening of the peroneals and intrinsic muscles. At 10 weeks postoperatively, the patient was advised to begin full weight-bearing with ankle support.",
+    "Three months following surgery, radiographic evaluation confirmed bony fusion of the talocalcaneal and talonavicular joints."
+  ],
+  "reveal": [
+    "The lateral subtalar dislocation showed marked improvement under weight-bearing conditions, though some degree of flatfoot deformity persisted. The adduction deformity exhibited notable improvement in frontal view assessments.",
+    "At the six-month follow-up, the patient's FFI score improved to 30 (indicating substantial functional recovery), and the VAS for pain decreased to 2, reflecting significant pain relief (Figures 4, 5). These outcomes highlight the successful management of a complex foot deformity through a tailored surgical approach, leading to improved foot function, mobility, and patient quality of life.",
+    "Table 1 summarizes the timeline of clinical events."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AcquiredLimbDeformity"
+    ],
+    "icd10": [
+      "M21"
+    ],
+    "stated": "flatfoot",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

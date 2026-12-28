@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6567743",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6567743/",
+    "title": "Bradycardia secondary to primary hyperparathyroidism.",
+    "authors": [
+      "Liu F",
+      "Xin Z",
+      "Xia Y",
+      "Yin X"
+    ],
+    "journal": "The Journal of international medical research",
+    "year": 2019,
+    "doi": "10.1177/0300060519841156",
+    "pmid": "30971152",
+    "pmcid": "PMC6567743"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Liu F, Xin Z, Xia Y et al. Bradycardia secondary to primary hyperparathyroidism. The Journal of international medical research. 2019. doi:10.1177/0300060519841156. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 55-year-old woman presented with the chief complaints of increasing dizziness and memory impairment for more than 5 years. She had previously been diagnosed in other hospitals with primary sick sinus syndrome and was recommended to undergo pacemaker implantation. Her medical history revealed recurrent nephrolithiasis, hypertension, and osteoporosis. The patient was not on any medication and had no significant family history of related diseases.",
+    "Upon physical exam, her resting pulse varied between 38 and 62 bpm with a systolic blood pressure range of 85 to 105 mmHg. Further clinical examination revealed no other abnormal findings."
+  ],
+  "reveal": [
+    "Twenty-four-hour Holter monitoring showed sinus bradycardia with a mean rate of 44 bpm (range 28–80 bpm). Two-dimensional cardiac echocardiography demonstrated normal systolic ejection fraction with no structural abnormalities. Laboratory evaluations revealed elevated serum calcium (11.8 mg/dL, normal range 8.5–10.5 mg/dL) and serum parathyroid hormone (PTH) levels (19.58 pmol/L, normal range 1.6–6.9 pmol/L). Subsequent parathyroid single-photon emission computed tomography imaging was suggestive of a parathyroid adenoma. Computed tomography-assisted urography and dual-energy x-ray absorptiometry scans confirmed no other abnormalities.",
+    "The patient was hesitant to undergo parathyroidectomy and pacemaker implantation, and her hypercalcemia was thus treated conservatively, but this proved to be ineffective. The patient continued to show symptoms of dizziness associated with bradycardia. The patient then consented to parathyroidectomy, which was carried out with the protection of a pacemaker for temporary intraoperative pacing. A 1.9 × 1.1 × 0.7 cm mass consistent with a parathyroid adenoma was removed during surgery. The patient was observed for about 2 months in hospital, and her symptoms gradually resolved and her laboratory test results returned to nearly normal.",
+    "During routine follow-up, the patient’s serum calcium level declined to 8.6 mg/dL and her previous symptoms of dizziness and memory impairment resolved. Holter retesting showed a minimum heart rate of 52 bpm (mean 62 bpm).",
+    "The patient provided written informed consent for publication of this case report."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hyperparathyroidism"
+    ],
+    "icd10": [
+      "E21"
+    ],
+    "stated": "bradycardia",
+    "mesh_major": [
+      "Bradycardia",
+      "Hyperparathyroidism, Primary"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

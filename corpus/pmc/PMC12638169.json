@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12638169",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12638169/",
+    "title": "Multiple Pyogenic Arthritis Caused by Edwardsiella tarda Bacteremia: A Case Report and Literature Review.",
+    "authors": [
+      "Yokoyama R",
+      "Yarimizu K",
+      "Onodera Y"
+    ],
+    "journal": "Case reports in infectious diseases",
+    "year": 2025,
+    "doi": "10.1155/crdi/6304698",
+    "pmid": "41278405",
+    "pmcid": "PMC12638169"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Yokoyama R, Yarimizu K, Onodera Y. Multiple Pyogenic Arthritis Caused by Edwardsiella tarda Bacteremia: A Case Report and Literature Review. Case reports in infectious diseases. 2025. doi:10.1155/crdi/6304698. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 84-year-old man presented with the chief complaint of bilateral shoulder pain. His medical history included prostate cancer, diabetes mellitus, hypertension, chronic kidney disease, osteoarthritis of the hip, and left ureteral calculus. Additionally, the patient had been hospitalized 4 months prior to the current admission for terminal ileitis. He had been prescribed azilsartan/amlodipine, tramadol, empagliflozin, mecobalamin, limaprost, and loxoprofen. The patients had no known allergies.",
+    "Three days before admission, the patient fell at home and developed left hip pain."
+  ],
+  "reveal": [
+    "He was diagnosed with pyogenic arthritis of the left hip at another hospital and underwent femoral head resection and debridement with cefazolin therapy. The following day, the patient developed swelling and pain in the left shoulder, and approximately 100 mL of purulent fluid was aspirated.",
+    "Since the previous facility was unable to manage the condition, he was transferred to our tertiary care hospital.",
+    "On arrival, his Japan Coma Scale score was 2, Glasgow Coma Scale score was E4V4M6, respiratory rate was 18 breaths/min, heart rate was 86 bpm, blood pressure was 115/61 mmHg, temperature was 37.5°C, and peripheral oxygen saturation was 96% (room air). Physical examination revealed bilateral shoulder swelling and pain with a limited range of motion in the left shoulder.",
+    "Laboratory testing results showed elevated C-reactive protein, procalcitonin, blood urea nitrogen, creatinine, and D-dimer and decreased levels of hemoglobin, platelets, and calcium (Table 1). Positive blood cultures for E. tarda were obtained in two of two sets (Table 2). Computed tomography revealed abscesses in both shoulders and hips (Figure 1).",
+    "Following admission, debridement of the left shoulder was performed, and the patient was admitted to the intensive care unit (ICU) for a local gentamicin infusion. On hospital Day 2, Gram-negative rods were identified in blood cultures, prompting an antibiotic change to meropenem. On Day 3, the organism was confirmed to be E. tarda, and the patient was diagnosed with multiple pyogenic arthritis due to E. tarda bacteremia. Circulatory instability developed on the same day, with the systolic blood pressure dropping to 50 mmHg, necessitating norepinephrine administration. Echocardiography performed on Day 4 revealed no evidence of infective endocarditis. On Day 4, oliguria developed, and a bedside ultrasound examination by a urology specialist revealed left hydronephrosis (Grade 3). Left percutaneous nephrostomy was performed due to suspected ureteral obstruction caused by a left ureteral stone. There was no evidence of urinary tract infection. The hemodynamic status stabilized on Day 5. On Day 6, antimicrobial susceptibility to E. tarda was confirmed. Consequently, the antimicrobial therapy was modified to ampicillin and levofloxacin, which were empirically selected based on the clinical judgment of the multidisciplinary team at that time. On Day 8, the patient was discharged from the ICU. Repeated blood cultures on Day 6 yielded negative results (Figure 2)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PyogenicArthritis"
+    ],
+    "icd10": [
+      "M00"
+    ],
+    "stated": "pyogenic arthritis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10924516",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10924516/",
+    "title": "Incarcerated Littre's Umbilical Hernia: A Case Report.",
+    "authors": [
+      "Shrestha BB",
+      "Lamichhane A",
+      "Pokhrel RC",
+      "Parajuli P",
+      "Goyal P"
+    ],
+    "journal": "JNMA; journal of the Nepal Medical Association",
+    "year": 2024,
+    "doi": "10.31729/jnma.8443",
+    "pmid": "38409995",
+    "pmcid": "PMC10924516"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Shrestha BB, Lamichhane A, Pokhrel RC et al. Incarcerated Littre's Umbilical Hernia: A Case Report. JNMA; journal of the Nepal Medical Association. 2024. doi:10.31729/jnma.8443. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 63-year-old male, a diagnosed case of alcoholic liver disease (ALD) spectrum with moderate ascites and portal gastropathy presented to the emergency department of tertiary care centre with swelling around the umbilicus for 19 months but for the last 3 days, the swelling was irreducible and was associated with pain and vomiting. On examination, there was an irreducible swelling of 5 × 3 cm2 with the presence of cough impulse."
+  ],
+  "reveal": [
+    "Ultrasonography (USG) abdomen and pelvis showed a defect of 9.8 mm noted in the umbilical region with herniation of bowel loops surrounded by free fluid and minimal internal vascularity which were features suggestive of obstructed umbilical hernia (Figure 1).",
+    "The patient was hence planned for emergency laparotomy. The patient was prepared pre-operatively with broad-spectrum antibiotics, was kept nill per oral (NPO) and all preoperative investigations were sent. Laboratory investigations revealed leucocytosis with neutrophilia with a white blood cell (WBC) count of 12,520 per cubic mm, coagulopathy with PT/INR of 24.7/2.06, anaemia with haemoglobin of 8.8 gm/dl and serum creatinine of 1.3 mg/dl. Intraoperatively, it was noted that it was incarcerated umbilical hernia containing Meckel's diverticulum with a defect of size 1.5 cm (Figure 2).",
+    "Meckel's diverticulum measured 5 cm in length and 2 cm in width with the base present in the ileum. The patient also had gross ascites with 2 litres of ascetic fluid in the peritoneal cavity. Resection of Meckel's diverticulum was done by gastrointestinal anastomosis linear stapler 80 mm. Continuous running suture with polydioxanone (PDS) 3-0 was taken in a stapler line and an abdominal drain was placed in the pelvic cavity. The defect was closed with PDS number 1 and hernioplasty was performed.",
+    "On postoperative day (POD) 3, blood was noted in the drain bag. The patient's haemoglobin dropped to 8.4 gm/dl for which he was transfused with 3 pints of whole blood and 2 pints of whole blood on POD 4 after which his haemoglobin improved to 11.9 gm/dl. The patient was also started on tranexamic acid and terlipressin for gastrointestinal bleeding. The patient's renal function test progressively deteriorated (rise in urea and creatinine with each subsequent day postop) and ultimately led to hepatorenal syndrome. On POD 9 patient was intubated as SpO2 dropped to 60% and the patient started gasping. The patient was kept on a ventilator under synchronized controlled mechanical ventilation (SCMV) mode. The patient was declared dead on POD 10. The cause of death was septic shock due to hepatorenal syndrome."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "UmbilicalHernia"
+    ],
+    "icd10": [
+      "K42"
+    ],
+    "stated": "umbilical hernia",
+    "mesh_major": [
+      "Hernia, Umbilical",
+      "Meckel Diverticulum"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

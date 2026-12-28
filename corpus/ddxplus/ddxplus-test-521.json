@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-521",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 521",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 62-year-old male patient.",
+    "Have you been coughing up blood? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: a knife stroke. Do you feel pain somewhere? posterior chest wall(R). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you smoke cigarettes? Have you had an involuntary weight loss over the last 3 months? Are you a former smoker? Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Do you have family members who have had lung cancer?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LungCancer"
+    ],
+    "icd10": [
+      "C34"
+    ],
+    "stated": "Pulmonary neoplasm",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pulmonary neoplasm', 0.15462384572549454], ['Pulmonary embolism', 0.1232728613762077], ['Possible NSTEMI / STEMI', 0.11876904091958274], ['Unstable angina', 0.10399420276684607], ['Acute pulmonary edema', 0.09737459159479789], ['Guillain-Barr\u00e9 syndrome', 0.08530738020290195], ['Stable angina', 0.08293582238989368], ['Atrial fibrillation', 0.08148397441160812], ['Acute dystonic reactions', 0.060"
+  ]
+}

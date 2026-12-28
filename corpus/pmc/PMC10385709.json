@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10385709",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10385709/",
+    "title": "Apert Syndrome - caveats of squint management.",
+    "authors": [
+      "Khurana R",
+      "Singh A",
+      "Kochhar D",
+      "Sundar S"
+    ],
+    "journal": "Romanian journal of ophthalmology",
+    "year": 2023,
+    "doi": "10.22336/rjo.2023.35",
+    "pmid": "37522017",
+    "pmcid": "PMC10385709"
+  },
+  "license": {
+    "spdx": "CC-BY-2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0/",
+    "attribution": "Khurana R, Singh A, Kochhar D et al. Apert Syndrome - caveats of squint management. Romanian journal of ophthalmology. 2023. doi:10.22336/rjo.2023.35. Licensed under CC-BY-2.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 1.5-year-old male infant, known case of craniosynostosis, diagnosed at birth, with history of incomplete closure of eyes, more so in the right eye and outward deviation of eyes since birth, associated with off and on watering and discharge, recurrent eversion of right lower lid and whitish discolouration in central clear part of both eyes in the last 2 months, was brought to the Eye OPD by his mother. Detailed antenatal history revealed that at the time of conception maternal age was 31 years and paternal age was 35 years. The mother offered a history of gestational Diabetes Mellitus, ischemic heart disease and polyhydramnios. Fetal Computerised Tomography scan (CT Scan) was done, but features of craniosynostosis were missed. The baby was born at full term through caesarean section. The infant underwent craniotomy surgery for acrocephaly at 9 months of age. They reported improvement in proptosis after cranial surgery. The parents also offered a history of recurrent microbial keratitis (treated) since he was 15 days of age. The presence of acrocephaly, prominent forehead with bony irregularity, chin down with left head tilt, fused cervical vertebrae, marked proptosis, cleft palate, dental anomaly and syndactyly confirmed the diagnosis of Apert Syndrome (Fig. 1).",
+    "Ocular examination revealed fixing and following light uniocularly and binocularly with central, steady and maintained fixation, but with a poor attention span. Marked proptosis of 28 mm (R) and 26 mm (L), with a base of 98 mm, as measured by a Hertle’s exophthalmometer, was observed. A left head tilt with a compensatory chin up head posture was noted. Refraction of -0.5 DC X 170 in both eyes was recorded with retinoscopy done under cycloplegia. Torch light examination revealed downward slanting palpebral fissures, ectropion with lower lid laxity on both sides, fornix prolapse with chemosis and exposure keratopathy in both eyes. Orthoptic evaluation showed left exotropia with right eye preference. Ocular movements showed +1 elevation in adduction in both eyes. Excyclotorsion and disc pallor was ruled out by indirect fundoscopy. The patient was advised to wear right eye patching along with the administration of topical antibiotics and lubricants and vertical taping at night. Patching was continued for a duration of 1 year. Troublesome chemosis and fornix prolapse on follow up visits were initially managed conservatively. Later, the patient underwent lateral tarsorrhaphy on both sides for the same."
+  ],
+  "reveal": [
+    "Old serial photographs of the child were examined to look for progression of squint and proptosis with age related orbital changes and with craniotomy (Fig. 2). After craniotomy surgery, squint progression was noted. Since the moment of the initial presentation to the eye clinic, proptosis had also progressed.",
+    "During the follow-up period, squint evaluation revealed 70-75 PD exotropia with 10 PD right hypertropia in primary gaze. The right hypertropia increased further in the left gaze, whereas a left hypertropia was noted in the right gaze. Also, the child was noted to be orthotropic in downgaze and developed a larger exotropia of around 100 PD in upgaze (Fig. 3).",
+    "Exact measurements in gazes could not be taken as the child was uncooperative and hyperactive. MRI Brain and orbit was done, which ruled out the absence or abnormal course of superior oblique/ any extra ocular muscle. The patient underwent bilateral LR recession of 9 mm with full muscle width transposition (upshift), Inferior Oblique recession of 4:1 in the right eye and 3:2 mm in the left eye. The age of the child at the time of surgery was 2.5 years. Post-operative follow-up after 2 months showed that V pattern collapsed with residual exotropia of 20 PD. The patient was advised to continue alternate patching. Post-operative follow-up after 1 year showed improvement in head posture with pattern collapsed (Fig. 4). However, recurrent exotropia was noted on evaluation, for which bilateral medial recti resection was done later."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Strabismus"
+    ],
+    "icd10": [
+      "H50"
+    ],
+    "stated": "squint",
+    "mesh_major": [
+      "Acrocephalosyndactylia",
+      "Oculomotor Muscles",
+      "Ophthalmologic Surgical Procedures",
+      "Strabismus",
+      "Eye Movements"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11137628",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11137628/",
+    "title": "A Challenging Case of Viral Pneumonia in the COVID-19 Pandemic Era.",
+    "authors": [
+      "Şener YZ",
+      "Gultekin AE",
+      "Guler AC",
+      "Canpolat U",
+      "Alp S"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.59360",
+    "pmid": "38817494",
+    "pmcid": "PMC11137628"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Şener YZ, Gultekin AE, Guler AC et al. A Challenging Case of Viral Pneumonia in the COVID-19 Pandemic Era. Cureus. 2024. doi:10.7759/cureus.59360. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 73-year-old woman with a known case of hypertension and diabetes mellitus was admitted to the emergency room with a fever and purulent discharge from her right inguinal wound after catheter ablation in March 2020. Past medical history revealed a surgical pericardial window for recurrent pericardial effusion three months ago, and thereafter, radiofrequency catheter ablation for atrial tachycardia refractory to antiarrhythmic drug treatment was performed one month before her admission. She had been diagnosed with diabetes and hypertension 10 years ago, and she did not have any target organ damage. She was a non-smoker, and she claimed not to use any substances. Her medications on admission were colchicine (0.5 mg, BID, for pericardial effusion), metformin (1000 mg, BID, for diabetes), sotalol (40 mg, BID, for atrial fibrillation), and ramipril hydrochlorothiazide (10/12.5 mg, QD, for hypertension). Her physical examination was normal (body temperature: 38 °C, blood pressure: 120/75 mmHg, respiratory rate: 16/min, SaO2: 91%), except for fever with warming and redness at the inguinal catheter access site. A complete blood count yielded neutrophil-dominated leukocytosis (11.4 × 109/L) with mild thrombocytopenia (105 × 109/L) and anemia (10.2 g/dL). Kidney and liver function tests were within normal limits. The COVID-19 outbreak had just reached our country by the time she was admitted to our hospital, and she did not have any symptoms compatible with the SARS-CoV-2 infection or any contact history with a potential case of COVID-19. The ampicillin-sulbactam (IV: 1000 mg/500 mg, QID) was administered, and the patient was transferred to an inpatient ward. The culture of the discharge from the inguinal wound revealed no bacterial growth. During follow-up, pancytopenia (hemoglobin: 9.5 g/dL, leukocyte count: 3.8 × 109/L, and platelet count: 74 × 109/L) developed, and the patient complained of dyspnea on the fifth day of ampicillin-sulbactam treatment. Her blood gas analysis (pH: 7.35, sO2: 87%, pO2: 50 mmHg, pCO2: 42 mmHg) showed that she had hypoxemic respiratory failure. Her chest X-ray demonstrated patchy bilateral infiltrations located in the lateral zones (Figure 1)."
+  ],
+  "reveal": [
+    "The thorax CT was consistent with viral pneumonia due to the presence of bilateral ground-glass opacities and a crazy-paving sign (Figure 2).",
+    "The CT excluded pulmonary embolism. Ampicillin-sulbactam was switched to piperacillin-tazobactam (IV: 4 g/500 mg, QID) due to increased oxygen demand and extended hospital stay. The patient was isolated because of the suspicion of SARS-CoV-2 infection. Two subsequent SARS-CoV-2 polymerase chain reaction (PCR) tests at least 24 hours apart, along with a multiplex PCR assay to detect other respiratory viruses (influenza A and B, adenovirus, enterovirus, parainfluenza viruses, respiratory syncytial virus), were studied from the nasopharyngeal swab, but the results were negative. Even though she did not have any known particular predisposing conditions leading to immunocompromisation except being elderly, bronchoalveolar lavage was offered for diagnoses of potential CMV pneumonia. However, the patient refused the procedure, and plasma CMV viral load was assessed.",
+    "Plasma CMV viral load was detected as 6517 copies/mL, and CMV serology was compatible with previous exposure to CMV (CMV IgM: 0.34 TU/mL (negative), CMV IgG: 206 AU/mL (positive)). There were no other signs of CMV infection, including jaundice, hepatomegaly, and retinitis. Valganciclovir 900 mg BID PO was administered with the diagnosis of CMV pneumonia. The patient's oxygen requirement reduced gradually and completely resolved on the fourth day of her follow-up. Pancytopenia improved, and plasma CMV viral load decreased to 103 copies/mL on the fifth day of the valganciclovir treatment. The duration of piperacillin-tazobactam treatment was completed to 10 days. Her inguinal wound was also healed, and she was discharged uneventfully."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ViralPneumonia"
+    ],
+    "icd10": [
+      "J12"
+    ],
+    "stated": "viral pneumonia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

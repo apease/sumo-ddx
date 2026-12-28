@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6632616",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6632616/",
+    "title": "Allergic contact dermatitis from resin-modified glass ionomers.",
+    "authors": [
+      "Buchanan GD",
+      "Tredoux S",
+      "Gamieldien MY"
+    ],
+    "journal": "Journal of conservative dentistry : JCD",
+    "year": 2019,
+    "doi": "10.4103/JCD.JCD_69_19",
+    "pmid": "31367120",
+    "pmcid": "PMC6632616"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Buchanan GD, Tredoux S, Gamieldien MY. Allergic contact dermatitis from resin-modified glass ionomers. Journal of conservative dentistry : JCD. 2019. doi:10.4103/JCD.JCD_69_19. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "In May 2013, two dentists conducted restorative dental treatment on a pediatric patient under general anesthesia. During this time, Vitremer™ liquid and powder (RMGI, 3M Dental Products, St Paul, MN 55144, USA) were mixed manually prior to placement in the oral cavity.",
+    "While mixing the material, the assisting dentist – a 25-year-old male with noncontributory medical history – accidentally spilled a moderate amount of the Vitremer™ liquid over the gloved fingers of the left hand. Latex gloves were worn during the entire treatment procedure. The treatment was completed uneventfully.",
+    "The following day, the dentist noted that the skin on the fingers of the left hand began to become erythematous and intensely pruritic. Over the next 3 days, closely set vesicles developed on the fingers of the left hand, sparing the dorsal and ventral surfaces [Figure 1a]. The vesicles were both pruritic and tender to touch and progressively worsened in intensity over the following days.",
+    "Approximately 1 week later, the skin of the left index finger became lichenified, appearing thickened and pigmented, as a result of chronic exposure to the material [Figure 1b]. The thickening was accompanied by altered sensation on the fingertip of the index finger.",
+    "Application of a topical antihistamine cream (Phenergan® topical cream) alleviated the pruritus caused by the vesicles.",
+    "The vesicles subsided after approximately 10 days and at 2 weeks had resolved completely. The fibrous, thickened skin on the index finger resolved over a period of about 1 month, and normal sensation returned during this time period."
+  ],
+  "reveal": [
+    "The dentist initially self-diagnosed the condition as allergic contact dermatitis and consulted a medical doctor for further treatment. The diagnosis was confirmed by skin patch testing using the Finn chamber method [Figure 2]. An extreme positive reaction with accompanying erythema, infiltration, and coalescing vesicles was noted during the patch test to Vitremer™, as well as Vitrebond™ (RMGI, 3M Dental Products, St Paul, MN 55144, USA).",
+    "Following the initial incident, the dentist adopted the routine use of nitrile gloves instead of latex and developed a no-touch approach to any uncured monomer when using all RMGI and resin products which may contain HEMA. Since adopting this approach, the overall incidence of allergic contact dermatitis reactions has decreased significantly. However, similar reactions continue to occur infrequently when contact is accidentally made with HEMA-containing materials."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AllergicContactDermatitis"
+    ],
+    "icd10": [
+      "L23"
+    ],
+    "stated": "allergic contact dermatitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

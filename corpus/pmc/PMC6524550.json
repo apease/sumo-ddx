@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6524550",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6524550/",
+    "title": "Xanthogranulomatous Pyelonephritis: \"Bear's Paw Sign\".",
+    "authors": [
+      "Lee JH",
+      "Kim SS",
+      "Kim DS"
+    ],
+    "journal": "Journal of the Belgian Society of Radiology",
+    "year": 2019,
+    "doi": "10.5334/jbsr.1807",
+    "pmid": "31139769",
+    "pmcid": "PMC6524550"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Lee JH, Kim SS, Kim DS. Xanthogranulomatous Pyelonephritis: \"Bear's Paw Sign\". Journal of the Belgian Society of Radiology. 2019. doi:10.5334/jbsr.1807. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 55-year-old woman presenting with fever (up to 39°C) and left flank pain was admitted to our hospital. Serum levels of white blood cell count (14,630/mm3) and C-reactive protein (144.13 mg/L) were elevated. Urine analysis showed >100 leukocytes and 20–30 erythrocytes per high-power field."
+  ],
+  "reveal": [
+    "Contrast-enhanced computed tomography (CT) was performed under suspicion of acute pyelonephritis. The CT scanogram (Figure 1) showed staghorn calculus (arrow) in the left kidney. Axial contrast-enhanced CT image (Figure 2) showed an enlarged left kidney with surrounding fat infiltration, dilatation of the calices, a central calculus (arrow) within a contracted renal pelvis, and abscess (open arrow) around the left kidney. In coronal reformatted CT image (Figure 3), the left kidney looked like a footprint of bear (open arrowheads). The patient underwent nephrectomy and was diagnosed with xanthogranulomatous pyelonephritis (XGN)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pyelonephritis"
+    ],
+    "icd10": [
+      "N10"
+    ],
+    "stated": "pyelonephritis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

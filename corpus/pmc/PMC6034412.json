@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6034412",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6034412/",
+    "title": "Exophytic benign prostatic hyperplasia presenting with refractory retention: A rare entity.",
+    "authors": [
+      "Khanna A",
+      "Bora GS",
+      "Gorsi U",
+      "Sharma AP",
+      "Mavuduru RS"
+    ],
+    "journal": "Indian journal of urology : IJU : journal of the Urological Society of India",
+    "year": 2018,
+    "doi": "10.4103/iju.IJU_39_18",
+    "pmid": "30034137",
+    "pmcid": "PMC6034412"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Khanna A, Bora GS, Gorsi U et al. Exophytic benign prostatic hyperplasia presenting with refractory retention: A rare entity. Indian journal of urology : IJU : journal of the Urological Society of India. 2018. doi:10.4103/iju.IJU_39_18. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 48-year-old male presented with history of urinary retention associated with mild suprapubic discomfort. He had a history of lower urinary tract symptoms (LUTS), predominantly voiding, for 10 months. Digital rectal examination revealed a large mass, and the prostate was not separately felt. Serum prostate-specific antigen (PSA) was 141 ng/ml."
+  ],
+  "reveal": [
+    "He underwent a finger-guided, transrectal prostate biopsy, which revealed benign prostatic hyperplasia (BPH). A magnetic resonance imaging scan 6 weeks after biopsy showed a 9.8 cm × 8 cm × 8 cm well-defined pelvic mass abutting the prostate with positive claw sign (indicating prostatic origin). The mass was hypointense on T1 images and heterogeneously hyperintense on T2-weighted images [Figure 1]. A 12 core Transrectal Ultrasound (TRUS)-guided biopsy was performed. The histopathology again revealed BPH. He underwent robot-assisted excision of the mass using 4-robotic arms and pelvic docking. Intraoperatively, a well-defined mass was seen impinging the bladder neck. Dissection was started with peritoneal incision in the rectovesical pouch, identifying both the vas and seminal vesicles which were lifted with the mass. The dissection was then carried out between the bladder and the mass identifying both the ureters which were pushed laterally by the mass [Figure 2a]. The mass seemed to arise from the left lobe of the prostate; therefore, a partial prostatectomy was performed [Figure 2b]. The specimen weighed 90 gm. On cut section, multiple nodules ranging from 1.5 cm to 4.5 cm in size were seen to occupy the whole specimen [Figure 2c]. The final histopathology was consistent with BPH. Postoperative course was uneventful, and the patient voided well. Four weeks postoperatively, PSA was 1.98 ng/dl. Ultrasound showed a 21 cc prostate, and cystoscopy revealed Grade I prostate [Figure 2d]."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "BenignProstaticHyperplasia"
+    ],
+    "icd10": [
+      "N40"
+    ],
+    "stated": "benign prostatic hyperplasia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-484",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 484",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 28-year-old male patient.",
+    "Do you have chronic pancreatitis? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Do you feel pain somewhere? flank(L). Do you feel pain somewhere? hypochondrium(L). Do you feel pain somewhere? belly. Do you feel pain somewhere? epigastric. Does the pain radiate to another location? nowhere. Do you have diabetes? Are you significantly overweight compared to people of the same height as you? Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? yellow. Do your lesions peel off? N. Where is the affected region located? epigastric. Is the lesion (or are the lesions) larger than 1cm? Y. Do you have pale stools and dark urine? Have you traveled out of the country in the last 4 weeks? N. Are there members of your family who have been diagnosed with pancreatic cancer?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PancreaticCancer"
+    ],
+    "icd10": [
+      "C25"
+    ],
+    "stated": "Pancreatic neoplasm",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pancreatic neoplasm', 0.2238910500965182], ['Possible NSTEMI / STEMI', 0.1840709243410509], ['Unstable angina', 0.14224774992106975], ['Stable angina', 0.12630466462481038], ['Anaphylaxis', 0.11309824037645323], ['Pericarditis', 0.10911872519418303], ['GERD', 0.10126864544591446]]"
+  ]
+}

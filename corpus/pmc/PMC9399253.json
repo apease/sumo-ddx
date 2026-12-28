@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9399253",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9399253/",
+    "title": "Gemella endocarditis.",
+    "authors": [
+      "Rabah H",
+      "El Gharib K",
+      "Assaad M",
+      "Kassem A",
+      "Mobarakai N"
+    ],
+    "journal": "IDCases",
+    "year": 2022,
+    "doi": "10.1016/j.idcr.2022.e01597",
+    "pmid": "36032179",
+    "pmcid": "PMC9399253"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Rabah H, El Gharib K, Assaad M et al. Gemella endocarditis. IDCases. 2022. doi:10.1016/j.idcr.2022.e01597. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 56-year-old male with no past medical history presented for 2-month history of intermittent low-grade fever. He underwent a root canal dental procedure about 9 weeks before his presentation without receiving any antibiotic prophylaxis. He denied any other complaints.",
+    "On physical examination, the patient was hemodynamically stable and afebrile. On cardiac auscultation, he had a 5/6 apical holosystolic murmur radiating to his left axilla. His skin was normal, without rashes or nodules, and his ophthalmoscopic examination was negative.",
+    "His blood work showed a white cell count of 7.35 k/µL, hemoglobin of 11.4 g/dL, and a creatinine level of 0.8 mg/dL. His urine analysis was negative for microscopic hematuria. A bedside transthoracic echocardiogram was concerning for possible mitral valve vegetation. Transesophageal echocardiography demonstrated posterior mitral leaflet vegetation consistent with IE with moderate to severe mitral regurgitation (Fig. 1, Fig. 2). After blood cultures were drawn, the patient was started on vancomycin and ceftriaxone.",
+    "Two sets of blood cultures grew gram-positive cocci in pairs identified later as G. haemolysans. The multiplex polymerase chain reaction PCR assay was perfomed which failed to identify resistant gene targets. Vancomycin was stopped, and ceftriaxone monotherapy was continued. The bacteremia resolved 2 days after antibiotic therapy initiation. In the meantime, susceptibilities were perfomed which confirmed later on the multisensitive nature of this bacteria."
+  ],
+  "reveal": [
+    "Due to severe mitral valve regurgitation, the Cardiothoracic surgery team was consulted to evaluate mitral valve replacement after adequately treating the endocarditis. The patient was then discharged on antibiotic therapy via a peripheral inserted central catheter (PICC line) for 6 weeks and scheduled for mitral valve replacement.",
+    "The patient had no embolic events during their admission, and his hospital stay was uncomplicated."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Endocarditis"
+    ],
+    "icd10": [
+      "I33"
+    ],
+    "stated": "endocarditis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

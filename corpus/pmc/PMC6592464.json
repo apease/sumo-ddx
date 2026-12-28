@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6592464",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6592464/",
+    "title": "Catatonic Schizophrenia: Cases with Possible Genetic Predisposition.",
+    "authors": [
+      "Tariq M",
+      "Afridi MI",
+      "Saleem D",
+      "Pirzada S"
+    ],
+    "journal": "Cureus",
+    "year": 2019,
+    "doi": "10.7759/cureus.4525",
+    "pmid": "31263634",
+    "pmcid": "PMC6592464"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Tariq M, Afridi MI, Saleem D et al. Catatonic Schizophrenia: Cases with Possible Genetic Predisposition. Cureus. 2019. doi:10.7759/cureus.4525. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Case presentation 1",
+    "Patient A, an 18-year-old male from a lower socio-economic class with no prior mental health issues presented to the emergency department with complete mutism, marked psychomotor retardation, posturing along with a refusal to drink or eat, and complete lack of self-care for about two months. The onset of the disease was gradual with positive psychotic symptoms of bizarre delusions and auditory hallucinations over a span of 14 months, but then his condition gradually deteriorated over months to marked negative symptoms and catatonia. Self-care decreased to the point of passing urine and stool in the clothes for the past few months. He did not show any signs of echolalia, echopraxia, negativism, waxy flexibility, mitgahen/mitmachen, or ambitendency.",
+    "In these approximately one-and-a-half years, the patient’s family consulted faith healers for spiritual treatment, but it did not lead to any improvement in symptoms."
+  ],
+  "reveal": [
+    "Thus, in his first hospital admission, in accordance with the criteria of Statistical Classification of Diseases and Related Health Problems (ICD-10) , the confirmative diagnosis of catatonic schizophrenia was made, and the patient was started on aripiprazole (15 mg a day) and lorazepam (1 mg thrice a day). Both aripiprazole and lorazepam were administered orally. There were no signs of improvement on the first two days, but on the third day of admission, noticeable changes were observed, and he started making eye contact. On the following days, he started eating and going to the toilet. The patient was still completely mute. After two weeks on treatment, he started responding with one-word answers. Along with clinical assessment, the response was also measured with the help of psychometric tools, the Positive and Negative Syndrome Scale (PANSS) and the Brief Psychiatric Rating Scale (BPRS).",
+    "Case presentation 2",
+    "Patient B, the biological brother of Patient A, a 30-year-old male, presented on the same day with an identical history of mutism, decreased psychomotor activity, posturing along with a refusal to drink or eat, and lack of self-care for the past few months. The psychotic symptoms had developed gradually over two years, and there was a similar history of passing urine in the clothes for the last two months. The patient was in a catatonic stupor and did not respond to any commands either verbally or physically. Like his brother, he was also taken to spiritual healers which did not prove to be beneficial. Thus, in his first hospital admission, after a detailed history was taken and mental state and neurological examinations and relevant detailed investigations were made, a formal diagnosis of catatonic schizophrenia was made according to the criteria set by ICD-10. Features of echolalia, echopraxia, negativism, waxy flexibility, mitgahen/mitmachen or ambitendency were not evident.",
+    "The patient was started orally on both, olanzapine (10 mg a day) and lorazepam (1 mg twice a day). The response of the patient was measured clinically and the psychometric tools PANSS and BPRS were also used. He showed a quicker response to treatment with the maintenance of eye contact on the second day of treatment and started giving short answers to questions on the fifth post-admission day. Level of self-care was also relatively better than his brother at the time of discharge.",
+    "Investigations",
+    "Patient A and Patient B were biological brothers. On examination, their vital signs were within normal parameters. Neurological examination was grossly normal in both. To rule out any organic brain disease, hypothyroidism, or Wilson's disease, magnetic resonance imaging (MRI) brain full study, thyroid profile, serum ceruloplasmin levels, 24-hour urinary copper, and slit lamp examination for the detection of Kayser-Fleischer rings were done. All investigations were unremarkable.",
+    "Both the patients did not have any history of convulsions, head injury, a high-grade fever, dog bite, history of tuberculosis (TB) or TB contact nor any other features suggesting organicity. There was no history of substance use. The only identified psychosocial stressor was the intra-personal issues within the family. The physically and verbally abusive behavior of their elder brother led to highly expressed emotions in the family and disturbed the overall family dynamics. The pre-morbid functionality of both the patients was satisfactory and there was no apparent stress factor at work."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Schizophrenia"
+    ],
+    "icd10": [
+      "F20"
+    ],
+    "stated": "schizophrenia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

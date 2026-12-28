@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9732912",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9732912/",
+    "title": "Cervical Tuberculous Lymphadenitis.",
+    "authors": [
+      "Lemus LF",
+      "Revelo E"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.31282",
+    "pmid": "36514622",
+    "pmcid": "PMC9732912"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Lemus LF, Revelo E. Cervical Tuberculous Lymphadenitis. Cureus. 2022. doi:10.7759/cureus.31282. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 46-year-old female from El Salvador presented to the emergency department of San Rafael National Hospital with a history of non-painful swelling in the right side of the neck that had been gradually increasing in size for the past four months. There was no history of fever, night sweats, respiratory symptoms, gastrointestinal symptoms, or weight loss. The patient had no significant past medical or surgical history and there was no family history of cancer and no contact with patients with tuberculosis. At the time the mass measured around 5x5 cm smooth to palpation, painless, not fixed to tissue with no local signs of inflammation. Ultrasound of the neck showed multiple infiltrative adenopathies with loss of morphology measuring between 9.0 mm to 32.0 mm. The patient underwent a biopsy which showed chronic granulomatous inflammation with an accumulation of epithelioid macrophages, areas of fibrosis with no necrosis or microorganisms. Sputum testing with Ziehl-Neelsen stain for Mycobacterium tuberculosis was negative at the time. A chest X-ray (Figure 1) and CT scan of the neck (Figure 2) were done.",
+    "The patient was discharged with conservative treatment and follow-up.",
+    "The patient at follow-up came back two months later with persistence of swelling and a gradual increase in its size. Basic laboratory tests (CBC, urinalysis) were within normal ranges. HIV testing and VDRL were negative. A Mantoux skin test was not done. Physical examination of the neck showed a right painless mobile cervical mass with smooth consistency with no signs of inflammation measuring approximately 10x10 cm (Figure 3).",
+    "There were no cutaneous lesions, and no peripheral lymphadenopathy (inguinal, supraclavicular, axillary, popliteal), and the rest of the physical examination was normal. She underwent a biopsy which showed diffuse inflammatory infiltration with an accumulation of epithelioid macrophages and features of caseous necrosis."
+  ],
+  "reveal": [
+    "Diagnosis of primary tuberculous lymphadenitis was made and 2HRZE + 4HR regimen based on our local guidelines for the management of tuberculosis was started."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Lymphadenitis"
+    ],
+    "icd10": [
+      "L04"
+    ],
+    "stated": "lymphadenitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

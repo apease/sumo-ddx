@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9590627",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9590627/",
+    "title": "Delirium After Pregabalin Withdrawal.",
+    "authors": [
+      "Çalışkan AM",
+      "İnanlı İ",
+      "Çalışkan S",
+      "Eren İ"
+    ],
+    "journal": "Alpha psychiatry",
+    "year": 2021,
+    "doi": "10.5455/apd.117770",
+    "pmid": "36425938",
+    "pmcid": "PMC9590627"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Çalışkan AM, İnanlı İ, Çalışkan S et al. Delirium After Pregabalin Withdrawal. Alpha psychiatry. 2021. doi:10.5455/apd.117770. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 68-year-old female with no significant personal or family history of psychiatric illness was brought to the emergency room with psychotic symptoms. The symptoms included a fluctuating course of drowsiness; confusion; disorientation as to time, person, and place; alternating consciousness; and severe visual hallucinations. Notably, 3 days before being seen in the emergency room, the patient abruptly decided to terminate her pregabalin therapy without seeking medical consultation. She had been prescribed 75 mg of pregabalin for fibromyalgia a year before, and the dosage gradually increased to 300 mg. The patient’s family reports that after discontinuing pregabalin, she exhibited erratic behavior, increased confusion, disrupted sleep-wake cycle, and decreased appetite. The patient was anxious and had pressured speech.",
+    "The patient was uncooperative during her clinical examination. She exhibited disorientation to time, person, and place and impaired attention and concentration. Results of evaluations, including complete blood count, liver function tests, serum electrolytes, blood sugar, thyroid function tests, kidney function tests, urine analysis, and electrocardiography were within normal limits. She had no fever. A computerized tomography scan of the brain and electroencephalography revealed no remarkable findings."
+  ],
+  "reveal": [
+    "Delirium was diagnosed following the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition. Of note, 1 mg/d of haloperidol was started in 2 divided doses. The patient’s delirium improved considerably within 24 hours. Her symptoms improved and the delirium resolved within 48 hours, but she could not remember what had happened in the previous 3 days. The patient was discharged 3 days after appearing in the emergency room. Written consent was obtained from the patient."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Delirium"
+    ],
+    "icd10": [
+      "F05"
+    ],
+    "stated": "delirium",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4211224",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4211224/",
+    "title": "Oral Crohn's disease.",
+    "authors": [
+      "Padmavathi B",
+      "Sharma S",
+      "Astekar M",
+      "Rajan Y",
+      "Sowmya G"
+    ],
+    "journal": "Journal of oral and maxillofacial pathology : JOMFP",
+    "year": 2014,
+    "doi": "10.4103/0973-029X.141369",
+    "pmid": "25364165",
+    "pmcid": "PMC4211224"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Padmavathi B, Sharma S, Astekar M et al. Oral Crohn's disease. Journal of oral and maxillofacial pathology : JOMFP. 2014. doi:10.4103/0973-029X.141369. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 34-year-old male patient reported with swelling of face. The facial swelling was first noticed 13 years ago, which gradually increased in size followed by swelling of upper and lower lip. A physician had prescribed drugs, not known to the patient, which aggravated the swelling. Patient had discontinued the medication and did not report to the physician. The swelling gradually reduced without treatment but did not disappear completely. The patient avoided tamarind and raw mangoes as it seemed to aggravate the swelling. However, the swelling had started to increase in size over last six months. Medical history was non-contributory except for a six month-history of occasional constipation.",
+    "Clinical examination revealed diffuse swelling of lower third of face and gross enlargement of upper and lower lips [Figure 1]. The swelling was diffuse, non-tender and without bruit or pulsation. Angular cheilitis and spreading erythema were present near the right corner of mouth. Lymph node examination was unremarkable. On intraoral examination, multiple hyperplastic, swollen mucosal folds forming Cobble stone appearance in relation to right and left buccal mucosa was present [Figure 2], with generalized bead like gingival hyperplasia on the labial and buccal aspects [Figure 3] and palatal hyperplasia involving the rugae area were prominent [Figure 4]."
+  ],
+  "reveal": [
+    "Considering patients history and clinical examination, the clinical differential diagnoses included Crohn's disease, sarcoidosis and orofacial granulomatosis (OFG).",
+    "Hematological investigations revealed raised erythrocyte sedimentation rate ((ESR) 25 mm in 1st hour). Chest radiograph did not reveal anything significant. Incisional biopsy in relation to right and left buccal mucosa revealed oedematous superficial lamina propria with dilated lymphatic vessels. Lymphocytes were scattered diffusely and in clusters along with fibrous scattered aggregates of non-caseating granuloma [Figure 5]. The hematoxylin and eosin stained photomicrograph showing a parakeratinized stratified squamous epithelium along with the underlying granuloma formation under scanner view (5a) and low power view (5b and c). High power view shows scattered aggregates of non-caseating granuloma (5d and e), which are typically small consisting of macrophages, epitheloid cells surrounded by scattered lymphocytes and plasma cells (5f) suggestive of the granulomatous lesion.",
+    "Colonoscopy advised in consult with a gastroenterologist revealed scattered areas of inflammation and erythema involving cecum and ascending colon [Figure 6] Further, multiple areas were biopsied which revealed numerous chronic inflammatory cells like lymphocytes and plasma cells indicating colitis."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "CrohnsDisease"
+    ],
+    "icd10": [
+      "K50"
+    ],
+    "stated": "crohn's disease",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

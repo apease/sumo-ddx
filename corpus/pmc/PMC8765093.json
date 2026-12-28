@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8765093",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8765093/",
+    "title": "Disseminated Intravascular Coagulation Due to Drinking Tonic Water.",
+    "authors": [
+      "Menakuru SR",
+      "Priscu A",
+      "Salih A",
+      "Dhillon V"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.20512",
+    "pmid": "35070549",
+    "pmcid": "PMC8765093"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Menakuru SR, Priscu A, Salih A et al. Disseminated Intravascular Coagulation Due to Drinking Tonic Water. Cureus. 2021. doi:10.7759/cureus.20512. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 35-year-old male with no prior medical history presented to the emergency department with fatigue, palpitations, bright red blood per rectum, and one episode of hematemesis. Symptoms started overtly about five hours before the presentation, and he was unable to pinpoint what was causing his symptoms. He had no history of trauma, change in medication, and said that he did not change his diet. He said that he occasionally drinks alcohol but has no history of smoking or using illicit drugs. There was also no family history of any hematological disease. On further investigation after calling his wife, it was found that he had been suffering from leg cramps at night and therefore a friend told him that he should drink tonic water. It was made apparent that the patient had been drinking tonic water containing quinine in lieu of water for the past ten days. Examination of the patient revealed a lethargic and hypoxic appearing middle-aged man in mild distress, with a heart rate of 125 beats/min, blood pressure was 110/76 mmHg, respiratory rate of 30/min, and a temperature of 38.3 degrees Celsius. His blood glucose was elevated to 255 mg/dL. He had diffuse abdominal tenderness without rebound tenderness or hepatosplenomegaly, and the rest of the examination was normal."
+  ],
+  "reveal": [
+    "He was subsequently admitted to the Intensive Care Unit after his labs pointed to a picture of disseminated intravascular coagulation. His symptoms worsened over the next three days before he showed improvement.",
+    "Investigations",
+    "Complete blood count with differential, complete metabolic panel, prothrombin time, activated partial thromboplastin time, international normalized ratio, D-dimer, and fibrinogen were ordered (Table 1). An electrocardiogram showed sinus tachycardia but was otherwise normal (Figure 1). The urine toxicology screen was negative, as were a chest x-ray, blood, and urine cultures. His urinalysis showed RBC and hemoglobin in his urine. A peripheral blood smear was routine, and a direct globulin test was positive along with positive quinine-induced platelet autoantibodies, which came back positive two weeks later.",
+    "Differential diagnosis",
+    "The primary differential diagnosis were those that caused bleeding, hypercoagulability, thrombocytopenia. We ruled out hemolytic uremic syndrome (HUS), thrombotic thrombocytopenic purpura (TTP), sepsis, induction by drugs or herbal supplements, neoplastic conditions, and autoimmune diseases such as SLE. HUS and TTP were ruled out due to increased PT and aPTT, and no other symptoms were consistent with both conditions. Sepsis was initially the diagnosis made, and the patient was started on empiric vancomycin and piperacillin-tazobactam for broad-spectrum coverage but was later ruled out as none of the investigations pointed to a septic picture. His ANA was negative, and lupus anticoagulant was not detected, and he did not have any hematologic cancer as confirmed by the blood smear. He had no history of neoplastic conditions or family history of bleeding disorders. Since the patient was not taking any medications and tonic water containing quinine was the only change, it was concluded that the tonic water was the cause of his disseminated intravascular coagulation, which was then confirmed by the quinine induced autoantibody test.",
+    "Treatment",
+    "The patient was admitted to the intensive care unit and was promptly treated with two rounds of blood transfusions with packed red cells, given his hemoglobin was 6 g/dL. Repeat hemoglobin the next day was 7.5 g/dL, and he was given one more unit of packed red cells. He was otherwise treated conservatively with supportive care with his hemoglobin, platelet count, coagulation profile, basic metabolic panel, and electrolytes monitored daily. Tonic water was immediately stopped, and he was educated about the side-effect profile of quinine. He responded well after the first day to intravenous fluids and electrolyte placement. Broad-spectrum antibiotics were stopped after negative blood and urine cultures came back. His coagulation profile, hemoglobin, and platelets normalized after six days. He followed up with the hematologic clinic five days after discharge and again in four weeks, and both times his labs were within his normal limits (Table 1)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "DisseminatedIntravascularCoagulation"
+    ],
+    "icd10": [
+      "D65"
+    ],
+    "stated": "disseminated intravascular coagulation",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

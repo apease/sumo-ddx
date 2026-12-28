@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6592468",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6592468/",
+    "title": "Large Coronary Arteries Mean No Chance of a Heart Attack, Right? An Acute Myocardial Infarction in the Setting of Holding Anticoagulation for a Routine Colonoscopy.",
+    "authors": [
+      "Brewster N",
+      "Nesfeder J",
+      "Murphy R",
+      "Holahan B",
+      "Sabzwari SRA"
+    ],
+    "journal": "Cureus",
+    "year": 2019,
+    "doi": "10.7759/cureus.4544",
+    "pmid": "31263651",
+    "pmcid": "PMC6592468"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Brewster N, Nesfeder J, Murphy R et al. Large Coronary Arteries Mean No Chance of a Heart Attack, Right? An Acute Myocardial Infarction in the Setting of Holding Anticoagulation for a Routine Colonoscopy. Cureus. 2019. doi:10.7759/cureus.4544. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 63-year-old male presented to the hospital with chest pain."
+  ],
+  "reveal": [
+    "His extensive cardiac history included multiple myocardial infarctions, severe triple vessel CAE, and recently a thrombus occluding flow through the second obtuse marginal artery. Due to the thrombus, he was initiated on warfarin to supplement the clopidogrel he was already taking.",
+    "Preceding this hospitalization, the patient underwent a colonoscopy prior to which he discontinued his warfarin while being bridged with enoxaparin prior to the procedure. He had no complications up to and throughout the colonoscopy. As instructed, he resumed his warfarin but was not bridged post procedure. The following day, he developed chest pain radiating to his neck, diaphoresis, and dyspnea similar in presentation to his past myocardial infarctions. He arrived at the emergency department with no ST changes on electrocardiogram and was admitted to the hospital with a diagnosis of NSTEMI with a troponin peaking at 14.80 ng/mL. His INR was also subtherapeutic at 1.1. The patient was administered aspirin and clopidogrel and started on a heparin drip. Left heart catheterization showed severely ectatic vessels with a patent prior right coronary artery stent (Figures 1-2). There was no evidence of acute coronary occlusion. With medical management, the patient became chest pain and dyspnea free.",
+    "Due to the NSTEMI with transient chest pain and no new obstructive coronary artery disease, the patient was thought to have experienced a thromboembolic event involving the coronaries. He was restarted on warfarin while being bridged with enoxaparin injections until his INR was again therapeutic. There were no further events of chest pain, and resolution of troponin levels was seen."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MyocardialInfarction"
+    ],
+    "icd10": [
+      "I21"
+    ],
+    "stated": "myocardial infarction",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

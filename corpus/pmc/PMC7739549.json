@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7739549",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7739549/",
+    "title": "Migraine or Acute Angle Closure?",
+    "authors": [
+      "Stan C",
+      "Stan C",
+      "Rednik AM"
+    ],
+    "journal": "Romanian journal of ophthalmology",
+    "year": 2020,
+    "doi": null,
+    "pmid": "33367167",
+    "pmcid": "PMC7739549"
+  },
+  "license": {
+    "spdx": "CC-BY-2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0/",
+    "attribution": "Stan C, Stan C, Rednik AM. Migraine or Acute Angle Closure?. Romanian journal of ophthalmology. 2020. Licensed under CC-BY-2.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "We examined several cases with the ”refferal diagnosis” of acute angle closure attack."
+  ],
+  "reveal": [
+    "1. 16-year-old male with positive brilliant scotomas that occured three times in one month with the duration of 5-6 minutes, followed by unilateral migraine; no trigger was found; no other diseases.",
+    "2. 66-year-old female, one episode of blurred vision with ”moving lights in one eye” followed by ipsilateral migraine; the episode repeated after 6 months; no visual simptoms between the episodes and no known trigger event.",
+    "3. 44-year-old female, one episode of blurred vision, with ”moving lights in one eye” followed by ipsilateral migraine.",
+    "4. 23-year-old female, one episode of ”zig-zag brilliant thick line” followed by ”patches of visual loss” and unilateral ”horrible migraine”."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Migraine"
+    ],
+    "icd10": [
+      "G43"
+    ],
+    "stated": "migraine",
+    "mesh_major": [
+      "Anterior Chamber",
+      "Glaucoma, Angle-Closure",
+      "Migraine with Aura"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

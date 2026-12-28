@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8859512",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8859512/",
+    "title": "The challenge of differentiating tuberculous meningitis from bacterial meningitis.",
+    "authors": [
+      "Kurihara M",
+      "Kuroki T",
+      "Nomura Y",
+      "Katsube O",
+      "Umetsu T",
+      "Numao T",
+      "Shimizu T",
+      "Sugiyama K"
+    ],
+    "journal": "Respirology case reports",
+    "year": 2022,
+    "doi": "10.1002/rcr2.910",
+    "pmid": "35371494",
+    "pmcid": "PMC8859512"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kurihara M, Kuroki T, Nomura Y et al. The challenge of differentiating tuberculous meningitis from bacterial meningitis. Respirology case reports. 2022. doi:10.1002/rcr2.910. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 83‐year‐old woman presented to a local hospital with fever, general malaise and loss of appetite of 20 days' duration (starting at day −40). On presentation, her Japan Coma Scale (JCS) and Glasgow Coma Scale (GCS) scores were II‐10 and E3V4M5, respectively. Investigations revealed an increased cell count and elevated glucose level in cerebrospinal fluid (CSF)."
+  ],
+  "reveal": [
+    "She was started on 0.5 g imipenem + cilastatin every 8 h as antimicrobial medication for bacterial meningitis, but her level of consciousness deteriorated further. She was transferred to another hospital on day −7 when abdominal contrast computed tomography (CT) raised suspicion for cholecystitis. At that time, her consciousness was stable (JCS II‐10, GCS 12). Cholecystitis was excluded at that hospital. However, because there was no improvement in consciousness, she was transferred to the third hospital, Dokkyo Medical University Hospital, on day −2. By that time, her consciousness level had deteriorated further (JCS II‐30, GCS E2V2M4). Chest CT showed miliary granulation, sputum was positive for mycobacteria and a high level of adenosine deaminase (ADA) was detected in CSF. Polymerase chain reaction (PCR) test for tuberculosis was positive, so she was transferred to the fourth hospital, the National Hospital Organization Utsunomiya Hospital, to start treatment for tuberculosis (day 0).",
+    "On admission, she had a JCS score of III‐100 and a GCS score of E1V2M4. Her body mass index was low at 16.6 (height 145.0 cm, weight 34.9 kg). She had a respiratory rate of 16/min and the temperature was 36.5°C. On physical examination, there was no light reflex in her right eye and her right pupil was dilated. There were no other noteworthy findings.",
+    "Laboratory investigations revealed elevated hepatobiliary enzymes (aspartate transaminase 24 IU/L, alanine transaminase 27 IU/L, total bilirubin 2.4 mg/dl, lactate dehydrogenase 298 IU/L, gamma‐glutamyl transpeptidase 93 IU/L, alkaline phosphatase 300 IU/L), hyponatremia (128 mEq/L), hypokalaemia (2.9 mEq/L) and a mild inflammatory response (white blood cells 7500/μl, C‐reactive protein 0.8 mg/dl). There was laboratory evidence of poor nutrition (total protein 5.5 g/dl, albumin 2.8 g/dl). T‐SPOT® test (interferon‐gamma release assay, Oxford Immunotec, UK) was positive. Mycobacterium culture was positive on day 2. CSF analysis revealed increased cell count, increased protein and elevated ADA level. Mycobacterium culture and tuberculosis‐PCR tests of CSF were positive.",
+    "In terms of imaging findings, magnetic resonance imaging of the head had been unremarkable at the first hospital. Chest CT had shown a random haematogenous distribution of granular shadows on day −2 at the third hospital (Figure 1) and chest x‐ray showed diffuse granular shadowing in the lungs on day 0 (Figure 2).",
+    "From day 0, we administered corticosteroids and anti‐tuberculosis drugs (rifampicin 450 mg/day, isoniazid 300 mg/day, ethambutol 500 mg/day and pyrazinamide 1.5 g/day). We started corticosteroids at 0.4 g/kg/day with a plan to taper the dosage over time. Mycobacterium sputum smear and culture were negative on day 91, but her consciousness level did not recover and gradually declined to a JCS score of III‐300 and GCS score of E1V1M1. She was transferred to a sanatorium on day 113 and died on day 178 after developing repeated opportunistic infections."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "BacterialMeningitis"
+    ],
+    "icd10": [
+      "G00"
+    ],
+    "stated": "bacterial meningitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

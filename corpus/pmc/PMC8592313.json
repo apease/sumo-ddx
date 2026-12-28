@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8592313",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8592313/",
+    "title": "Stroke Secondary to Iron Deficiency Anemia: A Case Report.",
+    "authors": [
+      "Kandinata NN",
+      "Breehl L",
+      "Chhetri B",
+      "Paudel S"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.19526",
+    "pmid": "34804746",
+    "pmcid": "PMC8592313"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Kandinata NN, Breehl L, Chhetri B et al. Stroke Secondary to Iron Deficiency Anemia: A Case Report. Cureus. 2021. doi:10.7759/cureus.19526. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 34-year-old female with no significant past medical history other than tobacco smoking presented to the emergency department after she began to have trouble speaking and right arm weakness that started the day before. She denied significant alcohol use or any illicit drug use. She had no family history of hypercoagulability, blood disorders, or stroke.",
+    "Initial physical examination showed a right facial droop without ocular involvement. She had a focal strength deficit of her right wrist and hand, with hyperactive right brachioradialis tendon reflex. She was alert and oriented x3. All other neurologic examinations were within normal limits.",
+    "Laboratory analysis was significant for a hemoglobin of 9.1 g/dL, a hematocrit of 31.3%, an MCH of 19.6 pg, and an MCV of 66.9 fL.",
+    "Computed tomography (CT) of the head without contrast showed a hypodensity within the left frontal and parietal lobes. Computed tomography angiography (CTA) of the head showed no abnormal stenosis or occlusion. Magnetic resonance imaging (MRI) of the head, as seen in Figure 1, revealed multifocal infarcts.",
+    "Transthoracic echocardiogram (TTE) with bubble study showed an ejection fraction greater than 55%, mildly enlarged left atrium, trace mitral regurgitation, mild-moderate tricuspid regurgitation, and no patent foramen ovale (PFO). Transesophageal echocardiogram (TEE) showed no left atrial appendage thrombus, PFO, or atrial septal defect (ASD). Electroencephalogram (EEG) testing showed normal awake and sleep data and was otherwise unremarkable.",
+    "Hypercoagulability workup included diluted Russell viper venom time (dRVVT), prothrombin mutation, factor V level, lupus anticoagulant, protein C, and protein S free and total. Protein S total and free levels were slightly decreased at 57% and 46%, respectively. Autoimmune workup, including antichromatin antibody; cardiolipin immunoglobulin A (IgA), immunoglobulin G (IgG), and immunoglobulin M (IgM); anti-ribonuclear protein (RNP) antibodies, anti-Smith (anti-Sm) antibodies, anti-double-stranded deoxyribonucleic acid (anti-dsDNA), anti-scleroderma-70 (anti-Scl 70) antibody, Sjogren's antibodies A and B (anti-SSA and anti-SSB, respectively), anti-Jo-1, anti-centromere, and rheumatoid factor antibodies, was also completed, which were all negative. Prothrombin time (PT), partial prothrombin time (PTT), international normalized ratio (INR), glycated hemoglobin (HbA1c), lipid panel, and thyroid studies were also performed and found to be within normal limits. Urine toxicology screen was negative. There were no arrhythmias noted on telemetry throughout her five-day hospital course.",
+    "Anemia studies were significant for iron of 10 ug/dL, ferritin of 3.2 ng/mL, 3% iron saturation, and total iron-binding capacity (TIBC) of 338 ug/dL. Erythrocyte sedimentation rate and C-reactive protein were unknown.",
+    "On further history, it was found that she has been having issues with menorrhagia. The patient’s hemoglobin continued to drop from 9.1 g/dL on admission to 8.6 g/dL and then to 8.3 g/dL. She received multiple doses of intravenous iron during admission for treatment, and her condition continued to improve every day. Her hospital course was unremarkable, except for one episode of hypotension that resolved itself.",
+    "Although one could argue that she could have protein S deficiency causing stroke, her decreased levels were not significant. It likely decreased due to an acute phase reaction, as studies have shown that there is a very rare incidence of arterial stroke secondary to protein S deficiency, especially in the younger patient population under 45 years of age ."
+  ],
+  "reveal": [
+    "Due to the lack of other explanation for her multifocal acute infarcts, we conclude that this embolic stroke of undetermined cause (ESUS) was likely actually caused by iron deficiency anemia secondary to menorrhagia, as she was undergoing menses at the time she presented."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "IronDeficiencyAnemia"
+    ],
+    "icd10": [
+      "D50"
+    ],
+    "stated": "iron deficiency anemia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9481196",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9481196/",
+    "title": "A Primary Extracutaneous Presentation of Merkel Cell Carcinoma.",
+    "authors": [
+      "Dalal H",
+      "Iqbal A",
+      "Rani P",
+      "Saaed J",
+      "Berenzon D"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.28088",
+    "pmid": "36134061",
+    "pmcid": "PMC9481196"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Dalal H, Iqbal A, Rani P et al. A Primary Extracutaneous Presentation of Merkel Cell Carcinoma. Cureus. 2022. doi:10.7759/cureus.28088. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Our patient is an 83-year-old female, ex-smoker, with a medical history of hypertension, hyperlipidemia, and type II diabetes who presented to the emergency department with a one-week history of shortness of breath and orthopnea. One week prior to presentation, she was treated for community-acquired pneumonia with antibiotics at another facility and was subsequently discharged. However, due to further worsening shortness of breath, she was sent to our institution for evaluation. The patient reported weight loss and decreased appetite over the last few months, but no associated symptoms of night sweats or chills were reported. On presentation, she was afebrile and hemodynamically stable but hypoxic with oxygen saturations in the high 80s requiring supplemental oxygen. Chest X-ray was remarkable for left pleural effusion; subsequently, chest/abdomen/pelvis CTA revealed a large hilar mass along with left pleural effusion, pleural nodularity, liver hypodensities, and surrounding lymphadenopathy (Figures 1-3). The patient underwent ultrasound-guided thoracentesis with the removal of 2 L strawberry to cranberry color fluid. Pleural fluid analysis was positive for RBCs and elevated protein. After thoracocentesis, she continued to be hypoxic, and a repeat chest X-ray showed reaccumulating pleural fluid. Hence, she underwent IR-guided pleural catheter placement. A liver biopsy was performed for a definitive diagnosis."
+  ],
+  "reveal": [
+    "Pleural fluid pathology came back positive for epithelial neoplasm with neuroendocrine features suspicious for Merkel cell carcinoma. The immunohistochemical stains performed on the cell block section were positive for CAM5.2, cytokeratin (CK) AE1/3, cytokeratin 20 (Figure 4), synaptophysin (Figure 5), and CD56 (Figure 6) in tumor cells and negative for cytokeratin 7, thyroid transcription factor-1 (TTF-1), CD45, and chromogranin and show an estimated Ki-67 proliferative index of 20%. The right lobe liver mass biopsy was positive for neuroendocrine cells as well, favoring Merkel cell carcinoma. Immunohistochemical stains were positive for cytokeratin AE1/3 and cytokeratin 20 (Figure 7), with a Ki-67 proliferative index of 70%-80% in tumor cells.",
+    "Due to the highly aggressive nature of the disease and the patient’s extremely poor performance status, she was not deemed to be a candidate for chemotherapy or immunotherapy. After an extensive conversation with the patient and her family, it was decided to focus on comfort care. The patient was transitioned to inpatient hospice and passed two days later."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MerkelCellCarcinoma"
+    ],
+    "icd10": [
+      "C4A"
+    ],
+    "stated": "merkel cell carcinoma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

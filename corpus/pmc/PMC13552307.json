@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC13552307",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13552307/",
+    "title": "Delayed diagnosis and genetic testing in spinal muscular atrophy: a case series.",
+    "authors": [
+      "Guo X",
+      "Luo Y",
+      "Li M",
+      "Li C",
+      "Chang Z",
+      "Zhu S",
+      "Wang Q",
+      "Huang Y"
+    ],
+    "journal": "Annals of medicine",
+    "year": 2026,
+    "doi": "10.1080/07853890.2026.2728198",
+    "pmid": "42701876",
+    "pmcid": "PMC13552307"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Guo X, Luo Y, Li M et al. Delayed diagnosis and genetic testing in spinal muscular atrophy: a case series. Annals of medicine. 2026. doi:10.1080/07853890.2026.2728198. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "This study was approved by the Ethics Committee of Zhujiang Hospital, Southern Medical University, Guangzhou, China (2026-KY-061-01) and was conducted in accordance with the Declaration of Helsinki. Written informed consents for publication of the clinical data were obtained from all individuals.",
+    "The first case involved a 21-year-old man. When the patient was approximately one year old, his family found that his motor development was delayed compared with that of his peers. He could not walk and had difficulty completing movements, such as lifting, stretching and holding of both upper limbs. He was able to sit independently. When he was 6 years old, he first visited the hospital. A genetic test (PCR-melting curve analysis) was conducted in 2009, and the results revealed a homozygous deletion of exons 7 and 8 of the SMN1 gene. He was subsequently diagnosed with SMA type II and was given symptomatic treatment. As the disease progressed, limb weakness gradually worsened. At the age of 20, he experienced difficulty chewing, occasional choking, dysphagia, and weight loss in 2023. Therefore, he visited the hospital for further treatment and underwent lumbar punctures and was intrathecally administered 12 mg of nusinersen sodium injection for four doses. The patient’s cousin experienced a similar disease.",
+    "At the age of 21, he was admitted to our hospital in 2024. Our physical examinations revealed that the patient was unable to stand independently and was sitting in a chair; his upper arms could not be raised upward, and his lower limbs could not move independently. In addition, his tongue muscles, bilateral trapezius muscles, masseter muscles, upper limb muscles, and lower limb muscles were atrophied. Given the convenience and compliance of treatment the patient received risdiplam, which was approved to treat SMA in China in 2021.",
+    "Case 2 involved a 26-year-old man. When the patient was 15 years old, he found for the first time that his leg motor function was worse than that of his peers. At that time, he had difficulty squatting, and his upper limbs exhibited postural and behavioral tremors. At the age of 20, he experienced muscle atrophy primarily affected the bilateral thigh muscles."
+  ],
+  "reveal": [
+    "So he visited the hospital and was diagnosed with type 3 spinal muscular atrophy after genetic testing (PCR-melting curve analysis) in 2019, which revealed deletions of exons 7 and 8 of the SMN1 gene. He denied any family history of hereditary muscular disorders. The patient previously had a pituitary tumor. By 2024, the patient had undergone lumbar punctures and was intrathecally administered 12 mg of nusinersen sodium for a total of eight doses.",
+    "To continue treatment, the patient was admitted to our hospital in 2024. On physical examination, he had limb weakness and could not stand up independently after squatting. In addition, his bilateral trapezius muscles, sternocleidomastoid muscles, upper limb muscles and lower limb muscles all exhibited muscular atrophy. During this hospitalization in 2024, considering the convenience and compliance of treatment, the patient was treated with risdiplam, a specific anti-SMA drug.",
+    "Case 3 involved a 40-year-old man. At the age of 15, the patient complained of lower limb weakness, and he was prone to falling and experienced fatigue in his legs after exercising. He had no family history of hereditary muscle weakness and denied any other past medical history. During the disease, the patient experienced muscle atrophy in the proximal extremities that progressively worsened and pseudohypertrophy in the gastrocnemius muscle. At age 20, he sought treatment at a hospital in 2004. A muscle biopsy revealed muscle fiber hypertrophy, resulting in a diagnosis of Duchenne muscular dystrophy. There was no effective treatment at that time, so the patient did not receive any treatment.",
+    "At age 40, the patient was admitted to our hospital for further evaluation in 2024. He had limb weakness, with slightly decreased strength in the upper limbs and markedly decreased strength in the lower limbs (Figure 1). The patient remains capable of slow walking and can perform some activities of daily living. On physical examination, cranial nerve function and sensory functions were intact and cerebellar signs and Gower’s signs were absent. Laboratory tests revealed mildly elevated creatine kinase levels. A nerve conduction study (NCS) revealed a reduced compound muscle action potential (CMAP) in the right tibial nerve, and needle electromyography demonstrated neurogenic damage (Figure 2). A muscle biopsy of the gastrocnemius muscle was performed and revealed neurogenic skeletal muscle damage. In addition, genetic testing (PCR-melting curve analysis) revealed a deletion of exon 7 in the SMN1 gene and three copies of the SMN2 gene (Figure 3(A)), confirming the diagnosis of SMA. With the patient’s consent and considering the convenience and compliance of treatment, he was treated with risdiplam.",
+    "Case 4 involed a 26-year-old woman. At the age of 6, her lower limb weakness started, and the motor function of both legs gradually decreased. She was unable to participate in sports. Neither family members nor patients take this symptom seriously. During the disease process, the patient had not received any treatment, but she was still able to walk slowly and perform some daily activities. In her family, her two brothers and one sister (referred to as case 5) all exhibited similar symptoms (Figure 4). At age 26, she underwent a genetic test (PCR-melting curve analysis), which revealed a deletion of exon 7 in the SMN1 gene and four copies of exons 7 and 8 in the SMN2 gene (Figure 3(B)), and was diagnosed with SMA type III.",
+    "For further treatment, both the patient and her sister (case 5) were admitted to our hospital in 2025. Physical examination revealed that patient’s bilateral lower limb muscles exhibited muscular atrophy. However, she was able to walk slowly. Following the patient’s consent and considering treatment convenience and adherence, risdiplam was administered. Additionally, the two brothers declined participation, citing the prohibitive distance from the research center and financial constraints as the main reasons.",
+    "Case 5 involved a 23-year-old woman. When she was 3 years old, her lower limb weakness started, the motor function of both legs gradually decreased. Furthermore, the weakness of her lower limbs gradually worsened. Neither family members nor patients take this symptom seriously. At the age of 5, she could not stand or walk independently. Two of her brothers and one sister (case 4) exhibited similar symptoms. The patient had not received any treatment. After the initial evaluation, the patient was admitted to our hospital for additional treatment in 2025. A genetic test (PCR-melting curve analysis) revealed a deletion of exon 7 in the SMN1 gene and four copies of exons 7 and 8 in the SMN2 gene (Figure 3(C)). Thus, she was diagnosed with type III SMA at age 23. Physical examination revealed that patient’s bilateral lower limb muscles exhibited muscular atrophy. The patients could only sit independently and could not stand alone. The results of needle electromyography suggested the presence of neurogenic damage. With the patient’s consent and considering the convenience and compliance of treatment she was treated with risdiplam."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SpinalMuscularAtrophy"
+    ],
+    "icd10": [
+      "G12"
+    ],
+    "stated": "spinal muscular atrophy",
+    "mesh_major": [
+      "Delayed Diagnosis",
+      "Genetic Testing",
+      "Muscular Atrophy, Spinal",
+      "Spinal Muscular Atrophies of Childhood"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

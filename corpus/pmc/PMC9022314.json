@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9022314",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9022314/",
+    "title": "Retinal vascular occlusion in pregnancy: three case reports and a review of the literature.",
+    "authors": [
+      "Jürgens L",
+      "Yaici R",
+      "Schnitzler CM",
+      "Fleitmann AK",
+      "Roth M",
+      "Schröder K",
+      "Guthoff R"
+    ],
+    "journal": "Journal of medical case reports",
+    "year": 2022,
+    "doi": "10.1186/s13256-022-03369-9",
+    "pmid": "35449024",
+    "pmcid": "PMC9022314"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Jürgens L, Yaici R, Schnitzler CM et al. Retinal vascular occlusion in pregnancy: three case reports and a review of the literature. Journal of medical case reports. 2022. doi:10.1186/s13256-022-03369-9. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 32-year-old Caucasian pregnant woman (week 19) with a 2-day history of a scotoma of her right eye presented with visual acuity (VA) of 5/200 (Snellen). The ophthalmological history was otherwise unremarkable."
+  ],
+  "reveal": [
+    "Fundoscopy revealed a cilioretinal artery occlusion (CLRAO) accompanied by a non-ischemic central retinal vein occlusion (CRVO). Initial OCT and fundus autofluorescence (Spectralis, Heidelberg Engineering) showed foveal involvement with edema of the inner retinal layers mainly of the superior macular area (Fig. 1A, B) and a swollen optic disc (Fig. 1C, D).",
+    "Within 2 days, VA recovered to normal (20/20) and remained stable during the entire follow-up. Within a week, the macular edema began to decrease (Fig. 1E, F) while the optic disc edema became more severe (Fig. 1G, H). The latter corresponded to fundoscopy examination showing a severe optic disc swelling and vascular tortuosities reflecting pre-stasis. OCTA (Spectralis, Heidelberg Engineering) was performed using manufacturer default slab definitions for superficial vascular plexus (SVP; ganglion cell layer—inner plexiform layer), intermediate capillary plexus (ICP; inner plexiform layer—inner nuclear layer), and deep capillary plexus (DCP; inner nuclear layer—outer plexiform layer) as described by Campbell et al. . OCTA demonstrated quite regular perfusion in the SVP, ICP, and DCP (Fig. 1I) despite difficulties in segmentation, thus indicating a reperfused CLRAO. The foveal avascular zone (FAZ) was slightly enlarged in the SVP.",
+    "At week 3 after the onset of symptoms, there was beginning atrophy of the inner retina resulting in a reduced volume of the superior part of the macula and a persistent, massive increase in optic disc volume. After 6 weeks, the atrophy of the macula progressed, and the optic disc edema began to resolve (Fig. 1J–N). At the last visit, after 6 months, the inner retina layers were severely atrophic and the superior half of the optic disc showed progressive atrophy (Fig. 1O–Q).",
+    "The patient was a nonsmoker and had no significant family history of hypercoagulable disorders. Extensive cardiovascular (including long-term electrocardiography and blood pressure measurement, transesophageal echocardiogram, extracranial and transcranial Doppler sonography), hemostaseological testing (protein C/S, antithrombin III, activated protein C resistance, anticardiolipin antibody, anti-β2-microglobulin-antibody, lupus anticoagulant, factor V Leiden mutation, prothrombin G20210A mutation, methylene tetrahydrofolate reductase mutation, platelet function testing, von Willebrand factor antigen and activity), and obstetric examination were unremarkable. Antiplatelet therapy (acetylsalicylic acid 100 mg orally) was initiated."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RetinalVascularOcclusion"
+    ],
+    "icd10": [
+      "H34"
+    ],
+    "stated": "retinal artery occlusion",
+    "mesh_major": [
+      "Foramen Ovale, Patent",
+      "Retinal Artery Occlusion",
+      "Retinal Diseases"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

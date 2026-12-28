@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-702",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 702",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 47-year-old female patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: tedious. Characterize your pain: sensitive. Characterize your pain: tugging. Characterize your pain: a cramp. Characterize your pain: a pulse. Characterize your pain: sharp. Characterize your pain: exhausting. Do you feel pain somewhere? cervical spine. Do you feel pain somewhere? flank(R). Do you feel pain somewhere? forehead. Do you feel pain somewhere? occiput. Do you feel pain somewhere? temple(R). Does the pain radiate to another location? nowhere. Do you have a fever (either felt or measured with a thermometer)? Where is the swelling located? nowhere. Have you been unintentionally losing weight or have you lost your appetite? Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ChagasDisease"
+    ],
+    "icd10": [
+      "B57"
+    ],
+    "stated": "Chagas",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Chagas', 1.0]]"
+  ]
+}

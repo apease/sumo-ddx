@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11439514",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11439514/",
+    "title": "Seborrheic Dermatitis Treatment Using a Standardized Medical Insurance-Approved Korean Medicine: a case report.",
+    "authors": [
+      "Pak Y",
+      "Shin S"
+    ],
+    "journal": "Journal of pharmacopuncture",
+    "year": 2024,
+    "doi": "10.3831/KPI.2024.27.3.264",
+    "pmid": "39350924",
+    "pmcid": "PMC11439514"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Pak Y, Shin S. Seborrheic Dermatitis Treatment Using a Standardized Medical Insurance-Approved Korean Medicine: a case report. Journal of pharmacopuncture. 2024. doi:10.3831/KPI.2024.27.3.264. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "The Hwangryunhaedok-tang tablet (HC) (Kyungbang Pharmaceutical Co., Ltd) one of the fifty-six standardized Korean herbal medicines covered by South Korea’s National Health Insurance, was administered to two patients. As shown in Fig. 1, the tablet was yellow-brown, oblong, and contained a mixture of concentrated extracts of specified herbs. Each tablet weighed 880 mg, and the recommended dose was two tablets (Table 1). Each dose was equivalent to 1.56 g of Gardenia, Scutellaria, Coptis, and Phellodendron in the form of dried aqueous extracts .",
+    "A 38-year-old female visited Kyunghee Yeonkyoung Korean Medicine Clinic on June 16, 2022. She started intense exercise and replaced her regular meals with chicken breast meat in April 2022. One week into this new routine, she began to experience heat and stinging sensation on her face."
+  ],
+  "reveal": [
+    "On April 18, 2022, she was diagnosed with seborrheic dermatitis. Despite using oral and topical corticosteroids, her condition persisted and did not improve.",
+    "On her first visit to our clinic, her initial ratings for heat sensation, stinging, and itching were visual analog scale (VAS) 9, VAS 4, and VAS 3, respectively. Also, the considerable redness of her skin caused significant psychological stress in social settings.",
+    "From June 16 to June 27, 2022, the patient took HC three times a day, 30 min after meals. This regimen led to a notable reduction in the severity of her symptoms, with her VAS scores for the sensation of heat, stinging, and itching decreasing to 4, 2, and 1, respectively. As shown in Fig. 2, a reduction in facial erythema was also observed.",
+    "As her condition improved, the HC dosa was reduced to twice daily from June 28 to July 4, 2022. However, she stopped taking HC for 3 weeks because of COVID-19. During this interruption, her skin symptoms remained stable and did not worsen.",
+    "After her COVID-19 symptoms completely disappeared, she resumed taking HC tablets twice a day from August 6, 2022. At the time of her follow-up visit on August 30, 2022, her skin heat sensation had reduced to VAS 1, with no further complaints of stinging or itching. In addition, there was a visible improvement in the redness of the skin lesions, leading to the conclusion of her treatment (Figs. 2, 3).",
+    "A 33-year-old male was presented for treatment on May 18, 2022, at Kyunghee Yeonkyoung Korean Medicine Clinic. His symptoms appeared in March 2022 following the topical application of a new moisturizing cream to his face, which led to sensations of heat and itching. On April 18, 2022, he was diagnosed with seborrheic dermatitis; however, even after 2 weeks of treatment with topical and oral corticosteroids, his condition showed no substantial improvement.",
+    "On his first visit, he reported sensations of heat, stinging, and itching on his skin, rated on a VAS score of 5, 6, and 4, respectively. His skin was visibly red and contained papules. From May 18 to June 17, 2022, he took HC thrice a day, 30 min after meals.",
+    "Following HC treatment, the self-reported VAS scores for the symptoms of heat, stinging, and itching decreased to 3, 2, and 2, respectively. However, no significant changes were observed in the visual appearance of the skin (Fig. 4). Unexpectedly, the patient experienced mild chills as a side effect, prompting a reduction in the HC dose to twice a day from June 18 to July 11, 2022.",
+    "Following dosage adjustment, the VAS scores of the patient’s heat sensation, itching, and stinging improved significantly to 1, 0, and 0, respectively, and as shown in Fig. 4, there was a notable improvement in the appearance of the skin. However, he continued to experience abnormal heat sensations during exercise. Consequently, from July 12 to August 2, 2022, he took HC occasionally, amounting to five additional doses whenever he experienced heat sensations. This tailored treatment approach led to a substantial improvement in his condition, allowing him to return to normal daily activities, thereby concluding the treatment."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SeborrheicDermatitis"
+    ],
+    "icd10": [
+      "L21"
+    ],
+    "stated": "seborrheic dermatitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

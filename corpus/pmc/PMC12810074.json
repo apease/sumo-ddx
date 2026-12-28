@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12810074",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12810074/",
+    "title": "Pediatric Bullous Impetigo: A Case Report and Literature Review.",
+    "authors": [
+      "Altaho N",
+      "AlQusaimi R"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.99351",
+    "pmid": "41552107",
+    "pmcid": "PMC12810074"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Altaho N, AlQusaimi R. Pediatric Bullous Impetigo: A Case Report and Literature Review. Cureus. 2025. doi:10.7759/cureus.99351. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A previously healthy two-year-old girl presented to the pediatric emergency department with a two-week history of gradually progressive flaccid, transparent bullae and superficial erosions with surrounding honey-colored crusts, predominantly involving the right lower limb and buttock. The lesions were severely pruritic and painful, accompanied by scattered erythematous papules (Figure 1). There was no mucosal involvement, lymphadenopathy, ocular or genital lesions, angioedema, or features of anaphylaxis. A focused blistering-disorder assessment was performed, and the Nikolsky sign was negative, supporting a localized process rather than a systemic exfoliative disorder. She did not report fever, fatigue, arthralgia, headache, gastrointestinal symptoms, or recent viral illness. Further history revealed that both of her siblings had similar but milder perioral lesions."
+  ],
+  "reveal": [
+    "One week after the lesion onset, she was evaluated at a primary care clinic and prescribed topical betamethasone, fusidic acid, and oral clarithromycin; however, the use of topical corticosteroids is generally not recommended in suspected impetigo, as they may mask infection progression or delay appropriate antimicrobial management. Despite full compliance, no clinical improvement was noted, prompting presentation to the emergency department. She was subsequently admitted for further evaluation and management.",
+    "Routine laboratory investigations-including complete blood count, erythrocyte sedimentation rate, C-reactive protein, renal function, and liver profile-were all within normal limits (Table 1). Methicillin-resistant S. aureus (MRSA) screening swabs from the groin, axilla, and nasal cavity, as well as a skin swab for culture and sensitivity, were negative (Table 2). Although cultures from intact bullae fluid are known to provide higher diagnostic yield in bullous impetigo, no intact bullae were available at the time of assessment, and thus, swab cultures were performed instead.",
+    "On admission, empiric therapy with intravenous cefazolin (250 mg per dose) was initiated, along with topical fusidic acid and emollients. Dermatology evaluation supported the clinical diagnosis of bullous impetigo, and the same treatment regimen was continued. Over the following days, the patient demonstrated progressive improvement, with a reduction in pruritus and crusting (Figure 2). After three days of inpatient therapy, she was discharged on oral cephalexin (250 mg) for one week in addition to continued topical fusidic acid and emollients."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Impetigo"
+    ],
+    "icd10": [
+      "L01"
+    ],
+    "stated": "impetigo",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

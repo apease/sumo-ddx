@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-887",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 887",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 19-year-old male patient.",
+    "Do you have swollen or painful lymph nodes? Have you had diarrhea or an increase in stool frequency? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: tedious. Characterize your pain: sensitive. Characterize your pain: tugging. Characterize your pain: a pulse. Do you feel pain somewhere? back of the neck. Do you feel pain somewhere? cervical spine. Do you feel pain somewhere? top of the head. Do you feel pain somewhere? forehead. Do you feel pain somewhere? temple(R). Does the pain radiate to another location? nowhere. Do you have a fever (either felt or measured with a thermometer)? Are you feeling nauseous or do you feel like vomiting? Where is the swelling located? nowhere. Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today? Have you traveled out of the country in the last 4 weeks? Central America."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ChagasDisease"
+    ],
+    "icd10": [
+      "B57"
+    ],
+    "stated": "Chagas",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['HIV (initial infection)', 0.5613197218446844], ['Chagas', 0.3890068827661121], ['Sarcoidosis', 0.04967339538920347]]"
+  ]
+}

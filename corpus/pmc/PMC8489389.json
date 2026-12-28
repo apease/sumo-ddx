@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8489389",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8489389/",
+    "title": "Hereditary hemochromatosis and JAK2-positive polycythemia vera.",
+    "authors": [
+      "Radwan A",
+      "Othman I"
+    ],
+    "journal": "Clinical case reports",
+    "year": 2021,
+    "doi": "10.1002/ccr3.4907",
+    "pmid": "34631089",
+    "pmcid": "PMC8489389"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Radwan A, Othman I. Hereditary hemochromatosis and JAK2-positive polycythemia vera. Clinical case reports. 2021. doi:10.1002/ccr3.4907. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "This is a case report of a 59‐year‐old man who in 2016 presented with joint pains affecting the ribs, lower back, hips, and knees. He denied fever, night sweats, loss of weight, or loss of appetite. Review of systems was unremarkable. Physical examination was normal. He did not have any skin discoloration or signs of plethoric facies. Complete blood count showed a hemoglobin of 18.2 g/dL, hematocrit of 54.2%, red blood cell count of 6.13 × 1012/L, mean corpuscular volume of 88.5 fl, and platelet count of 456 × 109/L. Erythropoietin was 3.2 IU/L which is within the normal range, and peripheral blood smear showed normal morphology. JAK2 mutation was sent, and results came back positive."
+  ],
+  "reveal": [
+    "The patient was then diagnosed with JAK2‐positive polycythemia vera according to the World Health Organization (WHO) Diagnostic Criteria for Polycythemia Vera. He was then started on phlebotomy and aspirin therapy. However, the patient was also found to have a ferritin of 603 μg/L, iron of 48.5 μmol/L, and iron saturation 83%. Subsequently, genetic testing was sent for HFE gene mutation, and the patient was found to be positive for heterozygous C282Y mutation. The patient was also found to have a strong family history for hereditary hemochromatosis in one brother and two sisters.",
+    "Ultimately, he was diagnosed with both polycythemia vera and hereditary hemochromatosis. He was then recommended to continue aspirin and phlebotomy to maintain a hematocrit value below 45%. Cytoreductive therapy with hydroxyurea was not required because the patient had low risk for thrombotic events because of his relatively young age and absence of prior history of thrombotic events."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PolycythemiaVera"
+    ],
+    "icd10": [
+      "D45"
+    ],
+    "stated": "polycythemia vera",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

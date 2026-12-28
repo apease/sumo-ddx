@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9582131",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9582131/",
+    "title": "Case Report: Para-infectious cranial nerve palsy after bacterial meningitis.",
+    "authors": [
+      "Zanotelli G",
+      "Bresciani L",
+      "Anglani M",
+      "Miscioscia A",
+      "Rinaldi F",
+      "Puthenparampil M"
+    ],
+    "journal": "Frontiers in immunology",
+    "year": 2022,
+    "doi": "10.3389/fimmu.2022.1000912",
+    "pmid": "36275763",
+    "pmcid": "PMC9582131"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Zanotelli G, Bresciani L, Anglani M et al. Case Report: Para-infectious cranial nerve palsy after bacterial meningitis. Frontiers in immunology. 2022. doi:10.3389/fimmu.2022.1000912. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 27-year-old Italian woman living in London who returned to Italy recently suddenly presented fever, sore throat, headache, nausea, vomiting, and transient binocular diplopia (for the disease timeline see Figure 1 ). After 6 days, she went to the emergency department. At the first evaluation, she had no alteration of consciousness, and her vital signs were normal. Her previous medical history was unremarkable except for increased activity levels of coagulation factors (factor II, IX, and X) and vaccination for meningococcus C in 2009 and SARS-CoV-2 in August 2021 (two doses of RNA-based vaccine). Laboratory findings included increased leukocytes count (29,010 cells/μl), neutrophils especially (25,670 cells/μl), and a remarkable C-reactive protein (CRP) (390 mg/dl) and procalcitonin (2.70 ng/ml) increase. Neurological examination was normal, with no evidence of symptoms reflecting meningeal irritation. The head CT scan was normal. Therefore, the patient was admitted to an internal medicine division. However, the following day (7 days after the first symptom suggestive of infection), the patient rapidly developed progressive diplopia with evidence of bilateral abducens nerve palsy, mild left facial nerve palsy with involvement of both superior and inferior branches, nuchal rigidity, and Lasègue’s sign. As meningitis was suspected, a diagnostic lumbar puncture was performed. At visual inspection, the collected cerebrospinal fluid (CSF) wasturbid and cloudy. Standard analysis showed the presence of pleocytosis (1,677 cells/μl, 70% of which were polymorphonuclear leukocytes), increased protein (0.90 g/L) and lactate concentrations (6.0 mmol/L), and decreased CSF glucose concentration (1.2 mmol/L)."
+  ],
+  "reveal": [
+    "The diagnosis was bacterial meningitis, and antibiotic therapy based on ceftriaxone 4 g/day was started after the admission to our neurology unit. Based on the multiplex PCR immunoassay for the rapid diagnosis of infectious meningitis, which provided results in a few hours and showed the presence of N. meningitidis W135 serogroup, antibiotic therapy was confirmed. Isoelectric focusing did not reveal any IgG oligoclonal band (Pattern I). In the next few days, the patient’s signs and symptoms started to rapidly improve, with complete remission of diplopia and meningeal signs within a week. Also, blood cultures resulted positive for N. meningitidis, further confirming the infection.",
+    "Brain magnetic resonance imaging (brain MRI) with gadolinium contrast was performed, with evidence of leptomeningeal T2/fluid-attenuated inversion recovery (FLAIR) signal hyperintensities at the level of transverse sinuses, with concurrent gadolinium-based enhancement at diffusion-weighted imaging (DWI) sequences; these findings were compatible with the presence of leptomeningeal purulent material. No cranial nerve enhancement was observed.",
+    "However, after the complete remission, left facial nerve palsy progressively worsened into a severe bilateral deficit. No serum antibodies against GM1, GM2, GD1a, GD1b, or GQ1b were detected. A second lumbar puncture was therefore performed on day 10 of hospitalization: the CSF was clear, and its analysis revealed a remarkable decrease of pleocytosis (103 cells/μl) with a qualitative modification (only lymphocytes) and reduced amount of protein (0.75 mg/dl). Interestingly, oligoclonal IgG bands (pattern III: oligoclonal IgG in CSF with additional identical bands in CSF and serum) were present ( Figure 2 ). A follow-up brain MRI with gadolinium contrast was performed 11 days after the first MRI scan: a reduction of the hyperintensity of the leptomeninges at the level of the transverse sinuses and bilateral pathologically relevant gadolinium enhancement in VII and VIII cranial nerves’ intrameatal tract bilaterally were observed. As a para-infectious process was suspected, oral steroid therapy was started based on prednisolone 1 mg/kg/day (weight 50 kg) for 5 days, followed by a subsequent decalage for the next 2 weeks, with complete and persistent regression of the symptomatology. Follow-up brain MRI with gadolinium contrast after 4 months showed no facial nerve abnormalities, and the patient did not develop any additional symptoms."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "BacterialMeningitis"
+    ],
+    "icd10": [
+      "G00"
+    ],
+    "stated": "bacterial meningitis",
+    "mesh_major": [
+      "Cranial Nerve Diseases",
+      "Meningitis, Bacterial"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

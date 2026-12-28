@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-293",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 293",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 25-year-old female patient.",
+    "Do you have cystic fibrosis? Do you have Rheumatoid Arthritis? Do you suffer from Crohn\u2019s disease or ulcerative colitis (UC)? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a cough that produces colored or more abundant sputum than usual? Have you ever had pneumonia? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Are you immunosuppressed?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bronchiectasis"
+    ],
+    "icd10": [
+      "J47"
+    ],
+    "stated": "Bronchiectasis",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Bronchitis', 0.13589613138769951], ['Bronchiectasis', 0.12688665355453366], ['Pneumonia', 0.12354390452522913], ['Pulmonary embolism', 0.0852213548080423], ['Guillain-Barr\u00e9 syndrome', 0.07296670612479646], ['Bronchospasm / acute asthma exacerbation', 0.07080884228164344], ['Atrial fibrillation', 0.06969639907626643], ['Myocarditis', 0.06883004069651827], ['Acute dystonic reactions', 0.051383911"
+  ]
+}

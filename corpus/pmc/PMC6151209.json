@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6151209",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6151209/",
+    "title": "Bilateral Stress Fractures of the Talus Associated with Adult-Acquired Flatfoot Deformities.",
+    "authors": [
+      "Matsumoto T",
+      "Chang SH",
+      "Takeda R",
+      "Tanaka S",
+      "Juji T"
+    ],
+    "journal": "Case reports in orthopedics",
+    "year": 2018,
+    "doi": "10.1155/2018/5376384",
+    "pmid": "30271647",
+    "pmcid": "PMC6151209"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Matsumoto T, Chang SH, Takeda R et al. Bilateral Stress Fractures of the Talus Associated with Adult-Acquired Flatfoot Deformities. Case reports in orthopedics. 2018. doi:10.1155/2018/5376384. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 73-year-old woman presented with the complaint of left ankle pain that had exacerbated with walking for the previous month. She had a limping gait and complained of a limited walking ability of 5–10 minutes with a cane because of pain. She originally had limited walking ability due to a cerebral infarction 10 years prior that was classified as least-limited community walker according to the classification by Perry et al. ; however, she had been able to walk without a cane for 30 minutes prior to symptom onset."
+  ],
+  "reveal": [
+    "An examination revealed bilateral hindfoot valgus and flatfoot deformities, and both feet were rigid and not reducible. The physical examination revealed localized swelling and tenderness on the distal fibula about 5 cm proximal to the tip of the left lateral malleolus.",
+    "An anteroposterior (AP) weight-bearing view of the left ankle joint revealed the fracture of the distal fibula, valgus talar tilt with joint space narrowing at the lateral tibiotalar joint, and collapse of the lateral talar dome (Figure 1(b)). An AP weight-bearing view of the right ankle joint revealed similar findings on the contralateral side excluding the fracture of the distal fibula (Figure 1(a)). Lateral weight-bearing views of both feet demonstrated severe arch collapse and increased radiodensity of the body of the talus (Figures 1(c) and 1(d)). Magnetic resonance imaging (MRI) of the left ankle revealed a vertical crack in the talar body extending from the center of the talar dome to the subtalar joint and a lateral talar body fragment with low signal intensity on both T1-weighted and short T1 inversion recovery images suggestive of osteonecrosis (Figures 2(a) and 2(b)). A computed tomography (CT) scan of the left ankle clearly demonstrated that the fracture lines extended from the talar dome to the subtalar joint with the comminuted lateral talar body fragments and the fracture of the distal fibula with callus formation (Figures 2(c) and 2(d)). MRI of the right ankle also revealed a depressed lateral talar dome and some cyst formations surrounded by bone marrow edema in the talar body suggestive of a previous talar dome fracture; however, the lateral talar body fragment maintained the same intensity as those of other bone marrow on T1- and T2-weighted images, negating osteonecrosis in contrast with the left ankle (Figures 3(a)–3(c)). A CT scan of the right ankle demonstrated the continuity of the bone trabeculae in the suspected area of the fracture suggesting bony union (Figure 3(d)).",
+    "She could not recall any trauma or unusual activity that may have caused this problem. She denied any history of smoking, alcohol abuse, or corticosteroid use. A blood test was negative for rheumatoid factor, anticyclic citrullinated peptide antibody, and antinuclear antibodies. Radiographs of other joints including the hip, knee, and shoulder revealed no osteonecrosis. Dual-energy X-ray absorptiometry measurements showed that the bone mass was 82% of young adult mean (YAM) in the lumbar spine and 81% of the YAM in the femoral neck without any use of drugs affecting bone metabolism, which did not meet the criteria for osteoporosis.",
+    "The fibular stress fracture was treated successfully in 2 months with a walking boot and limited weight-bearing with crutches. After the fibular stress fracture healed, the patient could perform her activities of daily living as before the fibular fracture without wearing any devices or using any analgesics for pain control. At the time of the most recent follow-up, 2 years after the first visit to our hospital, the patient maintained the performance described above without complaint, although the comminuted lateral talar body displayed nonunion on radiography and CT evaluations."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AcquiredLimbDeformity"
+    ],
+    "icd10": [
+      "M21"
+    ],
+    "stated": "flatfoot",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

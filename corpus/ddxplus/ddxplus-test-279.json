@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-279",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 279",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 100-year-old male patient.",
+    "Have you had significantly increased sweating? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: heavy. Characterize your pain: sickening. Characterize your pain: scary. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? breast(R). Do you feel pain somewhere? breast(L). Do you feel pain somewhere? epigastric. Does the pain radiate to another location? biceps(R). Does the pain radiate to another location? biceps(L). Does the pain radiate to another location? under the jaw. Does the pain radiate to another location? triceps(R). Does the pain radiate to another location? shoulder(R). Do you have diabetes? Do you have high cholesterol or do you take medications to treat high cholesterol? Do you smoke cigarettes? Do you have high blood pressure or do you take medications to treat high blood pressure? Have you ever had a heart attack or do you have angina (chest pain)? Do you have a problem with poor circulation? Are you feeling nauseous or do you feel like vomiting? Are you a former smoker? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MyocardialInfarction"
+    ],
+    "icd10": [
+      "I21"
+    ],
+    "stated": "Possible NSTEMI / STEMI",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Possible NSTEMI / STEMI', 0.26579184848723936], ['GERD', 0.1828081189092699], ['Boerhaave', 0.17367122715294345], ['Anaphylaxis', 0.10654653760632214], ['Panic attack', 0.10078897701048185], ['Pericarditis', 0.0694146007560816], ['Scombroid food poisoning', 0.05179668178245682], ['Unstable angina', 0.04918200829520509]]"
+  ]
+}

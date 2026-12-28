@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8942141",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8942141/",
+    "title": "Impetigo Leishmaniasis Previously Diagnosed as Crusty Impetigo: A Case Study.",
+    "authors": [
+      "Suarez J",
+      "Rios M",
+      "Estripeaut D",
+      "Reina A"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.22492",
+    "pmid": "35345709",
+    "pmcid": "PMC8942141"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Suarez J, Rios M, Estripeaut D et al. Impetigo Leishmaniasis Previously Diagnosed as Crusty Impetigo: A Case Study. Cureus. 2022. doi:10.7759/cureus.22492. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 10-year-old male patient from the Bocas del Toro Islands of Panama presented with fever for two weeks and multiple, irregular crops of irritable superficial plaques with hyperpigmentation and some with the honey-like surface on the chin, arm, forearm, right hand, and the inner side of the left thigh that have progressively worsened over two months. He was treated with one million units of intramuscular procaine penicillin daily for five days, followed by 40 mg/Kg/day of amoxicillin (250 mg/5 ml) every eight hours for seven days. However, the clinical manifestations did not improve."
+  ],
+  "reveal": [
+    "Upon consultation with our clinic, the diagnosis of impetigo seemed correct; thus, he was treated for methicillin-susceptible Staphylococcus aureus impetigo with 30mg/kg/day of cefadroxil (250 mg/5 ml) orally every 12 hours for 10 days. Nasal swabs were collected for the culture of Staphylococcus spp., which was then found to be negative. After 10 days, the patient returned with no improvement in his clinical condition. His lesions were thoroughly cleaned and unroofed, revealing chronic ulcers with a wet base and high edges. Hence, topical anesthesia was administered, and a sample was collected for smear examination with Giemsa staining, culture, and polymerase-chain-reaction (PCR) for Leishmania spp. Figure 1 shows the initial presentation of cutaneous lesions.",
+    "By smear examination, amastigotes were detected (Figure 2). Additionally, PCR and culture-confirmed Leishmania Viannia panamensis as the etiological agent. Treatment was initiated with intramuscular meglumine antimoniate at 20 mg/kg/day for 20 days. After 11 days, the lesions were completely healed (Figure 3)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Impetigo"
+    ],
+    "icd10": [
+      "L01"
+    ],
+    "stated": "staphylococcus aureus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

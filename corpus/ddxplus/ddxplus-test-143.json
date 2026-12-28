@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-143",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 143",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 45-year-old male patient.",
+    "Do you have an active cancer? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: a knife stroke. Characterize your pain: sharp. Do you feel pain somewhere? scapula(R). Do you feel pain somewhere? breast(R). Do you feel pain somewhere? breast(L). Do you feel pain somewhere? posterior chest wall(R). Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? scapula(R). Does the pain radiate to another location? breast(R). Does the pain radiate to another location? breast(L). Does the pain radiate to another location? posterior chest wall(R). Does the pain radiate to another location? posterior chest wall(L). Are you experiencing shortness of breath or difficulty breathing in a significant way? Have you ever had deep vein thrombosis (DVT)? Do you have swelling in one or more areas of your body? Where is the swelling located? posterior aspect of the ankle(L). Where is the swelling located? calf(R). Have you had surgery within the last month? Have you traveled out of the country in the last 4 weeks? North America. Do you have pain that is increased when you breathe in deeply?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PulmonaryEmbolism"
+    ],
+    "icd10": [
+      "I26"
+    ],
+    "stated": "Pulmonary embolism",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pulmonary embolism', 0.0876033678095271], ['Pericarditis', 0.07273559813459549], ['Acute pulmonary edema', 0.06906452348778913], ['Possible NSTEMI / STEMI', 0.06728354606475634], ['Panic attack', 0.06577124223289373], ['Anaphylaxis', 0.06436617925758684], ['Spontaneous pneumothorax', 0.06381482879980942], ['Unstable angina', 0.059902495720714745], ['Myocarditis', 0.05151157066157725], ['Stable "
+  ]
+}

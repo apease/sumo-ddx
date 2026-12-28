@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-1548",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 1548",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 23-year-old male patient.",
+    "Do you have a poor diet? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: tugging. Characterize your pain: a cramp. Do you feel pain somewhere? back of head. Do you feel pain somewhere? forehead. Do you feel pain somewhere? temple(R). Does the pain radiate to another location? nowhere. Do you feel slightly dizzy or lightheaded? Do you feel lightheaded and dizzy or do you feel like you are about to faint? Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long? Do you constantly feel fatigued or do you have non-restful sleep? Do you have chronic kidney failure? Are you taking any new oral anticoagulants ((NOACs)? Is your skin much paler than usual? Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Anemia"
+    ],
+    "icd10": [
+      "D649"
+    ],
+    "stated": "Anemia",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Anemia', 0.27785243803076015], ['HIV (initial infection)', 0.1365569132567738], ['Anaphylaxis', 0.13347564569323395], ['Chagas', 0.12913310039473233], ['Cluster headache', 0.10837510513951902], ['PSVT', 0.09240891974739955], ['Atrial fibrillation', 0.08880974078937036], ['Scombroid food poisoning', 0.03338813694821078]]"
+  ]
+}

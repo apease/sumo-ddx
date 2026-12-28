@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5787928",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5787928/",
+    "title": "Staphylococcal scalded skin syndrome in a 4-year-old child: a case report.",
+    "authors": [
+      "Haasnoot PJ",
+      "De Vries A"
+    ],
+    "journal": "Journal of medical case reports",
+    "year": 2018,
+    "doi": "10.1186/s13256-017-1533-7",
+    "pmid": "29378637",
+    "pmcid": "PMC5787928"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Haasnoot PJ, De Vries A. Staphylococcal scalded skin syndrome in a 4-year-old child: a case report. Journal of medical case reports. 2018. doi:10.1186/s13256-017-1533-7. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "We present the case of a 4-year-old Caucasian boy with a blistering skin syndrome. He had no relevant medical history and no use of medication prior to this event. No allergies were known and he had been vaccinated, according the Dutch vaccination program.",
+    "He presented to an emergency room with a history of loss of appetite, constipation, and agitation of 1-week duration. Furthermore, he experienced pain at his buttocks, lower back, thorax, and face. In addition, skin lesions started in the peribuccal area and appeared after rubbing of the skin (Nikolsky’s sign). At physical examination, erythema and exfoliation were present. He was apyretic. Mucous membranes were not affected. Exfoliation affected 10% of his total body surface area (TBSA). Laboratory tests revealed no signs of infections: leukocyte count (L) of 7.4 × 109 and C-reactive protein (CRP) was 3 mg/l. Further investigation was performed, including skin cultures and biopsies."
+  ],
+  "reveal": [
+    "Because of superficial scalding, Nikolsky’s sign, and no involvement of mucous membranes, SSSS was considered a working diagnosis and antibiotic treatment was initiated with intravenously administered flucloxacillin and clindamycin. His pain was managed with acetaminophen and morphine intravenously administered. Fluids management was monitored.",
+    "Other diagnoses such as TEN and impetigo vulgaris were considered. Since our patient’s mucous membranes were still not affected, SSSS remained most likely. He remained stable and pain was manageable. Figures 1 and 2 indicate exfoliation on day 3.",
+    "He was transferred to our Burns Unit in Red Cross Hospital in Beverwijk, the Netherlands. Most of the blisters had since resolved. The affected TBSA decreased to 5%. Antibiotic treatment was continued intravenously, and local analgesic therapy was added with Cavilon® (dimethicone) barrier cream. Clindamycin was continued to counter toxin secretion . Feeding was managed via nasogastric tube. Our patient reported pain around his hands and feet. His leukocyte count remained normal: 7.3 × 109/L. His CRP was slightly elevated: 23 mg/l.",
+    "During admission, his pain slowly subsided and exfoliation healed after 3 days without scarring. Exfoliation of his hands and feet developed some days after his report of pain but also healed within 3 days. After 5 days the antibiotics were administered orally, to a total of 7 days. Corneal exfoliation at the epidermis indicated superficial blistering. On day 10 he was discharged without complaints. Figures 3 and 4 show advanced healing on day 7.",
+    "Extensive subcorneal exfoliation without inflammatory reaction or inflammatory cells, no keratinocytes, and no segmented granulocytes. Findings indicate SSSS.",
+    "Common skin bacteria."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "StaphylococcalScaldedSkinSyndrome"
+    ],
+    "icd10": [
+      "L00"
+    ],
+    "stated": "clindamycin",
+    "mesh_major": [
+      "Anti-Bacterial Agents",
+      "Clindamycin",
+      "Floxacillin",
+      "Staphylococcal Scalded Skin Syndrome"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-1216",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 1216",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 25-year-old male patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: sharp. Do you feel pain somewhere? ankle(R). Do you feel pain somewhere? dorsal aspect of the wrist(R). Do you feel pain somewhere? dorsal aspect of the wrist(L). Do you feel pain somewhere? shoulder(R). Do you feel pain somewhere? shoulder(L). Does the pain radiate to another location? nowhere. Do you smoke cigarettes? Are you consulting because you have high blood pressure? Do your lesions peel off? N. Where is the affected region located? nowhere. Is the lesion (or are the lesions) larger than 1cm? N. Have you traveled out of the country in the last 4 weeks? N. Do you have painful mouth ulcers or sores?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SystemicLupusErythematosus"
+    ],
+    "icd10": [
+      "M32"
+    ],
+    "stated": "SLE",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Possible NSTEMI / STEMI', 0.28661313748557554], ['Unstable angina', 0.26750290272704913], ['Localized edema', 0.18066898405032947], ['SLE', 0.16688564204428588], ['Stable angina', 0.09832933369275998]]"
+  ]
+}

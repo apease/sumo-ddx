@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-12039",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 12039",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 2-year-old male patient.",
+    "Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have nasal congestion or a clear runny nose? Have you noticed that you produce more saliva than usual? Have you noticed a high pitched sound when breathing in? Have you traveled out of the country in the last 4 weeks? N. Are your symptoms more prominent at night?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Croup"
+    ],
+    "icd10": [
+      "J050"
+    ],
+    "stated": "Croup",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Croup', 0.14456205173772826], ['Epiglottitis', 0.10526891607800347], ['Allergic sinusitis', 0.09680909612001079], ['Larygospasm', 0.08839564728820035], ['Anaphylaxis', 0.08280056786981041], ['Guillain-Barr\u00e9 syndrome', 0.07568454213052006], ['Atrial fibrillation', 0.07229242393388825], ['Myocarditis', 0.07139379576805008], ['Acute dystonic reactions', 0.05329784020163305], ['Myasthenia gravis', "
+  ]
+}

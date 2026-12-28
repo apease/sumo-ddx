@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6219340",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6219340/",
+    "title": "Giant congenital facial melanocytic nevus.",
+    "authors": [
+      "Meel R",
+      "Wadhwani M",
+      "Pushker N"
+    ],
+    "journal": "Oman journal of ophthalmology",
+    "year": 2018,
+    "doi": "10.4103/ojo.OJO_216_2017",
+    "pmid": "30505119",
+    "pmcid": "PMC6219340"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Meel R, Wadhwani M, Pushker N. Giant congenital facial melanocytic nevus. Oman journal of ophthalmology. 2018. doi:10.4103/ojo.OJO_216_2017. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 12-year-old boy presented to us with complaints of hyperpigmented lesion on the left side of the faceand eyelids since birth. The mass was gradually increasing in size and pigmentation since then. On examination, there was a raised pigmented lesion measuring 15 cm × 20 cm and extending from the left sub-brow region to the angle of mouth, philtrum, and preauricular region. The edges of lesion were well defined and its surface was leathery to touch and hairy. The pigmentation was uniform throughout the lesion. On ocular examination, ocular surface and anterior and posterior segment of both the eyes were within normal limits [Figure 1]. It was not associated with any other similar hyperpigmented lesion on the body elsewhere and there was no family history."
+  ],
+  "reveal": [
+    "A clinical diagnosis of giant congenital melanocytic nevus (GCMN) was made. The patient underwent excision with skin grafting of the eyelid lesion and was referred to plastic surgery department for further management."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MelanocyticNevus"
+    ],
+    "icd10": [
+      "D22"
+    ],
+    "stated": "melanocytic nevus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

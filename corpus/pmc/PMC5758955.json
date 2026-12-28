@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5758955",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5758955/",
+    "title": "Staphylococcal scalded skin syndrome: A pediatric dermatology case report.",
+    "authors": [
+      "Meshram GG",
+      "Kaur N",
+      "Hura KS"
+    ],
+    "journal": "SAGE open medical case reports",
+    "year": 2018,
+    "doi": "10.1177/2050313X17750890",
+    "pmid": "29326825",
+    "pmcid": "PMC5758955"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Meshram GG, Kaur N, Hura KS. Staphylococcal scalded skin syndrome: A pediatric dermatology case report. SAGE open medical case reports. 2018. doi:10.1177/2050313X17750890. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 2-month-old infant was presented to the pediatric outpatient department with erythematous blisters near the nose and mouth. The child was irritable and afebrile at that point of time. Systemic examination of the infant appeared unremarkable. The baby was born via normal vaginal home delivery, conducted by a traditional birth attendant of the village. Hence, Apgar scores at birth were not known. The mother was a primigravida and had no history of consumption of any drug during the past few months, except for iron and folic acid tablets. There was no history in the family of any blistering diseases. The HIV test was negative. Immunizations were complete for his age.",
+    "Within 24 h of admission, the infant developed a mild-grade fever; diffuse erythroderma; blisters on the chest, axilla, and gluteal region, which ruptured with minimal pressure; and desquamation of the skin. The lesions encompassed around 20% of his body area. Nikolsky’s sign was positive. The mucosa of the mouth and pharynx was not affected. The conjunctiva of both eyes did not show any signs of inflammation. At this point, the infant grew more irritable, refused to feed, and developed tachycardia (Figure 1). A diagnosis of SSSS was reached based on the history and clinical features. A skin biopsy was not requested as the clinical features were consistent with the diagnosis.",
+    "An intravenous (IV) catheter was introduced for the infusion of IV fluids. Parental cloxacillin 25 mg/kg/day in divided doses for every 6 h was initiated. Paracetamol was used for countering the fever and pain. The skin lesions were covered with sterile gauze dressings. Povidone-iodine ointment was applied on the blisters on the face (Figure 1). The blood counts were within the normal range. Prior initiating antibiotic therapy, cultures were obtained from the blood, nasopharynx, conjunctivae, umbilical stump, and skin lesions."
+  ],
+  "reveal": [
+    "The nasopharyngeal culture report, as obtained after 2 days, showed the growth of methicillin-sensitive Staphylococcus aureus (MSSA). Cultures from other sites were sterile. Meanwhile, the patient seemed to be responding well to the antibiotic as the desquamation had halted. After 8 days of therapy, the erythroderma completely resolved, and the skin lesions were healing with incrustations. The patient was subsequently discharged.",
+    "In order to identify the source of the MSSA strain, nasal swabs for microbiological cultures were collected from the parents of the child. However, their culture reports turned out to be negative for MSSA. The traditional birth attendant, who had conducted the delivery, could not be contacted for collecting culture samples. Immunofluorescence and genetic studies, in order to detect ET toxins and ET genes, were not performed due to the lack of material in our hospital setting."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "StaphylococcalScaldedSkinSyndrome"
+    ],
+    "icd10": [
+      "L00"
+    ],
+    "stated": "staphylococcus aureus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

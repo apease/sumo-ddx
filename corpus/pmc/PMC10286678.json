@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10286678",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10286678/",
+    "title": "Pure Red Cell Aplasia Associated With Thymoma.",
+    "authors": [
+      "Thangatorai R"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.39387",
+    "pmid": "37362458",
+    "pmcid": "PMC10286678"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Thangatorai R. Pure Red Cell Aplasia Associated With Thymoma. Cureus. 2023. doi:10.7759/cureus.39387. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 27-year-old male with a diagnosis of anterior mediastinal thymoma presented with recurrent palpitations, lethargy, and exertional dyspnea, which required multiple admissions and investigations. He was first diagnosed with thymoma in 2017 when he presented with dyspnea and a subsequent CT thorax revealed a mediastinal mass with extension into left pleural space. An ultrasound-guided biopsy of the pleural mass was reported as thymoma, likely type B. He was reviewed by a cardiothoracic surgeon and his tumor was deemed inoperable, thus he was given chemotherapy and radiotherapy. In early 2021, four years after the diagnosis of thymoma, he developed recurrent symptomatic anemia.",
+    "On our review, he had hemoglobin of 3.6 g/dL, with normal white cell counts and platelet counts (Table 1). His reticulocyte counts were low, at 0.6×103/UL. We performed first-line investigations for his anemia, which is shown in Table 1. He had normal B12/folate/iron levels. His Coombs test was normal, and thyroid-stimulating hormone was within normal limits. His peripheral blood film showed severe normochromic normocytic anemia with normal white cells and platelets. Esophagogastroduodenoscopy was done prior to medical consultation and did not reveal any bleeding foci in the upper gastric region. Physical examination revealed a pale average-built male, with no jaundice, no palpable cervical lymph nodes, nor any stigmata of nutritional deficiencies. He had no hepatosplenomegaly.",
+    "We then proceeded with diagnostic bone marrow trephine biopsy. His trephine biopsy is shown in Figure 1. It showed markedly hypocellular marrow with a marked reduction of erythropoiesis along with a lack of erythroid islands and maturing erythroblasts."
+  ],
+  "reveal": [
+    "Otherwise, the granulopoiesis and megakaryopoiesis were adequate with normal morphology, confirming our diagnosis of pure red cell aplasia.",
+    "Once the diagnosis of pure red cell aplasia was made, we referred this patient to a cardiothoracic surgeon for the removal of thymoma. Given that the tumor was inoperable due to extensive involvement of adjacent structures, we then began this patient on Tab. cyclosporine 150 mg BD (5 mg/kg/day) on March 9, 2021. We followed up on this patient for six months, and his hemoglobin level persistently improved at six-month follow-up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PureRedCellAplasia"
+    ],
+    "icd10": [
+      "D60"
+    ],
+    "stated": "pure red cell aplasia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

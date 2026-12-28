@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-7537",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 7537",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 54-year-old male patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: a knife stroke. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? breast(R). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Have any of your family members ever had a pneumothorax? Have you traveled out of the country in the last 4 weeks? N. Do you have pain that is increased when you breathe in deeply?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pneumothorax"
+    ],
+    "icd10": [
+      "J93"
+    ],
+    "stated": "Spontaneous pneumothorax",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Spontaneous pneumothorax', 0.14085243852083604], ['Pulmonary embolism', 0.13937851868114012], ['Possible NSTEMI / STEMI', 0.13017085253575494], ['Pericarditis', 0.09659901445354614], ['Guillain-Barr\u00e9 syndrome', 0.08817718508856412], ['Atrial fibrillation', 0.08422515703043211], ['GERD', 0.07890432221651128], ['Acute dystonic reactions', 0.06209528905090593], ['Sarcoidosis', 0.050850916758633125"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7888687",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7888687/",
+    "title": "Starvation Ketoacidosis With Hypoglycemia in a Patient With Chronic Pancreatitis.",
+    "authors": [
+      "Kakurai M",
+      "Ito H",
+      "Matsumoto N",
+      "Shimojo N",
+      "Kawano S"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.12756",
+    "pmid": "33614349",
+    "pmcid": "PMC7888687"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Kakurai M, Ito H, Matsumoto N et al. Starvation Ketoacidosis With Hypoglycemia in a Patient With Chronic Pancreatitis. Cureus. 2021. doi:10.7759/cureus.12756. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 44-year-old Japanese man was admitted to the emergency department because of acute diarrhea, nausea, and mild abdominal pain. These symptoms were preceded by two days of inadequate oral intake due to adjustment disorder after changing his job. He had a medical history of alcoholic pancreatitis and pancreatic cyst for which he had undergone distal pancreatectomy two years earlier. His medication included pancrelipase, lansoprazole, and tramadol. Until two years earlier, he had been drinking 70 g of alcohol per day, but he denied any recent alcohol intake and illicit drug use. For confirmation, we heard from his wife about his behavior, who also denied alcohol and illicit drug consumption. On admission, his vital signs showed an axillary body temperature of 38.2℃, a heart rate of 124 beats per minute, a blood pressure of 137/80 mmHg, oxygen saturation of 99% on room air, and a respiratory rate of 27 breaths per minute. He looked unwell and was worried about his epigastric pain; however, physical examination revealed normal peristaltic sounds and no abdominal tenderness and was otherwise unremarkable. Arterial blood gas tests on room air revealed a pH of 7.33, a PCO2 of 29.7 mmHg, bicarbonate of 15.3 mEq/L, an anion gap of 27.5 mEq/L, lactate of 8.4 mmol/L, and glucose of 45 mg/dL (Table 1). Other blood tests revealed aspartate aminotransferase of 129 U/L, alanine aminotransferase of 49 U/L, amylase of 73 U/L, lipase of 12 U/L, and hemoglobin A1c of 7.6% (Table 2). The normal amylase and lipase levels were not suggestive of active pancreatitis. We did not measure his serum ketone levels. Dipstick urinalysis was positive for ketone bodies (Table 3). We did not measure his serum ethanol concentration because he and his wife separately denied his recent alcohol consumption. The urine drug test was also waived based on his current medical history.",
+    "Two sets of blood cultures on admission were negative. Computed tomography scans of the abdomen with contrast revealed no remarkable changes, including signs suggestive of active inflammation of the remaining pancreas (Figure 1)."
+  ],
+  "reveal": [
+    "Intravenous glucose and vitamin B1 supplementation was administered in the emergency department, and nutritional management for presumed starvation ketoacidosis was begun. His symptoms improved gradually, but his premeal blood glucose level hovered at more than 200 mg/dL. A diagnosis of pancreatic diabetes was suspected based on decreased insulin secretion, normal insulin resistance, and negative anti-glutamic acid decarboxylase antibody (Table 4). Intensive insulin therapy was initiated, and he was discharged 15 days after admission. At his most recent visit, 30 days after discharge, he was asymptomatic and doing well."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "NutritionalMarasmus"
+    ],
+    "icd10": [
+      "E41"
+    ],
+    "stated": "starvation",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

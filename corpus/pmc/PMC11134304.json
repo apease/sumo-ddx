@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11134304",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11134304/",
+    "title": "Duodenal Ulcer Perforation Causing Acute Cholecystitis.",
+    "authors": [
+      "Konagaya K",
+      "Kume N",
+      "Ogino H"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.61293",
+    "pmid": "38813075",
+    "pmcid": "PMC11134304"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Konagaya K, Kume N, Ogino H. Duodenal Ulcer Perforation Causing Acute Cholecystitis. Cureus. 2024. doi:10.7759/cureus.61293. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 72-year-old female, fully independent in daily activities, has a history of hypertension and dyslipidemia but takes no regular medication.",
+    "She presented to the hospital after a fall at home that resulted in limited mobility and was diagnosed with a fifth lumbar vertebra compression fracture. She was admitted for pain management and rehabilitation. On the 20th day of hospitalization, she suddenly experienced epigastric pain around 4 am. Her vital signs were within normal limits then. Physical examination revealed a soft abdomen with tenderness from the epigastric region to the right upper quadrant and a positive Murphy's sign.",
+    "Laboratory tests showed an elevated leukocyte count of 12,300/µL (normal range {NR}: 3,500-8,600/µL) with 84% neutrophils and hemoglobin of 11.3 g/dL (NR: 11.5-15.0 g/dL). Liver enzymes were normal: total bilirubin of 0.9 mg/dL (NR: 0.3-1.2 mg/dL), aspartate aminotransferase (AST) of 26 IU/L (NR: 7-38 IU/L), alanine transaminase (ALT) of 13 IU/L (NR: 4-44 IU/L), and alkaline phosphatase (ALP) of 78 IU/L (NR: 38-113 IU/L). Ultrasound examination showed mild thickening of the gallbladder wall without the dilation of the bile ducts. The ultrasound also indicated a positive sonographic Murphy's sign.",
+    "The contrast-enhanced CT revealed a partial mucosal erosion on the first portion of the anterior duodenum, accompanied by wall thickening and increased density of the surrounding adipose tissue, primarily around the adjacent gallbladder wall. No gallstones were identified, and the extrahepatic bile ducts were normal (Figure 1)."
+  ],
+  "reveal": [
+    "The patient was diagnosed with acute cholecystitis due to duodenal ulcer penetration, necessitating emergency laparoscopic cholecystectomy. Upon port insertion and inspection of the abdominal cavity, there was no gallbladder distention or adhesion to the omentum. There were no signs of peritonitis such as ascites, pus around the gallbladder, or fibrin deposits. The gallbladder fundus exhibited a localized kink (Phrygian cap) (Figure 2), facilitating careful dissection between the gallbladder and the duodenum while cranially retracting the gallbladder. An approximately 15 mm perforation was noted on the first portion of the anterior duodenum. The gallbladder showed serosal defects but no perforation, and no bile leakage was observed during the operation (Figure 3). After performing a laparoscopic cholecystectomy, we performed a laparoscopic Graham patch repair, the most widely used technique for omentopexy for duodenal perforation. The operation took one hour and 20 minutes, with an estimated blood loss of about 30 mL.",
+    "Macroscopic examination revealed visibly thickened gallbladder walls at the penetration site. The mucosal surface was intact with no apparent perforation, and a moderate amount of green bile was present. No gallstones, biliary sludge, or sand was found (Figure 4).",
+    "Histopathological examination revealed widespread inflammation at the gallbladder wall's penetration site, with marked infiltration of inflammatory cells on the serosal side. There was no overt histopathological evidence of perforation (Figure 5).",
+    "Postoperative tests for Helicobacter pylori immunoglobulin G (H. pylori IgG) antibodies showed negative results. Because nonsteroidal anti-inflammatory drugs (NSAIDs) were administered from the time of admission for the treatment of lumbar compression fractures and no proton pump inhibitors were used for ulcer prevention, NSAIDs were considered a likely cause of the duodenal ulcer. As a result, the pain medication was switched to acetaminophen. The postoperative course was smooth, with the patient quickly regaining appetite and resuming a normal diet within a few days. On postoperative day 10, the patient was transferred to a recovery rehabilitation ward and subsequently discharged home on day 30 post surgery."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "DuodenalUlcer"
+    ],
+    "icd10": [
+      "K26"
+    ],
+    "stated": "duodenal ulcer",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

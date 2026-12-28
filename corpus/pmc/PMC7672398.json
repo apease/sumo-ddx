@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7672398",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7672398/",
+    "title": "Primary hypothyroidism with exuberant dermatological manifestations.",
+    "authors": [
+      "Silva TS",
+      "Faro GBA",
+      "Cortes MGB",
+      "Rego VRPA"
+    ],
+    "journal": "Anais brasileiros de dermatologia",
+    "year": 2020,
+    "doi": "10.1016/j.abd.2019.07.010",
+    "pmid": "32482552",
+    "pmcid": "PMC7672398"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Silva TS, Faro GBA, Cortes MGB et al. Primary hypothyroidism with exuberant dermatological manifestations. Anais brasileiros de dermatologia. 2020. doi:10.1016/j.abd.2019.07.010. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Male, 58-year-old, seller, referring nail dystrophy in all the quirodactyls (Fig. 1) and first on the halux (Figure 2, Figure 3), bilaterally, two years ago. He also presented pallor on mucous membranes, periorbital edema (Fig. 4), more exuberant on the right eye, skin of yellowish and fragile tonality, xeroderma, fissures in palms and plants, asthenia and dizziness with reports of falls."
+  ],
+  "reveal": [
+    "Laboratory investigation showed Hb = 10,7 g/dL, TSH > 50 μU/mL, T4L = 0.65 ng/dL (0.54–1.48 ng/dL), T3 < 0.25 ng/dL, the patient was diagnosed as primary hypothyroidism and received the prescription of levothyroxine. A significant improvement of the symptoms and of the skin was achieved after the first month of treatment (Fig. 5)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hypothyroidism"
+    ],
+    "icd10": [
+      "E03"
+    ],
+    "stated": "hypothyroidism",
+    "mesh_major": [
+      "Hypothyroidism"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

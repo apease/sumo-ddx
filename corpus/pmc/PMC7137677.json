@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7137677",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7137677/",
+    "title": "Driveline Sepsis Presenting As Gout.",
+    "authors": [
+      "Toms B"
+    ],
+    "journal": "Cureus",
+    "year": 2020,
+    "doi": "10.7759/cureus.7196",
+    "pmid": "32269876",
+    "pmcid": "PMC7137677"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Toms B. Driveline Sepsis Presenting As Gout. Cureus. 2020. doi:10.7759/cureus.7196. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 64-year-old African-American male with non-ischemic cardiomyopathy managed with a HeartWare VAD presented to an outside emergency room (ER) via wheelchair with complaints of left knee pain for 12 days."
+  ],
+  "reveal": [
+    "Past medical history was significant for gout, hypothyroidism, blood dyscrasia, and chronic kidney disease stage III. He was diagnosed with a driveline infection localized to the percutaneous tissue four months ago. At the time of diagnosis, the sensitivity report guided antibiotic choice. A computerized tomography (CT) scan confirmed infection localized to the abdominal tissue (Figures 1, 2).",
+    "The patient reported a history of gout three years prior in his right ankle and stated that his knee pain felt like his previous gout attacks. During the week preceding his ER visit, the patient was prescribed colchicine and subsequently a Medrol dose pack, but the patient experienced minimal relief in symptoms. He denied ever developing fever or chills, and his temperature remained within normal limits during his ER visit. On exam, his left knee was swollen, tender to palpation, warm to touch, and he was unable to bear weight. X-ray of the left knee demonstrated severe osteoarthritis with a significant joint effusion (Figure 3).",
+    "The ER physician aspirated 15 mL of yellowish-pink drainage for culture. The knee was injected with 1% lidocaine and triamcinolone for symptom control. Ultimately, the patient went home with a diagnosis of gout and a new prescription for clindamycin 300 mg four times a day for 10 days. The aspirated synovial fluid demonstrated leukocytosis with 94% polymorphonuclear leucocytes and uric acid crystals. Gram stain initially revealed no organisms, but eventually cultures grew MRSA. The team subsequently admitted him for IV antibiotics.",
+    "On hospital admit, his temperature remained within normal range with elevated serum uric acid levels and white blood cell counts. Gout now affected multiple joints. Examination of the left leg revealed warmth, tenderness to palpation, and an effusion with one plus pitting edema. His right shoulder had an effusion with limited range of motion. His right hand demonstrated tenderness, pain, and swelling of the first phalanx and third phalanx at the proximal interphalangeal joints and metacarpophalangeal joints. Additionally, his left wrist had pain and tenderness on rotation.",
+    "Orthopedics aspirated his left knee and sent fluid aspirate for culture, which returned positive for MRSA. The team also washed out the knee with normal saline for two days, and then performed a left knee arthroscopic irrigation and debridement in the operating room (OR). Findings in the OR included inflamed synovium, chondral loose body, and fibrinous debris. The surgeon collected new cultures, which returned negative. He received Depo-Medrol 20 mg injections in bilateral shoulders, Depo-Medrol 40 mg injection in his left knee, and Depo-Medrol 80 mg intramuscularly. Additionally, he received colchicine 0.3 mg daily and allopurinol 100 mg daily for gout management.",
+    "On admission, the team obtained blood cultures which returned positive for MRSA. The blood cultures were positive for two days with 2/2 on the first day and 1/2 on the second day. Simultaneously, he had a positron emission tomography) scan demonstrating increased metabolic activity in the thoracic cavity suggesting infection along the driveline (Figure 4).",
+    "Initially, the patient was started on IV vancomycin 1.75 g every 24 hours based on a creatinine clearance of 43.2 mL/min. Infectious disease was consulted and recommended transitioning to IV ceftaroline 600 mg every 12 hours and rifampin 300 mg by mouth every eight hours. While completing a six-week course of rifampin, the patient underwent extensive inpatient physical rehab to improve range of motion and strength. After a 78-day hospital admission, he went home on long-term ceftaroline 600 mg every 12 hours for suppression."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Gout"
+    ],
+    "icd10": [
+      "M10"
+    ],
+    "stated": "gout",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

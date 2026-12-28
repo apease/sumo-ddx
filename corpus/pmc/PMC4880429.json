@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4880429",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880429/",
+    "title": "Advanced chronic lymphoid leukemia with severe bronchopneumonia: an Autopsy Case Report.",
+    "authors": [
+      "Amaral FG",
+      "Lima LG",
+      "Hatanaka VM",
+      "Siqueira SA",
+      "Duarte-Neto AN"
+    ],
+    "journal": "Autopsy & case reports",
+    "year": 2016,
+    "doi": "10.4322/acr.2016.022",
+    "pmid": "27284536",
+    "pmcid": "PMC4880429"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "attribution": "Amaral FG, Lima LG, Hatanaka VM et al. Advanced chronic lymphoid leukemia with severe bronchopneumonia: an Autopsy Case Report. Autopsy & case reports. 2016. doi:10.4322/acr.2016.022. Licensed under CC-BY-NC-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 63-year-old Caucasian woman, who was previously diagnosed with type-2 diabetes, hypertension, and hypothyroidism, presented a 2-year history of weight loss (nearly 20 kg) intermittent fever, nocturnal sweating, progressive abdominal distension, and generalized lymphadenopathy. Her first complete blood count showed a hemoglobin of 8.0 g/dL (reference value [RV]: 12.3-15.5 g/dL), neutrophils of 3.510/mm3 (RV: 4.4-11.3 × 103/mm3), lymphocytes of 112,320/mm3 (RV: 1.2-4.0 × 103/mm3, and platelets of 83,000/mm3 (RV:150-400 × 103/mm3)."
+  ],
+  "reveal": [
+    "The flow cytometric immunophenotyping of the peripheral blood, bone marrow aspirate, and a needle biopsy on the right axillary lymph node rendered the diagnosis of chronic lymphoid leukemia (CLL)/lymphocitic lymphoma. The bone marrow aspirate showed more than 90% of mature lymphocytes CD20-positive, CD5-positive, CD10-negative, and immunoglobulin M (IgM)-negative. The lymph node histology showed complete replacement of the lymph node architecture by small lymphoid cells (Figure 1A). The immunohistochemistry was positive for CD-20 (Cell Marque™ L26), CD-23 (Cell Marque™ 1B12), and CD-5 (Cell Marque™ 4C7); and negative for CD-3 (Cell Marque™ MRQ-39), cyclin-D1 (Spring™ SP4), and CD-10 (Cell Marque™ 56C6) (Figure 1B, D). Zeta-chain-associated protein kinase-70 (ZAP-70) (Ventana™ 2F3.2) was positive (Figure 2) and p53 (Cell Marque™ DO7) was negative. Anti- LEF-1 was not available. The Ki-67 (Spring™ SP6) showed a low index of positivity (Figure 1E). The bone marrow biopsy was hypercellular due to CLL interstitial infiltration. The peripheral blood karyotypes test was positive for trisomy 12. The positron emission tomography was not consistent with signs of high-grade non-Hodgkin's lymphoma transformation. The clinical evaluation set the disease as an advanced stage (Rai stage IV and Binnet stage C with a bulky abdominal mass measuring more than 10.0 cm and the presence of “B symptoms”). A transthoracic echocardiogram showed concentric left ventricle hypertrophy, with an ejection fraction of 63%.",
+    "The patient received four cycles of fludarabine-based chemotherapy associated with cyclophosphamide and dexamethasone. Unfortunately, the rituximab was not available. The patient developed pneumonia and episodes of febrile neutropenia. A discrete renal dysfunction was detected, which was probably due to infection; however, normal renal function was restored after fluid replacement. After 3 months of treatment, the patient was brought to the emergency facility with respiratory failure, signs of circulatory shock, and altered mental status. According to her family, she had recently complained of dyspnea and a cough with bloody sputum, which worsened on the way to the hospital. On admission she presented cardiac arrest, which did not respond to advanced cardiac life support maneuvers. During orotracheal intubation, a large amount of frothy bloody secretion was drained from the airways. The autopsy was performed."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LymphoidLeukemia"
+    ],
+    "icd10": [
+      "C91"
+    ],
+    "stated": "lymphoid leukemia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

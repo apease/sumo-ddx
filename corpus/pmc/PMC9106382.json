@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9106382",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9106382/",
+    "title": "Incisional Hernia Repair During Cesarean Section.",
+    "authors": [
+      "Aylia FA",
+      "Khirie S",
+      "Steinberg D"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.24121",
+    "pmid": "35573578",
+    "pmcid": "PMC9106382"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Aylia FA, Khirie S, Steinberg D. Incisional Hernia Repair During Cesarean Section. Cureus. 2022. doi:10.7759/cureus.24121. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 32-year-old G3P1 patient delivered her second child at a gestational age of 39 1/7 weeks via repeat low transverse cesarean section with vacuum assistance due to infant macrosomia."
+  ],
+  "reveal": [
+    "She had a ventral hernia that complicated her pregnancy course. The hernia was located in the left middle quadrant of the patient’s abdomen and measured approximately 12 cm. The associated risk factors for this patient include an elevated BMI of 52.33 kg/m2 and a previous surgical history of low transverse cesarean section during her first pregnancy.",
+    "After a Pfannenstiel skin incision was made, the superficial boundary of the hernia sac/peritoneum was evident just under the adipose layer. Following the delivery of the baby and closure of the uterus, there was a large hernia sac but the fascia was not clearly identified other than a deep, tight ring that was palpable at the base of the hernia sac. The general/trauma surgeon was called in to assist in closing the fascia. The primary closure of the fascia ring was done with interrupted sutures. After the fascia was reapproximated, the hernia sac was then trimmed and a Jackson-Pratt surgical drain was placed over the fascia to eliminate fluid collection in the location of the old hernia. After irrigation, the subcutaneous layer was then reapproximated with a two-layer closure.",
+    "The patient’s postoperative course was uncomplicated. There were no complications during her two-week and six-week follow-ups with the general surgeon and her obstetrician-gynecologist, respectively."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "VentralHernia"
+    ],
+    "icd10": [
+      "K43"
+    ],
+    "stated": "ventral hernia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

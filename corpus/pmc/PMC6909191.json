@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6909191",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6909191/",
+    "title": "Perforated gastric ulcer post mini gastric bypass treated by laparoscopy: A case report.",
+    "authors": [
+      "Garcia DPC",
+      "Dos Reis CF",
+      "de Figueiredo LO",
+      "Mota GVM",
+      "Guimarães LQ",
+      "Santos FAV",
+      "Alberti LR",
+      "Furtado TA"
+    ],
+    "journal": "Annals of medicine and surgery (2012)",
+    "year": 2020,
+    "doi": "10.1016/j.amsu.2019.11.006",
+    "pmid": "31871679",
+    "pmcid": "PMC6909191"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Garcia DPC, Dos Reis CF, de Figueiredo LO et al. Perforated gastric ulcer post mini gastric bypass treated by laparoscopy: A case report. Annals of medicine and surgery (2012). 2020. doi:10.1016/j.amsu.2019.11.006. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A female patient of 41 years of age sought medical care after presenting with 12 of abdominal pain. The pain started abruptly and sharp, with diffuse presentation but slightly stronger in the left hypocondrium, periumbilical and epigastric regions, associated with one episode of vomiting. The patient stated that the pain progressed intensity and she developed hiporexia and diarrhea after a few hours. The patient has past medical history of a laparoscopic MGB performed 2 year before, as well as eventual consumption of alcohol and nicotine. She denied recent intake of anti-inflamatory medications. She was hemodinamically stable, afebrile, but with a diffuse abdominal rigidity with diffuse peritoneal irritation signs after initial medical assessment and examination. She was submitted to and abdominal radiography (Xray), with signs of pneumoperitoneum (Image 1)."
+  ],
+  "reveal": [
+    "She was then conducted to a computed tomography (CT) scan that showed a small pneumoperitoneum localized close to the anastomosis of the previous MGB (Image 2), as well as a thickening of the ascendant jejunal loop, leading the medical team into the conclusion of a perforated acute abdomen due to perforated gastric ulcer (Image 3).",
+    "She was then conducted to a computed tomography (CT) scan that showed a small pneumoperitoneum localized close to the anastomosis of the previous MGB (Image 2), as well as a thickening of the ascendant jejunal loop, leading the medical team into the conclusion of a perforated acute abdomen due to perforated gastric ulcer (Image 3).",
+    "The patient was taken immediately into surgery, where it was opted by a laparoscopic approach of the above mentioned complication. During the initial assessment of the abdominal cavity an area of fibrin concentration around the gastro-enteral anastomosis, without a clear visualization of a perforated area. A methylene blue dye test was then performed, with the administration of the solution per orogastric tube, with a resulting leak of the dye through a perforated gastric ulcer located at the medial portion of the gastro-enteral anastomosis (Image 4). The leaked point was closed with 3–0 PDS and patched with a portion of the omentum (Graham's patch) after a thorough abdominal irrigation with saline solution. The patient remained hemodinamically stable during the procedure and post-operative period, being discharged from the hospital on the fourth day after surgery."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "GastricUlcer"
+    ],
+    "icd10": [
+      "K25"
+    ],
+    "stated": "gastric ulcer",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

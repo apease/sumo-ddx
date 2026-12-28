@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8469538",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8469538/",
+    "title": "Treatment Modalities of Recurrent Oral Mucosal Melanoma In Situ.",
+    "authors": [
+      "Becker P",
+      "Pabst A",
+      "Bjelopavlovic M",
+      "Müller D",
+      "Kämmerer PW"
+    ],
+    "journal": "Medicina (Kaunas, Lithuania)",
+    "year": 2021,
+    "doi": "10.3390/medicina57090965",
+    "pmid": "34577888",
+    "pmcid": "PMC8469538"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Becker P, Pabst A, Bjelopavlovic M et al. Treatment Modalities of Recurrent Oral Mucosal Melanoma In Situ. Medicina (Kaunas, Lithuania). 2021. doi:10.3390/medicina57090965. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 46-year-old male patient presented due to a rapidly progressive, blackish, irregular macula of the oral mucosa, measuring approximately 2 cm × 1.5 cm (Figure 1)."
+  ],
+  "reveal": [
+    "Eight years ago, a superficial, spreading, malignant melanoma of the left thigh was excised. There were no other relevant diagnoses or risk factors. Magnetic resonance imaging (MRI) confirmed a tumor-suspected mass in the upper jaw in regions 11 to 21 (Figure 2). Metastasis-suspected abnormalities of the cervical lymph nodes could not be identified.",
+    "The histopathological examination of an incisional biopsy showed an oral mucosal melanoma (OMM) in situ. At that time, a complete excisional biopsy did not appear to be possible due to the tumor size, invasiveness, and the expected extension of the resection. After discussing the case at the interdisciplinary tumor board, the tumor was excised together with the surrounding bone and teeth 12, 11 and 21 that were in close contact with the lesion. The definitive histopathological examination showed subepidermal nests of cells with round oval nuclei, pigmentation, hyperchromasia, small fluctuations in nucleus size and prominent nucleoli. The described nests were positive for HMB45 and Melan-A with a proliferation index of 25% (Ki-67). No Melan-A/HMB45 gradient was detectable. Overall, the finding was consistent with OMM in situ, which had been excised with sufficient safety margins (0.5 mm in all directions) (Figure 3).",
+    "Three months later, another blackish change in the oral mucosa of approximately 2 × 2 mm in region 012 was noticeable (Figure 4).",
+    "The mass, including the adjacent parts of the alveolar ridge and the palatine bone, was resected once again. Histopathologically, a R0-resected recurrence (0.5 mm in all directions) of the previously known OMM in situ without bone infiltration was confirmed. After secondary granulation of the excision wound, two dental implants were inserted in regions 012 and 021 (Figure 5).",
+    "Six months later, another recurrence occurred in the area of the hard palate (Figure 6), which was again excised extensively in toto (once again 0.5 mm in all directions) (Figure 7).",
+    "The prosthetic restoration was carried out with a ceramic, fully veneered, implant-supported bridge (Figure 8).",
+    "After consultation of the interdisciplinary tumor board and careful education of the patient, the informed decision of adjuvant irradiation was made. In order to prevent the tongue and buccal mucosa from receiving undesirable consequences of irradiation, a patient-specific device combining a tongue-depressing radiation stent and buccal (mucosal) retractor was designed (using bite impression material, a digital scan of this impression and construction of the device using the CAD software Meshmixer (Figure 9a,b)).",
+    "Afterwards, the tumor bed was fractionally irradiated with a circular safety margin of 2 cm with a radiation dose of 57.5 gray. The patient presented at regular intervals for clinical and ultrasound follow-up examinations. After 2 years of follow-up, there was no evidence for tumor recurrence or secondary tumors (Figure 10)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MelanomaInSitu"
+    ],
+    "icd10": [
+      "D03"
+    ],
+    "stated": "melanoma",
+    "mesh_major": [
+      "Melanoma",
+      "Mouth Neoplasms",
+      "Skin Neoplasms"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

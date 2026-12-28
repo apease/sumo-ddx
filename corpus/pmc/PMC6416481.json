@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6416481",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6416481/",
+    "title": "Periorbital Emphysema After Endoscopic Nasal Polyp Surgery.",
+    "authors": [
+      "Çınar E",
+      "Yüce B",
+      "Fece M",
+      "Küçükerdönmez FC"
+    ],
+    "journal": "Turkish journal of ophthalmology",
+    "year": 2019,
+    "doi": "10.4274/tjo.galenos.2018.01460",
+    "pmid": "30829026",
+    "pmcid": "PMC6416481"
+  },
+  "license": {
+    "spdx": "CC-BY-2.5",
+    "url": "https://creativecommons.org/licenses/by/2.5/",
+    "attribution": "Çınar E, Yüce B, Fece M et al. Periorbital Emphysema After Endoscopic Nasal Polyp Surgery. Turkish journal of ophthalmology. 2019. doi:10.4274/tjo.galenos.2018.01460. Licensed under CC-BY-2.5. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 65-year-old man was referred by the otolaryngology department to our outpatient clinic due to sudden swelling and mild pain around the right eye. On examination, the patient exhibited what appeared to be severe edema encompassing the upper and lower lids of the right eye (Figure 1). Crepitus was clearly audible on palpation of the eyelids. An attempt to open the lids was unsuccessful. Visual acuity and intraocular pressure could not be measured due to extreme lid swelling."
+  ],
+  "reveal": [
+    "The patient reported that he had undergone transnasal endoscopic nasal polypectomy through the right nostril 2 days earlier. He said he had been instructed not to cough or strain after the endoscopic nasal surgery and the sudden swelling occurred immediately after severe coughing and straining. We suspected that the sinus wall was weakened due to his endoscopic surgery and the increased pressure caused by straining had forced air in the nose into the periorbital area. B-mode ultrasonography showed trapped air in the periorbital area (Figure 2).",
+    "Considering the patient’s anxiety, the severity of periorbital emphysema, inability to conduct a full ophthalmologic examination, and the risk of complications such as compressive optic neuropathy, the patient was re-evaluated for a surgical intervention. After consultation, it was decided to evacuate the air using a 21 gauge needle inserted in the subcutaneous tissue of the upper and lower lids. In sterile conditions, the eye area was cleaned with 10% povidone-iodine. A 21-gauge needle was passed through the skin and subcutaneous tissue of the upper and lower lids parallel to the tarsus about 1.5 cm from the lid margin. Evacuation of subcutaneous air was evident from a significant reduction in lid swelling during the procedure (Figure 3). The patient’s vital signs were stable and the procedure was concluded. He was discharged with systemic antibiotics (cefuroxime axetil 500 mg twice daily) and moxifloxacin drops four times daily.",
+    "On follow-up examination the next day, the periorbital emphysema was substantially reduced and the globe could be examined (Figures 4, 5). He had full visual acuity in both eyes; intraocular pressure was 17 mmHg in the right eye and 16 mmHg in the left eye. Dilated fundus examination was normal. No restriction in eye movements was observed. Follow-up examinations at 1 week and 1 month revealed no pathological findings."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "NasalPolyp"
+    ],
+    "icd10": [
+      "J33"
+    ],
+    "stated": "nasal polyp",
+    "mesh_major": [
+      "Endoscopy",
+      "Nasal Polyps",
+      "Postoperative Complications",
+      "Subcutaneous Emphysema"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

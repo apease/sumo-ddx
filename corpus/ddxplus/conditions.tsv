@@ -1,0 +1,50 @@
+ddxplus	english	icd10	sumo	note
+Anaphylaxie	Anaphylaxis	T780	-	no SUMO condition
+Angine instable	Unstable angina	I200	AnginaPectoris	reviewed
+Angine stable	Stable angina	I209	AnginaPectoris	reviewed
+Anémie	Anemia	D649	Anemia	name
+Asthme exacerbé ou bronchospasme	Bronchospasm / acute asthma exacerbation	J45	Asthma	code
+Attaque de panique	Panic attack	F41	-	reviewed: rejected
+Bronchiectasies	Bronchiectasis	J47	Bronchiectasis	code
+Bronchiolite	Bronchiolitis	J21	-	no SUMO condition
+Bronchite	Bronchitis	J40	Bronchitis	code
+Chagas	Chagas	B57	ChagasDisease	code
+Coqueluche	Whooping cough	A37	Pertussis	code
+Céphalée en grappe	Cluster headache	G44009	-	no SUMO condition
+Ebola	Ebola	A984	EbolaVirusDisease	code
+Embolie pulmonaire	Pulmonary embolism	I26	PulmonaryEmbolism	code
+Exacerbation aigue de MPOC et/ou surinfection associée	Acute COPD exacerbation / infection	J441	ChronicObstructivePulmonaryDisease	reviewed
+Fibrillation auriculaire/Flutter auriculaire	Atrial fibrillation	I4891	AtrialFibrillation	name
+Fracture de côte spontanée	Spontaneous rib fracture	S229	BoneFracture	reviewed
+Hernie inguinale	Inguinal hernia	K40	InguinalHernia	code
+IVRS ou virémie	URTI	J069	-	no SUMO condition
+Laryngite aigue	Acute laryngitis	J040	-	no SUMO condition
+Laryngo-trachéo-bronchite (Croup)	Croup	J050	Croup	name
+Laryngospasme	Larygospasm	J385	-	no SUMO condition
+Lupus érythémateux disséminé (LED)	SLE	M32	SystemicLupusErythematosus	code
+Myasthénie grave	Myasthenia gravis	G700	-	no SUMO condition
+Myocardite	Myocarditis	I514	-	no SUMO condition
+Néoplasie du pancréas	Pancreatic neoplasm	C25	PancreaticCancer	code
+OAP/Surcharge pulmonaire	Acute pulmonary edema	J810	PulmonaryEdema	reviewed
+Oedème localisé ou généralisé sans atteinte pulmonaire associée	Localized edema	R600	-	no SUMO condition
+Otite moyenne aigue (OMA)	Acute otitis media	H6690	-	no SUMO condition
+Pharyngite virale	Viral pharyngitis	J029	-	no SUMO condition
+Pneumonie	Pneumonia	J17,J18	Pneumonia	code
+Pneumothorax spontané	Spontaneous pneumothorax	J93	Pneumothorax	code
+Possible NSTEMI / STEMI	Possible NSTEMI / STEMI	I21	MyocardialInfarction	code
+Possible influenza ou syndrome virémique typique	Influenza	J111	-	no SUMO condition
+Péricardite	Pericarditis	I30	-	no SUMO condition
+RGO	GERD	K21	GastroesophagealRefluxDisease	code
+Rhinite allergique	Allergic sinusitis	J30	-	no SUMO condition
+Rhinosinusite aigue	Acute rhinosinusitis	J01	-	no SUMO condition
+Rhinosinusite chronique	Chronic rhinosinusitis	J32	-	no SUMO condition
+Réaction dystonique aïgue	Acute dystonic reactions	G2402	Dystonia	reviewed
+Sarcoïdose	Sarcoidosis	D86	Sarcoidosis	code
+Scombroïde	Scombroid food poisoning	T611	-	no SUMO condition
+Syndrome de Boerhaave	Boerhaave	K223	-	no SUMO condition
+Syndrome de Guillain-Barré	Guillain-Barré syndrome	G610	InflammatoryPolyneuropathy	reviewed
+TSVP	PSVT	I471	ParoxysmalTachycardia	reviewed
+Tuberculose	Tuberculosis	A15	PulmonaryTuberculosis	code
+VIH (Primo-infection)	HIV (initial infection)	B20	-	reviewed: rejected
+néoplasie pulmonaire	Pulmonary neoplasm	C34	LungCancer	code
+Épiglottite	Epiglottitis	J051	-	no SUMO condition

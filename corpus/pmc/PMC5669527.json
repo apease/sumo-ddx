@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5669527",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5669527/",
+    "title": "Spinal Muscular Atrophy: The Treatment Approved.",
+    "authors": [
+      "Tabet R",
+      "El Bitar S",
+      "Zaidan J",
+      "Dabaghian G"
+    ],
+    "journal": "Cureus",
+    "year": 2017,
+    "doi": "10.7759/cureus.1644",
+    "pmid": "29142792",
+    "pmcid": "PMC5669527"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Tabet R, El Bitar S, Zaidan J et al. Spinal Muscular Atrophy: The Treatment Approved. Cureus. 2017. doi:10.7759/cureus.1644. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "In September 2015, a 52-year-old healthy male was seen in the outpatient department for slow progressive of dysphagia, bilateral eyelids ptosis, and generalized fatigue. History goes back to twenty years prior to his presentation when he started having trouble swallowing which slowly worsened over the years. Later on, he noticed that his upper eyelids have drooped. And around one year earlier, the patient started experiencing difficulty standing from the sitting position, and trouble climbing the stairs associated with an intermittent funny feeling in his right upper and lower extremities that he described as mild tingling and a sensation of numbness. The patient denied frank weakness but admitted to getting tired quickly. The patient had no previous medical history. He never smoked cigarettes, did not consume alcohol, and has never used illicit drugs. Upon presentation, the patient was in no distress. He was afebrile, with a blood pressure of 123/79 mmHg and a heart rate of 72 beats per minute (bpm). On physical examination, bilateral upper eyelids ptosis was noted. Otherwise, neuromuscular examination including cranial nerves examination, cerebellar function, sensation, and motor power was intact. Deep tendon reflexes in upper and lower limbs were normal. There was no muscles atrophy or tenderness, no fasciculation or twitching was noted. Laboratory tests did not show any abnormality, except for elevated creatine kinase and aldolase levels (CPK of 487 IU/L and aldolase of 8.6 U/L). The magnetic resonance imaging of the brain and whole spine was grossly insignificant. Urinary drug screening test was irrelevant and the patient denied taking any medication including herbal medicines and dietary supplements making a toxic or drug-induced etiology improbable. Thyroid stimulation hormone (TSH) level was normal ruling-out hypo- and hyperthyroid- myopathy. Anti-nuclear antibodies (ANA) and anti-neutrophil cytoplasmic antibodies (ANCA) were negative too, making autoimmune diseases less likely. Likewise, there were no autoantibodies against the acetylcholine receptors antibodies (AChR-Ab) or against the muscle-specific receptor tyrosine kinase antibody (MuSK-Ab) and an electrophysiologic study of the nerves and muscles failed to reveal any disease ruling-out myasthenia gravis."
+  ],
+  "reveal": [
+    "Finally, because the patient noted similar symptoms in his elder sister, an extensive genetic testing was conducted and the patient was found to have only one copy of the survival motor neuron 1 gene (SMN1) confirming the diagnosis of spinal muscular atrophy disease (SMA)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SpinalMuscularAtrophy"
+    ],
+    "icd10": [
+      "G12"
+    ],
+    "stated": "spinal muscular atrophy",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

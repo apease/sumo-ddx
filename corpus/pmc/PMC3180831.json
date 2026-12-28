@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC3180831",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3180831/",
+    "title": "Pemphigus vulgaris.",
+    "authors": [
+      "Tamgadge S",
+      "Tamgadge A",
+      "Bhatt DM",
+      "Bhalerao S",
+      "Pereira T"
+    ],
+    "journal": "Contemporary clinical dentistry",
+    "year": 2011,
+    "doi": "10.4103/0976-237X.83074",
+    "pmid": "21957393",
+    "pmcid": "PMC3180831"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Tamgadge S, Tamgadge A, Bhatt DM et al. Pemphigus vulgaris. Contemporary clinical dentistry. 2011. doi:10.4103/0976-237X.83074. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 45-year-old woman was referred to the Department of Oral Pathology and Microbiology with a month long history of painful oral ulcers. The patient reported that the lesions caused considerable discomfort and affected her normal oral function. Application of glycerin at the site of ulcer formation along with multivitamin supplements showed no improvement. Personal and family histories were uneventful.",
+    "On intraoral examination ulcers were noted on buccal mucosa, buccal vestibule, and attached gingivae, but no ulcers were noted on tongue. No skin lesions were seen [Figure 3]. Generalized gingivitis was seen along with generalized attrition of teeth and gingival recession. Orthopentamogram (OPG) showed horizontal bone loss [Figure 4]."
+  ],
+  "reveal": [
+    "Incisional biopsy was performed which confirmed the diagnosis of pemphigus on H and E and PAS staining.",
+    "Histopathological examination showed acantholysis in the suprabasal region showing the hallmark of ‘suprabasillar split’. Intraepithelial vesicle also showed Tzanck cells. Connective tissue stroma showed loose collageneous stroma with dense inflammatory cells [Figure 5]."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pemphigus"
+    ],
+    "icd10": [
+      "L10"
+    ],
+    "stated": "pemphigus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

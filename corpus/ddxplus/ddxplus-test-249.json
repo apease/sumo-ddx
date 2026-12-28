@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-249",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 249",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 0-year-old female patient.",
+    "Have you started or taken any antipsychotic medication within the last 7 days? Do you regularly take stimulant drugs? Are you experiencing shortness of breath or difficulty breathing in a significant way? Have you ever felt like you were suffocating for a very short time associated with inability to breathe or speak? Have you been treated in hospital recently for nausea, agitation, intoxication or aggressive behavior and received medication via an intravenous or intramuscular route? Do you have trouble keeping your tongue in your mouth? Do you have a hard time opening/raising one or both eyelids? Do you have annoying muscle spasms in your face, neck or any other part of your body? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Dystonia"
+    ],
+    "icd10": [
+      "G2402"
+    ],
+    "stated": "Acute dystonic reactions",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Acute dystonic reactions', 0.17532506664541997], ['Myasthenia gravis', 0.14576310750216728], ['Pulmonary embolism', 0.11602032443957763], ['Guillain-Barr\u00e9 syndrome', 0.0993368497479848], ['Atrial fibrillation', 0.0948846548064455], ['Myocarditis', 0.093705194792864], ['Anemia', 0.06995404074548434], ['Anaphylaxis', 0.06995404074548434], ['Scombroid food poisoning', 0.044249922324523634], ['PSVT"
+  ]
+}

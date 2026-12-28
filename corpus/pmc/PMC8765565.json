@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8765565",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8765565/",
+    "title": "Infliximab-Associated Xanthogranulomatous Pyelonephritis: A Rare Complication.",
+    "authors": [
+      "Alzanbagi A",
+      "Alhazmi GA",
+      "Alghamdi S",
+      "Alosaimi G",
+      "Shariff MK"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.21051",
+    "pmid": "35070572",
+    "pmcid": "PMC8765565"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Alzanbagi A, Alhazmi GA, Alghamdi S et al. Infliximab-Associated Xanthogranulomatous Pyelonephritis: A Rare Complication. Cureus. 2022. doi:10.7759/cureus.21051. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 25-year-old Saudi woman, known case of ulcerative colitis (UC) diagnosed in 2015, was maintained on azathioprine. One year after the diagnosis due to loss of response to azathioprine monotherapy, infliximab was added as a combination every 8 weeks. However, a year after that she was admitted to our hospital, King Abdullah Medical City (KAMC) in Makkah with fever of 10 days duration. The fever continued and was associated with chills, rigors, and non-projectile vomiting. She had three bowel motions of soft brown stools, not associated with mucous or blood. She denied any symptoms of abdominal pain, dysuria, hematuria, frequency, or urgency. The systemic review was unremarkable. Past medical history included a horseshoe-shaped kidney that was discovered incidentally on a routine abdominal CT scan done two years ago. Apart from the above-mentioned medications, she was on no other drugs. There wasn’t any family history of malignancy or tuberculosis (TB). She was married and did not have any contact with TB patients. She had not traveled recently, and she never smoked.",
+    "The patient appeared ill with a temperature of 39°C, heart rate of 143 beats/minute, blood pressure of 107/52 mmHg, respiratory rate of 18/minute, and oxygen saturation of 100% on air. She looked dehydrated, pale, with no peripheral lymphadenopathy. Her systemic examination was unremarkable. The patient’s laboratory data on admission are shown in Table 1. Urine examination showed traces of protein and blood, red blood cells 5-10/high power field, white cell count 0-2/high power field, no red blood cell casts or dysmorphic cells. Nitrite and leukocyte esterase were negative. Stool examination, blood culture, urine culture, Epstein-Bar virus, cytomegalovirus (CMV), brucella serology, and acid-fast bacilli on three early morning sputum samples were negative (Table 1). The chest x-ray of the patient was normal.",
+    "Colonoscopy revealed mild colitis that was confirmed on histopathology report. There were no granulomas, dysplasia, or CMV inclusion bodies seen on biopsy. CT scan for the abdomen showed horseshoe-shaped kidney in addition to heterogeneous hypodense soft tissue mass in the lower pole of left kidney crossing the midline measuring 5.5 x 2 x 4 cm, with multiple variable size abscesses involving the left lower kidney (Figure 1).",
+    "Due to the presence of a mass, a CT-guided renal mass biopsy was done, which showed linear cores of renal tissue with viable and intact glomeruli. Interstitium showed moderate infiltration of mixed inflammatory cells comprising of lymphocytes, plasma cells, mainly histiocytes, eosinophils, and some neutrophils. Focal area of necrosis was also present. In some areas, lymphocytes and neutrophils were seen invading the tubular epithelium, and neutrophilic cast was noted within the tubular lumen (Figure 2).",
+    "No evidence of granuloma, lymphoma, or malignancy was seen. Special stains of Ziehl Neelsen and periodic acid-Schiff diastase were done to rule out mycobacterial and fungal infection and were negative. In addition, a renal tissue polymerase chain (PCR) reaction and culture for tuberculosis (TB) were negative."
+  ],
+  "reveal": [
+    "After these investigations, the patient was diagnosed to have xanthogranulomatous pyelonephritis.",
+    "Since infliximab is known to cause reactive TB, the diagnosis of TB was ruled out in our case. A normal chest x-ray, absence of acid-fast bacilli in sputum, with a negative PCR and culture for TB on renal tissue excluded both systemic and renal TB. The possibility of fever due to ulcerative colitis per se and opportunistic infections like CMV were considered. However, with a picture of mild colitis on colonoscopy and the absence of inclusion bodies, these were excluded. Due to the potential association of infliximab with lymphoma, this differential was considered. CT scan did not show any significant lymphadenopathy to raise the suspicion of lymphoma. However, the finding of renal mass raised the possibility of renal cancer, this prompted the renal biopsy that confirmed the diagnosis of XGP.",
+    "Infliximab was stopped, and azathioprine was continued as maintenance therapy for UC. As no source of infection was found, the patient was initially treated with ceftriaxone 1 g empirically for a week. Following the CT finding of mass and abscess with continued pyrexia, the antibiotic was changed to meropenem. It was empirically decided to continue this antibiotic for five weeks, and assess the response. During these five weeks, the temperature gradually normalized, and a CT abdomen at the end of five weeks showed regression of the renal mass with the resolution of abscesses (Figure 3). She was followed up in the outpatient clinic a month later. There was no more fever reported, and clinical examination was unremarkable with a normal temperature."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pyelonephritis"
+    ],
+    "icd10": [
+      "N10"
+    ],
+    "stated": "pyelonephritis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5671695",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5671695/",
+    "title": "A Case of Nivolumab-Induced Severe Mononeuropathy Multiplex and Rhabdomyolysis.",
+    "authors": [
+      "Sakai K",
+      "Mochizuki H",
+      "Mochida K",
+      "Shiomi K",
+      "Amano M",
+      "Nakazato M"
+    ],
+    "journal": "Case reports in medicine",
+    "year": 2017,
+    "doi": "10.1155/2017/1093858",
+    "pmid": "29312452",
+    "pmcid": "PMC5671695"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Sakai K, Mochizuki H, Mochida K et al. A Case of Nivolumab-Induced Severe Mononeuropathy Multiplex and Rhabdomyolysis. Case reports in medicine. 2017. doi:10.1155/2017/1093858. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 81-year-old Japanese man with no history of autoimmune disorders and no other significant past medical history underwent tumorectomy for primary anterior mediastinal malignant melanoma, and 4 years later, he was administered nivolumab (3 mg/kg) for multiple liver metastases. On the 8th day after nivolumab administration, he developed symmetric weakness of the proximal muscles of the lower extremities. On the 9th day, he developed further muscle weakness of the left hand and impaired dorsiflexion of the left foot and was admitted to our hospital on the 10th day. Neurological examination showed symmetric proximal muscle weakness of all four limbs, as well as left ulnar nerve and bilateral peroneal nerve palsies. Livedo reticularis was observed on the posterior surface of the bilateral lower legs. Blood tests showed normal levels of urea nitrogen and creatinine but elevated levels of the following: creatine kinase, 27,703 U/L (normal range, 59–248 U/L); aspartate transaminase, 510 U/L (13–30 U/L); alanine transaminase, 157 U/L (10–42 U/L); and lactate dehydrogenase, 811 U/L (124–222 U/L). Thyroid function was within the normal range. Autoantibodies to the following were all negative: acetylcholine receptor, signal recognition particle, gangliosides (GM1, GM2, GM3, GD1a, GD1b, GD3, GT1b, GQ1b, and Gal-C), nuclear antigens, neutrophil cytoplasmic antigens, Jo-1, thyroglobulin, and thyroid peroxidase. Cerebrospinal fluid was negative for malignant cells and showed normal levels of protein (27 mg/dL) and glucose (85 mg/dL). The number of cells was not increased (1/μL)."
+  ],
+  "reveal": [
+    "A nerve conduction study showed mononeuropathy multiplex (Table 1); on the 10th day after nivolumab administration, the left ulnar nerve was severely impaired, but the other three nerves of upper limbs were relatively spared. In addition, repetitive stimulation tests (3 and 5 Hz) of the bilateral trapezius muscles showed no abnormalities. T2-weighted magnetic resonance imaging scans with and without fat suppression demonstrated diffuse high signal intensity in the muscles of the lower limbs and partially edematous changes in the subcutaneous tissues (Figure 1). Skin biopsy of the left lower leg with livedo reticularis demonstrated no specific vasculitis. Pathological examination of the left gastrocnemius revealed various-sized muscle fibers but no necrotic or regenerating fibers. Infiltration of lymphoid cells and neutrophils was not detected. The patient was diagnosed with acute axonal mononeuropathy multiplex and rhabdomyolysis induced by nivolumab. Hydration for the treatment of rhabdomyolysis and intravenous mPSL (1 g/day for 3 days) were started immediately. The intravenous mPSL was followed by oral PSL (1 mg/kg/day), which was gradually tapered. Muscle strength improved slightly. On the 38th day after nivolumab administration, oral PSL was reduced to 0.3 mg/kg/day. On the same day, new-onset weakness was observed in the distal muscles in the distribution of the right median nerve. A nerve conduction study showed a conduction block in the right median nerve (Table 1). This symptom was considered to represent recurrence of the neuropathy without myogenic enzyme elevation, and the patient was therefore administered intravenous methylprednisolone again (0.5 g/day for 3 days), followed by oral prednisolone at 0.5 mg/kg/day. The symptom exacerbation did not progress, and the patient's grip strength recovered. On the 57th day, he was transferred to another hospital for further rehabilitation."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Mononeuropathy"
+    ],
+    "icd10": [
+      "G58"
+    ],
+    "stated": "mononeuropathy",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

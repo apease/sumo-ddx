@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6738232",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6738232/",
+    "title": "Granulocyte Colony-Stimulating Factor-Producing Bladder Cancer.",
+    "authors": [
+      "Morinaga R",
+      "Kawahara T",
+      "Kuroda S",
+      "Inayama Y",
+      "Uemura H"
+    ],
+    "journal": "Case reports in oncology",
+    "year": 2019,
+    "doi": "10.1159/000502174",
+    "pmid": "31543775",
+    "pmcid": "PMC6738232"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Morinaga R, Kawahara T, Kuroda S et al. Granulocyte Colony-Stimulating Factor-Producing Bladder Cancer. Case reports in oncology. 2019. doi:10.1159/000502174. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 67-year-old woman was referred to our hospital for the further examination of gross hematuria. Cystoscopy revealed a 7-cm bladder tumor in her left bladder wall (Fig. 1). Urinary cytology showed class IIIb. She had a history of schizophrenia for 45 years. Laboratory data showed almost normal findings, except for an elevated white blood cell (WBC) count (17,100/μL; Neutro 79.8%, Baso 1.1%, Eos 1.1%, Mono 6.8%, Lymph 11.2%). CT and MRI revealed a 2.2-cm left iliac lymph node metastasis and suspected colon invasion (Fig. 2).",
+    "Two months after her initial visit, transurethral resection of bladder tumor (TUR-Bt) was performed. The tumor occupied from the left side wall to the anterior wall, with a 7- to 8-cm diameter. A pathological examination revealed highly invasive urothelial carcinoma with squamous cell differentiation (Grade 3, High Grade) with partial expression of G-CSF (Fig. 3). Due to her schizophrenia and lymph node metastasis, she and her family sought no further treatment."
+  ],
+  "reveal": [
+    "She ultimately died of bladder cancer 6 months after her initial visit (Fig. 4)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "BladderCancer"
+    ],
+    "icd10": [
+      "C67"
+    ],
+    "stated": "bladder cancer",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

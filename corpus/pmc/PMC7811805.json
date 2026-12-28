@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7811805",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7811805/",
+    "title": "Bilateral Hydronephrosis From Retroperitoneal Fibrosis.",
+    "authors": [
+      "Sheth R",
+      "Malik D"
+    ],
+    "journal": "Cureus",
+    "year": 2020,
+    "doi": "10.7759/cureus.12147",
+    "pmid": "33489559",
+    "pmcid": "PMC7811805"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Sheth R, Malik D. Bilateral Hydronephrosis From Retroperitoneal Fibrosis. Cureus. 2020. doi:10.7759/cureus.12147. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 63-year-old Caucasian female presented to the emergency department with worsening left-sided flank pain for five days. The pain wrapped around her left flank but did not radiate to the groin. She did not report symptoms of dysuria, urinary frequency, or hematuria. She did not report a fever, chills, or night sweats. Her past medical history includes only hypertension and depression. Her surgical history includes a spinal laminectomy and tubal ligation. She has never had urinary tract stones in the past.",
+    "On the initial examination, her vitals showed an oral temperature of 37.2 °C (98.9 °F), blood pressure of 117/72 mmHg, heart rate of 89 beats per minute, and a respiratory rate of 15 per minute. The cardiopulmonary exam was unremarkable. The abdominal exam was notable for some mild tenderness over the left upper and lower quadrants, without guarding or rigidity. Left-sided costovertebral angle tenderness was also noted. Initial laboratory tests showed a white blood cell count of 12 x 103/ uL with neutrophilic predominance, hemoglobin 13.2 g/dL, platelet count of 283 x 103/dL, serum creatinine 0.64 mg/dL, and glomerular filtration rate 96 ml/min/1.73 m2. The urinalysis only demonstrated a moderate amount of blood with 15 red blood cells per high power field. The liver function tests were within normal limits."
+  ],
+  "reveal": [
+    "A CT scan of the chest, abdomen, and pelvis showed mild left hydronephrosis and proximal hydroureter, but no calculus (Figure 1A). An ill-defined retroperitoneal soft tissue mass measuring 2.8 x 1.7 cm was seen along the anterior margin of the aorta and abutting the mid-segment of the left ureter (Figure 1B). She was also noted to have an ascending and descending thoracic aortic aneurysm (Figure 2A) and a proximal abdominal aortic aneurysm (Figure 2B). This was limited to the suprarenal abdominal aorta and the infrarenal part was normal in caliber.",
+    "A ureteric stent was placed to relieve the obstruction after which there was a resolution of the hydronephrosis and hydroureter. She was discharged and later followed-up with the oncology clinic for evaluation of the mass. A positron-emission tomography (PET) scan was obtained that demonstrated a moderately hypermetabolic soft tissue mass encasing the distal left ureter (Figure 3). A surgical biopsy of the retroperitoneal mass was scheduled but was delayed due to the COVID-19 pandemic.",
+    "In the interim, within four months of the initial presentation, our patient developed new right-sided flank pain. A repeat CT scan demonstrated that the retroperitoneal mass had enlarged to 7.6 x 3.8 x 5.6 cm and was now encasing the right ureter causing mild right hydronephrosis (Figure 4). She had a right-sided ureteric stent placed this time to relieve the obstruction, and a CT- guided core biopsy was performed. The biopsy of the mass showed dense fibrosis with associated chronic inflammatory cells. CD3 stain highlighted scattered T-cell lymphocytes and a CD138 stain highlighted scattered plasma cells (Figure 5A-C). Staining was negative for CD30, Pax5, EMA, Alk-1, CD21, and CD23. FISH studies were negative for MDM2 amplification. She also underwent aneurysm repair and histology demonstrated periaortic chronic inflammation (Figure 6). The biopsy ruled out malignancy but with the presence of chronic inflammation on pathology, there was a suspicion for idiopathic retroperitoneal fibrosis. She was referred to the rheumatology clinic for further evaluation.",
+    "Erythrocyte sedimentation rate (ESR) was 73 mm/hr and C-reactive protein (CRP) was 1.8 mg/dL. Antinuclear antibodies (ANA), anti-smooth muscle (anti-SM) antibodies, and anti-Ro/La antibodies were not detected. C3 and C4 complement levels were normal. Serum protein electrophoresis did not reveal any monoclonal gammopathy. Immunoglobulin G (IgG) subclass levels were also found to be within normal limits- IgG1: 510 mg/dL, IgG2: 363 mg/dL, IgG3: 87 mg/dL, and IgG4: 19 mg/dL. A diagnosis of idiopathic retroperitoneal fibrosis was made and she is currently undergoing treatment with high-dose steroids."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ObstructiveUropathy"
+    ],
+    "icd10": [
+      "N13"
+    ],
+    "stated": "hydronephrosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

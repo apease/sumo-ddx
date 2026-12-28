@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7705770",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7705770/",
+    "title": "COVID-19-Induced Acute Bilateral Optic Neuritis.",
+    "authors": [
+      "Sawalha K",
+      "Adeodokun S",
+      "Kamoga GR"
+    ],
+    "journal": "Journal of investigative medicine high impact case reports",
+    "year": 2020,
+    "doi": "10.1177/2324709620976018",
+    "pmid": "33238757",
+    "pmcid": "PMC7705770"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Sawalha K, Adeodokun S, Kamoga GR. COVID-19-Induced Acute Bilateral Optic Neuritis. Journal of investigative medicine high impact case reports. 2020. doi:10.1177/2324709620976018. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 44-year-old Hispanic male patient with no past medical history presented from clinic with bilateral eye pain and vision loss."
+  ],
+  "reveal": [
+    "Two weeks prior to onset of eye and vision symptoms, he had tested positive for coronavirus disease 2019 (COVID-19) virus by nasopharyngeal polymerase chain reaction (PCR) after developing symptoms of shortness of breath and cough. He was quarantined at his home and treated symptomatically with improvement; he never required hospitalization for his respiratory illness nor medications including hydroxychloroquine. One week prior to his admission, he reported developing pain in his right eye that had progressed to his left eye along with worsening bilateral blurring of vision to the extent of complete vision loss. He denied any family history of any neurological or immunological diseases. On formal visual fields examination, a global vision loss was noted in the right eye with acuity 20/200 along with relative afferent pupil area defect. Left eye’s vision was with a superior arcuate visual field defect and 20/30 acuity. Laboratory findings including complete blood count, comprehensive metabolic panel, urine analysis, and drug screen were all negative and/or unremarkable. Rheumatoid factor was 8.6 IU/mL (8.6-11.9 IU/mL), erythrocyte sedimentation rate 37 mm/h (0-15 mm/h). Brain MRI showed enhancement in the right more than the left optic nerve suggestive of optic neuritis although no other abnormalities were noted in brain, cervical, or thoracic spine (Figures 1-3). Lumbar puncture was done with nonspecific findings of colorless cerebrospinal fluid (CSF), white blood cell count of 3 cells/µL (0-5 cells/µL), red blood cell count of 6.0 cells/µL, albumin 23.3 mg/dL (8-42 mg/dL), glucose of 88 mg/dL (40-70 mg/dL), and total protein 50 mg/dL (12-60 mg/dL) with negative gram stain. No oligoclonal bands were detected. CSF cytology showed lymphocytes 90%. Myelin oligodendrocyte glycoprotein (MOG) was detected with a titer of 1:160 (<1:10). Viral panel including Epstein–Barr virus, HIV, and cytomegalovirus was negative. Lyme disease PCR was not detected. Vitamin B12 level was 724 pg/mL (239-93 pg/mL). Immunological panel including IgG, ANA, JO-1, Anti-NMO ab, SS-A, and SS-B were also negative. Nasopharyngeal severe acute respiratory syndrome virus RNA PCR and serum severe acute respiratory syndrome coronavirus 2 IgG antibodies were detected. The patient was started on methylprednisolone 1 g every 24 hours for a total of 5 days/doses. Within 48 hours, his vision and eye pain had shown significant improvement. By day of discharge, our patient had complete restoration of vision in the left eye with remarkable but not complete vision recovery in the right eye. He was discharged on a tapering dose of prednisone over 4 weeks with planned follow-up with ophthalmology and neurology."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "OpticNeuritis"
+    ],
+    "icd10": [
+      "H46"
+    ],
+    "stated": "covid-19",
+    "mesh_major": [
+      "COVID-19",
+      "Myelin-Oligodendrocyte Glycoprotein",
+      "Optic Neuritis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

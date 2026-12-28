@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8570926",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8570926/",
+    "title": "Pediatric Sinonasal Rhabdomyosarcoma Presented as Squint: A Case Report and Literature Review.",
+    "authors": [
+      "Shahidatul-Adha M",
+      "Saizul Z",
+      "Hussain FA",
+      "Abdullah B"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.18548",
+    "pmid": "34754692",
+    "pmcid": "PMC8570926"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Shahidatul-Adha M, Saizul Z, Hussain FA et al. Pediatric Sinonasal Rhabdomyosarcoma Presented as Squint: A Case Report and Literature Review. Cureus. 2021. doi:10.7759/cureus.18548. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 4-year-old girl was referred from an otorhinolaryngology (ORL) clinic for eye assessment."
+  ],
+  "reveal": [
+    "She had sudden onset left divergent squint for one month followed by progressive blurry vision and painless proptosis. The right eye developed almost the same symptom two weeks later. The parents reported that the girl had recurrent epistaxis a few days prior to this visit. The patient was otherwise previously healthy and active. There was no history of a blocked nose or rhinorrhea; no diplopia, headache, or vomiting episodes were reported. Past medical history was unremarkable.",
+    "Examination of the left eye revealed a marked non-axial proptosis with lagophthalmos, relative afferent pupillary defect, and total ophthalmoplegia. Slit-lamp examination showed a generalised conjunctival injection, exposure keratopathy with inferior paracentral epithelial defect. The right eye had mild proptosis with complete paralysis of abduction; other findings were unremarkable. Fundus examination revealed papilledema with choroidal folds noted on the left eye. Besides ocular findings, the patient also had fullness and swelling of the left cheek. The nose was swollen, slightly distorted with the presence of a hemorrhagic fungating mass in the left nostril. Multiple cervical lymphadenopathies were present.",
+    "An urgent computed tomography (CT) scan of the brain, orbit, and paranasal showed an aggressive left sinonasal enhancing mass with intracranial extension superiorly involving bilateral cavernous sinus, bifrontal extradural space, and the left temporal lobe. The tumor also extended to the bilateral orbit, left infratemporal fossa with involvement of left pterygoid muscle, posteriorly occupying the whole nasopharynx and inferiorly to the oropharyngeal region (Figure 1).",
+    "A block of friable nasal mass was detached during a forceful sneezing episode in the ward, prior to the planned biopsy. It was sent for definitive histopathological analysis. The microscopic and immunohistochemical findings were consistent with a diagnosis of rhabdomyosarcoma, embryonal type (Figure 2).",
+    "Both parents were counselled regarding tumor progression and the potential complications. The tumor growth was aggressive and had already advanced to neighboring structures. Thus, tumor radioablation followed with chemotherapy was the best option. However, they decided for alternative traditional treatment. The patient was discharged against medical advice due to parents’reluctance for medical and surgical treatment.",
+    "About one month after discharge, the parents brought the patient back to the hospital in a severely ill condition. Parents reported that child deteriorated at home, was unable to tolerate neither feeding nor fluids, and was bed-bound ever since. There was severe disfiguration of the face with midfacial fullness, and a huge bulk of necrotic tumor mass protruded out from the nose (Figure 3). The patient succumbed to death on the second day of admission due to tumor progression and complication."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Strabismus"
+    ],
+    "icd10": [
+      "H50"
+    ],
+    "stated": "squint",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

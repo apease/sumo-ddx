@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6771440",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6771440/",
+    "title": "Hypertrophic cardiomyopathy masked by pericarditis.",
+    "authors": [
+      "Nichols L",
+      "Koelmeyer H"
+    ],
+    "journal": "Autopsy & case reports",
+    "year": 2019,
+    "doi": "10.4322/acr.2019.113",
+    "pmid": "31641657",
+    "pmcid": "PMC6771440"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Nichols L, Koelmeyer H. Hypertrophic cardiomyopathy masked by pericarditis. Autopsy & case reports. 2019. doi:10.4322/acr.2019.113. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "This 42-year-old black female in the Midwest USA had a history of heart failure, hypertension, intravenous heroin and cocaine use, hepatitis B, hepatitis C, ethanol abuse, smoking, schizophrenia, depression, and three episodes of subacute endocarditis 3-4 years prior. She had been resident in a drug and alcohol rehabilitation center for ten months. Her chronic medications included nadolol, spironolactone, and sertraline.",
+    "The patient was admitted to the hospital with dyspnea and sharp left-sided chest pain of gradual onset for 48 hours, worse with movement, inspiration and the supine position. She had a parasternal high-pitched pansystolic heart murmur, increased with inspiration. Her abdomen was protuberant with a fluid wave. Her troponin was <0.08 ng/mL and erythrocyte sedimentation rate 28 mm/hr (reference range [RR]: <20 mm/hr). The next day, computed tomography scan showed a large pericardial effusion with evidence of cardiac tamponade, marked cardiomegaly and a markedly dilated right ventricle. Echocardiogram showed a pericardial effusion estimated to be 300 mL. The patient was discharged that day on indomethacin, furosemide, spironolactone, carvedilol, irbesartan, olanzapine and sertraline. Blood cultures were negative.",
+    "Three days later, on a Friday afternoon, the patient was brought to the emergency department with sharp, left-sided chest pain, rated 7/10, worse with breathing and movement, associated with gradually worsening dyspnea. She also had right lower back pain, rated 7/10, for one day. Her temperature was 35 degrees C, pulse 84/minute, blood pressure 103/74 mm Hg and respirations 22/minute. She had pulmonary crackles one-third of the way up her back, S3 and S4 gallops, a grade 2/6 systolic murmur at the left sternal border and right costovertebral angle tenderness. Chest x-ray showed marked cardiomegaly and pulmonary edema. Her troponin was 0.13 ng/mL (RR: <0.08 ng/mL), B-type natriuretic peptide 229 pg/mL (RR: <80 pg/mL), creatinine 2.3 mg/dL (RR: 0.5-1.4 mg/dL), glucose 152 mg/dL (RR: 70-110 mg/dL), hemoglobin 13.8 g/dL (RR: 11.7-15.7 g/dL), white blood cell count 9,100/mm3 (RR: 3,800-10,600/mm3), and platelet count 206,000/mm3 (RR: 156,000-369,000/mm3). Electrocardiogram showed sinus rhythm and nonspecific ST-segment and T-wave changes. She was admitted to the hospital and treated with intravenous furosemide (one 40 mg dose) and intravenous ketorolac, along with continuing indomethacin, furosemide, spironolactone, carvedilol, irbesartan, olanzapine and sertraline. She had diuresis of 700 mL, with improvement in her symptoms, pulse 74/minute, blood pressure 123/88 mm Hg and respirations 24/minute.",
+    "On Saturday, the patient had increased dyspnea, chest pain and back pain. Urgent echocardiogram showed a large pericardial effusion with diastolic collapse of the right atrium, right ventricular dysfunction with dilatation and hypokinesis, evidence of moderate-severe pulmonary hypertension, moderate-severe tricuspid regurgitation, thickening of the mitral valve chordae tendineae, mild mitral regurgitation and left ventricular hypertrophy with preserved systolic function and an ejection fraction of 65%; wall thicknesses were not measured."
+  ],
+  "reveal": [
+    "The patient was rushed to the operating room where she was found to have diffuse fibrinous pericarditis; 965 mL of bloody fluid were drained, a pericardial window created and a pericardial drain placed. Intraoperatively, the patient's platelet count was 292,000/mm3, international normalized ratio (INR) 1.3 (RR: 0.8-1.2) and partial thromboplastin time (PTT) 32 seconds (RR: 25-33 seconds). Gram stain of the pericardial fluid showed very rare polymorphonuclear leukocytes and no organisms; aerobic, anaerobic, mycobacterial and fungal cultures all subsequently returned negative. Cytology of the pericardial fluid showed red blood cells, lymphocytes, macrophages and occasional mesothelial cells. Pericardial biopsy demonstrated acute fibrinous and organizing pericarditis. Following surgery, the patient had markedly improved oxygenation, but electrocardiogram revealed atrial fibrillation and a new incomplete right bundle branch block.",
+    "On Sunday, at 04:00, the patient's heart rate was 143/minute, blood pressure 110/79 mm Hg and respirations 34/minute. 200 mL of pericardial fluid had been drained following surgery. At 16:00, her heart rate was 142/minute and blood pressure 94/69 mm Hg. At 16:58, electrocardiogram showed supraventricular tachycardia. The patient was given furosemide and diltiazem. Her respiratory function deteriorated and she was put on mechanical ventilation. At 18:14, chest x-ray showed bilateral airspace disease and pleural effusions. At 20:00, the patient's heart rate was 98/minute, but blood pressure 95/67 mm Hg. Diltiazem was discontinued and infusions of amiodarone and phenylephrine started. At 21:36, she was given atropine. At 23:40, arterial blood showed PCO2 48 mm Hg and PO2 52 mm Hg (on 100% oxygen and 5 cm H2O of positive end-expiratory pressure).",
+    "At midnight, the patient's heart rate was 74/minute, blood pressure 93/56 mm Hg and respirations 44/minute. At 01:30, an infusion of dobutamine was started. At 01:55, the patient's central venous pressure was 38 mm Hg and an infusion of epinephrine was added. At 02:00, the patient became bradycardic (with a heart rate of 30-40/minute) and profoundly hypotensive (systolic blood pressure 70 mm Hg). Amiodarone was stopped and her heart rate increased to 60-70/minute. At 02:16, arterial blood showed PCO2 50 mm Hg and PO2 56 mm Hg (on 100% oxygen and 10 cm H2O of positive end-expiratory pressure). The patient's central venous pressure was >40 mm Hg and her heart rate dropped to 20-30/minute, with no pulse despite paced beats, epinephrine, bicarbonate and ongoing infusions of epinephrine, phenylephrine and dobutamine. She was pronounced dead at 02:56."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pericarditis"
+    ],
+    "icd10": [
+      "I30"
+    ],
+    "stated": "pericarditis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

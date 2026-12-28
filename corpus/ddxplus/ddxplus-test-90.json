@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-90",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 90",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 39-year-old female patient.",
+    "Are you infected with the human immunodeficiency virus (HIV)? Have you been coughing up blood? Are you currently using intravenous drugs? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you have a fever (either felt or measured with a thermometer)? Have you had an involuntary weight loss over the last 3 months? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PulmonaryTuberculosis"
+    ],
+    "icd10": [
+      "A15"
+    ],
+    "stated": "Tuberculosis",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pulmonary neoplasm', 0.12758646125194448], ['Tuberculosis', 0.117102603778945], ['Bronchitis', 0.10874396963293971], ['Pneumonia', 0.10316330051938695], ['HIV (initial infection)', 0.08432167252112545], ['Bronchiectasis', 0.07392894126147881], ['Acute pulmonary edema', 0.07196449434233793], ['Pulmonary embolism', 0.06913304803731482], ['Bronchospasm / acute asthma exacerbation', 0.0638344179588"
+  ]
+}

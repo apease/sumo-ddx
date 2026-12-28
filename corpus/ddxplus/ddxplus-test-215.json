@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-215",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 215",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 36-year-old female patient.",
+    "Have you been coughing up blood? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: a knife stroke. Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you smoke cigarettes? Do you constantly feel fatigued or do you have non-restful sleep? Are you a former smoker? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Do you have family members who have had lung cancer?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LungCancer"
+    ],
+    "icd10": [
+      "C34"
+    ],
+    "stated": "Pulmonary neoplasm",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pulmonary neoplasm', 0.08540489561226097], ['Bronchitis', 0.07377987929955131], ['Tuberculosis', 0.06966514238048022], ['Pulmonary embolism', 0.06791303065989474], ['Unstable angina', 0.06106228419379945], ['Pneumonia', 0.06014082115264554], ['Possible NSTEMI / STEMI', 0.06003648246223498], ['Acute pulmonary edema', 0.05364525127952113], ['Bronchiectasis', 0.05281953524755223], ['Myocarditis', "
+  ]
+}

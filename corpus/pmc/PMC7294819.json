@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7294819",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7294819/",
+    "title": "Case Report on Paediatric Nephrotic Syndrome.",
+    "authors": [
+      "Prince S",
+      "Naresh K",
+      "Tulasi R"
+    ],
+    "journal": "EJIFCC",
+    "year": 2020,
+    "doi": null,
+    "pmid": "32549884",
+    "pmcid": "PMC7294819"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Prince S, Naresh K, Tulasi R. Case Report on Paediatric Nephrotic Syndrome. EJIFCC. 2020. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 2-year-old male toddler weighing 15 kg presented with a history of fever which is high grade continuous type associated with chills and rigors. The patient had cough (wet cough more in amount) whitish colour sputum not foul smelling. Swelling over face was present which initially started around peri-orbital (which is more during morning) and gradually progressed to face which decreases by evening. The toddler had decreased urine output (oligouria). The baby was delivered by C-section and weighed 2.75 kg after birth. On examination pitting type of oedema was present over lower limbs and swelling over face was present."
+  ],
+  "reveal": [
+    "Based on these clinical presentations, nephrotic syndrome was suspected and specific laboratory testing was performed to establish diagnosis.",
+    "The urine dipstick indicated for proteinuria, no signs of haematuria. Blood testing showed a significantly depressed C3 level of 0.638 g/L (reference interval 0.9-1.8 g/L) and hypoalbuminaemia of 2.0 g/dL (reference interval 3.5-5.5 g/dL) indicating nephrotic syndrome (NS). The urine creatinine level was – 620 mg/L (reference interval 400-3000mg/L) and APTT was prolonged- 47.7 Sec (reference interval 24-30 Sec). Serologic testing for active infections: anti-streptolysin-O titer was positive. The lipid levels were markedly increased as outlined in the Table 1. LDL was measured and calculated by enzymatic selective protection (Direct). The urine protein/creatinine ratio was found to be high (7.3). Mantoux test was done before administration of steroids which was negative.",
+    "After establishing diagnosis, optimal supportive treatment including Enalapril p.o., Prednisolone p.o., intravenous albumin, furosemide, low salt intake, high caloric and protein diet were given along with Ceftriaxone and Ascoril-LS. The urine output and blood pressure was monitored.",
+    "Successful control of peripheral oedema with the administration of albumin and diuresis with furosemide was seen. The peri-orbital oedema and leg swelling reduced, and there was a concomitant increase in serum protein levels. The lipid levels also gradually decreased in due course of time without any medication."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "NephroticSyndrome"
+    ],
+    "icd10": [
+      "N04"
+    ],
+    "stated": "nephrotic syndrome",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

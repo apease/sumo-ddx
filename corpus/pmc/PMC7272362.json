@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7272362",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7272362/",
+    "title": "Olfactory Function Test for Early Diagnosis of Vascular Dementia.",
+    "authors": [
+      "Suh KD",
+      "Kim SM",
+      "Han DH",
+      "Min HJ",
+      "Kim KS"
+    ],
+    "journal": "Korean journal of family medicine",
+    "year": 2020,
+    "doi": "10.4082/kjfm.18.0202",
+    "pmid": "32456388",
+    "pmcid": "PMC7272362"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Suh KD, Kim SM, Han DH et al. Olfactory Function Test for Early Diagnosis of Vascular Dementia. Korean journal of family medicine. 2020. doi:10.4082/kjfm.18.0202. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 75-year-old man was referred to Chung-Ang University Hospital because of anosmia for 3 months. He had no medical or psychological diseases. His nasal septum was deviated to the left, and nasal endoscopy and paranasal sinus computed tomography showed no other abnormal findings. Serologic examination for the levels of vitamin B12, zinc, and copper were unremarkable. An olfactory function test, which is the Korean version of Sniffin’ Sticks test, KVSS II , was to assess the olfactory threshold, odor discrimination, and odor identification (Transition Dyspnea Index [TDI] score). The total TDI score was 11 (threshold, 0; discrimination, 6; identification, 5), and the patient was diagnosed with anosmia, which was unresponsive to medical treatment, including oral methylprednisolone, pseudoephedrine, and mometasone nasal spray. Although he had no complaints related to cognitive function, we referred him to a neuropsychiatry clinic to evaluate the possibility of concurrent central nervous system abnormalities. The Mini-Mental State Examination (MMSE) and Clinical Dementia Rating (CDR) were performed. The MMSE score was within the normal range, and the CDR score was 1, which was indicative of relevant to mild cognitive impairment. Additionally, brain magnetic resonance imaging (MRI) was performed, and multiple ischemic changes in bilateral periventricular white matter and minimal brain atrophy were observed (Figure 1)."
+  ],
+  "reveal": [
+    "Although the MMSE score was within the normal range, vascular dementia was diagnosed based on MRI findings, clinical history, and the CDR score. The patient was prescribed with donepezil for dementia treatment and is currently undergoing regular follow-up with olfactory training.",
+    "The patient provided written informed consent for the publication of clinical details and images."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "VascularDementia"
+    ],
+    "icd10": [
+      "F01"
+    ],
+    "stated": "vascular dementia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

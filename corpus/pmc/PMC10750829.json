@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10750829",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10750829/",
+    "title": "Rosai-Dorfman disease of the oral cavity.",
+    "authors": [
+      "Charfeddine A",
+      "Omami M",
+      "Garma M",
+      "Bellalah A",
+      "Sioud S",
+      "Selmi J"
+    ],
+    "journal": "Autopsy & case reports",
+    "year": 2023,
+    "doi": "10.4322/acr.2023.463",
+    "pmid": "38149069",
+    "pmcid": "PMC10750829"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Charfeddine A, Omami M, Garma M et al. Rosai-Dorfman disease of the oral cavity. Autopsy & case reports. 2023. doi:10.4322/acr.2023.463. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 42-year-old male patient without medical and surgical history consulted the Department of Oral Medicine and Surgery of the dental clinic for a gingival swelling in the anterior maxilla over the last 2 months.",
+    "The patient denied using tobacco, alcohol, or medication, as well as local pain. The extra-oral examination revealed an upper lip swelling. In contrast, the intra-oral examination showed a non-tender single polylobed nodule, sessile, of 3 cm in diameter, covered with a bluish mucosa, purplish in places, firm in consistency, located in the anterior maxillary region extending to the vestibule (Figure1).",
+    "The dental examination showed mobility of the upper central incisors, and the vitality test of the left upper central incisor was negative. The retro alveolar radiological examination showed a desmodontal enlargement of the upper central incisors without any other signs of bone lysis. The panoramic X-ray demonstrated no specific lesion in this area (Figure 2)."
+  ],
+  "reveal": [
+    "However, the computerized tomography (CT) scan showed mitted osteolysis, improperly limited, affecting the cancellous bone as well as the vestibular cortical bone in the anterosuperior region, and destruction of the floor of the nasal cavity in some sites, with the extension of the lesion towards the incisive foramen. This image extended from the mesial side of 12 to the distal side of 21, measuring 21.7 mm horizontally. The trabecular bone surrounding 11 and 21 has been destroyed, giving the appearance of floating teeth. For the soft tissues, The CT scan showed thickening of the upper lip muscles extending from the right canine to the distal side of the left central incisor.",
+    "A gingival biopsy was performed, and the histology showed a nodular formation among the chorion with a high cell density of lymphocytes, plasma cells, eosinophilic polymorphonuclears, and especially by macrophages with abundant eosinophilic cytoplasm. These macrophages were often clustered and showed numerous images of emperipolesis (lymphocytes and some plasma cells, intact in vacuoles in the wide cytoplasm of histiocytes). The surface squamous epithelium was normal. Immunohistochemical examination shows an intense and diffuse marking of macrophages by S100. (Figures 3, 4A, and 4B).",
+    "Other complementary examinations, such as abdominal and chest X-ray and scintigraphy, was performed, and they did not reveal any other lesion. The complete blood count showed leukocytosis. The treatment consisted of administering an intra-lesional corticoid injection every 15 days for 2 months and a systemic corticosteroid. The clinical follow-up showed an important reduction of the lesion and lip swelling (Figures 55B, and 5C)",
+    "Then, surgical excision was performed, with the extraction of the two maxillary central incisors, considering the mobility and the aspect of floating teeth (Figures 6A and 6B).",
+    "A follow-up every 6 months for 2 years has been carried out until today, and the patient has no sign of recurrence. (Figures 7A, and 7B)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "DentalCaries"
+    ],
+    "icd10": [
+      "K02"
+    ],
+    "stated": "cavity",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

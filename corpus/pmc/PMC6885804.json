@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6885804",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6885804/",
+    "title": "Unforeseen Hodgkin Lymphoma Hidden behind Hypercalcemia.",
+    "authors": [
+      "Ghrewati M",
+      "Singh B",
+      "Kaur P",
+      "Maroules M"
+    ],
+    "journal": "Case reports in oncological medicine",
+    "year": 2019,
+    "doi": "10.1155/2019/4129349",
+    "pmid": "31827956",
+    "pmcid": "PMC6885804"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Ghrewati M, Singh B, Kaur P et al. Unforeseen Hodgkin Lymphoma Hidden behind Hypercalcemia. Case reports in oncological medicine. 2019. doi:10.1155/2019/4129349. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "We present a 61-year-old female with a past medical history of diabetes mellitus, hypertension, stroke, and hypothyroidism who presented with altered mental status, nausea, multiple episodes of nonbloody, nonbilious vomiting, and dizziness. Review of systems was positive for intermittent night sweat, diffuse body aches, and unintentional weight loss of 10 pounds over three months. The patient denied any fever, chills, runny nose, sore throat, cough, or shortness of breath. The patient also denied excessive consumption of milk products or antacid or any recent travel or sick contacts. However, reviewing the medications list showed that the patient was on vitamin D supplements with the last use being three months prior to the current presentation.",
+    "On admission, vital signs were normal. Physical examination showed dry oral mucosa and multiple enlarged lymph nodes involving the left anterior cervical area, right axilla, and right inguinal area. Nodes were painless, mobile, hard in texture, and measured 2-3 cm in diameter.",
+    "The initial laboratory data are revealed in Table 1.",
+    "Apart from microcytic anemia and monocytosis, initial blood work results were significant for hypercalcemia of 16.5 (see Table 1). Corrected calcium for albumin using Payne's formula was 16.7 mg/dl .",
+    "Blood work also showed a prerenal pattern of acute kidney injury (BUN/creatinine ratio > 20) and hypochloremic metabolic alkalosis, which is attributable to the diuresis effect of calcium. The patient was started on calcium-lowering measures—0.9% normal saline, calcitonin, and bisphosphonate infusion. In the meantime, investigating for the cause of hypercalcemia revealed the results as represented in Table 2.",
+    "The patient's presentation and laboratory results (Tables 1and 2) raised the suspicion of lymphoma for which a biopsy of the lymph node and imaging were warranted.",
+    "Computed tomography (CT) imaging of the chest, abdomen, and pelvis revealed the involvement of additional lymph nodes in the mediastinum and abdomen. An excisional biopsy of the left cervical lymph node was done. The pathology report showed that the lymph node architecture was entirely effaced by a nodular proliferation of large atypical lymphoid cells with irregular nuclear contour, prominent eosinophilic nucleoli; some are multinucleated and consistent with Reed-Sternberg cell. Immunostains are positive for CD30, CD15, and MUM and weakly positive for Pax-5."
+  ],
+  "reveal": [
+    "These findings are consistent with the classic Hodgkin lymphoma of the nodular sclerosis subtype. The patient was started on ABVD (adriamycin, bleomycin, vinblastine, and dacarbazine) and is in complete remission after two cycles of chemotherapy."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "HodgkinLymphoma"
+    ],
+    "icd10": [
+      "C81"
+    ],
+    "stated": "hodgkin lymphoma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12853780",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12853780/",
+    "title": "Treatment of alcohol use disorder via magnetic resonance-guided focused ultrasound ablation surgery.",
+    "authors": [
+      "Wang F",
+      "Paerhati H",
+      "Lin Z",
+      "Liu S",
+      "Sun B",
+      "Li D"
+    ],
+    "journal": "Addiction science & clinical practice",
+    "year": 2026,
+    "doi": "10.1186/s13722-025-00644-0",
+    "pmid": "41535875",
+    "pmcid": "PMC12853780"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Wang F, Paerhati H, Lin Z et al. Treatment of alcohol use disorder via magnetic resonance-guided focused ultrasound ablation surgery. Addiction science & clinical practice. 2026. doi:10.1186/s13722-025-00644-0. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 54-year-old married man with a longstanding history of alcohol consumption dating back to adolescence. The individual had a business failure approximately 30 years prior that resulted in severe anxiety and depression, after which he developed AUD, which was diagnosed independently by two experienced psychiatrists based on the Diagnostic and Statistical Manual of Mental Disorders-Fifth Edition (DSM-5) criteria . He did not receive any treatment until 2005, when he drank for more than 10 days at a time, as long as he started drinking. He had a history of alcohol intoxication and had severe withdrawal reactions, including leg weakness and hand tremors, during the period when he stopped drinking. Since 2005, he has undergone approximately 50 compulsory hospitalizations for abstinence (longest > 1 month, shortest 3–4 days), receiving primarily pharmacological treatment. He had just been discharged from the hospital for a week at the time of the preoperative psychological evaluation, when his depression and anxiety levels were low (Table 1). Three months before the surgery, he crashed his car into a tree due to drunk driving. His pre-operative medication regimen Paroxetine (20 mg/day in the morning) and Quetiapine (200 mg/day at night) had been stabilized and maintained at these doses for more than ten years prior to the MRgFUS surgery. The Sodium Valproate (1000 mg/day, administered as 500 mg twice daily) had been taken by three months before the surgery. At the last follow-up, the drugs used were Paroxetine (20 mg/d), Topiramate(200 mg/d), and Quetiapine (200 mg/d).",
+    "The clinical outcomes were obtained before surgery (baseline), 1 month, 3 months, 9 months, and 12 months follow-up. Craving for alcohol was evaluated using a Visual Analog Scale (VAS, 0–10), chosen for its simplicity and sensitivity in tracking rapid changes in subjective craving. Abstinence was assessed through patient self-report and corroborated by family members during follow-up interviews. Depression and anxiety were evaluated by an experienced psychiatrist by using the 17-item Hamilton Depression Scale (HAMD-17) and 14-item Hamilton Anxiety Scale (HAMA-14) ."
+  ],
+  "reveal": [
+    "We also obtained self-report measures of depression, anxiety, alcoholism screening, alcohol dependence, sleep quality, health status by using the Beck Depression Inventory (BDI-II) , Beck Anxiety Inventory (BAI) , Michigan Alcoholism Screening Test (MAST) , Severity of Alcohol Dependence Questionnaire-Community (SADQ-C) , Pittsburgh Sleep Quality Index (PSQI) , 36-Item Short Form Health Survey (SF-36) , respectively.",
+    "The assessment schedule was designed to balance comprehensiveness with patient burden. Primary dynamic outcomes (craving, mood, sleep) were measured at all time points. The MoCA, SADQ-C, and MAST were administered at baseline and 12-month endpoint as they serve as summary measures of global cognitive status and dependence severity. The full SF-36 and WHOQOL-BREF were administered at baseline, 3 months, and 12 months due to their length, with the 3-month time point chosen to capture early changes in quality of life.",
+    "The patient’s skull density ratio (SDR) was calculated from the preoperative CT scan as 0.54, which meets the clinical threshold for effective ultrasound penetration through the cranium. The technique for this procedure has been described previously. Briefly, high-resolution 3D T1-weighted images were acquired using a 3.0T MRI scanner (Discovery 750W, GE healthcare) (sequence parameters: TR = 7.4 ms, TE = 1.0 ms, slice thickness = 1 mm). Data were imported into stereotactic planning software (Exablate Neuro 4000) for bilateral NAc targeting. The NAc targets were localized using stereotactic coordinates relative to the anterior commissure-posterior commissure (AC-PC) line: X-axis (mediolateral): 4.5–5 mm lateral to the midline; Y-axis (anteroposterior): 3.5–5.5 mm anterior to the anterior commissure (AC); Z-axis (dorsoventral): 1–5 mm inferior to the AC-PC line. After scalp shaving, a stereotactic head frame (CRW frame) was mounted and coupled to the ExAblate Neuro system (InSightec, Haifa, Israel), which features a hemispherical phased-array transducer (1,024 elements, central frequency 650 kHz). Subtherapeutic sonications (power ≤ 500 W, duration 20 s) were applied to confirm targeting accuracy. Calibration Protocol: Prior to formal treatment, four sonications were performed with three-plane alignment (axial/coronal/sagittal). High-intensity ultrasound energy was delivered only after confirming no spatial deviation in all planes. The patient was provided with a handheld pause button to terminate treatment immediately if discomfort occurred during any sonication. Real-time MR thermometry (proton resonance frequency method) ensured focal temperatures ≤ 43 °C to avoid unintended tissue damage. Acoustic power was incrementally increased (range: 900–1200 W) until the target region reached 51–55 °C for ≥ 3 seconds. The number of active transducer elements during treatment was 957, with a total skull surface area of 417 cm2 irradiated. Thermal lesion formation was monitored via real-time T2-weighted sequence. Each NAc received two sonications, with a total procedure duration of 4 hours. Post each sonication, nursing staff conducted immediate assessments of the patient’s chief complaints. Antiemetic drugs were administered promptly for symptomatic management of nausea or related adverse reactions. Postoperative contrast-enhanced T1 and T2-FLAIR sequences were acquired within 24 hours to confirm the ablation zone location and extent (Fig. 1A). Additionally, a 9-min resting-state functional MRI (2D gradient-echo EPI sequence) scan was acquired during each evaluation visit: 180 volumes, TR = 3 s, TE = 30 ms, flip angle = 90°, voxel size = 3 mm isotropic. Acute postoperative reactions (e.g., headache, vertigo) were assessed by a multidisciplinary team (neurosurgeon and psychiatrist) at 1 week, 1 month, 3 months, 9 months, and annually thereafter.",
+    "Region-of-interest (ROI)-wise functional connectivity (FC) changes were also explored. Functional MRI data were preprocessed using fMRIPrep (docker version 24.1.1) , and subsequent denoising and computation of FC map were carried out using XCP-D (docker version 0.10.7) . FC matrices were derived using the 4S156 parcellation atlas and compared to the GSP1000 normative functional connectome - a resting-state fMRI dataset comprising 1,000 healthy individuals from the Genomic Superstruct Project . For structural and functional lesion-based analysis, the bilateral MRgFUS lesions were segmented on T2-weighted images obtained at the 1-month follow-up, and the left-sided lesion was non-linearly flipped to the right side. Functional and structural connectivity analyses were performed using the GSP1000 normative connectome and MGH-USC HCP normative connectome in the Lead Connectome Mapper toolbox (Leadbs toolbox v3.2, Matlab R2023a), respectively ."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AlcoholUseDisorder"
+    ],
+    "icd10": [
+      "F10"
+    ],
+    "stated": "alcoholism",
+    "mesh_major": [
+      "Alcoholism",
+      "Nucleus Accumbens",
+      "Magnetic Resonance Imaging"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

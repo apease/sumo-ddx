@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7500735",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7500735/",
+    "title": "Childhood Pityriasis Rosea With Multiple Herald Patches.",
+    "authors": [
+      "Mayfield J",
+      "Solomon M",
+      "Plamoottil CI",
+      "Ganti L"
+    ],
+    "journal": "Cureus",
+    "year": 2020,
+    "doi": "10.7759/cureus.9876",
+    "pmid": "32963916",
+    "pmcid": "PMC7500735"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Mayfield J, Solomon M, Plamoottil CI et al. Childhood Pityriasis Rosea With Multiple Herald Patches. Cureus. 2020. doi:10.7759/cureus.9876. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A school-age male child with a past medical history of asthma presents with his mother for a rash he has had for three days. The rash started on his back then spread to his chest, and then showed multiple smaller spots on his abdomen, arms, legs, and buttocks. On the patient’s left scapular area are three gray scaly oval herald patches aligned on and directly below his shoulder blade (Figure 1). The rash is not pruritic or painful but is blanching. His older brother was diagnosed with Influenza A four days prior. He is up to date on his immunizations. He denies cough, neck pain, sore throat, and diarrhea. The patient has no fever, syncope, shortness of breath, tongue swelling, nausea, or vomiting. He has no history of immunocompromise. Further, he denies recent travels, recent tick bite, and medication use, except for various asthma medications.",
+    "The patient’s symptoms were not typical for other emergent causes of rash such as cellulitis, abscess, necrotizing fasciitis, vasculitis, anaphylaxis, Stevens Johnson Syndrome (SJS) or toxic epidermal necrolysis (TEN), measles, scarlet fever, and Kawasaki’s."
+  ],
+  "reveal": [
+    "For that reason, the rash is likely pityriasis rosea due to clinical exam and lack of other symptoms. The patient was recommended to follow up if he experienced fever, joint pains, headache, stomach upsets or other pain, or a worsening of his skin rash. It was explained that treatment is supportive, but that over the counter antihistamines could be used for itchiness, and that small doses of ultraviolet light and/or topical lotions could also help. The patient was also recommended to avoid over-bathing and scrubbing."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PityriasisRosea"
+    ],
+    "icd10": [
+      "L42"
+    ],
+    "stated": "pityriasis rosea",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

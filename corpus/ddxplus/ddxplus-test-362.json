@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-362",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 362",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 42-year-old male patient.",
+    "Do you find that your symptoms have worsened over the last 2 weeks and that progressively less effort is required to cause the symptoms? Have you had significantly increased sweating? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: tedious. Characterize your pain: heavy. Characterize your pain: exhausting. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? biceps(L). Do you feel pain somewhere? thoracic spine. Do you feel pain somewhere? upper chest. Do you feel pain somewhere? breast(L). Does the pain radiate to another location? biceps(L). Does the pain radiate to another location? thyroid cartilage. Does the pain radiate to another location? thoracic spine. Does the pain radiate to another location? under the jaw. Does the pain radiate to another location? shoulder(R). Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have diabetes? Are you significantly overweight compared to people of the same height as you? Do you have high cholesterol or do you take medications to treat high cholesterol? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you have high blood pressure or do you take medications to treat high blood pressure? Have you ever had a heart attack or do you have angina (chest pain)? Do you exercise regularly, 4 times per week or more? Have you traveled out of the country in the last 4 weeks? North America."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AnginaPectoris"
+    ],
+    "icd10": [
+      "I200"
+    ],
+    "stated": "Unstable angina",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Possible NSTEMI / STEMI', 0.11236246783234606], ['SLE', 0.08780466924226943], ['Unstable angina', 0.08583337071341218], ['Guillain-Barr\u00e9 syndrome', 0.06803176307061247], ['Atrial fibrillation', 0.06498263606310814], ['GERD', 0.06087742706789068], ['Panic attack', 0.05488106886018702], ['Pericarditis', 0.053675158214377926], ['Myocarditis', 0.052830825398206264], ['Acute dystonic reactions', 0.0"
+  ]
+}

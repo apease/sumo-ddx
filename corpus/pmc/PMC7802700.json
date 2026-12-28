@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7802700",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7802700/",
+    "title": "COVID-19 myocarditis and postinfection Bell's palsy.",
+    "authors": [
+      "Dahl EH",
+      "Mosevoll KA",
+      "Cramariuc D",
+      "Vedeler CA",
+      "Blomberg B"
+    ],
+    "journal": "BMJ case reports",
+    "year": 2021,
+    "doi": "10.1136/bcr-2020-240095",
+    "pmid": "33431479",
+    "pmcid": "PMC7802700"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Dahl EH, Mosevoll KA, Cramariuc D et al. COVID-19 myocarditis and postinfection Bell's palsy. BMJ case reports. 2021. doi:10.1136/bcr-2020-240095. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A previously healthy 37-year-old man developed fever, headache and a unilateral, painful neck swelling while working on an offshore platform."
+  ],
+  "reveal": [
+    "He had no significant medical history, no recent international travel and no known contact with anyone with COVID-19. Despite his presenting symptoms giving little indication of COVID-19 infection, for training purposes in the early phase of the pandemic he was transported in an EpiShuttle (single-patient isolation transport system) when he was evacuated to hospital for assessment.",
+    "On admission he had an area of redness in the posterior palate and a tender, non-fluctuant swelling extending from the left mandibular angle towards the sternocleidomastoid muscle. He denied any cough, neck stiffness, pain on swallowing, respiratory distress or chest pain.",
+    "He was febrile at 41°C, tachycardic at 115 beats per minute, normotensive at 119/76 mm Hg and mentally alert. He had an intermittently raised respiratory rate varying between 12 and 22 breaths per minute and a peripheral oxygen saturation of 100% on room air. Systemic examination, including auscultation of the heart and lungs, was unremarkable.",
+    "A routine ECG showed sinus tachycardia with moderately flattened T-waves (figure 1). His chest X-ray was unremarkable.",
+    "Due to the combination of fever and mild respiratory distress, we performed an arterial blood gas. This showed a picture of respiratory alkalosis (on room air: pH 7.55; partial pressure of carbon dioxide 3.9 kPa; partial pressure of oxygen 8.4 kPa; bicarbonate 23 mmol/L).",
+    "Routine admission blood tests showed an elevated C reactive protein (CRP) of 230 mg/L (0–5 mg/L) and procalcitonin of 2.1 μg/L (0–0.10 μg/L), with normal leucocytes at 7.1×109/L (3.5–11.0×109/L). The panel also revealed elevated troponin T (TnT) at 90 ng/L (0–15 ng/L). Blood was then further evaluated for N-terminal pro-B-type natriuretic peptide (NT-proBNP), which was also raised at 160 ng/L (0–85 ng/L). Echocardiography showed good ventricular function without hypokinesia and no significant valve pathology.",
+    "A CT of the neck was performed to assess the neck swelling. This showed subcutaneous oedema on the left side with multiple enlarged lymph nodes up to 2.0×2.7 cm in diameter.",
+    "Echocardiography was repeated on day 2 revealing a deterioration of the left ventricular function with reduced systolic function of 40% (video 1). The infectious parameters CRP rose to 344 mg/L and procalcitonin to 12.9 μg/L, while the leucocytes remained normal.",
+    "On day 3 after admission he was transferred to intensive care due to respiratory distress."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "FacialNerveDisorder"
+    ],
+    "icd10": [
+      "G51"
+    ],
+    "stated": "covid-19",
+    "mesh_major": [
+      "Alkalosis, Respiratory",
+      "Bell Palsy",
+      "COVID-19",
+      "Myocarditis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

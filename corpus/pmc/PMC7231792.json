@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7231792",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7231792/",
+    "title": "Treatment of Acute Lymphoid Leukemia Refractory to Classic First-Line and Rescue Protocols.",
+    "authors": [
+      "Russo FT",
+      "Macedo MCMA",
+      "Fernades PA",
+      "Okada LY",
+      "da Silva LAM",
+      "Simões CM",
+      "Cavalcante JN",
+      "Simões AA",
+      "Almeida MSS",
+      "Lopes MAVF",
+      "da Silva RL"
+    ],
+    "journal": "International journal of hematology-oncology and stem cell research",
+    "year": 2020,
+    "doi": null,
+    "pmid": "32461796",
+    "pmcid": "PMC7231792"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Russo FT, Macedo MCMA, Fernades PA et al. Treatment of Acute Lymphoid Leukemia Refractory to Classic First-Line and Rescue Protocols. International journal of hematology-oncology and stem cell research. 2020. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Case 1",
+    "A 31-year-old male patient was diagnosed in another service with non-Hodgkin's lymphoma without other specifications (WOS) in December 2016. At diagnosis, there was no evidence of spinal cord involvement due to neoplasia. He underwent standard treatment with CHOEP (Cyclophosphamide, Doxorubicin, Vincristine, Etoposide, and Prednisone) for six unresponsive cycles, progressing the disease one month after the end of treatment.",
+    "After progression of the disease, the patient underwent DHAP rescue treatment (Cytarabine, Cisplatin, and Dexamethasone) for three cycles, followed by autologous hematopoietic stem cell transplantation in November 2017.",
+    "Six months after autologous bone marrow transplantation, the patient was diagnosed with trilineage leukemia, and the bone marrow immunophenotyping was composed of positive anomalous cells for cytoplasmic CD3, CD7, CD19, CD79a, myeloperoxidase (MPO) and nuclear terminal deoxynucleotidyl transferase (TdT).",
+    "Patient was treated with Hyper-CVAD regimen, which includes in the odd cycles: Cyclophosphamide, Vincristine, Doxorubicin, Dexamethasone, and in the even cycles: Methotrexate in high doses, Cytarabine and Methylprednisolone. Since he did not respond, he was submitted to the IDAFLAG scheme, which was composed of Idarubicin, Fludarabine, Cytarabine, but also did not respond to the protocol, being considered refractory and referred to our service.",
+    "His myelogram of 10/31/18 showed 60% of anomalous blasts with positivity for the same markers that were positive at diagnosis.",
+    "An alternative protocol for refractory ALL, which included Bortezomib at a dose of 1.3 mg/m2 on days 1, 4, 8 and 11, Vincristine at a dose of 1.5 mg/m2 (maximum dose 2 mg) on days 1, 8, 15 and 22, Dexamethasone at a dose of 40 mg/day from day 1 to days 4, day 8 to 11 and day 15 to 18 and Bendamustine at 120 mg / m2 on days 1 and 2 was considered.",
+    "After two cycles of the aforementioned treatment, on 12/28/18, the patient was in cytomorphological remission by the myelogram and the bone marrow immunophenotyping showed only 1.7% of anomalous cells with immunophenotype similar to that of the diagnosis being considered as positive for minimum residual disease (MRD).",
+    "The patient was submitted to allogeneic related transplantation with a full match female donor in January 2019. The conditioning was made with Cyclophosphamide at a dose of 60 mg/kg for 2 days and total body irradiation at a dose of 12 Gy for 3 days.",
+    "The cell source chosen was peripheral stem cells. The patient developed grade I graft-versus- host disease in the gastrointestinal tract, responsive to corticosteroids.",
+    "Currently, the patient is at approximately day+160 of the transplant, in an outpatient medical follow-up, with no signs of chronic graft- versus- host disease, cytomorphological remission, MRD and complete chimerism until the last medullary evaluation.",
+    "Case 2",
+    "A 31-year-old male patient was diagnosed in November 2017 with acute B-cell lymphoblastic leukemia, negative Ph, presenting a diagnosis of unchanged bone marrow karyotype (46 XY) and FISH (Fluorescence in situ hybridization) with IGH gene translocation and alteration of RUNX1.",
+    "Given the diagnosis, the patient was treated with GRAAL protocol. Medullary evaluation performed on the eighth day of the protocol evidenced 5.46% of blasts in immunophenotyping and was then directed and classified as part of the high risk protocol group.",
+    "At the end of the induction, the patient was in cytomorphological remission; however, with 0.15% of anomalous lymphoid blasts in immunophenotyping being considered as positive MRD, which was maintained until the end of the consolidation phase.",
+    "Due to the persistence of positive MRD after consolidation, it was decided to start therapy with Blinatumomabe in February 2018; however, the patient evolved unfavorably with loss of haematological response and higher blast growth during therapy.",
+    "Rescue therapy with FLAG-Ida protocol was initiated on 03/04/18; however, a 14% of blasts was shown in the myelogram collected during recovery, leading the patient to be referred to our service."
+  ],
+  "reveal": [
+    "A new medullary evaluation was performed on 05/23/19 in which the immunophenotyping showed 32% of blasts positive for cytoplasmic CD79a, CD19, CD34, nuclear TdT, CD10, CD22 and negative for MPO, CD3, CD7 and CD13 being compatible with common B-cell acute lymphoid leukemia.",
+    "Initiated on 05/27/19 the first course of treatment including Bortezomib, Vincristine, Dexamethasone and Bendamustine in the same dosages described in the above report. Myelogram was collected for evaluation of response on 06/29/18 that showed complete cytomorphological response (0.8% of blasts) and immunophenotyping showing 0.5% of blast cells with the same profile of diagnostic markers being considered as positive MRD.",
+    "Since the patient had a compatible donor available, he was submitted to a related allogeneic bone marrow transplant in July 2018 after conditioning with Cyclophosphamide at a dose of 60 mg/kg for 2 days and total body irradiation at a dose of 12 Gy divided in 3 days.",
+    "He remained in complete remission for 5 months; however, in December 2018, the patient presented a new progression of the disease. He was again treated with the aforementioned protocol associated with Blinatumumab. The patient obtained a satisfactory medullar response. He was on a second allogeneic bone marrow transplant schedule, but he died on 06/02/19 because of a systemic fungal infection that was not responsive to the treatment."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LymphoidLeukemia"
+    ],
+    "icd10": [
+      "C91"
+    ],
+    "stated": "lymphoid leukemia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

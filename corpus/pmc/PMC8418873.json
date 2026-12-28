@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8418873",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8418873/",
+    "title": "Young Onset Polyarticular Tophaceous Gout: Rare and Aggressive.",
+    "authors": [
+      "Rana D",
+      "Momin ZC"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.16954",
+    "pmid": "34513520",
+    "pmcid": "PMC8418873"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Rana D, Momin ZC. Young Onset Polyarticular Tophaceous Gout: Rare and Aggressive. Cureus. 2021. doi:10.7759/cureus.16954. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 25-year-old male patient was referred to the cytopathology outpatient department for FNAC from swelling on the left elbow. He gave a history of trauma three years back and as a result, a clinical diagnosis of hematoma was made. Multiple swellings on the left big toe, right ankle, and third fingers of both hands were shortly noticed after the initial complaint of swelling on the left elbow. The swellings did not respond to immobilization, physical therapy, or prolonged rest nor did they subside with medications and gradually increased in size. He also complained of occasional episodes of dull aching pain which was aggravated on movement. There was no family history of joint disease and systemic illnesses. He reported occasional alcohol use and had no history of renal disease. On clinical examination, there was an approximately 5×4cm swelling over the dorsal aspect of the left elbow (Figure 1), which was well defined, immobile, firm to hard in consistency, and non-tender. Further examination revealed multiple swellings on the metatarsophalangeal joint of the right foot (Figure 2), left lateral malleolus (Figure 1) and third interphalangeal joints of both right hand (Figure 3) and left hand (Figure 4) similar to the above description.",
+    "Plain radiographs (Figure 5) revealed increased soft tissue thickness of the dorsal aspect of the left elbow measuring 2.4 x 1 x 1.6 cm and similar soft tissue mass in the right foot with minimal distal acoustic enhancement measuring 3.4 x 4.4 x 2.5 cm. Ultrasound and Magnetic Resonance Imaging (MRI) findings revealed large periarticular soft tissue around the first metatarsophalangeal joint involving the head and distal shaft of the first metatarsal and proximal phalanx with minimal intraarticular extension of the soft tissue causing large erosions of the head of the first metatarsal bone. In laboratory investigations, blood chemistry revealed leukocytosis 17.900/cumm, serum uric acid levels of 7.2mg/dl (normal range 3.5-7.2mg/dl), serum creatinine 1.3 mg/dL, mildly raised erythrocyte sedimentation rate (ESR), and mild anemia.",
+    "Fine-needle aspiration from the swellings yielded thick chalky white aspirate. Cytopathology smears prepared from the aspirate examined showed abundant small needle-shaped crystals in a blood-mixed amorphous background (Figure 6).",
+    "On examination of Leishman-stained cyto-smears with a polarizing microscope, the needle-shape crystals were negatively birefringent consistent with monosodium urate crystals (Figure 7)."
+  ],
+  "reveal": [
+    "On the basis of these findings, a diagnosis of polyarticular tophaceous gout was rendered. The patient was undergoing treatment with Department of Rheumatology on the conservative line but was lost to follow-up after few visits in the outpatient department."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ChronicGout"
+    ],
+    "icd10": [
+      "M1A"
+    ],
+    "stated": "tophaceous gout",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

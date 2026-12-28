@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5893202",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5893202/",
+    "title": "Recurrent pityriasis rosea: A case report.",
+    "authors": [
+      "Li A",
+      "Li P",
+      "Li Y",
+      "Li W"
+    ],
+    "journal": "Human vaccines & immunotherapeutics",
+    "year": 2018,
+    "doi": "10.1080/21645515.2017.1409928",
+    "pmid": "29182459",
+    "pmcid": "PMC5893202"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Li A, Li P, Li Y et al. Recurrent pityriasis rosea: A case report. Human vaccines & immunotherapeutics. 2018. doi:10.1080/21645515.2017.1409928. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 32-year-old Chinese male complained of mildly pruritic rashes for 20 days. The patient had an influenza A (H1N1) vaccine (Split Virion) (VAXIGRIP, Shenzhen Sanofi Pasteur Biological Products Company Limited, Shenzhen, People's Republic of China) injection 11 days prior to the onset of the initial rash. He casually found a herald skin lesion on his left upper limb 3 days after he received an inactivated influenza A (H1N1) vaccine in May 2016. With his skin disorder progressing, he felt a mild pruritus. Secondary eruptions appeared on the neck, trunk, and extremities, and they increased in number. However, there were no eruptions on the abdomen or buttocks."
+  ],
+  "reveal": [
+    "Compared with other patients suffering from pityriasis rosea, his rashes were larger. Most of the lesions were distributed on the neck, chest, back, and proximal upper limbs. Physical examination showed a herald patch on his inner left upper limb, and the lesion was an approximately 3.5-cm oval, thin plaque with scaly erythema (Fig. 1). The secondary eruptions were multiple, erythematosquamous, oval lesions with a peripheral collarette scale; they were distributed along the lines of cleavage, and gave a “Christmas tree” pattern on the patient's trunk (Fig. 2).",
+    "Laboratory analysis revealed the patient's full blood count was normal, and a normal erythrocyte sedimentation rate of 12 mm/h (normal: 0–15 mm/h) was observed; serological examination revealed that he was negative for syphilis and antibodies to human immunodeficiency virus, and microscopic examination showed that the patient did not exhibit any signs of fungal infection. The patient's C-reactive protein (CRP) level was 16.2 mg/L (normal 0–3 mg/L), and he was negative for anti-nuclear antibody and anti-neutrophil cytoplasmic antibodies. He had no history of food allergies, and he denied smoking or suffering from alcohol abuse. He did not receive any medication before the influenza A (H1N1) vaccine injection.",
+    "A histopathological biopsy taken from the border of the larger patch showed slight hyperkeratosis and a reduced granular cell layer. There was a mild intercellular edema in the superficial dermis (Fig. 3). The epidermis showed slight hyperkeratosis, parakeratosis, and a mild intercellular edema, as well as the infiltration of a few lymphocytes. There was a mild infiltration of perivascular lymphocytes and extravascular erythrocytes in the superficial dermis (Fig. 4). Based on the clinical and histopathological features, a final diagnosis of pityriasis rosea was put forth.",
+    "The patient was treated with oral cetirizine (Shidi, Qilu Pharmaceutical Company Limited, Jinan, People's Republic of China) to ease allergic symptoms, such as pruritus, a topical steroid cream(Ailuosong, Shanghai Schering-plough Pharmaceutical Company Limited, Shanghai, People's Republic of China), and narrowband-ultraviolet B phototherapy. His symptomatic itching gradually disappeared, and the lesions resolved within 12 days.",
+    "14 months later, the patient came to our clinic again presenting multiple, erythematosquamous, oval lesions. His rashes occurred 5 days after the patient received a hepatitis B vaccine (Engerix B, GlaxoSmithKline, Brentford, England) injection in July 2017. The eruptions had similar characteristics, such as a peripheral, collarette scale along the lines of cleavage, and they were distributed on the neck, chest, back, and proximal upper limbs. Physical examination revealed a herald patch on his left back, and it was 4.1-cm oval, thin plaques. The patient received the same treatment, and his rashes gradually vanished within 2 weeks. We made the diagnosis of recurrent pityriasis rosea."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PityriasisRosea"
+    ],
+    "icd10": [
+      "L42"
+    ],
+    "stated": "pityriasis rosea",
+    "mesh_major": [
+      "Influenza Vaccines",
+      "Pityriasis Rosea"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

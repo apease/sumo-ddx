@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-8294",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 8294",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 2-year-old female patient.",
+    "Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have nasal congestion or a clear runny nose? Have you noticed that you produce more saliva than usual? Does the person have a whooping cough? Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Are your symptoms more prominent at night?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Croup"
+    ],
+    "icd10": [
+      "J050"
+    ],
+    "stated": "Croup",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Croup', 0.11293395873863549], ['Allergic sinusitis', 0.09689050083171136], ['Bronchitis', 0.09379912546794467], ['Pneumonia', 0.09351637183109626], ['URTI', 0.06415100519594469], ['Guillain-Barr\u00e9 syndrome', 0.06179237474594763], ['Bronchospasm / acute asthma exacerbation', 0.0599649723822067], ['Atrial fibrillation', 0.059022891930984596], ['Myocarditis', 0.0582892101669465], ['Acute dystonic r"
+  ]
+}

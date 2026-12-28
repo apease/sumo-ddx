@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9706792",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9706792/",
+    "title": "The unilateral hemispatial neglect phenomenon in right hemiplegia.",
+    "authors": [
+      "Gümrük Aslan S",
+      "Tezel K",
+      "Yıldız E",
+      "Kutay Ordu-Gökkaya N"
+    ],
+    "journal": "Turkish journal of physical medicine and rehabilitation",
+    "year": 2022,
+    "doi": "10.5606/tftrd.2022.6618",
+    "pmid": "36475108",
+    "pmcid": "PMC9706792"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Gümrük Aslan S, Tezel K, Yıldız E et al. The unilateral hemispatial neglect phenomenon in right hemiplegia. Turkish journal of physical medicine and rehabilitation. 2022. doi:10.5606/tftrd.2022.6618. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 73-year-old right-handed male patient who had been previously diagnosed with primary hypertension and type 2 diabetes mellitus presented to the emergency service with weakness in the right half of their body and speech difficulty."
+  ],
+  "reveal": [
+    "As the patient’s cranial diffusion magnetic resonance imaging (MRI) revealed left temporal and left thalamic diffusion restriction, the patient was referred to the neurology clinic, where they were diagnosed with right hemiplegia due to a thromboembolic CVA. In the neurology clinic, the patient was administered edoxaban 60 mg daily for anticoagulant therapy.",
+    "The patient was admitted to a tertiary physical medicine and rehabilitation hospital for treatment in the second month after the event. The patient’s general health condition was good, cooperation and orientation complete. Although the patient’s speech was non-fluent, their terms and phrases served the intended purpose. Cranial nerve examination was normal. In the psychiatric examination, the Brunnstrom stage was 4 in the right upper extremity and 5 in the right hand and the right lower extremity. The patient could transfer and ambulate with one-person assist for short distances. Neither spasticity in the muscles nor joint limitations were observed on the affected side. The patient’s deep tendon reflexes were bilaterally normoactive, and pathologic reflexes were absent. The patient struggled to maintain a static standing position in the Berg Balance Scale assessment and scored 32.",
+    "Despite reasonable motor level was observed in the evaluation, it was later realized that the patient functionally fared worse than expected; hence a cognitive assessment was considered appropriate, and a clinical psychologist evaluated the patient. As the presence of UHNP was suspected during the patient’s assessment, a star cancellation test was administered, and it was found that the patient could mark the left half of the test but not the right half (Figure 1a). In the neuropsychological evaluation, the patient scored 30 in the mini-mental state test, and assessment with Wechsler Memory Scale showed that the patient’s personal and actual information and orientation functions were impaired. Although the patient could maintain simple attention, their working memory seemed contracted. A story recall test showed that the patient’s immediate recall capacity was way below average, and they had difficulty maintaining attention and copying words. Visual confrontation naming was tested by the Boston Naming Test (BNT) and the patient was impaired.",
+    "The patient was admitted to a rehabilitation program for stroke-associated walking difficulty and fine skill and coordination difficulties in the upper extremities and prescribed strengthening exercises for the intact side, joint range of motion exercises, assisted resistance exercises, posture exercises, balance coordination exercises, neurophysiological exercises, and hand rehabilitation for his affected side, as well as electrical stimulation on the side with neglect, visual scanning exercises, and feedback strategies for cognitive rehabilitation and treatment of neglect phenomenon. At the end of 45 sessions, the patient was able to walk 4 m independently without any support and progressed in balance-and coordinationrequiring skills and cognitive functions. The patient was discharged with distinct improvements in neglect and cognitive functions and was independent in his daily activities. The patient achieved marked improvements in the star cancellation test (Figure 1b), mini-mental state test, and Wechsler Memory Scale assessment with respect to his personal information and orientation functions. The patient’s working memory was observed to subside and the magnitude of immediate recall, coping and the length of maintaining attention increased. As for the Boston Naming Test, the impaired language function was observed to improve."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hemiplegia"
+    ],
+    "icd10": [
+      "G81"
+    ],
+    "stated": "hemiplegia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

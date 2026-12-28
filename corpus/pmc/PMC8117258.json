@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8117258",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8117258/",
+    "title": "Change in Refractive Error Associated With the Use of Cannabidiol Oil.",
+    "authors": [
+      "Ali A",
+      "Gupta PK"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.14434",
+    "pmid": "33996300",
+    "pmcid": "PMC8117258"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Ali A, Gupta PK. Change in Refractive Error Associated With the Use of Cannabidiol Oil. Cureus. 2021. doi:10.7759/cureus.14434. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 57-year-old, white female presented to the optometry clinic with eye strain and a gradual decrease in her vision for the last three weeks. She reported her eye strain was somewhat relieved after she removed her glasses. Her medical history was remarkable for obstructive sleep apnea, hyperlipidemia, and polyneuropathy secondary to continued uncontrolled type 2 diabetes (most recent hemoglobin A1c = 12.8%), osteopenia, and restless legs syndrome. Her social history included cigarette smoking (seven cigarettes a day with a five-pack-year history). She denied the use of alcohol or recreational drugs. Her ocular history pertaining to trauma or any surgery was negative. Additionally, she noted having no other symptoms such as headache, dry eyes, double vision, vision loss, spots, or threads in her vision.",
+    "On examination, her visual acuity (VA) with her habitual glasses was 20/60 in the right eye (OD) and 20/70 in the left eye (OS), pin holed to 20/40 OD and 20/40 OS. The pupils were round and reactive to light OU, with no relative afferent pupillary defect. External examination, extraocular muscle movements, and counting finger visual field tests were normal. Her intraocular pressure was 16 mmHg in the right eye and 17 mmHg in the left eye, measured with a tonopen. The dilated fundus examination revealed rare cotton wool spots, microaneurysm, dot-blot hemorrhages, and vascular attenuation consistent with moderate, non-proliferative diabetic retinopathy in both eyes without any signs of macular edema (Figure 1). Her optic cups appeared normal with no signs of glaucoma. Given her decrease in vision and clinical presentation of non-proliferative diabetic maculopathy, we decided to run a macular optical coherence tomography (OCT) scan (Figure 2). The fovea showed a normal contour, no central macular edema, and an average central retinal thickness of 275 µM OD and 273 µM OS.",
+    "On refraction, her manifest refraction had shifted from her habitual of -2.25 D sphere to -0.75 D in the right eye and from a habitual of -2.00 D to -0.75 D sphere in the left eye. Her new corrected VA in the right eye was 20/25 and 20/25 in the left eye, and a new pair of prescription glasses were made. This new information of hyperopic shift led us to systemically review her medications for possible associations.",
+    "Her medications included multivitamins, dulaglutide, canagliflozin, sitagliptin-metformin, lisinopril, gabapentin, pramipexole, clotrimazole-betamethasone, cyclobenzaprine, glucosamine sulfate, zolpidem, cetirizine, ranitidine, and magnesium oxide. In addition to the above, over the past eight weeks, she had started taking 750 mg of peppermint-flavored Full Spectrum CBD Oil (HempWorx, MyDailyChoice, Las Vegas, Nevada), 12 drops twice a day for restless leg syndrome. The patient reported having improved sleep but associated gradual blurry vision which made her visit the optometry clinic.",
+    "At the three and six-month follow-ups, the patient’s refraction was re-assessed, and her improved VA remained stable with no report of blurry or worsening of vision, headache, or eye strain. The patient continued to take CBD oil regularly as before and claimed her improved vision to the intake of CBD oil. The patient additionally reported no significant change in diet, lifestyle, and medication and reported her new glasses to be “perfect.” At the nine-month tele-visit follow-up, the patient ran out of CBD oil and thus had to stop taking CBD oil for three to four weeks. Within three weeks of stopping the CBD oil, the patient again noted a gradual worsening of her vision."
+  ],
+  "reveal": [
+    "The patient tried her old prescription lenses with -2.25 OD and -2.00 OS refractive error correction and reported seeing clearly. She had reverted to her original myopic state after stopping the CBD oil."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RefractiveError"
+    ],
+    "icd10": [
+      "H52"
+    ],
+    "stated": "refractive error",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

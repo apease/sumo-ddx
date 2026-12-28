@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8040613",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8040613/",
+    "title": "Post COVID-19 MSSA pneumonia.",
+    "authors": [
+      "Chaudhry B",
+      "Alekseyev K",
+      "Didenko L",
+      "Malek A",
+      "Ryklin G"
+    ],
+    "journal": "SAGE open medical case reports",
+    "year": 2021,
+    "doi": "10.1177/2050313X211005996",
+    "pmid": "33889412",
+    "pmcid": "PMC8040613"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Chaudhry B, Alekseyev K, Didenko L et al. Post COVID-19 MSSA pneumonia. SAGE open medical case reports. 2021. doi:10.1177/2050313X211005996. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "We present a case about a 62-year-old Hispanic male brought to the hospital’s emergency room due to increasing shortness of breath and dizziness. He had multiple comorbidities, including hypertension and hyperlipidemia. Before arrival at the emergency department (ED), emergency medical services (EMS) noted that his saturations were in the ’40s. They quickly placed him on 100% O2 via a non-rebreather, and they noticed improvement in his saturations to 91%. He was febrile with a 38.5°C temperature and had tachypnea recorded in the ’30s on 100% O2 high-flow nasal cannula (NC) in the ED. Due to his high oxygen needs and significant work of breathing, the patient was subsequently intubated.",
+    "When obtaining a history, he related that he had been getting progressively short of breath over 6 days. He also described high cyclical temperatures over the past 3 days, with the maximum recorded temperature of 38.9°C. When questioned further, he denied cough but did endorse anosmia starting 4 days earlier. A COVID-19 test was requested and returned positive for viral RNA with the severe acute respiratory syndrome coronavirus-2 (SARS-CoV-2) RT-PCR. Labs revealed that his WBC and sodium were low at 4.2 × 109/L and 130 mmol/L, respectively. They also revealed high aspartate aminotransferase (AST), alanine aminotransferase (ALT), lactic acid, C-reactive protein (CRP), D-dimer, and fibrinogen at 160 U/L, 143 U/L, 3.4 mmol/L, 299 mg/L, 489 ng/mL, and 850 mg/dL, respectively."
+  ],
+  "reveal": [
+    "A chest X-ray was ordered and had positive findings for airspace disease with diffuse airspace opacities consistent with the findings of COVID-19 pneumonia.",
+    "The following was his disease progression during his stay in the hospital. On hospital day 1, he received tocilizumab and remdesivir. On the second day, he was given convalescent plasma. While reassessing the patient on day 5, there had been little improvement; his fever, shortness of breath, and anosmia persisted. He was started on a dose of methylprednisolone. By the seventh day, he was extubated, and he remained on 40%–50% O2 high-flow NC.",
+    "He started therapeutic enoxaparin on hospital day 14 due to persistently high oxygen requirements and elevated D-dimer. The following week, he remained symptomatic with a low-grade fever and increased oxygen requirements due to shortness of breath. On day 27, he was finally weaned down to 6 L of NC and was transferred to the step-down unit. He remained stable for about a week, only requiring oxygen, and his fever was no longer there. Hospital protocol indicated that a follow-up X-ray was necessary and revealed that his COVID-19 pneumonia was improving. On day 38 of his stay in the hospital, the Rapid Response Team was called. The patient decompensated significantly and required 100% O2 via high-flow NC.",
+    "An EKG and enzymes were ordered and were unremarkable. A computed tomography (CT) of the chest was subsequently ordered due to his progressive shortness of breath with increased oxygenation requirements. The CT revealed an air-leak into the chest cavity, as seen in Figure 1. The red arrows depict a right-sided pneumothorax. The CT also demonstrated ground-glass opacities. It was believed that he developed this pneumothorax secondary to the COVID-19 pneumonia.",
+    "Thoracic surgery was consulted because of the CT findings and the patient’s symptomatology. It was decided that a pigtail catheter should be inserted. A few hours after tube placement, the patient spiked a fever. Blood, urine, and sputum cultures were ordered. Two out of two sets of the blood cultures resulted in S. aureus. He was started on vancomycin and piperacillin/tazobactam until the sensitivities were conclusive. A total of three sets of blood cultures were ordered, and all came back positive for MSSA. The patient’s medications were adjusted to oxacillin accordingly.",
+    "After 48 h of receiving the new treatment, he was still having shortness of breath but no longer had a fever. A transesophageal echo was ordered and displayed no abnormalities. It was then that a repeat chest CT scan was ordered. The CT revealed that the patient continued to have persistent air-leaks for 1 week in addition to decreased parenchymal enhancement. In Figure 2, the yellow arrow points to the pneumothorax that has persisted due to the air-leak, and the blue arrow depicts the irregular cavities destroying the right upper lobe. The medical team concluded that the cause of these irregular cavities causing the pneumothorax was necrotizing S. aureus pneumonia that had developed secondary to his COVID-19 pneumonia.",
+    "Due to the persistent leak visualized in the CT, he underwent right upper lobe endoscopic endobronchial valve. Shortly after valve placement, the air-leak stopped, and his shortness of breath resolved. Soon after, the chest tubes were clamped and subsequently removed. He had a peripherally inserted central catheter (PICC) line placed, and oxacillin treatment continued for 6 weeks. Once he was stabilized, he was discharged and was instructed to complete his antibiotics course."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pneumonia"
+    ],
+    "icd10": [
+      "J18"
+    ],
+    "stated": "pneumonia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

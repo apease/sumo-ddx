@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-218",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 218",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 49-year-old female patient.",
+    "Do you have cystic fibrosis? Do you have Rheumatoid Arthritis? Have you been coughing up blood? Do you suffer from Crohn\u2019s disease or ulcerative colitis (UC)? Do you have a cough that produces colored or more abundant sputum than usual? Have you ever had pneumonia? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Are you immunosuppressed?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bronchiectasis"
+    ],
+    "icd10": [
+      "J47"
+    ],
+    "stated": "Bronchiectasis",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Bronchitis', 0.25075712109890735], ['Bronchiectasis', 0.19316387974011182], ['Pneumonia', 0.1665171809738987], ['Tuberculosis', 0.15811693913863017], ['Pulmonary neoplasm', 0.1521419086057129], ['Pulmonary embolism', 0.07930297044273908]]"
+  ]
+}

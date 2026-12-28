@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6213807",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6213807/",
+    "title": "Surgical management of coexisting trigeminal neuralgia and hemifacial spasm.",
+    "authors": [
+      "Muhammad S",
+      "Niemelä M"
+    ],
+    "journal": "Surgical neurology international",
+    "year": 2018,
+    "doi": "10.4103/sni.sni_188_18",
+    "pmid": "30488012",
+    "pmcid": "PMC6213807"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Muhammad S, Niemelä M. Surgical management of coexisting trigeminal neuralgia and hemifacial spasm. Surgical neurology international. 2018. doi:10.4103/sni.sni_188_18. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "We present a case of 48-year-old female with two years history of right-sided TN in V2 and hemifacial spasm. The HFS was limited around the eye. The symptoms of electric pain in V2 were provoked by chewing, speaking, etc., reflecting the typical TN. After the failure of medical treatment, brain MRI scan was performed that showed no mass lesions. The MRI scan showed a clear conflict of SCA with TN and AICA with facial nerve [Figure 1a–c]. Because the failure of medical treatment indication to decompress microvascular confliction of both vessels was justified.",
+    "A literature review was performed using PubMed and Ovid Medline. We searched treatment options for cases with coexisting HFS and TN."
+  ],
+  "reveal": [
+    "Key words, “trigeminal neuralgia” and “hemifacial spasm” showed 320 published articles. Adding key word “microvascular decompression (MVD)” yielded 175 articles, 30 case reports, one clinical trial, and 24 review articles. After a critical review of these articles, 21 articles with coexisting HFS and TN treated surgically or with radiosurgery were considered relevant and had been discussed in the manuscript."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "TrigeminalNeuralgia"
+    ],
+    "icd10": [
+      "G50"
+    ],
+    "stated": "trigeminal neuralgia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

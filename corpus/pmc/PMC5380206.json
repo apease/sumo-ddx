@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5380206",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5380206/",
+    "title": "Pure Red Cell Aplasia Associated with Good Syndrome.",
+    "authors": [
+      "Okui M",
+      "Yamamichi T",
+      "Asakawa A",
+      "Harada M",
+      "Horio H"
+    ],
+    "journal": "The Korean journal of thoracic and cardiovascular surgery",
+    "year": 2017,
+    "doi": "10.5090/kjtcs.2017.50.2.119",
+    "pmid": "28382272",
+    "pmcid": "PMC5380206"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Okui M, Yamamichi T, Asakawa A et al. Pure Red Cell Aplasia Associated with Good Syndrome. The Korean journal of thoracic and cardiovascular surgery. 2017. doi:10.5090/kjtcs.2017.50.2.119. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Thymoma is the most common primary neoplasm of the anterior mediastinum in adults. Approximately 40% of thymoma patients have clinically associated parathymic syndromes, with myasthenia gravis being the most common."
+  ],
+  "reveal": [
+    "Pure red cell aplasia (PRCA) is characterized by normocytic anemia, reticulocytopenia, and severe erythroid hypoplasia in the bone marrow without leukopenia or thrombocytopenia. Although PRCA occurs in only 5% of thymoma patients, thymomas are found in 50% of PRCA patients . Good syndrome, in which thymoma is combined with hypogammaglobulinemia, occurs in approximately 6% to 11% of thymoma patients and is characterized by low serum immunoglobulin levels, a paucity of B cells, abnormal CD4+/CD8+ T cell ratios, and CD4 T cell lymphopenia . PRCA is an extremely rare complication of Good syndrome. We report a case of PRCA associated with Good syndrome and review the reported cases of thymoma associated with these 2 paraneoplastic syndromes.",
+    "A 50-year-old man had been experiencing proximal muscular weakness since November 2011. He was a nonsmoker, and his medical history was unremarkable. Upon consultation, he underwent a computed tomography scan of the thorax, which revealed an anterior mediastinal tumor, 4.5 cm in diameter, with no evidence of having spread to adjacent tissue (Fig. 1). He was diagnosed with thymoma and also had hypogammaglobulinemia. His proximal muscular weakness resolved spontaneously, but his anemia became aggravated. Bone marrow aspiration was performed because of severe anemia and the absence of reticulocytes in the peripheral blood. The bone marrow specimen showed normal myeloid and megakaryocyte differentiation but no erythroid precursors; he was diagnosed with PRCA. He was referred to Tokyo Metropolitan Cancer and Infectious Diseases Center Komagome Hospital for surgical anterior mediastinal tumor removal. The laboratory findings on admission included a red blood cell count of 210×106/μL, a hemoglobin level of 6.3 g/dL, hematocrit of 18.4%, a mean corpuscular volume of 88 fL, a mean corpuscular hemoglobin of 30.0 pg, and a reticulocyte percentage of 0.3%; the leukocyte and platelet counts were normal. His blood chemistry was normal except for abnormally low serum total protein and albumin levels. His serum gamma globulin levels were extremely low, and he had an immunoglobulin G level of 343 mg/dL, an immunoglobulin A level of 16 mg/dL, and an immunoglobulin M level of 7 mg/dL. His serum anti-acetylcholine receptor antibody level was less than 0.2 nmol/L. After transfusion of 4 units of blood, he underwent extensive thymectomy via a median sternotomy. The tumor was noninvasive to the neighboring structures and was completely resected with the thymus. A pathological examination revealed Masaoka stage I and type AB thymoma (Fig. 2). His anemia and hypogammaglobulinemia did not resolve for 2 months after surgery; hence, cyclosporine A was administered at a daily dose of 4.4 mg/kg (300 mg); its trough concentration in the blood was 150 to 220 ng/mL. His hemoglobin levels increased after a month of immunosuppressive therapy. PRCA improved within 2 months after the therapy was initiated. However, his hypogammaglobulinemia did not resolve. The cyclosporine A dose was slowly tapered as PRCA resolved and a decline in renal function was seen, it was stopped completely in a year, and he is now being treated with intravenous gamma globulin infusions."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PureRedCellAplasia"
+    ],
+    "icd10": [
+      "D60"
+    ],
+    "stated": "pure red cell aplasia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-471",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 471",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 68-year-old male patient.",
+    "Have you ever had a pericarditis? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sharp. Do you feel pain somewhere? back of the neck. Do you feel pain somewhere? ankle(R). Do you feel pain somewhere? ankle(L). Do you feel pain somewhere? palmar face of the wrist(L). Do you feel pain somewhere? shoulder(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Are you consulting because you have high blood pressure? Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? red. Do your lesions peel off? N. Where is the affected region located? cheek(R). Where is the affected region located? cheek(L). Is the lesion (or are the lesions) larger than 1cm? Y. Have you traveled out of the country in the last 4 weeks? N. Do you have painful mouth ulcers or sores?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SystemicLupusErythematosus"
+    ],
+    "icd10": [
+      "M32"
+    ],
+    "stated": "SLE",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['SLE', 0.10092105188002055], ['Possible NSTEMI / STEMI', 0.08822269209247643], ['Pulmonary embolism', 0.07976915440166786], ['Unstable angina', 0.07140823973384752], ['Stable angina', 0.06857220447912521], ['Pneumonia', 0.06734306411517861], ['Acute pulmonary edema', 0.06662363353219498], ['Bronchiectasis', 0.06448261423137656], ['Scombroid food poisoning', 0.06409881913065824], ['Guillain-Barr\u00e9"
+  ]
+}

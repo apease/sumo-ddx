@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7769799",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7769799/",
+    "title": "Gout in Pregnancy: A Rare Phenomenon.",
+    "authors": [
+      "Pierre K",
+      "Gomez NF",
+      "Canha C",
+      "Masri G"
+    ],
+    "journal": "Cureus",
+    "year": 2020,
+    "doi": "10.7759/cureus.11697",
+    "pmid": "33391930",
+    "pmcid": "PMC7769799"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Pierre K, Gomez NF, Canha C et al. Gout in Pregnancy: A Rare Phenomenon. Cureus. 2020. doi:10.7759/cureus.11697. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 21-year-old gravida-4 para-3 female at four weeks gestation by last menstrual period with a history of hyperemesis gravidarum presented with a four-day history of joint pain, fevers, urinary frequency, and profuse vomiting, associated with dizziness and palpitations. Physical examination was significant for bilateral knee, feet, and shoulder pain, with associated lumbar and right upper quadrant abdominal tenderness, and negative for costovertebral angle tenderness. She was distressed, febrile (39.6°C), and tachypneic (27/min), with tachycardia (129 BPM) unresponsive to intravenous fluid resuscitation. Laboratory studies revealed leukocytosis (13.6 × 103/µL) with a neutrophilic predominance and, hyponatremia, hypokalemia, and widened anion gap metabolic acidosis. Furthermore, the HIV test was negative. Reflex urine culture following a concerning urinalysis revealed Escherichia coli. Blood cultures revealed Haemophilus influenzae (H. influenzae) bacteremia. Transvaginal ultrasound was significant for a gestational sac, yolk sac, and questionable fetal pole, and crown-rump length of 2.2 mm. The definite fetal cardiac activity could not be appreciated.",
+    "Twenty-four hours later, she developed swelling of the left knee and right metatarsophalangeal joints. Knee arthrocentesis was significant for monosodium urate crystals, leukocytosis with neutrophilic predominance, and negative for bacterial growth. Of note, serum uric acid studies showed hypouricemia."
+  ],
+  "reveal": [
+    "Her gout flare resolved with methylprednisolone acetate injection of the left knee and colchicine, which were selected because of low teratogenicity . Hyperemesis gravidarum and metabolic derangements were treated with pyridoxine, promethazine, folic acid, and potassium replacement. Sepsis was likely from primary bacteremia as a workup for known sources of H. influenzae, such as with visualization of the gallbladder via right-upper quadrant ultrasound, was negative . Bacteremia secondary to septic arthritis could not be definitively ruled out considering the administration of antibiotics two days before the diagnostic arthrocentesis. Follow-up blood cultures 72 hours after initiating IV ceftriaxone were negative. She was then treated with IV ceftriaxone for two weeks following discharge. Follow-up transvaginal ultrasound at 10 weeks gestation revealed a missed abortion that was managed with dilation and curettage."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Gout"
+    ],
+    "icd10": [
+      "M10"
+    ],
+    "stated": "gout",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

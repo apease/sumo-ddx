@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-212",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 212",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 65-year-old male patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: burning. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? breast(L). Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a cough that produces colored or more abundant sputum than usual? Do you have a fever (either felt or measured with a thermometer)? Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Have you noticed a wheezing sound when you exhale? Are your symptoms more prominent at night?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bronchitis"
+    ],
+    "icd10": [
+      "J40"
+    ],
+    "stated": "Bronchitis",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pneumonia', 0.09305879788376525], ['Bronchitis', 0.09206204190033203], ['Acute COPD exacerbation / infection', 0.09041251805553525], ['Bronchiectasis', 0.08487905180831175], ['Pulmonary neoplasm', 0.07973242396171294], ['Possible NSTEMI / STEMI', 0.07096650582193076], ['Panic attack', 0.06937142165997065], ['Tuberculosis', 0.06784517815558967], ['Unstable angina', 0.06318143231067054], ['Stable"
+  ]
+}

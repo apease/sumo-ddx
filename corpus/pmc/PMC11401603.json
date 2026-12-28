@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11401603",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11401603/",
+    "title": "Allergic Contact Dermatitis to Acrylates: A Case Report.",
+    "authors": [
+      "Berghi O",
+      "Carbunaru A",
+      "Popa LG"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.66944",
+    "pmid": "39280531",
+    "pmcid": "PMC11401603"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Berghi O, Carbunaru A, Popa LG. Allergic Contact Dermatitis to Acrylates: A Case Report. Cureus. 2024. doi:10.7759/cureus.66944. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 36-year-old female, with no significant medical history, presented to our clinic with chronic dermatitis affecting the external genital area. The onset of the skin lesions occurred one year prior while using menstrual pads. Initially, the lesions were limited to the periods when pads were used. However, over subsequent months, they became chronic (Figure 1). She was evaluated by a dermatologist, who established the diagnosis of chronic dermatitis, ruling out other dermatoses.",
+    "Despite daily application of a combination topical treatment comprising betamethasone dipropionate, clotrimazole, and gentamicin for several months, the patient experienced no clinical improvement. The eczematous lesions and accompanying symptoms, including itching, pain, and burning sensation, progressively worsened, leading to considerable local discomfort throughout the day and disrupting the patient's sleep."
+  ],
+  "reveal": [
+    "Based on the anamnesis, the clinical picture, the lack of response to treatment, and the absence of comorbidities, concomitant medication, or other eliciting factors, the suspicion of allergic contact dermatitis was raised, and the patient was referred to our allergy clinic for further investigations.",
+    "The allergological anamnesis revealed a history of periungual eczema following nail polish use two years previously (Figure 2). The patient is an active adult woman, employed in an office environment devoid of exposure to toxic chemicals or hazardous substances.",
+    "We conducted two series of patch tests. Initially, we tested 12 different types of pads that the patient had used over the past year, including Enroush, Siempre protej slip (five variants), Bella white protej sleep, Always Cotton, Always Normal, Tadam, O.B. Always, and O.B. Organic. The pads were applied unmoistened directly on the skin. The results were negative at 48 and 72 hours. One week later, we performed a second patch test using the European Baseline Series S-1000 from Chemotechnique Diagnostics, revealing a markedly positive reaction (+++) to 2-hydroxyethyl methacrylate (HEMA) 2% pet at 48 and 72 hours (Figure 3). Throughout both sessions, the tests were occluded with IQ Ultimate Patch Test Units. Consequently, a diagnosis of allergic contact dermatitis to 2-hydroxyethyl methacrylate (HEMA) 2% pet was established. The patient received comprehensive counseling regarding avoidance measures for allergen exposure and was treated with topical corticosteroids, resulting in gradual clinical improvement. She stopped wearing any type of acrylate nail varnish. Currently, the dermatosis is in complete remission, and the patient tolerates a single type of tampon, specifically O.B. Organic. Figure 4 illustrates the chronology of the events."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AllergicContactDermatitis"
+    ],
+    "icd10": [
+      "L23"
+    ],
+    "stated": "allergic contact dermatitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

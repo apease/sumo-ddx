@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5744002",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5744002/",
+    "title": "Ectopic Male Breast Cancer in the Perineum: A Case Report.",
+    "authors": [
+      "Eom HJ",
+      "Ko BS",
+      "Song IH",
+      "Gong G",
+      "Kim HH"
+    ],
+    "journal": "Journal of breast cancer",
+    "year": 2017,
+    "doi": "10.4048/jbc.2017.20.4.404",
+    "pmid": "29285047",
+    "pmcid": "PMC5744002"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Eom HJ, Ko BS, Song IH et al. Ectopic Male Breast Cancer in the Perineum: A Case Report. Journal of breast cancer. 2017. doi:10.4048/jbc.2017.20.4.404. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 70-year-old Asian man with a nonsignificant medical history visited a local clinic with a complaint of a palpable, painless, and nonmovable perineal mass for several months. The overlying skin was slightly erythematous. He denied any recent history of unintended weight loss, fever, nausea, melena, or hematochezia. In February 2016, an excisional biopsy was performed in the local clinic. The pathology results showed metastatic adenocarcinoma with positive margins. Further workup for carcinoma of unknown origin included a thorough physical examination, basic blood tests, esophagogastroduodenoscopy, colonoscopy, contrast-enhanced computed tomography (CT) of the chest, abdomen, and pelvis, and positron emission tomography-CT (PET-CT). On physical examination, painless palpable movable masses were detected in the bilateral inguinal area, which were presumed to be enlarged lymph nodes (LNs). The CT scan showed an enlarged necrotic LN in the left inguinal area with a maximum standardized uptake value of 11.7 on PET-CT, in addition to several small LNs in the bilateral inguinal area (Figure 1).",
+    "The patient was transferred to Asan Medical Center and the surgical specimen was re-examined. Final histopathologic examination of the excised skin and subcutaneous tissue revealed a tumor with the typical appearance of invasive breast carcinoma of no special specific type without evidence of nonneoplastic breast tissue (Figure 2). The invasive component measured 1.7 cm in the greatest dimension. The tumor involved the dermis, subcutis, and skeletal muscle, and lymphovascular and perineural invasion was also present. The overlying skin showed mild acanthosis. The tumor cells were strongly positive for estrogen receptor (1:100; NCL-L-ER-6F11; Novocastra, Newcastle, UK) and progesterone receptor (1:200; NCL-L-PGR-312; Novocastra), and negative for human epidermal growth factor receptor 2 (1:250; A0485; Dako Glostrub, Denmark). The tumor cells were focally positive for gross cystic disease fluid protein 15 (1:50; MS1170A, NeoMarkers, Fremont, USA), and negative for prostate-specific antigen (1:200; M0750; Dako) staining, which reduced the possibility of metastasis from the prostate. Immunohistochemical staining did not show p53 overexpression (1:1,500; M7001; Dako). The Ki-67 labeling index (1:200; M7240; Dako) was approximately 10%."
+  ],
+  "reveal": [
+    "Since the patient did not have primary breast cancer, we assumed that this tumor had arisen from ectopic breast tissue in the perineum, and the invasive carcinoma had replaced the entire nonneoplastic ectopic breast tissue.",
+    "The patient underwent local wide excision in the perineum and dissection of bilateral inguinal LNs at our hospital. Microscopic examination revealed multifocal residual invasive carcinomas measuring up to 0.4 cm in the greatest dimension, and two metastatic left inguinal LNs. Postoperative adjuvant chemotherapy and hormonal therapy were performed. After 8 months and at the time of writing, the patient had showed no evidence of recurrent disease. The study was approved by the Institutional Review Board of Asan Medical Center (IRB No. 2016-1251) and performed in accordance with the principles of the Declaration of Helsinki. The informed consent was waived."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "BreastCancer"
+    ],
+    "icd10": [
+      "C50"
+    ],
+    "stated": "breast cancer",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

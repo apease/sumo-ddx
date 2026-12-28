@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9715395",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9715395/",
+    "title": "Post-COVID-19 Polymyositis: A Case Report.",
+    "authors": [
+      "Anthony S",
+      "Phrathep DD",
+      "El-Husari A",
+      "Ismaili A",
+      "Healey KD",
+      "Scott R"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.30991",
+    "pmid": "36475159",
+    "pmcid": "PMC9715395"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Anthony S, Phrathep DD, El-Husari A et al. Post-COVID-19 Polymyositis: A Case Report. Cureus. 2022. doi:10.7759/cureus.30991. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 58-year-old Caucasian male patient reported to the outpatient family medicine clinic with complaints of severe muscle weakness, myalgias, and arthralgias, as well as visual symptoms and palpitations that began after contracting COVID-19 six months ago. Initially, the patient experienced a mild flu-like illness due to a COVID-19 infection that resolved with supportive treatment. After these initial symptoms, he described his myalgias as constant muscle fatigue, weakness, soreness, and pain that worsened with repetitive muscle use. These symptoms were diffusely experienced in the upper and lower extremities, neck, back, and gluteal muscles. He also described arthralgias in his neck, lower back, shoulder, elbows, wrists, hips, knees, and ankles. He also reported an intermittent persistent fever. The patient also reported palpitations which he stated might be anxiety-related.",
+    "Additionally, he described visual anomalies that are exacerbated by fatigue or heat. These visual anomalies were photopsia, and the patient described them as shimmering in his peripheral vision and spots of green, orange, and blue in his central vision. He also has experienced a persistent cough related to his chronic sinusitis. He reported minimal relief of symptoms with Tylenol. Another provider recently prescribed Baclofen and Meloxicam, which had not resolved his symptoms. A fasting blood draw was performed, and laboratory results are shown in Table 1."
+  ],
+  "reveal": [
+    "At this time, the chief differential diagnoses included polymyositis due to his elevated CK, myalgias, symmetrical muscle weakness, fever, and arthralgias. Due to his visual complaints, multiple sclerosis was a concern as well. Thus, he was prescribed a high-dose prednisone pack for 10-days, and a brain MRI with and without contrast was ordered. After completing the prednisone prescription, he reported improvement in joint pain and increased energy levels but still was experiencing some symptoms, including his visual anomalies and persistent (but improved) myalgias. After encouragement to get his brain MRI done, he agreed to go to imaging. Brain MRI showed a normal brain and did not identify any demyelinating lesions, tumors, infarct, collections, or mass effects. The patient did not express interest in a referral or obtaining a muscle biopsy to solidify a diagnosis of polymyositis. At this time, an unconfirmed diagnosis of COVID-related polymyositis was made. He planned to continue prednisone therapy due to his improvement of symptoms but did not follow up for his next lab draw."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Dermatopolymyositis"
+    ],
+    "icd10": [
+      "M33"
+    ],
+    "stated": "polymyositis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

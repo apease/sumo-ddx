@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC13182670",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13182670/",
+    "title": "Beyond Painful Bones and Renal Stones: Acute Crystal Arthropathy of Dual Aetiology May Be an Unforeseen Complication Following Parathyroid Surgery.",
+    "authors": [
+      "Varghese AS",
+      "John R",
+      "Paul T",
+      "Jacob PM",
+      "Sigamani E",
+      "Cherian K"
+    ],
+    "journal": "Cureus",
+    "year": 2026,
+    "doi": "10.7759/cureus.107277",
+    "pmid": "42158758",
+    "pmcid": "PMC13182670"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Varghese AS, John R, Paul T et al. Beyond Painful Bones and Renal Stones: Acute Crystal Arthropathy of Dual Aetiology May Be an Unforeseen Complication Following Parathyroid Surgery. Cureus. 2026. doi:10.7759/cureus.107277. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 47-year-old man presented with complaints of polyuria for six months. He had a history of recurrent renal calculi with a history of passing stones in urine. There was no history of hypertension, diabetes mellitus or cardiovascular diseases. There was no similar history in the family. His systemic examination was unremarkable. Evaluation of these symptoms revealed a staghorn calculus at the right pelvi-ureteric junction with gross hydroureteronephrosis. Biochemical evaluation revealed an elevated albumin-adjusted calcium of 14 mg/dL with an unsuppressed parathormone (PTH), which was more than 25 times the upper limit of normal. Thus, he was diagnosed with a PTH-dependent hypercalcemia. He had normal serum phosphate; however, tubular maximum phosphate reabsorption per glomerular filtration rate (TmP/GFR) was 1.1, indicating renal phosphate wasting. Vitamin D insufficiency was noted, as well as an elevated serum alkaline phosphatase, which indicates active bone involvement and a high risk of postoperative hungry bone syndrome. His serum creatinine was elevated (1.8 mg/dL), and hyperuricemia (11.9 mg/dL) was noted preoperatively. The biochemical parameters have been depicted in Table 1. Calcific deposits were noted in the pancreas, although there was no evidence of exocrine or endocrine insufficiency (Figure 1). Calcific deposits are known to occur in prolonged hypercalcemia and can present with recurrent pancreatitis or sequelae of chronic pancreatitis. Localisation studies confirmed the presence of a right inferior parathyroid lesion that was concordant on parathyroid scintigraphy and sonogram of the neck (Figure 2). Bone mineral density assessment by dual-energy X-ray absorptiometry (DXA) revealed severe osteoporosis at the forearm, which is typical of hyperparathyroidism due to the predominance of cortical bone at the site (Figure 3). The DXA parameters are presented in Table 2. Hypercalcaemia was managed with hydration, and he was started on febuxostat 40 mg once daily for the hyperuricemia, and uric acid had normalised to 3 mg/dL at the time of surgery. He underwent focused right inferior parathyroidectomy. The biopsy of the specimen was reported as a parathyroid adenoma with no features of nuclear atypia, capsular or vascular invasion (Figure 4). Following surgery, he developed symptomatic hypocalcaemia with hungry bone syndrome, which was treated with calcium and calcitriol supplements. On the third postoperative day, he developed an acute onset of severe pain and swelling involving the bilateral ankle joint, which was gradually progressive and affected his mobility. There was no documented fever. Examination revealed swollen, tender, erythematous ankle joints bilaterally. Inflammatory markers were elevated, with erythrocyte sedimentation rate (ESR) being 99 mm/hour and CRP being 42.8 mg/dL (N: < 6 mg/dL), suggestive of acute inflammation. His repeat serum uric acid was 4.2 mg/dL."
+  ],
+  "reveal": [
+    "X-ray of the left foot showed chondrocalcinosis, a finding suggestive of calcifications within the cartilage of a joint and indicative of pseudogout (Figure 5). Ultrasound examination confirmed the presence of fluid in the tibio-talar joint with chondrocalcinosis. A synovial fluid aspirate showed the presence of rhomboid-shaped CPPD crystals and needle-shaped crystals of sodium mono-urate sodium on microscopic examination (Figure 6). Uric acid crystals are typically negatively birefringent and appear yellow on polarised microscopy when parallel to the compensator axis, while CPPD crystals are positively birefringent and appear blue in colour when parallel to the compensator axis. This confirmed the presence of both gout and CPPD disease contributing to his acute crystal arthritis. He was initiated on analgesics and tablet deflazacort 12 mg once a day, with significant improvement in his pain and swelling over the next 10 days. His steroids were gradually tapered over the next two months with continuation of febuxostat."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "CrystalArthropathy"
+    ],
+    "icd10": [
+      "M11"
+    ],
+    "stated": "pseudogout",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

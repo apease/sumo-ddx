@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7943049",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7943049/",
+    "title": "An Unusual Presentation of Influenza-Induced Myositis.",
+    "authors": [
+      "Elagami MM",
+      "Ghrewati M",
+      "Khaddash I",
+      "Melki G"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.13196",
+    "pmid": "33717738",
+    "pmcid": "PMC7943049"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Elagami MM, Ghrewati M, Khaddash I et al. An Unusual Presentation of Influenza-Induced Myositis. Cureus. 2021. doi:10.7759/cureus.13196. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 38-year-old Jordanian male with a past medical history of absence seizure presented with a three-day history of flu-like symptoms including fever, severe generalized weakness, headache, diffuse myalgia of the neck, back and proximal muscles of the limbs, nasal congestion, cough productive of white sputum, and poor appetite. His only home medication was carbamazepine 200mg every 12 hours. Physical examination did not reveal any abnormalities apart from a temperature of 40 degrees Celsius. Initial blood work was unremarkable, except for elevation of erythrocyte sedimentation rate (ESR) (30) [reference range 0-10 mm/hour], and C-reactive protein (CRP) (140) [reference range 0-10 mg/L]. Urinalysis (UA) was significant for large blood with no red blood cells that could be identified. This initial investigation raised suspicion for the presence of muscle breakdown, for which additional laboratory work was ordered (Table 1).",
+    "Based on the results in Table 1, the diagnosis of myositis was confirmed, and supportive care was initiated with intravenous (IV) fluid hydration using 0.9% normal saline as well as analgesics. Meanwhile, a secondary workup was obtained to identify the etiology."
+  ],
+  "reveal": [
+    "A urine toxicology study, blood cultures, a hepatitis profile and a rapid influenza antigen serology test were all obtained. The results were unremarkable except for the presence of influenza A antigen. The patient was then treated with oseltamivir phosphate (Tamiflu) in addition to the supportive measures. Due to the patient’s history of seizures, an electroencephalogram was conducted and was negative for any seizure activity.",
+    "Thus, this patient had a very rare complication of influenza that led to myositis, which improved with Tamiflu and supportive care. The patient was hospitalized for a total of seven days, successfully recovered, and was seen by our medical team in the outpatient clinic one month following discharge from the hospital."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Influenza"
+    ],
+    "icd10": [
+      "J10",
+      "J11"
+    ],
+    "stated": "influenza",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

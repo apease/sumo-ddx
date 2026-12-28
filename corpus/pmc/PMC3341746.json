@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC3341746",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3341746/",
+    "title": "Uremic stomatitis.",
+    "authors": [
+      "Sudarshan R",
+      "Annigeri RG",
+      "Mamatha GP",
+      "Vijayabala GS"
+    ],
+    "journal": "Contemporary clinical dentistry",
+    "year": 2012,
+    "doi": "10.4103/0976-237X.94560",
+    "pmid": "22557911",
+    "pmcid": "PMC3341746"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Sudarshan R, Annigeri RG, Mamatha GP et al. Uremic stomatitis. Contemporary clinical dentistry. 2012. doi:10.4103/0976-237X.94560. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A male patient, 42 years of age, reported to our department with a complaint of pain in the left lower posterior teeth region for the past 3 days, with history of altered taste sensation for 3 days. He was diabetic since the past 4 years and had a history of chest pain since the past 2 months. Reports suggested angina pectoris, and he was on medication (atorvastatin, clopidogrel, sorbitrate). He was a cigarette smoker for the past 15 years, 15 per day. His vital signs: temperature was afebrile, pulse rate was 75 beats per min, respiratory rate was 20 per min, and blood pressure was 120/80 mmHg. He had generalized periodontal pockets. On examination of the oral mucosa, there was white curdly pseudomembrane over the dorsal surface of tongue, which was diffuse [Figure 1]. This pseudomembrane was scrapable, nontender, and leaving erythematous area below."
+  ],
+  "reveal": [
+    "Based on these findings, a provisional diagnosis of uremic stomatitis was given. A diffuse white keratotic area was seen on the palate, with inflamed minor salivary gland [Figure 2]. A solitary swelling was present in the floor of the mouth on the left side, size 4 mm × 1 mm, extending from 34 to 43 region, which was nontender and was soft in consistency [Figure 3].",
+    "On investigation, fasting blood sugar was 168 mg/dL (110 mg/dL) and glycated hemoglobin was 10.7% (4–5.9%). HIV and hepatitis B tests were negative.",
+    "The patient was treated with analgesics with seratopeptidase, antibiotic (doxycycline), chlorhexidine mouthwash, and 1% clotrimazole, and was followed up a week later and was counseled to quit the habit [Figure 4]."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Stomatitis"
+    ],
+    "icd10": [
+      "K12"
+    ],
+    "stated": "stomatitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

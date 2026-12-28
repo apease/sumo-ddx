@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6586112",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6586112/",
+    "title": "Pernicious anemia: a myelodysplastic syndrome look-alike.",
+    "authors": [
+      "Kesbeh Y",
+      "Pakbaz Z"
+    ],
+    "journal": "Journal of community hospital internal medicine perspectives",
+    "year": 2019,
+    "doi": "10.1080/20009666.2019.1622382",
+    "pmid": "31258865",
+    "pmcid": "PMC6586112"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Kesbeh Y, Pakbaz Z. Pernicious anemia: a myelodysplastic syndrome look-alike. Journal of community hospital internal medicine perspectives. 2019. doi:10.1080/20009666.2019.1622382. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 54-year-old Hispanic female with hypertension presented to the emergency department for fatigue, headache, hematochezia, rash on all extremities, and bleeding from the oral mucosa. She reported that about two weeks prior to admission she went to an outside emergency room (ER) for three days of nausea, vomiting, diarrhea, and abdominal pain, which subsequently improved with antiemetics and hydration. Therefore, she was discharged from the ER with antiemetics. Two days later during a follow up visit with her primary care physician, she complained of a cough and flulike symptoms for which she was prescribed Keflex. However, the patient discontinued the antibiotic two days later when she developed hemoptysis, hematochezia, and a rash on her extremities.",
+    "During the current ER visit, the physical exam was significant for tachycardia, pallor, oral wet purpura, and petechiae on the lower extremities. CBC revealed a WBC 16.9x103/µL, RBC count of 2.29x1012/L, Hgb of 6.2 g/dL, mean corpuscular volume of 88.6 fL, reticulocyte percent of 10.54%, platelets 2000/µL, absolute neutrophil count of 11x109/L. LDH was elevated at 623 U/L but direct and indirect coombs were negative, and there was no elevated bilirubin or AST, thus ruling out hemolysis. Creatinine, PT, and PTT were all in the normal range as well. B12 level was 337 pg/ml (within the reference range of the laboratory test manufacturer) and folic acid was 19.1 ng/ml. Stool studies including shigatoxin, and urinalysis were all normal. However, stool hemoccult was weakly positive. Analysis of the peripheral smear revealed slight anisocytosis, polychromasia, dyserythropoiesis, dysplastic neutrophils, absence of schistocytes, and left shifted myeloid cell lines with few blasts (Figures 1, 2). Serology for HCV, HBV, and HIV were negative. Ebstein Barr Virus (EBV) titer was found to be 1344 U/l and cytomegalovirus (CMV) was undetectable by PCR. Given the patient’s headache in the setting of severe thrombocytopenia, a CT head without contrast completed in the ER ruled out intracranial bleeding. A CT abdomen/pelvis showed mild thickening of the distal esophagus, antrum, and pyloric area. An abdominal ultrasound showed gallbladder polyps but was otherwise unremarkable. However, given the low platelet counts and increased risk of bleeding, endoscopy and colonoscopy were postponed until after the platelet count recovery.",
+    "Given the presence of blasts in the peripheral blood smear and her transfusion requirements, the patient was admitted to the medicine service to rule out malignancy. She was transfused several units of platelets and packed red blood cells to maintain the platelet count >10x103/µL and Hgb>7 g/dL. The patient subsequently developed hypoxia and chest imaging revealed bilateral infiltrates. She was treated with IV furosemide, which resulted in resolution of the hypoxia and volume overload.",
+    "On day two of the hospitalization a bone marrow biopsy was performed (Figure 3)."
+  ],
+  "reveal": [
+    "On day five, examination of the bone marrow was reported to be consistent with the diagnosis of myelodysplastic syndrome without evidence of EBV in the bone marrow, therefore hematology was consulted for management of MDS. At this time, she was treated with an injection of 1000 µg Vitamin B12 due to her borderline B12 levels (B12 < 400 pg/ml), after which her Hgb remained above 8 g/dl without blood transfusions. Given the response, empiric treatment with high dose oral B12 was continued. She was also treated with folic acid and iron to empower effective hematopoiesis. Methylmalonic acid (MMA) was ordered to confirm B12 deficiency, and blood was collected to rule out deficiencies of zinc and copper (which returned normal). However, her serum ferritin was considered low at 66.7 ng/ml (given the elevated inflammatory markers of ESR at 79 mm/hr, CRP 3.17 mg/L, and equivocal ANA at 1/40 and homogenous).",
+    "On day twelve, her MMA resulted elevated at 666 nmol/L, confirming B12 deficiency. Therefore, the patient was discharged with high dose oral cyanocobalamin, iron, and folic acid with a hemoglobin of 9.5 g/dl and a platelet count of 8000/µL. As outpatient, she only required two more platelet transfusions in the week of discharge. Two weeks after discharge, she was seen in the hematology clinic for a follow up visit. At this time her Hb was 11.4 g/dl, platelet count was at 49,000/µL, and reticulocyte count decreased to 5.29%. Her MMA and B12 both normalized. She was tested for intrinsic factor antibody, which was positive confirming pernicious anemia. Her EBV titers became undetectable. Three weeks after discharge from the hospital, her platelets and hemoglobin normalized."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MyelodysplasticSyndrome"
+    ],
+    "icd10": [
+      "D46"
+    ],
+    "stated": "myelodysplastic syndrome",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7264153",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7264153/",
+    "title": "Anterior Uveitis with Posterior Synechia and Iris Atrophy Following Implantation of a Phakic Intraocular Lens.",
+    "authors": [
+      "Mohammadpour M",
+      "Mazloumi M",
+      "Khorrami-Nejad M"
+    ],
+    "journal": "International medical case reports journal",
+    "year": 2020,
+    "doi": "10.2147/IMCRJ.S255085",
+    "pmid": "32547261",
+    "pmcid": "PMC7264153"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "attribution": "Mohammadpour M, Mazloumi M, Khorrami-Nejad M. Anterior Uveitis with Posterior Synechia and Iris Atrophy Following Implantation of a Phakic Intraocular Lens. International medical case reports journal. 2020. doi:10.2147/IMCRJ.S255085. Licensed under CC-BY-NC-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 26-year-old man was referred for refractive surgery for high bilateral myopia (−14.0 Diopters) in both eyes. A written informed consent letter has been signed by the patient to allow any case details and any accompanying images published. Based on our hospital policy, Institutional Review Board (IRB) was not required as it was a case report.",
+    "The uncorrected distance visual acuity (UCDVA) was 2.00 logMar (Snellen 20/4000) in both eyes; the corrected distance visual acuity (CDVA) was 0.2 logMar (Snellen 20/32) with −14.00 −1.00×180 in the right eye and 0.3 logMar (Snellen 20/40) with −14.50−1.25×20 in the left eye.",
+    "The intraocular pressure before surgery was normal (14.0 mm Hg) in both eyes. Measurement of ACD between the corneal endothelium and the anterior surface of the crystalline lens, was obtained using the Orbscan II (Bausch & Lomb, Rochester, NY). In the left eye, anterior chamber depth was 3.41mm preoperation and 3.47 mm after surgery; central corneal thickness before and after surgery was 510 μm and 504 μm, respectively; and photopic pupil size (Orbscan II, Bausch & Lomb) before and after surgery was 4.35 mm and 4.38 mm, respectively. Keratometries were 44.1 @ 85 and 42.5 @ 175 in the right eye and 44.7 @ 87/43.1 @ 177 in the left eye. Preoperative corneal endothelial cells density [measured by non-contact specular microscopy (Topcon Corporation, Tokyo, Japan)] was 2533 in the right eye and 2520 in the left eye. Fundoscopy and slit-lamp examination were unremarkable.",
+    "The surgical procedure was performed bilaterally under general anesthesia in June 2016 and was uneventful. It started with paracentesis at 10 o’clock and 2 o’clock positions. The ophthalmic viscoelastic device contains sodium hyaluronate 1% was injected into the anterior chamber (AC). A 3.2 mm superior limbal tunnel incision was made on the steep meridian, and then −14.0 D Artiflex pIOL implanted to the AC. The Artiflex II pIOL was rotated into the 3 to 9 o’clock position and enclavated in the iris. An iridectomy was done at 12 o’clock in both eyes. The ophthalmic viscoelastic device was irrigated out of the AC by the main incision, and incisions stromal hydration was performed.",
+    "One day after surgery, the Artiflex (model 401) was stable in the appropriate position and iris had normal movement. The UCDVA in both eyes was 0.2 logMar (Snellen 20/32). On the third postoperative day, the patient had significant pain in the left eye and was seen in the eye emergency room at the weekend. The visual acuity was decreased to 0.4 logMar (Snellen 20/50) in the left eye. The intraocular pressure was 14.0 mm Hg, and on slit-lamp examination, the cornea was clear."
+  ],
+  "reveal": [
+    "However, a significant anterior chamber reaction (4+ cell and flare) was detected and therefore, anterior uveitis was diagnosed. The amount of iris tissue between the iris-claw and the iridectomy size was larger in the left eye. The diagnosis at that time was severe postoperative inflammation in the left eye, and topical steroids and mydriatic eye drops (betamethasone every one hour and tropicamide every six hours) were prescribed for the patient. On the fifth postoperative day, the right eye was quiescent with a well-centred pIOL (Figure 1). However, the left eye had a dilated atrophic iris and atonic pupil with significant posterior synechias over the inferior half of the pupil and some degrees of ectropion uvea and 3+ anterior chamber cell and flare (Figure 2). The mydriatic eye drop was discontinued. However, after intensive topical steroid application (every one hour on the day after the first postoperative visit and tapered gradually to once a day in two months), the synechias decreased but remained in the inferior part of the pupil in the next visits. Three months after surgery, the patient continued to complain of blurry vision in his left eye with UCVA of 0.5 logMar (Snellen 20/63) and the CDVA, 0.3 logMar (Snellen 20/40) with +1.00–0.75@180. One year after the operation, the left eye was quiescent, but the synechia persisted, and the iris was rather atrophic."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Iridocyclitis"
+    ],
+    "icd10": [
+      "H20"
+    ],
+    "stated": "anterior uveitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

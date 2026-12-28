@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-126",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 126",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 21-year-old female patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? posterior chest wall(R). Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? nowhere. Do you have a cough that produces colored or more abundant sputum than usual? Do you smoke cigarettes? Do you have a fever (either felt or measured with a thermometer)? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bronchitis"
+    ],
+    "icd10": [
+      "J40"
+    ],
+    "stated": "Bronchitis",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Bronchitis', 0.17614445842591678], ['Pneumonia', 0.15918015209822406], ['GERD', 0.13632388995098613], ['Possible NSTEMI / STEMI', 0.103511454245683], ['Tuberculosis', 0.09945026388125444], ['Unstable angina', 0.09728613749658163], ['Bronchiectasis', 0.08479289263862298], ['Stable angina', 0.054171220213633464], ['Boerhaave', 0.05163381466983827], ['Chagas', 0.03750571637925923]]"
+  ]
+}

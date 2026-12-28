@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-272",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 272",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 2-year-old male patient.",
+    "Are you experiencing shortness of breath or difficulty breathing in a significant way? Have you noticed weakness in your facial muscles and/or eyes? Do you feel weakness in both arms and/or both legs? Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth? Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face? Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "InflammatoryPolyneuropathy"
+    ],
+    "icd10": [
+      "G610"
+    ],
+    "stated": "Guillain-Barr\u00e9 syndrome",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Guillain-Barr\u00e9 syndrome', 0.2190484194445756], ['Myasthenia gravis', 0.15818630835766137], ['Pulmonary embolism', 0.12999340089937783], ['Atrial fibrillation', 0.10631222616410616], ['Acute dystonic reactions', 0.07837905735124027], ['Anemia', 0.07837905735124027], ['Anaphylaxis', 0.07837905735124027], ['Scombroid food poisoning', 0.04957922605615385], ['PSVT', 0.04186732835179054], ['SLE', 0.0"
+  ]
+}

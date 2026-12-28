@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-2446",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 2446",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 39-year-old male patient.",
+    "Have you been coughing up blood? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: a knife stroke. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? breast(R). Do you feel pain somewhere? posterior chest wall(R). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a cough that produces colored or more abundant sputum than usual? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you smoke cigarettes? Do you have a fever (either felt or measured with a thermometer)? Do you have Parkinson\u2019s disease? Do you have heart failure? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? pink. Do your lesions peel off? Y. Where is the affected region located? cervical spine. Where is the affected region located? thoracic spine. Where is the affected region located? buttock(R). Where is the affected region located? belly. Where is the affected region located? shoulder(R). Is the lesion (or are the lesions) larger than 1cm? N. Do you have diffuse (widespread) muscle pain? Have you recently had a loss of appetite or do you get full more quickly then usually? Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today? Do you have nasal congestion or a clear runny nose? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight? Are your vaccinations up to date?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pneumonia"
+    ],
+    "icd10": [
+      "J17",
+      "J18"
+    ],
+    "stated": "Pneumonia",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pneumonia', 0.07074346508430583], ['Pulmonary neoplasm', 0.06818797569070208], ['Bronchiectasis', 0.06696430802563924], ['Bronchitis', 0.06415732364083795], ['Tuberculosis', 0.060295224330122466], ['Influenza', 0.05630750976011086], ['URTI', 0.05571000914500465], ['Possible NSTEMI / STEMI', 0.055696786276175435], ['Panic attack', 0.05544361397815622], ['Pericarditis', 0.05197496927546076], ['Un"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11130563",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11130563/",
+    "title": "Colchicine Therapy for Glenohumeral Osteoarthritis: A Case Report.",
+    "authors": [
+      "Sadik O",
+      "Tahir S",
+      "Sahibzada A",
+      "Iguh C",
+      "Ezenwa V",
+      "Bhavanam S"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.59181",
+    "pmid": "38807809",
+    "pmcid": "PMC11130563"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Sadik O, Tahir S, Sahibzada A et al. Colchicine Therapy for Glenohumeral Osteoarthritis: A Case Report. Cureus. 2024. doi:10.7759/cureus.59181. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 68-year-old woman presented to the clinic with complaints of right shoulder pain for one month. Her medical history included a five-year history of OA that initially affected her right knee, progressed to her hip, and finally manifested as pain in her right shoulder. Additionally, the patient had a medical history of type II diabetes, controlled with dietary modifications and diabetic medication. Her previous OA management consisted of a combination of acetaminophen 1000 mg and ibuprofen 600 mg daily for pain as needed, along with diclofenac sodium 1% topical gel for her affected joints, but this regimen provided her temporary relief. Weekly physical therapy sessions were also recommended, while they were effective for a varied duration, limitations in transportation prevented the patient from adhering to this management plan. As her shoulder pain continued to worsen, she was given IACS injections in the right subacromial space at six-month intervals during 2022 and 2023. While the pain relief was effective, her uncomfortable experiences of high glucose levels as a side effect and the physical pain of the injection, outweighed the benefits and she requested to discontinue.",
+    "Despite continuous use of her oral and topical management, she currently rates her pain intensity as 7 out of 10 on the visual analog scale (VAS). Physical examination revealed a restricted range of motion with extension and abduction above 90 degrees."
+  ],
+  "reveal": [
+    "Palpation revealed tenderness surrounding the glenohumeral joint, along with minimal tenderness over the acromioclavicular joint and biceps tendon, consistent with osteoarthritis pain patterns. Manual muscle testing maneuvers revealed mild weakness of the infraspinatus and supraspinatus muscles. The patient emphasizes limitations in daily activities such as reaching over her head and lifting heavy objects. A comprehensive metabolic panel (CMP) and magnetic resonance imaging (MRI) imaging were ordered.",
+    "The erythrocyte sedimentation rate (ESR) was 24 mm/hr and C-reactive protein (CRP) was 13 mg/L. MRI imaging revealed marked tendinosis, interstitial tears of the intracapsular biceps tendon, tendinopathy with partial-thickness insertional tears and delamination of multiple tendons (Figure 1); hypertrophic degeneration of acromioclavicular joint and subacromial bone spur (Figure 1); Degenerative arthritis with areas of full thickness chondral loss at the posterior inferior glenoid was evident, along with the humeral head (Figure 2); joint effusion and synovitis are also seen. Following the imaging findings, the patient was given a trial of oral colchicine, 0.5 mg, twice daily for three months in conjunction with acetaminophen, 1000 mg. She returned to the clinic for a follow-up after completion of treatment. The patient's progress was evaluated using measures of movement limitation and improvements across these measures. Specific improvements in extension and abduction were noted. Along with an increased improvement in daily activities such as brushing her hair, dressing herself, and successfully raising her arm above shoulder level, reflecting improvements in flexibility, range of motion, and treatment effectiveness. Her pain intensity decreased to a 2 out of 10 on the VAS. Her ESR and CRP levels decreased to 22 mm/hr and 10 mg/L, respectively. Additionally, she experienced no notable adverse effects from the medication."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Osteoarthritis"
+    ],
+    "icd10": [
+      "M19"
+    ],
+    "stated": "osteoarthritis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4612478",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4612478/",
+    "title": "Cardiac lipoma.",
+    "authors": [
+      "Ismail I",
+      "Al-Khafaji K",
+      "Mutyala M",
+      "Aggarwal S",
+      "Cotter W",
+      "Hakim H",
+      "Khosla S",
+      "Arora R"
+    ],
+    "journal": "Journal of community hospital internal medicine perspectives",
+    "year": 2015,
+    "doi": "10.3402/jchimp.v5.28449",
+    "pmid": "26486106",
+    "pmcid": "PMC4612478"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Ismail I, Al-Khafaji K, Mutyala M et al. Cardiac lipoma. Journal of community hospital internal medicine perspectives. 2015. doi:10.3402/jchimp.v5.28449. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 74-year-old female with no significant past medical history presented with a 6-month history of dyspnea on exertion when walking three to four blocks and an acute episode of dizziness during ambulation. Vital signs and physical examination were unremarkable. Complete blood count, basic metabolic profile, B-type natriuretic peptide, troponins, and EKG were within normal limits. A transthoracic echocardiogram revealed a 5×5 cm mass in the right atrium (Fig. 1). A transesophageal echocardiogram was performed, which confirmed the presence of 5×5 cm mass occupying most of the right atrium (Fig. 2). The patient underwent successful resection of the mass from the right atrial septum and free wall."
+  ],
+  "reveal": [
+    "Pathologic examination revealed a 50 g bilobed lipoma. Repeat-echo showed complete removal of the mass. On follow-up appointment, the patient was asymptomatic."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Lipoma"
+    ],
+    "icd10": [
+      "D17"
+    ],
+    "stated": "lipoma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

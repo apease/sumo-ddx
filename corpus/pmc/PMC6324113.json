@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6324113",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6324113/",
+    "title": "Double rosette cataract: A striking image!",
+    "authors": [
+      "Sethi A",
+      "Ramasubramanian S"
+    ],
+    "journal": "Indian journal of ophthalmology",
+    "year": 2019,
+    "doi": "10.4103/ijo.IJO_941_18",
+    "pmid": "30574910",
+    "pmcid": "PMC6324113"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Sethi A, Ramasubramanian S. Double rosette cataract: A striking image!. Indian journal of ophthalmology. 2019. doi:10.4103/ijo.IJO_941_18. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 56-year-old male patient came to us to our out patient department (OPD) with complaints of diminution of vision in the left eye since the last 1 year. He gave no history of any glare or difficulty at night. He did not have any relevant past history of any trauma (blunt or subtle, even after repeated questioning) nor of any ocular or systemic disease. He gave no significant personal history, was not a smoker, or gave no drug addiction history. He was a spectacle wearer using a bifocal with distance correction +1.00 Dioptre Sphere (DS) in both eyes and a near correction of +2.50DS in both eyes. His best corrected visual acuity (BCVA) was right eye (oculus dexter) (OD) 6/6, N6 and left eye (oculus sinister) (OS) 6/18, N6."
+  ],
+  "reveal": [
+    "On examination he was found to have a “double rosette cataract” in the left eye [Figs. 1–3], with early lens changes in the right eye. Gonioscopy, indirect ophthalmoscopy, and ultrasound biomicroscopy (UBM) were carried out to rule out any signs of subtle trauma, and revealed no significant abnormality. The remaining examination did not reveal any significant findings. Furthermore, on examining his sibling and children no signs of any developmental cataract or similar lens abnormalities were noted. Suggesting that there was no significant family history suggestive of a similar “double rosette cataract,” thereby ruling out any familial or hereditary traits."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Cataract"
+    ],
+    "icd10": [
+      "H26"
+    ],
+    "stated": "cataract",
+    "mesh_major": [
+      "Cataract",
+      "Incidental Findings",
+      "Lens, Crystalline"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

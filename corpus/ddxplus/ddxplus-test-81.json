@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-81",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 81",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 64-year-old female patient.",
+    "Are you experiencing shortness of breath or difficulty breathing in a significant way? Have you had one or several flare ups of chronic obstructive pulmonary disease (COPD) in the past year? Do you have a cough that produces colored or more abundant sputum than usual? Do you have a chronic obstructive pulmonary disease (COPD)? Have you ever been diagnosed with gastroesophageal reflux? Do you work in agriculture? Do you work in the mining sector? Have you traveled out of the country in the last 4 weeks? N. Have you noticed a wheezing sound when you exhale?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ChronicObstructivePulmonaryDisease"
+    ],
+    "icd10": [
+      "J441"
+    ],
+    "stated": "Acute COPD exacerbation / infection",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Acute COPD exacerbation / infection', 0.12606893813104744], ['Bronchitis', 0.11786399585112244], ['Bronchiectasis', 0.10864592981667356], ['Pneumonia', 0.10578372117408778], ['Pulmonary neoplasm', 0.09684553672450344], ['Guillain-Barr\u00e9 syndrome', 0.06247730088634866], ['Atrial fibrillation', 0.05967712025174108], ['Myocarditis', 0.05893530612799045], ['Pulmonary embolism', 0.05293772980595578],"
+  ]
+}

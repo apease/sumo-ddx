@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5848357",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5848357/",
+    "title": "Scleroderma-related choroiditis.",
+    "authors": [
+      "Majumder PD",
+      "Damodaran K",
+      "George AE",
+      "Biswas J"
+    ],
+    "journal": "Oman journal of ophthalmology",
+    "year": 2018,
+    "doi": "10.4103/0974-620X.226341",
+    "pmid": "29563704",
+    "pmcid": "PMC5848357"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Majumder PD, Damodaran K, George AE et al. Scleroderma-related choroiditis. Oman journal of ophthalmology. 2018. doi:10.4103/0974-620X.226341. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 34-year-old south Indian female came to our outpatient department with complaints of insidious onset blurring of vision with gradual progression in the right eye for 2 months. The fall in vision was not associated with any pain or redness. She gave us a history of a similar episode of blurring in the same eye 3 years back, for which she was treated with intravenous methyl prednisolone followed by oral steroids following which her vision returned to normal."
+  ],
+  "reveal": [
+    "She was diagnosed to have scleroderma a year back, following a skin biopsy from her forearm which showed features suggestive of scleroderma. At that time, she had hyperpigmentation over her ear lobules and nose and also suffered from gastritis and dysphagia. She was treated with pulse cyclophosphamide and then later shifted to oral mycophenolate mofetil (500 mg) twice a day by her rheumatologist. She was gradually withdrawn from systemic medications following the recovery of her systemic condition. She was not on any medications for more than 6 months when the current ocular symptoms started.",
+    "On ophthalmic examination, the best-corrected vision was 20/30 in the right eye and 20/20 in the left eye. Ocular motility was normal. Slit-lamp examination of the right eye showed quiet anterior chamber and anterior hyaloid face. Examination revealed normal sized pupil reacting well to light, and there was no relative afferent pupillary defect. The rest of the anterior segment examination was within normal limits. Fundus examination of the right eye showed a clear vitreous cavity with an edematous hyperemic optic disc along with multiple hypopigmented patches scattered throughout the posterior pole, suggestive of choroiditis [Figure 1]. The left eye anterior and posterior segment examination was normal.",
+    "Her routine blood investigations showed a hemoglobin level of 10.6 g%, raised erythrocyte sedimentation rate of 38 mm/1 h. Peripheral blood examination showed hypochromic, microcytic red blood cells with occasional teardrop cells. Renal function tests which included blood urea and serum creatinine was done and the values were within normal limits. Test for antinuclear antibody was positive. Magnetic resonance imaging of the brain and orbit revealed no abnormality and a normal posterior coat of eyeball. She was also examined by our in house physician and rheumatologist, and all her systemic examination was within normal limits. Fundus fluorescein angiography (FFA) showed hypofluorescent areas in the early phase which corresponded to the hypopigmented lesions seen clinically, which increased in intensity in the late phase along with disc staining [Figure 2].",
+    "We reached on a working diagnosis of right eye choroiditis with optic nerve involvement and started her on a course of oral steroids (1 mg/kg bodyweight) to which she responded dramatically. The steroids were gradually tapered over the next 3 months during which she did not have a relapse. This time we did not initiate her on any immunosuppressive drugs.",
+    "At her follow-up at 5 weeks, the right eye fundus lesions resolved and the vision improved to 20/20 [Figure 3]. The patient is on a regular follow-up with us and rheumatologist for the last 2 years, with a stable vision of 20/20 in both her eyes, with no episodes of recurrence. Her systemic condition is also stable and is currently sans all medications."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SystemicSclerosis"
+    ],
+    "icd10": [
+      "M34"
+    ],
+    "stated": "scleroderma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

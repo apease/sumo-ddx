@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-297",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 297",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 23-year-old male patient.",
+    "Do you regularly drink coffee or tea? Do you feel pain somewhere? nowhere. Does the pain radiate to another location? nowhere. Do you consume energy drinks regularly? Do you regularly take stimulant drugs? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you feel slightly dizzy or lightheaded? Do you feel lightheaded and dizzy or do you feel like you are about to faint? Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Have you traveled out of the country in the last 4 weeks? N. Have you recently taken decongestants or other substances that may have stimulant effects?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ParoxysmalTachycardia"
+    ],
+    "icd10": [
+      "I471"
+    ],
+    "stated": "PSVT",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['PSVT', 0.12323646320500814], ['Anemia', 0.10127416644323348], ['Panic attack', 0.1006773074462876], ['Atrial fibrillation', 0.09210857476847084], ['Anaphylaxis', 0.0815184027017244], ['Pulmonary embolism', 0.08060929716332393], ['Acute pulmonary edema', 0.07550706155189245], ['Myocarditis', 0.07080867541477645], ['Guillain-Barr\u00e9 syndrome', 0.06901785251233279], ['Scombroid food poisoning', 0.05"
+  ]
+}

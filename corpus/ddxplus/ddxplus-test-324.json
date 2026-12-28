@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-324",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 324",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 8-year-old female patient.",
+    "Do you have swollen or painful lymph nodes? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: tedious. Characterize your pain: sensitive. Characterize your pain: tugging. Characterize your pain: a pulse. Characterize your pain: exhausting. Do you feel pain somewhere? back of head. Do you feel pain somewhere? back of the neck. Do you feel pain somewhere? top of the head. Do you feel pain somewhere? forehead. Do you feel pain somewhere? occiput. Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Are you feeling nauseous or do you feel like vomiting? Where is the swelling located? nowhere. Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ChagasDisease"
+    ],
+    "icd10": [
+      "B57"
+    ],
+    "stated": "Chagas",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Anemia', 0.29016601403386094], ['Cluster headache', 0.2552679206205518], ['Sarcoidosis', 0.2052150685199337], ['SLE', 0.09500478074257666], ['Panic attack', 0.07513992404849888], ['HIV (initial infection)', 0.045951737097471905], ['Chagas', 0.03325455493710609]]"
+  ]
+}

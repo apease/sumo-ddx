@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8256546",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8256546/",
+    "title": "Infectious spondylodiscitis and kyphosis correction in an infant: a case report.",
+    "authors": [
+      "Romano S",
+      "Vittoria F",
+      "Cattaruzzi E",
+      "Barbi E",
+      "Carbone M"
+    ],
+    "journal": "Italian journal of pediatrics",
+    "year": 2021,
+    "doi": "10.1186/s13052-021-01106-4",
+    "pmid": "34225775",
+    "pmcid": "PMC8256546"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Romano S, Vittoria F, Cattaruzzi E et al. Infectious spondylodiscitis and kyphosis correction in an infant: a case report. Italian journal of pediatrics. 2021. doi:10.1186/s13052-021-01106-4. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 4-week-old boy presented to the emergency department with a history of hyporeactivity, feeding difficulties and failure to thrive. On examination, he was pale, hyporeactive with dystrophic appearance. After 10 days of hospitalization, he developed low-grade fever (37.5 °C maximum temperature) and a tender spinal tumefaction in the thoracolumbar region. The lower extremities did not present limitations of movement, asymmetries, or pain under passive mobilization. The whole-body magnetic resonance imaging (MRI) showed the destruction of the T12 vertebral body with the involvement of disc between T12 and L1 (Fig.1). The laboratory tests showed a white blood cell count of 18.3 × 109 per liter, with a differential of 54.9% neutrophils and 28.0% lymphocytes. The C-reactive protein was 1.19 mg/dL (normal value < 0.5 mg/dL). A vertebral body osteomyelitis was suspected and an empiric antibiotic therapy with tobramycin, vancomycin and amphotericin was started. Blood cultures were positive for Staphylococcus aureus and intravenous vancomycin only was continued for total 6 weeks."
+  ],
+  "reveal": [
+    "A thorough physical reevaluation could not highlight a primary focus of Staphylococcus infection leading to the spondylodiscitis.",
+    "At the age of 6 months, X-ray showed almost complete destruction of T12 body and L1 body partially, with evidence of thoracolumbar angular kyphosis above 50 Cobb degrees. Kyphosis worsened in the following months despite the Milwaukee brace use (Fig. 2). Therefore, at the age of 2 years, he underwent circumferential vertebral fusion from T11 to L2: the hooks were posteriorly instrumented, while a titanium cage of bank bone graft was positioned anteriorly, through left retroperitoneal access (Fig. 3).",
+    "At present, 9 years after the operation, the patient leads a normal life, no neurological deficiencies were detected, and X-ray shows a stable correction with spine sagittal curves within the physiological limits (Fig. 4)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Kyphosis"
+    ],
+    "icd10": [
+      "M40"
+    ],
+    "stated": "discitis",
+    "mesh_major": [
+      "Discitis",
+      "Kyphosis",
+      "Spinal Fusion",
+      "Staphylococcal Infections"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

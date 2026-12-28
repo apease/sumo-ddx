@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-267",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 267",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 30-year-old male patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: haunting. Characterize your pain: tugging. Characterize your pain: sickening. Characterize your pain: scary. Do you feel pain somewhere? upper chest. Do you feel pain somewhere? hypochondrium(L). Do you feel pain somewhere? belly. Do you feel pain somewhere? epigastric. Does the pain radiate to another location? upper chest. Are you significantly overweight compared to people of the same height as you? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you smoke cigarettes? Do you have a hiatal hernia? Do you have asthma or have you ever had to use a bronchodilator in the past? Have you recently had stools that were black (like coal)? Do you have a burning sensation that starts in your stomach then goes up into your throat, and can be associated with a bitter taste in your mouth? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "GastroesophagealRefluxDisease"
+    ],
+    "icd10": [
+      "K21"
+    ],
+    "stated": "GERD",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Bronchitis', 0.180105251083199], ['GERD', 0.1299314636883707], ['Possible NSTEMI / STEMI', 0.12155028699540889], ['Spontaneous rib fracture', 0.1198386305510776], ['Unstable angina', 0.11404137531381801], ['Boerhaave', 0.11299986986177545], ['Anemia', 0.08641244717143683], ['Pericarditis', 0.0691791955987856], ['Pancreatic neoplasm', 0.06594147973612793]]"
+  ]
+}

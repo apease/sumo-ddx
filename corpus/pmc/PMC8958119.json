@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8958119",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8958119/",
+    "title": "A Case of Chronic Aspiration Bronchiolitis.",
+    "authors": [
+      "Buxton L",
+      "Hasan M"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.22562",
+    "pmid": "35371767",
+    "pmcid": "PMC8958119"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Buxton L, Hasan M. A Case of Chronic Aspiration Bronchiolitis. Cureus. 2022. doi:10.7759/cureus.22562. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 55-year-old man with a past medical history of childhood asthma, hyperlipidemia, and GERD presented to the pulmonary clinic for evaluation of chronic cough and dyspnea on exertion. His symptoms began approximately two years prior to presentation and included shortness of breath with persistent coughing and clear sputum production. He was capable of ambulating but his symptoms significantly worsened with activity and walking up stairs. He denied fevers, weight loss, or hemoptysis.",
+    "Additionally, the patient reported a history of severe GERD symptoms associated with significant alcohol use and frequent vomiting/choking on gastric contents, which prompted him to decrease his alcohol intake about one year prior to his presentation. He was a former smoker, having quit 10 years prior to presentation with an estimated total pack-year count of approximately 25 years. The patient denied any other significant substance abuse. At the time of evaluation he owned two dogs and denied ownership of or significant exposure to birds. He previously worked as a saw sharpener for four years during which he was exposed to aerosolized particulate matter but reported wearing an appropriate mask while working. Home medications included atorvastatin, omeprazole, and fluticasone nasal spray.",
+    "One month prior to presentation in the pulmonary clinic, he was evaluated in the emergency department where he was diagnosed with pneumonia and prescribed a short course of azithromycin. A chest X-ray was obtained (Figure 1). Subsequently, a high-resolution CT scan of the thorax was obtained with findings of ground-glass opacities bilaterally and bronchiectasis (Figures 2, 3). Further workup for the patient’s lung disease was pursued after evaluation in the pulmonary clinic including basic labs and screening for autoimmune disease which were within normal limits. Pulmonary function testing demonstrated a severe restrictive pattern with total lung capacity of 46% of predicted. A transthoracic echocardiogram was obtained demonstrating an estimated ejection fraction of 55%, mildly enlarged right ventricular cavity with normal function, mild-to-moderate pulmonic regurgitation, and normal-sized right atrium and inferior vena cava. Doppler was suboptimal, preventing estimation of pulmonary artery pressure. Additionally, he was found to be hypoxic and prescribed oxygen via nasal cannula at 2 L/min.",
+    "The patient was then referred for outpatient bronchoscopy and bronchoalveolar lavage. Cell count and differential are presented in Table 1. Culture was positive for Streptococcus pneumoniae and scant Haemophilus influenzae. Cytology was negative for malignancy.",
+    "The patient was then referred to a tertiary care center for evaluation by cardiothoracic surgery."
+  ],
+  "reveal": [
+    "He underwent right middle and lower lobe wedge resection, which found fibrosing interstitial lung disease with an airway-centered component and foreign body material suggestive of chronic aspiration bronchiolitis. Also mentioned in the pathology report was a minor component of usual interstitial pneumonia (UIP) given areas of subpleural fibrosis and fibroblast focus activity (Figures 4, 5).",
+    "The patient was re-evaluated in the clinic and encouraged to pursue further workup with gastroenterology for further investigation including swallowing evaluation and pH manometry. At the time of writing, he had not yet completed his gastrointestinal workup."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bronchiolitis"
+    ],
+    "icd10": [
+      "J21"
+    ],
+    "stated": "bronchiolitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

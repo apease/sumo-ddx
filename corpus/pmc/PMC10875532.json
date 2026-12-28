@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10875532",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10875532/",
+    "title": "Retreatment of symptomatic chronic bronchitis with bronchial rheoplasty.",
+    "authors": [
+      "Klemm T",
+      "Krimsky W",
+      "Welz K",
+      "Valipour A"
+    ],
+    "journal": "BMJ case reports",
+    "year": 2024,
+    "doi": "10.1136/bcr-2023-256764",
+    "pmid": "38367996",
+    "pmcid": "PMC10875532"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Klemm T, Krimsky W, Welz K et al. Retreatment of symptomatic chronic bronchitis with bronchial rheoplasty. BMJ case reports. 2024. doi:10.1136/bcr-2023-256764. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "3 years ago, a male patient presented to our department with debilitating symptoms of CB. These were characterised by increased phlegm production (typically more than one tablespoon per day) and worsening of cough, restricting his daily activities and sleep.",
+    "He was a former smoker (10 pack-years), who stopped smoking about 30 years before. His medical history included prostatic hyperplasia, coxarthrosis, atopic dermatitis and a spontaneous pneumothorax in youth."
+  ],
+  "reveal": [
+    "The patient had suffered from recurrent episodes of bronchitis since childhood. Repeated antibiotic therapy and inhalation therapy were attempted but were not consistently effective to alleviate symptoms. Various consultations with a lung specialist and treatment trials with inhalers (ICS, BDs) were not successful at reduce the burden of disease. The patient did not have a diagnosis of COPD and no history of hospitalisations for acute respiratory diseases in the past. There was no history of gastro-oesophageal reflux, chronic rhinosinusitis, no asthma, no allergies and no evidence of postnasal drip syndrome. Furthermore, there was no evidence of wheezing, eosinophilia or seasonality of symptoms. Previous CT scans of the paranasal sinuses and a chest CT scan proved to be without pathological findings.",
+    "His medications included only doxazosine 4 mg two times per day. Moreover, he was vaccinated against influenza and pneumococci, but unvaccinated for COVID-19, as the vaccine was unavailable at the time of first presentation.",
+    "His initial vital signs were as follows: blood pressure of 133/91 mm Hg, pulse rate of 63 beats/min, respiratory rate of 16 breaths/min, oxygen saturation of 94% on ambient air and temperature of 37.8°C. His body mass index was 29.4 kg/m2. His physical examination was unremarkable. An ECG showed regular sinus rhythm with no other abnormalities. Laboratory tests showed no abnormalities. Arterial blood gas demonstrated the following results: pH of 7.47, pCO2 of 30 mm Hg, pO2 80 mm Hg. A current CT scan revealed unremarkable visualisation of the lung parenchyma, except for a small (2 mm), most likely postinflammatory round lesion in the right lung midfield.",
+    "The patient had a post-BD FEV1/FVC of 80%, ruling out overt COPD, with no evidence of relevant bronchodilatory reversibility. His initial total SGRQ score (St. George’s Respiratory Questionnaire) was 13.3 and the CAT score (COPD Assessment Test) was 10 (with 7 points attributable to the first two questions specific to cough and mucus).",
+    "Given that the preponderance of the symptoms was driven by mucus and cough, he was felt to be an appropriate candidate for treatment with bronchial rheoplasty and consented to be treated within an international treatment registry."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bronchitis"
+    ],
+    "icd10": [
+      "J40"
+    ],
+    "stated": "bronchitis",
+    "mesh_major": [
+      "Bronchitis, Chronic",
+      "Pulmonary Disease, Chronic Obstructive",
+      "Bronchitis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

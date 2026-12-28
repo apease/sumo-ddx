@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-11",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 11",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 67-year-old female patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: burning. Do you feel pain somewhere? upper chest. Do you feel pain somewhere? pharynx. Do you feel pain somewhere? breast(R). Do you feel pain somewhere? posterior chest wall(R). Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a sore throat? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have nasal congestion or a clear runny nose? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Have you noticed a wheezing sound when you exhale?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bronchitis"
+    ],
+    "icd10": [
+      "J40"
+    ],
+    "stated": "Bronchitis",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Acute COPD exacerbation / infection', 0.06419975123226206], ['URTI', 0.062443819316528634], ['Viral pharyngitis', 0.0546384540131878], ['Spontaneous pneumothorax', 0.051732495987393004], ['GERD', 0.04759608244696208], ['Bronchitis', 0.047496883125476765], ['Possible NSTEMI / STEMI', 0.04709477396154428], ['Pericarditis', 0.044757788265193464], ['Unstable angina', 0.04317094284746906], ['Panic a"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10836614",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10836614/",
+    "title": "Perphenazine in Treatment-Resistant Schizophrenia.",
+    "authors": [
+      "Hower MR",
+      "Karlapati SK",
+      "Bachu AK"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.51593",
+    "pmid": "38313962",
+    "pmcid": "PMC10836614"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Hower MR, Karlapati SK, Bachu AK. Perphenazine in Treatment-Resistant Schizophrenia. Cureus. 2024. doi:10.7759/cureus.51593. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Patient background"
+  ],
+  "reveal": [
+    "We present the case of a 38-year-old male patient admitted to a private non-profit hospital with a 12-year history of schizophrenia and more than eight hospitalizations over this time frame. The patient was noted to have no other medical or psychiatric conditions, and this patient’s medical history was negative for traumatic brain injury, seizure disorder, or major surgery. The patient is also noted to have a familial history of schizophrenia in his father and his paternal grandfather. Before his first psychotic break, he completed high school and two years of college, worked a full-time job, and attended to his ADLs independently. However, he has been unemployed since then, and his insight and ability to care for himself have deteriorated, given repeated hospitalizations, worsening psychosis, and the need for increased family support, which included his mother, sister, and brother, who lived with him. The patient was not married or in a relationship and did not utilize alcohol or any substances before his first psychotic break, which was confirmed by collateral.",
+    "During this time, the patient has been tried on risperidone, paliperidone, paliperidone palmitate, haloperidol, olanzapine, quetiapine, and ziprasidone. Although medication compliance was frequently limited by the patient’s insight and outpatient follow-up, the patient did, however, meet the criteria for treatment resistance given two adequate trials of paliperidone palmitate long-acting 234 mg every four weeks and a separate trial of haloperidol 30 mg daily for three months, each over prior admissions and outpatient follow-up . As 600 mg of chlorpromazine is equivalent to 12 mg of haloperidol and paliperidone and 12 mg of paliperidone is equivalent to 234 mg of paliperidone palmitate long-acting, these constitute adequate trials of these medications .",
+    "Per the patient’s psychiatric record review, the patient demonstrated a significant reduction in paranoia and aggression at home when given paliperidone palmitate but continued to exhibit markedly delusional thought content and negative symptoms and was unable to afford further dosages of this medicine after three months. In the case of haloperidol 30 mg daily over three months, although the patient’s positive symptoms improved, he continued to demonstrate significant symptoms, including disorganization and thought blocking, impairing his ability to communicate his needs.",
+    "Case presentation",
+    "On presentation to this hospital, the patient exhibited severe psychotic symptoms, including Cotard’s syndrome, characterized by believing his organs were deteriorating. Additionally, he displayed pronounced paranoid ideation that led him to become aggressive toward family at home, thought blocking, disorganization, and speech latency, rendering him unable to respond to basic questions on admission. Before this admission, the patient was living at home with his mother and siblings, had been unemployed for 12 years, and was single. Factors involved in this patient’s psychotic relapse include no outpatient follow-up for approximately six months due to uncontrolled psychosis, medication non-compliance, and substance use, as the patient was smoking one-fourth of an ounce of marijuana a day and had been drinking a bottle of alcohol a day for the past two weeks. The patient denied cocaine, methamphetamine, nicotine, opioid use, or prescription medicine misuse.",
+    "Clinical assessments, including a urine drug screen, were unremarkable, except for a moderately elevated blood alcohol level (BAL) of 0.152 and a mildly elevated aspartate aminotransferase (AST) level (Table 1). The patient’s Clinical Institute Withdrawal Assessment for Alcohol (CIWA) score was 0 on admission and throughout this patient’s hospital stay. CT of the head was ordered to evaluate for possible confounding Wernicke’s encephalopathy and negative for acute findings and changes in the mammillary bodies or periaqueductal gray matter consistent with Wernicke’s syndrome (Figure 1). No ophthalmoplegia or gait ataxia were noted on the physical exam. The medical team addressed potential alcohol withdrawal with thiamine and clinical monitoring, but lorazepam was not required. A thorough physical examination ruled out Wernicke or Korsakoff syndrome, and a review of childhood records showed no evidence of intellectual disability or cognitive delay.",
+    "Several medications were considered, given the patient’s complex presentation and inadequate response to previous treatments. Although clozapine is generally considered a gold standard to be initiated after the failure of two adequate antipsychotic trials, this patient also struggled significantly with outpatient follow-up and transportation, thereby making adherence to clozapine lab draws a limiting factor. Another option for antipsychotic choice would have been loxapine, given its profile similar to clozapine without limitations of weekly blood draws. However, given the patient’s marked positive symptoms, perphenazine was chosen instead. The severity of the patient’s symptoms was measured by the Positive and Negative Syndrome Scale (PANSS) of schizophrenia on the day of admission and two days before discharge (Table 2). The PANSS is a 30-itemized checklist where symptoms, including disorganization, hostility, and thought process, are graded from absent (+1) to extreme (+7) that is predictive of the severity of schizophrenia with scores of mildly ill, moderately, markedly, and severely ill-being equivalent to PANSS scores of 58-74, 75-94, 95-115, and 116 or more, respectively . Before perphenazine’s initiation, the patient’s PANSS score was 184.",
+    "Perphenazine was initiated at 2 mg three times daily, with gradual titration to 4 mg three times daily over three days. Remarkably, this medication choice and adjustment significantly improved the patient’s thought process, allowing for meaningful conversations. Subsequent escalation to 12 mg twice daily over the next five days resulted in the complete resolution of Cotard’s syndrome and paranoid ideation. The patient’s repeat PANSS score two days before discharge was 77, a 41% reduction from baseline. However, in preparation for discharge, given the regional pharmacy shortage of perphenazine in dosages greater than 1-2 mg and the patient’s prior partial response to paliperidone, risperidone 0.5 mg twice daily was introduced to address any residual psychotic symptoms with no reported adverse effects or PANSS score changes."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Schizophrenia"
+    ],
+    "icd10": [
+      "F20"
+    ],
+    "stated": "schizophrenia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

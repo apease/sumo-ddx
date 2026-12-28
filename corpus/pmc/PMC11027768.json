@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11027768",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11027768/",
+    "title": "Perioperative Care of a Child With Hyperthyroidism.",
+    "authors": [
+      "Bonanno J",
+      "Grannell T",
+      "Maves G",
+      "Tobias JD"
+    ],
+    "journal": "Journal of medical cases",
+    "year": 2024,
+    "doi": "10.14740/jmc4197",
+    "pmid": "38646421",
+    "pmcid": "PMC11027768"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Bonanno J, Grannell T, Maves G et al. Perioperative Care of a Child With Hyperthyroidism. Journal of medical cases. 2024. doi:10.14740/jmc4197. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "The patient was a 3-year, 1-month-old, 14.4 kg boy with a past medical history of GD who presented for total thyroidectomy secondary to methimazole intolerance. Prior to surgery, the patient’s GD was being managed with methimazole (5 mg PO every day) and atenolol (16 mg PO every day). However, he developed intolerance to methimazole, characterized by an urticarial rash, fever, and hand swelling that occurred 2 weeks after the initiation of therapy. At that time, the patient presented to the emergency department (ED) with hand swelling and hives. Workup in the ED revealed a probable serum sickness-like reaction, and endocrinology recommended a short course of high-dose corticosteroid therapy. In the ED, he was also tachycardic to 147 beats/min (bpm) and hypertensive to 119/50 mm Hg; however, TS was not suspected as thyroid studies were improved from the time of diagnosis: free T4 2.6 ng/dL (normal range: 0.7 - 2.1 ng/dL), total T3 236 ng/dL (normal range: 99 - 220 ng/dL), thyroid-stimulating hormone (TSH) < 0.015 µIU/mL (normal range: 0.6 - 4.5 µIU/mL). Liver function tests were elevated: aspartate aminotransferase (AST) 89 IU/L (normal range: 15 - 50 IU/L), alanine aminotransferase (ALT) 90 IU/L (normal range: < 36 IU/L), and methimazole therapy was discontinued. After being administered a single dose of prednisolone (15 mg PO), the patient was discharged with a 7-day course of oral corticosteroids (prednisolone 15 mg PO QD)."
+  ],
+  "reveal": [
+    "Follow-up included close outpatient monitoring for signs of worsening hyperthyroidism with the plan to then institute therapy with oral potassium iodide solution. Three days later, he returned to the ED with fatigue, left arm pain, jitteriness, weakness, and a limp, preventing him from bearing weight or using his extremities. He was afebrile; however, the rash persisted. Tachycardia continued along with diaphoresis at night, migratory arthralgias, and continued left knee swelling. Due to the high risk of TS, the patient was scheduled for total thyroidectomy the following week and started on potassium iodide (195 mg TID PO for 7 days). The following day, the patient was seen by a local orthopedic surgeon for a second opinion of his left knee and arm, and his symptoms were deemed unrelated to an injury. That night, his migratory arthralgias and left knee swelling continued to worsen. He eventually developed a fever of 100.4 °F with worsening tachycardia, and he was advised to return to the ED due to concern for TS. In the ED, the patient presented with a fever of 101 °F, tachycardia to 180 bpm, and a systolic blood pressure > 130 mm Hg. He was given fluids and a dose of intravenous (IV) esmolol (250 µg/kg). Labs were notable for suppressed TSH < 0.015 µIU/mL (normal range: 0.6 - 4.5 µIU/mL), elevated free T4 4.5 ng/dL (normal range: 0.7 - 2.1 ng/dL), elevated total T3 590 ng/dL (normal range: 99 - 220 ng/dL), white blood cell count of 22.2 × 103/µL (normal: 6.0 - 17.0 × 103/µL), and thrombocytosis with a platelet count of 556 × 103/µL (normal: 142 - 508 × 103/µL). Given the ongoing thyrotoxicosis associated with fever, hypertension, and tachycardia, he was subsequently admitted to the pediatric intensive care unit (PICU) for management of suspected TS. Hydrocortisone (50 mg/m2 IV every 8 h) and potassium iodide (250 mg PO every 8 h) were started. An esmolol infusion was started and titrated up to 225 µg/kg/min to control the tachycardia and hypertension. The rheumatology service started the patient on naproxen (150 mg PO every 12 h) due to the arthralgias and ongoing concern for a serum sickness-like reaction. Oral propranolol was also initiated and increased to control his tachycardia as the esmolol infusion was weaned. On hospital day 2, the esmolol infusion was titrated to 300 µg/kg/min, potassium iodide was increased to 350 mg PO every 8 h, and the propranolol dose was increased to 0.5 mg/kg PO every 6 h. An echocardiogram at that time was significant for hyperdynamic left ventricular systolic function, trivial aortic valve regurgitation, and mild mitral valve regurgitation. Esmolol was discontinued on hospital day 3, and propranolol was continued at 0.5 mg/kg PO every 6 h. Ultrasound of the thyroid done on hospital day 4 was significant for an enlarged hypervascular gland in the setting of diffuse thyroiditis. The patient was scheduled for the operating room (OR) on hospital day 5.",
+    "Preoperatively, the patient’s temperature was 97.8 °F, heart rate (HR) was 114 bpm, respirations were 30 breaths/min, blood pressure (BP) was 125/74 mm Hg, and oxygen saturation was 100%. Airway, cardiac, and respiratory examinations were unremarkable. The thyroid gland was not noted to be significantly enlarged on physical examination and was not impinging on the airway. Preoperative labs revealed improved thyrotoxicosis: TSH < 0.015 µIU/mL, total T3 182 ng/dL, free T4 2.8 ng/dL. The patient was assigned an American Society of Anesthesiologists physical status class 3. Twenty-four hours prior to the OR, the naproxen was held, and on the day of surgery, the potassium iodide was discontinued. The patient was transported to the OR and routine American Society of Anesthesiologists monitors were placed. Premedication included IV midazolam (2 mg). Anesthesia was induced by the IV administration of incremental doses of propofol (total dose of 6 mg/kg), lidocaine (1 mg/kg), and fentanyl (2 µg/kg). After spraying the trachea with 1 mL of 4% lidocaine, the trachea was intubated without neuromuscular blockade with a 4.0 mm cuffed endotracheal tube. A direct laryngoscopy was performed, and electromyography (EMG) electrodes were placed directly onto the vocal cords to allow for recurrent laryngeal nerve monitoring via a neural integrity monitor. Following the induction of anesthesia, an arterial cannula and a second peripheral IV cannula were placed. Maintenance anesthesia was provided by sevoflurane (expired concentration 1.7-2.6%) in air and oxygen, fentanyl (total intraoperative dose of 7 µg/kg), and a remifentanil infusion (0.2 - 0.4 µg/kg/min). Intraoperatively, the HR varied from 102 to 138 bpm with a BP of 72 - 83/30 - 40 mm Hg. Additional medications administered intraoperatively included dexmedetomidine (8 µg), ondansetron (2 mg) for prevention of postoperative nausea and vomiting, morphine (2 mg), and acetaminophen (250 mg IV) for postoperative analgesia. Intraoperative blood loss was less than 30 mL. Intraoperative fluids included lactated Ringers (525 mL) and 5% albumin (150 mL). Total intraoperative time was 2 h 45 min. At the completion of the surgical procedure, the patient’s trachea was extubated at a deep plane of anesthesia during spontaneous ventilation. The patient was transported to the post-anesthesia care unit (PACU) with spontaneous respirations.",
+    "The patient tolerated the procedure well and was transferred to the inpatient ward from the PACU. One day following surgery, his tachycardia continued to improve. T3 down-trended and T4 did not increase further: TSH < 0.015 µIU/mL, total T3 74 ng/dL, and free T4 3.1 ng/dL. Oral propranolol was continued postoperatively and then transitioned to oral atenolol (16 mg PO every day). HR and BP continued to improve postoperatively without the need for pharmacologic control. Serum calcium was monitored following surgery and oral supplementation was discontinued on postoperative day 2. Prior to discharge, thyroid studies remained controlled: TSH < 0.015 µIU/mL (normal range: 0.6 - 4.5 µIU/mL), total T3 87 ng/dL (normal range: 99 - 220 ng/dL), and T4 2.3 ng/dL (normal range: 0.7 - 2.1 ng/dL). Corticosteroid therapy was weaned and then slowly tapered as an outpatient. He was discharged home on hospital day 9. Following discharge, the signs and symptoms of TS resolved, and he was eventually started on oral levothyroxine replacement therapy (62.5 µg PO daily). The remainder of his postoperative and post-discharge course were unremarkable."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hyperthyroidism"
+    ],
+    "icd10": [
+      "E05"
+    ],
+    "stated": "hyperthyroidism",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

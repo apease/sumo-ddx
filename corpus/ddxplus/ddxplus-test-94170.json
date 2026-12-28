@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-94170",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 94170",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 53-year-old female patient.",
+    "Have you felt confused or disorientated lately? Have you been in contact with a person with similar symptoms in the past 2 weeks? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you constantly feel fatigued or do you have non-restful sleep? Do you have a fever (either felt or measured with a thermometer)? Do you have diffuse (widespread) muscle pain? Have you noticed any unusual bleeding or bruising related to your consultation today? Do you have a cough? Have you traveled out of the country in the last 4 weeks? West Africa."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "EbolaVirusDisease"
+    ],
+    "icd10": [
+      "A984"
+    ],
+    "stated": "Ebola",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pneumonia', 0.10758340641590483], ['Ebola', 0.10402677615780213], ['Bronchitis', 0.10373999574108198], ['Acute pulmonary edema', 0.09667232927355499], ['Influenza', 0.07646049375541834], ['Tuberculosis', 0.07603443937499324], ['Bronchospasm / acute asthma exacerbation', 0.06089700669878463], ['Atrial fibrillation', 0.0599402835107341], ['Myocarditis', 0.05919519814632122], ['Pulmonary neoplasm'"
+  ]
+}

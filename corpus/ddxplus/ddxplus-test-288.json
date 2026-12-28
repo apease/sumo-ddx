@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-288",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 288",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 52-year-old female patient.",
+    "Do you have chronic pancreatitis? Have you had diarrhea or an increase in stool frequency? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: a cramp. Do you feel pain somewhere? belly. Does the pain radiate to another location? thoracic spine. Do you smoke cigarettes? Do you constantly feel fatigued or do you have non-restful sleep? Do your lesions peel off? N. Where is the affected region located? nowhere. Is the lesion (or are the lesions) larger than 1cm? N. Have you had an involuntary weight loss over the last 3 months? Do you have a cough? Have you traveled out of the country in the last 4 weeks? North America. Are there members of your family who have been diagnosed with pancreatic cancer?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PancreaticCancer"
+    ],
+    "icd10": [
+      "C25"
+    ],
+    "stated": "Pancreatic neoplasm",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pancreatic neoplasm', 0.21586530616078609], ['Pulmonary neoplasm', 0.20641277559183338], ['Chagas', 0.16100280329958006], ['Bronchitis', 0.1512979530889765], ['Anemia', 0.1390449125092608], ['GERD', 0.1263762493495632]]"
+  ]
+}

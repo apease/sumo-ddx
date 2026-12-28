@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11457802",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11457802/",
+    "title": "Isolated Trigeminal Mononeuropathy: A Possible COVID-19 Sequelae.",
+    "authors": [
+      "Jamil H",
+      "Noor M",
+      "Hollinger J",
+      "Martin S",
+      "Bajwa D",
+      "Inam SHA"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.68522",
+    "pmid": "39376862",
+    "pmcid": "PMC11457802"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Jamil H, Noor M, Hollinger J et al. Isolated Trigeminal Mononeuropathy: A Possible COVID-19 Sequelae. Cureus. 2024. doi:10.7759/cureus.68522. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 64-year-old white male was referred from the ophthalmology clinic because he was found to have an absence of corneal reflex on examination. In the neurology clinic, he was found to have chronic numbness and tingling sensations on the left side of his face, left-sided facial numbness, and paresthesia that “waxes and wanes,” particularly involving the left perioral region, along with cloudy vision and persistent dysgeusia. The patient also reported hyposmia and hypogeusia. Of note, the patient reported having tested positive for the SARS-CoV-2 virus just prior to the onset of symptoms.",
+    "The initial evaluation included magnetic resonance imaging (MRI) without contrast, which revealed several small white matter flair hyperintensities, which were deemed age-appropriate, as shown in Figure 1.",
+    "Symptoms had developed gradually over a period of six months, prompting further investigation. Physical examination revealed left hemi-facial numbness with partial sensory loss of temperature and pinprick sensation in the distribution of the trigeminal nerve (cranial nerve V). Sensation seemed to be more diminished in V2 > V1 > V3 distribution of the trigeminal nerve. The patient denied the presence of pain and, as such, was not appreciated during the encounter. No obvious weakness of the muscles of mastication or facial droop was observed. Other mild abnormalities on his neurologic exam were chronic and secondary to lumbar spinal disease. The review of systems was otherwise negative. Diagnostic workup included Lyme serology, measurement of angiotensin-converting enzyme (ACE) levels, and evaluation of vitamin B6, folate, and vitamin B12 levels. Additionally, a thyroid panel, syphilis serology, C-reactive protein (CRP), erythrocyte sedimentation rate (ESR), a barium swallow study, and electromyography/nerve conduction studies (EMG/NCS) focusing on blink reflexes were conducted. The diagnostic workup was negative and unrevealing, except for an abnormality in the nerve conduction study."
+  ],
+  "reveal": [
+    "NCS findings were consistent with an incomplete left trigeminal mononeuropathy. Ipsilateral and contralateral R2 responses (when stimulating on the left) were delayed relative to the right, which indicated a demyelinating component, and though there was no clearly obtainable R1 on the left, afferent pathways were at least partially intact, allowing for bilateral R2 responses. EMG of the masseter muscle did not reveal any notable abnormalities. NCS of supraorbital muscles with respect to blink reflex showed a decrease in velocities on the left side compared to the right. This is seen in Figure 2 as follows.",
+    "On his follow-up visit to the clinic three months after his first visit and one year after the development of symptoms, the patient reported persistent left facial numbness, dysgeusia, hypogeusia, and hyposmia. Additionally, the patient described a “gritty” feeling in his left eye, possibly due to decreased lacrimation. This could be explained by the dysfunction of the lacrimal glands that are innervated by the lacrimal nerve, the smallest branch of the ophthalmic nerve, which itself is a branch of the trigeminal nerve. Additionally, decreased corneal sensation with TNO could result in a reduced sensation for foreign bodies in the eye. Intriguingly, the patient now did report occasional and intermittent burning neuropathic pain.",
+    "Suspected TNO secondary to SARS-CoV-2 infection was considered. Definitive diagnosis could only be made on autopsy and inspection of the trigeminal ganglion, but diagnosis in this case was made on electro-diagnostic testing.",
+    "We suspected the symptoms would remain stable or improve over time as the nerve heals. The patient declined symptomatic treatment as of now and wanted to monitor his symptoms and follow up with neurology."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Mononeuropathy"
+    ],
+    "icd10": [
+      "G58"
+    ],
+    "stated": "mononeuropathy",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

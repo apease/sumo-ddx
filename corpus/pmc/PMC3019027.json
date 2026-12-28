@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC3019027",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3019027/",
+    "title": "Erythrodermic atopic dermatitis with late onset--case presentation.",
+    "authors": [
+      "Lancrajan C",
+      "Bumbacea R",
+      "Giurcaneanu C"
+    ],
+    "journal": "Journal of medicine and life",
+    "year": 2010,
+    "doi": null,
+    "pmid": "20302202",
+    "pmcid": "PMC3019027"
+  },
+  "license": {
+    "spdx": "CC-BY-2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0/",
+    "attribution": "Lancrajan C, Bumbacea R, Giurcaneanu C. Erythrodermic atopic dermatitis with late onset--case presentation. Journal of medicine and life. 2010. Licensed under CC-BY-2.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "We present the case of D.F., a 21–year–old female patient, with generalized erythematous skin lesions, flexural lichenifications accompanied by intense pruritus, painful fissures and erosions resulting from scratching. The whole body was covered with fine branny scales. She also presented erythematous plaques with thin scales on the scalp. The onset of cutaneous symptoms lasted for 3 years before the admission in our clinic with xerosis and erythematous and edematous plaques on the arms, neck and face, accompanied by intense pruritus. She was ocasionally treated with oral antihistamines but the lesions progressed in time on the trunk and legs. The scratching led to erosions and lichenification followed by painful fissures on the neck , anterior torax and at the flexures.",
+    "The patient had no personal or familial history of allergic rhinitis or asthma. She had no other chronic medical conditions and was not on any medication. Physical examination, revealed a strong pulse, with a regular heart rhythm and a rate of 84 bpm, blood pressure of 110/60 mm Hg, weight of 54 kg. There were no signs of lymphadenopathy.(Fig 1)",
+    "The complete blood count (CBC) showed leukocytosis (a white blood cell count of 11,3 × 103/µL) with high serum eosinofilia (2,440/µL), and very high total IgE serum (11449UI/L). Skin punch biopsy showed moderate acanthosis and spongiosis and dermal infiltration composed of lymphocytes, hystiocytes and eosinophils."
+  ],
+  "reveal": [
+    "In atopic dermatitis, histopathology is nonspecific, being useful for differential diagnosis.",
+    "Differential diagnosis in this case, included other conditions that could lead to exfoliative erythrodermic syndrome: erythrodermic psoriasis, lymphoma, leukemia, cutaneous drug reaction, allergic contact dermatitis, seborrheic dermatitis, pityriazis rubra pilaris and pemphigus foliaceus.",
+    "After definite diagnosis, the treatment was started promptly. She received a high dose of systemic corticosteroids–Prednisone 40mg (0,75mg/kgC) with gradual tapering of dose with 5 mg every 3 days, to a daily dose of 20 mg, then with a slower decrease, 5 mg every week, to prevent the rebound of symptoms. She also received a 7 days systemic antibiotherapy and oral antihistamines. Intensified skin hydration and topical corticosteroids were instituted during the tapering period, in order to suppress the rebound flaring associated with the narrow UVB band (311nm).",
+    "The evolution was very good, with a complete clearance of lesions in about six weeks. After the cessation of systemic therapy and topical corticosteroids we insisted on a long term maintenance therapy with adequate cleaning and hydration of the skin, avoiding the irritating factors and potential allergens. (Fig 2)"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Eczema"
+    ],
+    "icd10": [
+      "L20"
+    ],
+    "stated": "atopic dermatitis",
+    "mesh_major": [
+      "Dermatitis, Atopic",
+      "Dermatitis, Exfoliative"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10423017",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10423017/",
+    "title": "A Rare Manifestation of Infectious Mononucleosis Tonsillitis.",
+    "authors": [
+      "Rewis K",
+      "Yang S",
+      "Hurtuk A"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.41827",
+    "pmid": "37575845",
+    "pmcid": "PMC10423017"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Rewis K, Yang S, Hurtuk A. A Rare Manifestation of Infectious Mononucleosis Tonsillitis. Cureus. 2023. doi:10.7759/cureus.41827. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 19-year-old male with no significant past medical history presented with a 10-day history of worsening sore throat, recurrent fevers, malaise, and dysphagia to solids and liquids and a three-day history of epistaxis and hemoptysis. He initially presented to a college clinic, where COVID-19 and Group A Strep tests were negative. He was managed conservatively with Tylenol and ibuprofen, with no improvement in symptoms. One week later, he returned for re-evaluation and tested positive for Epstein-Barr virus (EBV) and rhinovirus. He was treated with Decadron but subsequently presented to our emergency room due to persistent symptoms.",
+    "On evaluation, the patient was tachycardiac and febrile to 103.1 F. Lab work demonstrated hyponatremia of 123, leukocytosis of 19.8, elevated C-reactive protein and erythrocyte sedimentation rate at 204 and 55, respectively, and elevated liver function tests. Blood cultures were negative. A “hot potato” voice was noted on the physical exam, along with edematous and erythematous enlarged tonsils bilaterally (grade 3+). Both tonsils with dry blood coating and no exudates were visualized.",
+    "Computed tomography (CT) imaging of the neck demonstrated hypo-attenuating rim-enhancing fluid collections within the palatine tonsils along with large amounts of air within the tonsils extending superiorly to the nasopharynx (Figure 1). Diffuse bilateral cervical lymphadenopathy was noted with no other soft-tissue emphysema present in the neck.",
+    "Flexible nasolaryngoscopy showed inflamed nasal and pharyngeal mucosa with dried blood, but no obvious nasal or oropharyngeal source of bleeding other than the tonsils.",
+    "Diagnosis"
+  ],
+  "reveal": [
+    "Group A strep pharyngitis, intratonsillar abscess, necrotizing fasciitis, or infectious mononucleosis hemorrhagic tonsillitis."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Tonsillitis"
+    ],
+    "icd10": [
+      "J03"
+    ],
+    "stated": "tonsillitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

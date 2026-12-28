@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6663285",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6663285/",
+    "title": "Congenital Adrenal Hyperplasia Presenting as Pulseless Ventricular Tachycardia in a Neonate.",
+    "authors": [
+      "Manzoor N",
+      "Minhaj A",
+      "Akmal M"
+    ],
+    "journal": "Cureus",
+    "year": 2019,
+    "doi": "10.7759/cureus.4749",
+    "pmid": "31363431",
+    "pmcid": "PMC6663285"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Manzoor N, Minhaj A, Akmal M. Congenital Adrenal Hyperplasia Presenting as Pulseless Ventricular Tachycardia in a Neonate. Cureus. 2019. doi:10.7759/cureus.4749. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 18-day-old male baby, first product of a non-consanguineous marriage, born at full term through normal vaginal delivery was brought to the emergency department in an unresponsive state. According to the parents, the child had been vomiting and eating poorly for the past two days. Birth history was unremarkable with no antenatal and postnatal complications.",
+    "On admission, his blood pressure and peripheral pulses were undetectable. He was bradycardiac (heart rate 40/minute) and moderately dehydrated. He was unresponsive with shallow breathing the respiratory rate being 33 breaths per minute. His oxygen saturation was 92% and the temperature was 37°C. Capillary refill time was found to be four seconds. Random blood sugar came out to be 32 mg/dl. Cardiovascular examination revealed muffled heart sounds but no murmurs. Central nervous system examination revealed normal tone, reactive pupils and normal fontanelles. The remainder of the systemic examination was also unremarkable.",
+    "An electrocardiogram (ECG) was instantly obtained which revealed ventricular tachycardia (Figure 1). Other ECG findings included absent P waves and wide QRS complexes. Airbag and mask ventilation was started along with cardiopulmonary resuscitation. Epinephrine was injected at dose 0.01 mg/kg IV stat while call for cardioversion was given. The baby was cardioverted twice and IV amiodarone at 5 mg/kg loading dose was commenced, after which the normal sinus rhythm was obtained and the baby started responding. His heart rate increased up to 150 beats/min, respiratory rate was now 48 breaths/minute, blood pressure 62/37 mm of Hg, oxygen saturation was 99%. He was then put on IV amiodarone and IV epinephrine infusions and shifted to neonatal intensive care unit (NICU).",
+    "Laboratory test results showed hemoglobin 15.1 g/dl, mean cell volume 90 fL, total leukocyte count 26,600/mm3 with neutrophils 56.3%, lymphocytes 31.8%, platelets 652,000/mm3 and C-reactive protein (CRP) 1.9.",
+    "Electrolyte report revealed sodium 123 mEq/dl, potassium 6.0 mEq/dl, chloride 80 mEq/dl, calcium 9.6 mg/dl and magnesium 1.9 mg/dl while creatinine and blood urea nitrogen (BUN) were 1.4 mg/dl and 37 mg/dl, respectively.",
+    "His labs revealed significant hyperkalemia which was most likely the underlying cause of ventricular tachycardia."
+  ],
+  "reveal": [
+    "The high potassium and low sodium levels made congenital adrenal hyperplasia a plausible diagnosis.",
+    "A laboratory test for the detection of 17-hydroxyprogesterone was sent. The test revealed high levels of 17-hydroxyprogesterone (320 ng/ml). Renal ultrasound was done to check for adrenal hyperplasia but it came out to be normal. The genital examination was unremarkable with no ambiguity, the penis was of normal length and no skin hyperpigmentation was noted on the axilla, neck, and genitals. The child was diagnosed with CAH based on the laboratory results of increased levels of 17-hydroxyprogesterone. To determine the type of CAH, tests for plasma renin and aldosterone were also performed. Plasma renin came out to be elevated (>500 uIU/ml; normal in supine position 2.3-39.9 uIU/ml and in erect position 4.4-46.1 uIU/ml). Serum aldosterone was also high (15.40 ng/dl; normal in recumbent position 1.5-13.3 ng/dl).",
+    "The infant was discharged on hydrocortisone (15 mg/m2/24 hours in three divided doses) and fludrocortisone (0.2 mg daily in two divided doses) along with supplementary NaCl (8 mmol/kg). Parents were advised to consult the doctor in case the child fell ill, as stress requires increment in the dose of glucocorticoids to prevent adrenal crisis. The dose was also increased prior to circumcision. Follow-ups in the outpatient department have shown normal electrolytes and ECG and optimal growth and development of the child."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AdrenogenitalDisorder"
+    ],
+    "icd10": [
+      "E25"
+    ],
+    "stated": "congenital adrenal hyperplasia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

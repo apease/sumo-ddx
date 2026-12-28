@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-178",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 178",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 45-year-old female patient.",
+    "Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have any family members who have asthma? Have you been hospitalized for an asthma attack in the past year? Have you had a cold in the last 2 weeks? Do you have asthma or have you ever had to use a bronchodilator in the past? Have you traveled out of the country in the last 4 weeks? N. Do you live in in a big city? Have you noticed a wheezing sound when you exhale? Are you exposed to secondhand cigarette smoke on a daily basis? Are you more likely to develop common allergies than the general population?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Asthma"
+    ],
+    "icd10": [
+      "J45"
+    ],
+    "stated": "Bronchospasm / acute asthma exacerbation",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Bronchospasm / acute asthma exacerbation', 0.13223615823316834], ['Pulmonary embolism', 0.09550710359757417], ['Acute pulmonary edema', 0.08946189836358122], ['Anaphylaxis', 0.08946189836358122], ['Guillain-Barr\u00e9 syndrome', 0.08177338622146663], ['Atrial fibrillation', 0.07810837109957186], ['Myocarditis', 0.0771374480285457], ['Acute COPD exacerbation / infection', 0.07293281765678758], ['Acut"
+  ]
+}

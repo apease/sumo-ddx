@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-885",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 885",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 50-year-old female patient.",
+    "Have you ever had a pericarditis? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: sharp. Do you feel pain somewhere? ankle(R). Do you feel pain somewhere? dorsal aspect of the wrist(L). Do you feel pain somewhere? palmar face of the wrist(R). Do you feel pain somewhere? shoulder(R). Do you feel pain somewhere? shoulder(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you smoke cigarettes? Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? red. Do your lesions peel off? N. Where is the affected region located? cheek(R). Where is the affected region located? cheek(L). Is the lesion (or are the lesions) larger than 1cm? Y. Did you have your first menstrual period before the age of 12? Have you traveled out of the country in the last 4 weeks? N. Do you have painful mouth ulcers or sores?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SystemicLupusErythematosus"
+    ],
+    "icd10": [
+      "M32"
+    ],
+    "stated": "SLE",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['SLE', 0.101113099949498], ['Possible NSTEMI / STEMI', 0.08451528939734283], ['Pulmonary embolism', 0.07945393768874325], ['Unstable angina', 0.07487316571156746], ['Stable angina', 0.07209192946476332], ['Pneumonia', 0.06734843179417309], ['Acute pulmonary edema', 0.0666289438679058], ['Bronchiectasis', 0.06448775391396254], ['Scombroid food poisoning', 0.0641039282222854], ['Guillain-Barr\u00e9 syn"
+  ]
+}

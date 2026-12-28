@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11411486",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11411486/",
+    "title": "A Challenging Case of Idiopathic Hypereosinophilic Syndrome: An Itching in the Brain.",
+    "authors": [
+      "Dube A",
+      "Kumbhalkar S",
+      "Verma I",
+      "Maiti P",
+      "Nagpure KB",
+      "Ghodeshwar GK"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.67278",
+    "pmid": "39301376",
+    "pmcid": "PMC11411486"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Dube A, Kumbhalkar S, Verma I et al. A Challenging Case of Idiopathic Hypereosinophilic Syndrome: An Itching in the Brain. Cureus. 2024. doi:10.7759/cureus.67278. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 58-year-old female patient, a known case of hypothyroidism and type 2 diabetes mellitus, presented as a case of bilateral pyelonephritis for 15 days. Clinical evaluation revealed a pulse of 112/min and a blood pressure of 94/44 mmHg, suggesting septic shock."
+  ],
+  "reveal": [
+    "There was also a history of intractable itching with erythematous scaly patches for eight days. The examination was suggestive of pallor, conjunctival congestion, and bilateral coarse crackles on the chest auscultation. She was taking tablets of metformin 500 mg twice daily and a tablet of thyroxine 25 mcg daily for coexisting illnesses. She was examined with 2D echocardiography, urine routine microscopy, chest X-ray, and blood culture which were normal. Treatment was started with injection meropenem, levofloxacin, and noradrenaline infusion. The patient’s general condition, including blood pressure, improved with treatment.",
+    "On follow-up, generalized itching persisted, and there was occurrence of erythematous scaly patches at the site of the itching that converted to hyperpigmented scaly areas (Figures 1, 2).",
+    "A provisional diagnosis of tinea corporis was made in consultation with the dermatology department of our hospital, and oral and topical antifungal medications were added to the treatment. Despite treatment, there were recurrent episodes of severe itching with mild fever lasting for 3-4 hours that could only be controlled by treatment with an injection of hydrocortisone and an injection of pheniramine. She was investigated again and was found to have leukocytosis (13,800 cells/mm3) and HE (23.4%). Hepatitis B, human immunodeficiency virus (HIV), and anti-HCV were nonreactive. Considering eosinophilia secondary to parasitic infections, treatment was upgraded with tablet Ivermectin 12 mg daily and tablet albendazole 400 mg daily for a total of three days. Tablet diethylcarbamazine 150 mg twice a day was also administered for 21 days.",
+    "On the next follow-up, itching was persistent despite treatment with antifungals and antihelminthic drugs. The stool analysis was negative for ova and cysts. Given the background of persistent HE and dermatological manifestations, a skin biopsy was planned to look for tissue infiltration by eosinophils and to rule out granulomatous pathology. The histopathological findings showed orthokeratotic hyperkeratosis and erythroderma that were inconclusive. The patient’s itching was persistent, which made her annoyed and anxious. She would even cry out loud and pull her hair out in reaction to the severe itching. There was appearance of enlarged bilateral cervical lymph nodes on general examination, while the systemic examination was normal. Ultrasound of the abdomen and pelvis was normal. Contrast-enhanced CT neck and thorax showed bilateral cervical and axillary lymph nodes with painless enlargement. A lymph node biopsy was done which showed dermatopathic lymphadenitis. To further investigate the generalized lymphadenopathy, a whole-body FDG-PET scan and upper gastrointestinal endoscopy were done but did not reveal any underlying neoplasm. Blood biochemistry (Table 1) was suggestive of a raised serum ferritin, normal serum vitamin B12 level, and raised serum IgE level. Bone marrow aspiration was done to rule out myeloproliferative disorder. It showed cellular bone marrow with trilineage hematopoiesis with a marked eosinophilic prominence (24%) that was suggestive of HES. Treatment was started with tablet Deflazacort 12 mg daily and tablet hydroxyurea 500 mg daily for two weeks, after which episodes of severe itching were reduced, but the eosinophilia persisted. The patient was discharged and was asked to have a follow-up after 15 days.",
+    "On the follow-up visit, the patient still had persistent symptoms in the form of severe itching all over the body, particularly the hands and legs, with flushing and mild swelling over the face. Such episodes would recur 2-3 times per week with fever during the episodes. This was associated with darkening of the skin with hyperpigmented maculopapular areas that had gradually increased in the past two weeks. Repeated investigations showed anemia and leukocytosis with a differential leukocyte count (DLC) showing 33% eosinophils. The absolute eosinophil count was 4620/mm3. Considering the possibility of primary hypereosinophilic syndrome, a peripheral blood flow cytometry and next-generation sequencing for myeloid mutation gene panel were done. Meanwhile, treatment was shifted to tablet prednisolone at 1 mg/kg/day for two weeks and was tapered to 5 mg/day. Episodes of itching were still not reduced, and HE was continuously increasing up to 47%. Mutation studies for FIP1L1-CHIC2-PDGFRA, FGFR1 8p12, PDGFR B (5q32), and BCR-ABL1 qualitative mutations were negative. T cell flow cytometry by FACSCanto II showed that 15% lymphoid cells were gated using CD45, and 87% gated region T lymphoid, 1% B lymphoid, and 12% NK cells. The ratio of CD4/CD8 was 1.2. The remaining 77% were granular myeloid, and 8% were eosinophils. Treatment was started with tablet Imatinib 400 mg once daily for two weeks and tapered to 100 mg once daily for six weeks. The patient became symptomatically better, and the eosinophil counts decreased (Figure 3). She has been off imatinib and steroids for the past year. Her latest complete blood count showed normal total leukocyte count (TLC) and normal DLC with eosinophils dropped to 2.3% (as depicted in Table 2). Her absolute eosinophil count was 170/µL. The most probable diagnosis remained idiopathic HE syndrome."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pruritus"
+    ],
+    "icd10": [
+      "L29"
+    ],
+    "stated": "itching",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

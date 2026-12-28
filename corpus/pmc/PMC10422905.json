@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10422905",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10422905/",
+    "title": "Mifepristone-Induced Hypothyroidism.",
+    "authors": [
+      "Kalara N",
+      "Manzano A"
+    ],
+    "journal": "Journal of investigative medicine high impact case reports",
+    "year": 2023,
+    "doi": "10.1177/23247096231191874",
+    "pmid": "37565673",
+    "pmcid": "PMC10422905"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Kalara N, Manzano A. Mifepristone-Induced Hypothyroidism. Journal of investigative medicine high impact case reports. 2023. doi:10.1177/23247096231191874. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Seventy-one-year-old woman with newly diagnosed impaired fasting glucose, dyslipidemia, and osteopenia initially presented with a 3-year history of unintentional weight gain of 15 pounds despite a good diet and physical activity, as well as increased anxiety."
+  ],
+  "reveal": [
+    "Her family history was positive for hypothyroidism in her sibling. Physical examination was relevant for mild lower extremity edema, easy bruising, and skin thinning, but negative for supraclavicular or dorsocervical fat pads, or abdominal striae. Given her symptomatology, there was a concern for CS, for which a workup was initiated. Blood work revealed a cortisol level after 1 mg dexamethasone suppression test (DST) of 2.8 (<1.8 μg/dL), ACTH of 2.3 (7.2-63.3 pg/mL), and 24 hours urinary free cortisol of 42.1 (4-50 mcg/24 h), and low DHEAS. Furthermore, bloodwork suggested hemoglobin A1c (HbA1c) of 5.8% (<5.6%), total cholesterol of 297 (100-199 mg/dL), low-density lipoprotein (LDL) of 191 (0-99 mg/dL), and TSH of 2.2 (0.45-4.5 uIU/mL). Magnetic resonance imaging of the abdomen and pelvis showed normal-appearing adrenals with no suggestion of adenoma. The working diagnosis was ACTH-independent MACS from bilateral micronodular hyperplasia. She wanted a second opinion at the Mayo Clinic, where the tests were repeated. Similar results (DST >1.8 μg/dL and low ACTH <5 pg/mL, low Dehydroepiandrosterone sulfate (DHEAS), and no adrenal adenoma in imagining) confirmed the diagnosis. She was not a surgical candidate; therefore, the decision was taken to start therapy with metyrapone 250 mg daily.",
+    "After 3 months of treatment, she had a weight loss of 10 pounds and an improvement in her HbA1c: 5.3% and LDL: 69 mg/dL. She was receiving the medication from Europe with difficulty. Therefore, she wanted an alternative; hence, we discussed switching her to mifepristone. She decided to continue metyrapone for 2 years; however, her symptoms returned while on the medication. Therefore, it raised concerns about the effectiveness of the medication and the possibility of increasing the dose. Due to these reasons and the difficulty in obtaining the medication, the discussion of switching to mifepristone was re-entertained. Bloodwork was repeated before starting mifepristone, and the AEs of the medication were discussed with her. Bloodwork suggested basal cortisol of 12 (6.2-19.4 μg/dL), ACTH of <5, potassium of 5 (3.5-5.2 mmol/L), HbA1c of 5.9%, LDL of 159 mg/dL, TSH of 2.6 uIU/mL, and free T4 (FT4) of 5.7 (4.5-12 μg/dL), and thyroid peroxidase (TPO) and thyroglobulin (Tg) antibodies were negative. Clinically and biochemically, it suggested a recurrence of her MACS. Mifepristone was started at 200 mg (2 tablets) daily. The physical examination showed a weight loss of 10 pounds, a decrease in swelling of the lower extremities, and a decrease in skin thinning. At the second month of follow-up, she complained of feeling more tired than usual. Her repeated bloodwork revealed 8 am basal cortisol of 5.7 (5-25 μg/dL), HbA1c of 5.6%, potassium of 4.3 mmol/L, elevated TSH of 8.3 uIU/mL, and FT4 of 5.1 μg/dL. The differential for fatigue was the AE of the medication that caused adrenal insufficiency or new-onset hypothyroidism. We decided to repeat the blood work in 1 week again to check the thyroid function test (TFT) with the TPO antibodies and electrolytes. Her symptoms continued to worsen, and the repeat TSH of 8.9 uIU/mL with negative TPO was suggestive of new-onset hypothyroidism; thus, 50 mcg daily of LT4 was started with a follow-up in 1 month. Mifepristone was held since there was a high suspicion that this medication triggered her new-onset hypothyroidism. On follow-up, she continued with fatigue and repeat TSH now 9.1 uIU/mL. At this time, the dose of LT4 was increased to 75 mcg daily. Five weeks later, she reported feeling better, and her TSH levels normalized to 3.6 uIU/mL. The diagnosis of mifepristone-induced hypothyroidism was confirmed. After months of LT4 treatment, we were able to decrease the dose and eventually discontinued LT4. In her last office visit, she continued to be clinically and biochemically euthyroid without LT4 but presented with some clinical features of hypercortisolism again."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hypothyroidism"
+    ],
+    "icd10": [
+      "E03"
+    ],
+    "stated": "hypothyroidism",
+    "mesh_major": [
+      "Thyroxine",
+      "Hypothyroidism"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

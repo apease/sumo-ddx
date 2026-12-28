@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8547376",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8547376/",
+    "title": "Cerebral Palsy, COVID-19, and Neurolipidosis in an 18-Year-Old Female.",
+    "authors": [
+      "Stoyanov GS",
+      "Dzhenkov DL",
+      "Popov H",
+      "Lyutfi E",
+      "Petkova L"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.18294",
+    "pmid": "34722070",
+    "pmcid": "PMC8547376"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Stoyanov GS, Dzhenkov DL, Popov H et al. Cerebral Palsy, COVID-19, and Neurolipidosis in an 18-Year-Old Female. Cureus. 2021. doi:10.7759/cureus.18294. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Clinical history",
+    "The patient was born from a first, unfollowed, high-risk pregnancy at home. Birth weight was 2400 grams. Due to a severely depressed state, medical attention was sought with the establishment of severe perinatal hypoxia. Oxygen treatment was started, but there was an onset of neurological symptoms with limb hypotonia and hyporeflexia."
+  ],
+  "reveal": [
+    "A pediatric neurologist was consulted, and the diagnosis of cerebral palsy (CP) was established. Treatment with physiotherapy was started.",
+    "The patient's condition did not show improvement and developed severe peripheral atrophy and large joint contractures, severe malnutrition, cognitive and developmental delay. Due to the malnutrition, a gastrostomy was placed, but weight gain did not improve.",
+    "The child had multiple hospitalizations per year, predominantly with recurrent respiratory infections. The last hospitalization before the current one, establishing a pulmonary abscess with Pseudomonas aeruginosa as the culprit. The patient responded well to antibiotic treatment and was discharged on day 12 without any pulmonary symptoms.",
+    "Current hospitalization",
+    "Several days after the last discharge, the patient had an elevated body temperature of 39 degrees celsius and developed a dry cough. An outpatient COVID-19 rapid antigen test gave a positive result and the patient was transferred for hospital treatment due to her severe concomitant conditions.",
+    "An in-hospital real-time polymerase chain reaction (RT-PCR) test for COVID-19 also came back positive and a thoracic x-ray revealed bilateral changes in the lungs. Despite complete COVID-19 protocols being initiated, the patient's condition steadily deteriorated, with the development of hypoxia (oxygen saturation 80%). Multiple repeat RT-PCRs on days five, ten, and fifteen once again came back positive and the patient expired on day 22 of hospitalization.",
+    "Gross findings",
+    "The patient was severely hypotrophic, with height measuring at 150cm, weight at 19kg and body mass index (BMI) of 8.4kg/m2 (severely underweight), head circumference at 47cm. Contractions of the large joints of the upper and lower limb were present and a gastrostomy tube in the epigastrium.",
+    "The organ section showed obliteration of the upper part of the pleural cavity on the right side, corresponding to the area of pulmonary abscess in the previous hospitalization. The mucosa of the trachea and bronchi was edematous and hyperemic, with areas of purulent deposits in the small bronchi. The lungs were enlarged, deformed, heavy (left lung 400g at 2.1% of body weight, right lung 550g at 2.9% of body weight) and blood-filled, with minimal preserved air-filled areas, from which edematous fluid discharged spontaneously.",
+    "The heart was enlarged (120g, 0.63% of body weight) with a left ventricular thickness of 9mm and right ventricular thickness of 3mm. No other significant gross changes were noted throughout the remainder of the cardiovascular system.",
+    "The central nervous system (CNS) weighed 870g (4.58% of body weight), with edematous gyri and deep and wide sulci, most pronounced in the cerebellum. Mild hepatosplenomegaly was present, without grossly visible changes on the parenchyma of the liver (900g, 4.74% of body weight) and spleen (200g, 1.05% of body weight). The remaining systems did not show any gross changes, apart from the skeletal muscles, which were severely atrophic (Table 1).",
+    "Histopathology",
+    "Histopathology of the lungs revealed COVID-19-associated changes (Figures 1 and 2). These included the well-established presence of multinucleated interalveolar cells, type two pneumocyte hyperplasia, as well as endotheliitis, with subendothelial deposits in the vascular walls and vascular wall degeneration as seen in Figures 1 and 2.",
+    "Other non-COVID-19-associated inflammatory changes in the pulmonary parenchyma were foci of purulent bronchitis and pulmonary foreign bodies, with granuloma formation (Figure 3). These changes corresponded to a superimposed bacterial infection within the respiratory system, a common phenomenon in the setting of viral infection, as well as multiple severe episodes of aspiration.",
+    "Skeletal muscles showed severe muscle fiber atrophy and Wallerian degeneration of peripheral nerves (Figure 4).",
+    "The CNS showed myriad changes with atrophic gyri and shallow and wide sulci - the histological substrate of CP, as well as cerebral edema (Figure 5).",
+    "Furthermore, multiple cortical areas and the brainstem showed aggregation of enlarged neurons, with an eccentrically located flattened nucleus and foamy cytoplasm (Figure 6).",
+    "Similar findings with large cells with foamy cytoplasm were also identified within the liver, spleen, and lung interstitium, where they were clustered into small groups (Figure 7). These cells, across all organs, did not show a histochemical reaction with the Periodic acid-Schiff (PAS) stain but reacted with lipid-specific histochemical stains such as Oil red and Sudan black stain. These histochemical reactions showed that the aggregation within the cells was lipid in nature. Due to the organ-specific sites of aggregation, these correlated to cells of accumulation in a lipid storage disease.",
+    "As no evidence of acute respiratory distress syndrome was detected, the protocol was signed off as CP, neurolipidosis (with undetected enzyme deficient), and COVID-19 infection with severe pulmonary changes, leading to hypoxia, acute respiratory and cardiovascular failure with cerebral edema, and herniation. Despite no enzyme or genetic testing being performed, the condition in question is closest to the morphology and clinical manifestations of Niemann-Pick disease type B."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "CerebralPalsy"
+    ],
+    "icd10": [
+      "G80"
+    ],
+    "stated": "cerebral palsy",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

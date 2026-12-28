@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5395984",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5395984/",
+    "title": "Ominous lung cavity \"Tambourine sign\".",
+    "authors": [
+      "Verma R",
+      "Bhalla AS",
+      "Goyal A",
+      "Jain D",
+      "Loganathan N",
+      "Guleria R"
+    ],
+    "journal": "World journal of clinical cases",
+    "year": 2017,
+    "doi": "10.12998/wjcc.v5.i4.153",
+    "pmid": "28470008",
+    "pmcid": "PMC5395984"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Verma R, Bhalla AS, Goyal A et al. Ominous lung cavity \"Tambourine sign\". World journal of clinical cases. 2017. doi:10.12998/wjcc.v5.i4.153. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 37-year non-smoker female presented to our institute with history of cough, sputum, shortness of breath, loss of weight and episodic hemoptysis in November 2014. Her problem began in 2008 with an episode of cough, streaky hemoptysis and copious sputum production, which was treated with antibiotics as respiratory tract infection. Multiple subsequent hospital admissions and extensive clinical/radiological workup was done (Figure 1) for similar complaints but was inconclusive (Figures 2 and 3).",
+    "The laboratory investigations in the current admission were again non-contributory (Figure 1). Contrast-enhanced computed tomography (CECT) was done and it revealed multiple cavitary lesions in bilateral lungs with the largest in LLL showing large enhancing solid component. Many of the cavitary lesions in current CT showed a peculiar imaging appearance: Irregular inner and outer walls with thick walled bronchioles seen near the edge and within the walls of the cavities. No surrounding ground glass opacity (GGO) was seen in the current CT. There was no pleural effusion or mediastinal adenopathy. The included sections of upper abdomen were unremarkable.",
+    "Review of the prior imaging (Figures 2 and 3) demonstrated progression over the last six years."
+  ],
+  "reveal": [
+    "The lesion began (in 2008) as a thin-walled (4 mm) well-defined cavity in superior segment of LLL (Figure 2A-C). Both the inner and outer margins of the wall showed irregularity. Adjacent thick walled prominent undistorted bronchioles (dotted arrows) were seen near the edge and within the wall of cavity. Mild surrounding GGO was also seen. There was an additional smaller cavitating nodule in right upper lobe (RUL) with subtle surrounding GGO (not shown). Combining clinical and laboratory data, patient was presumed to have respiratory infection and treated for the same. Subsequent imaging in 2010 (Figure 2D-F) showed increase in size and wall thickness of the LLL cavity. Imaging done in 2012 depicted multiple new cavitating nodules in RUL (Figure 3A and B) and increase in size of LLL cavity, along with development of internal septations. No GGO or consolidation was seen and there was no solid component in any of these cavities.",
+    "Current CECT images showed further increase in the size of the lesions and development of significant soft tissue component in LLL cavity (Figure 3C-E). Many of the cavitary lesions in the current CT showed multiple internal septations. Considering disease progression and development of solid component, malignancy was kept as the first differential. Other possibilities included atypical infections (fungal, atypical mycobacterial, nocardia, etc.) and vasculitis. However, long disease course (approximately 6 years) was unusual for both infection and malignancy.",
+    "USG-guided biopsy was done from the LLL mass (solid component) that showed atypical glands in the background of abundant mucin with areas of frank invasion suggestive of well-differentiated IMAC (Figure 4A and B). Analysis for ALK and EGFR mutation was negative. 18F-FDG PET-CT was done to rule out lung metastasis from extrathoracic primary which did not reveal any other primary site and the lung lesions showed patchy foci of mild FDG uptake (Figure 4C). The patient was started on chemotherapy (Pemetrexed and Carboplatin) but she continued to progress and developed bone metastases and soon became bed-ridden."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "DentalCaries"
+    ],
+    "icd10": [
+      "K02"
+    ],
+    "stated": "cavity",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

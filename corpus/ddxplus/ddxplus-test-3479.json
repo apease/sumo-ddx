@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-3479",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 3479",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 0-year-old female patient.",
+    "Have you had diarrhea or an increase in stool frequency? Do you have a fever (either felt or measured with a thermometer)? Are you feeling nauseous or do you feel like vomiting? Have you noticed any unusual bleeding or bruising related to your consultation today? Do you have a cough? Have you traveled out of the country in the last 4 weeks? West Africa."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "EbolaVirusDisease"
+    ],
+    "icd10": [
+      "A984"
+    ],
+    "stated": "Ebola",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Ebola', 0.29560989770838764], ['Pneumonia', 0.2683010548838978], ['Acute otitis media', 0.18223087837319785], ['Bronchitis', 0.1805362013639553], ['HIV (initial infection)', 0.07332196767056139]]"
+  ]
+}

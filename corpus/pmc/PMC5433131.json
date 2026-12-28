@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5433131",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5433131/",
+    "title": "Retinal Vascular Occlusion Secondary to Retrobulbar Injection: Case Report and Literature Review.",
+    "authors": [
+      "Vasavada D",
+      "Baskaran P",
+      "Ramakrishnan S"
+    ],
+    "journal": "Middle East African journal of ophthalmology",
+    "year": 2017,
+    "doi": "10.4103/meajo.MEAJO_37_16",
+    "pmid": "28546695",
+    "pmcid": "PMC5433131"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Vasavada D, Baskaran P, Ramakrishnan S. Retinal Vascular Occlusion Secondary to Retrobulbar Injection: Case Report and Literature Review. Middle East African journal of ophthalmology. 2017. doi:10.4103/meajo.MEAJO_37_16. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Our first patient was a 65-year-old female who experienced poor vision OS on the 1st postoperative day of an uneventful manual small incision cataract surgery performed under retrobulbar anesthesia at our institute. She was a known diabetic and hypertensive patient but had no history of cardiac illness. Vision OS was perception of light. Intraocular pressure (IOP) was 20 mmHg. Anterior segment was unremarkable except for relative afferent pupillary defect (RAPD). Fundus revealed marked retinal whitening in the macular region with cherry red spot suggestive of CRAO [Figure 1a]. Clinically, there was no evidence of retrobulbar hemorrhage or globe perforation. Spectral domain optical coherence tomography (SD OCT) was performed to confirm the diagnosis [Figure 1c]. She was treated with ocular massage and anterior chamber paracentesis along with IOP-reducing agents. Fundus fluorescein angiography (FFA) was done on the next day to assess the retinal perfusion [Figure 1b]. Her best-corrected visual acuity was counting fingers (CFs) at 5 m at 1-month follow-up visit.",
+    "Our second patient was a 46-year-old female who was referred to our institute with complaints of vision worsening following OS cataract surgery. Retrospectively, we found that she had undergone uneventful cataract surgery under retrobulbar anesthesia, a month ago. She was not a known diabetic, hypertensive, or cardiac patient. Vision was CFs at 1 m. IOP was 12 mmHg. Anterior segment was unremarkable except for RAPD."
+  ],
+  "reveal": [
+    "Fundus revealed pale disc, sclerosed arteries, and veins with superficial hemorrhages, suggestive of a long-standing combined occlusion of central retinal artery and vein [Figure 2a]. FFA confirmed the diagnosis [Figure 2b]. SD OCT showed thinning and atrophy of inner retinal layers, suggestive of a long-standing arterial occlusion [Figure 2c]. Her vision remained the same at 1-month follow-up visit. Laboratory workup and cardiac assessment of both patients were found to be within normal limits."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RetinalVascularOcclusion"
+    ],
+    "icd10": [
+      "H34"
+    ],
+    "stated": "retinal artery",
+    "mesh_major": [
+      "Anesthesia, Local",
+      "Retinal Artery",
+      "Retinal Artery Occlusion",
+      "Retinal Vein",
+      "Retinal Vein Occlusion"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8016532",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8016532/",
+    "title": "Atypical Presentation of Cerebral Palsy and Seizures: A Case Report on Rasmussen's Encephalitis in an Adolescent.",
+    "authors": [
+      "Noordin NS",
+      "Deyo LJ",
+      "Ryon CW",
+      "Anderson WT"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.13705",
+    "pmid": "33824839",
+    "pmcid": "PMC8016532"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Noordin NS, Deyo LJ, Ryon CW et al. Atypical Presentation of Cerebral Palsy and Seizures: A Case Report on Rasmussen's Encephalitis in an Adolescent. Cureus. 2021. doi:10.7759/cureus.13705. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 17-year-old male presented to the emergency department (ED) due to new onset seizure activity. The patient had some prior neurological concerns which began with difficulty achieving major developmental milestones. He did not learn to walk until 17 months of age and required speech therapy at the age of two. Whether these details were relevant to his future diagnosis of Rasmussen’s encephalitis is unclear but it does show that he had neurological impairment from an early age, and additionally the patient had a maternal aunt with a past medical history of seizures. At age 11, he first noticed signs of right hemilateral weakness beginning in the upper extremity. By age 14, his neurological symptoms continued to progress leading to complete right hemilateral weakness causing him to hold his arm in a “drawn-up” fashion and walking with a limp, prompting the need to obtain an MRI at age 14."
+  ],
+  "reveal": [
+    "This MRI was read as a cerebral vascular accident and the patient was told that he would probably have residual hemilateral weakness and was diagnosed with cerebral palsy.",
+    "A week before our patient arrived at the ED he had his first seizure around 0230 in the morning. Our patient was in the kitchen and found by his parents complaining that he could no longer feel or move his right upper and lower extremities. He did not lose consciousness and had no post-ictal state. Neither the patient nor his parents thought much of it so he returned to bed and woke up feeling normal the following morning. On the day of admission, our patient had a second simple partial seizure around 0730 while brushing his teeth. The patient stated he had aura and presyncope. He sat down and called for his parents who noted he had rhythmic jerking movements of both the right upper and lower extremities lasting 4-5 minutes. Our patient did not lose consciousness or bowel/bladder function and was able to maintain brief conversations during the event and recall the details after although he did undergo a period of Todd’s paralysis.",
+    "In the ED, our patient reported continued numbness and twitching in his right upper extremity that had persisted for 3-4 hours after the seizure. Our patient’s physical exam findings were pertinent for 3+ reflexes on the right side and 4/5 strength. All other physical exam findings were within normal limits. Following admission, our patient was started on oxcarbazepine and also underwent MRI with and without contrast that showed diffuse white matter disease involving the entire left supratentorial cerebral hemisphere with associated predominant white matter volume loss and severe diffuse volume loss involving the corpus callosum (Figures 1A-1C). These changes were highly suggestive of Rasmussen’s encephalitis and had also caused lateral ventricle asymmetry leading to a leftward 8mm interventricular septum deviation due to diffuse volume loss.",
+    "Our patient and family were informed of the results and instructed to follow-up with another children’s hospital capable of providing a wider variety of treatment options including hemispherectomy as Rasmussen’s encephalitis is a progressive disorder that is frequently refractory to medical therapy alone ."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "CerebralPalsy"
+    ],
+    "icd10": [
+      "G80"
+    ],
+    "stated": "cerebral palsy",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

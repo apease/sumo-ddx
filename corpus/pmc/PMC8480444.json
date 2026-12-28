@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8480444",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8480444/",
+    "title": "Sodium-Glucose Co-transporter-2 Inhibitor-Induced Pruritus: Itching for Answers.",
+    "authors": [
+      "Ali K",
+      "Mohammed SR",
+      "Deonarine R",
+      "Teelucksingh S"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.17573",
+    "pmid": "34646628",
+    "pmcid": "PMC8480444"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Ali K, Mohammed SR, Deonarine R et al. Sodium-Glucose Co-transporter-2 Inhibitor-Induced Pruritus: Itching for Answers. Cureus. 2021. doi:10.7759/cureus.17573. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 47-year-old woman presented to the endocrinology clinic with a history of uncontrolled type 2 diabetes mellitus. She was previously being treated with metformin 500 mg daily and gliclazide 80 mg daily. Two weeks prior to presentation, she, of her own accord, increased her dose of metformin to 1 g twice daily and stated her fasting blood glucose (FBS) results were subsequently more stable. Laboratory tests revealed random blood glucose (RBS) of 190 mg/dl (10.6 mmol/L) and glycated hemoglobin (HbA1c) of 10.8% (95 mmol/mol). She was counseled thoroughly on these results and the implications of such a high HbA1c and a therapeutic alliance was established. Gliclazide was discontinued, and dapagliflozin (5 mg daily for one week; 10 mg daily thereafter) and insulin glargine (six units subcutaneously at night) were initiated. She was given a one-week follow-up appointment to review her home blood sugar logs on her new medication regimen."
+  ],
+  "reveal": [
+    "Two days after the introduction of dapagliflozin, she telephoned the clinic to report that she developed severe pruritus involving the arms, legs, and trunk along with a hyperpigmented maculopapular rash in these same areas. She was advised to discontinue dapagliflozin, which led to the resolution of pruritus, and skin lesions resolved within three days. At her follow-up appointments, she admitted that she experimented with the SGLT2-I and began taking the medication once weekly. On each instance, the pruritus and rash recurred within three days of re-initiation and resolved completely three days after stopping the drug, lending further credibility to the opinion that her symptoms were solely due to the drug.",
+    "At a clinic visit three months later, her RBS was 145 mg/dl (8.1 mmol/L) and HbA1c was 9.6% (81 mmol/mol), and she reported that she was no longer experimenting with dapagliflozin. She was switched from metformin 1 g twice daily to a metformin/sitagliptin 50 mg/1000 mg combination twice daily and continued on six units of insulin glargine.",
+    "An evaluation after three months revealed an RBS of 150 mg/dl (8.3 mmol/L) and a markedly improved HbA1c at 7.0% (53 mmol/mol). She also reported her FBS now ranged from 80 to 125 mg/dl (4.4-6.9 mmol/L); however, she had resumed taking gliclazide 80 mg once daily. In an effort to wean the patient off of subcutaneous insulin injections, as well as the sulfonylurea, both were discontinued. She was advised to continue metformin/sitagliptin and a trial of a different SGLT2-I, empagliflozin (10 mg daily for one week; 25 mg daily thereafter), was initiated.",
+    "One week later, she again experienced similar severe pruritus, observing widespread papular lesions with and surrounding hyperpigmentation, comparable to prurigo nodularis. The same phenomenon of cessation of symptoms was observed on the discontinuation of empagliflozin.",
+    "The patient eventually achieved satisfactory glycemic control despite being intolerant of SGLT2-I with just metformin/sitagliptin 50 mg/1000 mg twice daily and adherence to strict diet and exercise. Despite being unable to benefit from the additional effects of SGLT2-I, her diabetes control is improved, and she now enjoys an increased quality of life. Her laboratory values at her most recent clinic visit demonstrated the following: FBS ranging from 90 to 100 mg/dl (5.0-5.6 mmol/L) and HbA1c of 6.4% (46 mmol/mol). However, although the itching has ceased, some hyperpigmented papules and scars persist (Figures 1, 2).",
+    "Four additional patients from the endocrinology clinic, where approximately two-thirds of a population of 2500 patients are on SGLT2-I, have since presented with similar symptoms on initiation of SGLT2-I, with resolution on cessation. Unique characteristics of each patient are outlined (Table 1) for comparison purposes."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pruritus"
+    ],
+    "icd10": [
+      "L29"
+    ],
+    "stated": "pruritus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

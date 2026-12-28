@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9464052",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9464052/",
+    "title": "Mild-to-Moderate Croup Presentations in Patients With COVID-19 Infection.",
+    "authors": [
+      "Mathew D",
+      "Cucalon Calderon J"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.27893",
+    "pmid": "36110434",
+    "pmcid": "PMC9464052"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Mathew D, Cucalon Calderon J. Mild-to-Moderate Croup Presentations in Patients With COVID-19 Infection. Cureus. 2022. doi:10.7759/cureus.27893. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Case 1",
+    "A two-year-old female with no pertinent past medical history presented to the clinic with congestion, shortness of breath, wheezing, and a fever of 104 °F at home. She additionally had rhinorrhea and a hoarse voice. The patient’s mother denied vomiting, diarrhea, or loss of appetite. The patient’s vaccination status was not documented. She had no relevant past medical history. This patient was normally developed and had no pertinent birth history. On physical exam, she was afebrile at 97.1 °F; her oxygen saturation was 99%, respiratory rate was 20, and her blood pressure was 110/70 mmHg. Lung auscultation revealed stridor at rest, a hoarse voice, and intermittently increased work of breathing. Cardiac auscultation was normal with no murmurs appreciated; capillary refill time was also normal. The patient had no mental status changes and was alert."
+  ],
+  "reveal": [
+    "Based on the patient’s stridor and associated symptoms, she met the criteria for mild croup. She was prescribed a two-day course of oral prednisolone (0.15 mg/kg/day) for the treatment of croup. Her symptoms improved after treatment. She was swabbed for COVID-19 polymerase chain reaction (PCR) and influenza A/B, with nasopharyngeal sample testing positive by PCR. The parent was encouraged to use cold air and steam treatment to help alleviate stridor. The patient was observed for four hours to assess for rebound symptoms and was discharged home in stable condition. When this patient was seen by her primary care provider two weeks later, her symptoms had resolved.",
+    "Case 2",
+    "A nine-month-old male with no significant past medical history presented to urgent care for a six-day history of fever (maximum temperature of 103 °F), cough, congestion, and vomiting. The patient was initially taken to an urgent care facility, where he was discharged with supportive care. Later on the same day, he was taken to the emergency department due to the non-improvement of symptoms. His parents had recently tested positive for COVID-19 and presented with similar upper respiratory tract infection symptoms. His vaccinations were up to date for his age. A respiratory panel testing for the respiratory syncytial virus (RSV), influenza A/B, and COVID-19 was collected, and they returned negative for RSV and Influenza A/B but positive for COVID-19. The patient had no chronic health conditions and no relevant birth or developmental history. He was not taking any medications. His vital signs were as follows: temperature of 103.6 °F, pulse rate of 168, respiratory rate of 24, blood pressure of 100/60 mmHg, and oxygen saturation of 92% on room air. On physical exam, lung auscultation showed tachypnea, diffuse rhonchi, retractions, and diffuse inspiratory and expiratory wheezing. Cardiac auscultation was normal and no murmurs were appreciated. The patient was alert, and no mental status changes were noted. Chest X-ray showed perihilar and bronchial wall thickening consistent with viral bronchiolitis. The patient's clinical picture was consistent with moderate croup severity based on his chest wall retractions, decreased air entry, and the presence of stridor when agitated. He was started on racemic epinephrine (0.05 mL/kg of a 2.25% solution diluted to 3 mL) and was administered a dose of oral Decadron (0.3 mg/kg). He received two doses of racemic epinephrine during this course. The patient was observed for four hours after the second dose of racemic epinephrine to assess for additional symptoms. He was discharged home in stable condition with instructions to follow up with his primary care provider within the week. When the patient was seen by his primary care provider one week later, his symptoms had improved."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Croup"
+    ],
+    "icd10": [
+      "J05"
+    ],
+    "stated": "croup",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

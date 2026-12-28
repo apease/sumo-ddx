@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6489396",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6489396/",
+    "title": "Unusual case of intraoperative acute cor pulmonale during spine surgery.",
+    "authors": [
+      "Mohan B",
+      "Garg P",
+      "Bali R",
+      "Arya R",
+      "Tandon R",
+      "Goyal A",
+      "Singh B",
+      "Chhabra ST",
+      "Aslam N",
+      "Wander GS"
+    ],
+    "journal": "Annals of cardiac anaesthesia",
+    "year": 2019,
+    "doi": "10.4103/aca.ACA_128_18",
+    "pmid": "30971611",
+    "pmcid": "PMC6489396"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Mohan B, Garg P, Bali R et al. Unusual case of intraoperative acute cor pulmonale during spine surgery. Annals of cardiac anaesthesia. 2019. doi:10.4103/aca.ACA_128_18. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 36-year-old female presented with a complaint of backache for 2 years. She had gradual weakness and numbness of the right lower limb."
+  ],
+  "reveal": [
+    "Magnetic resonance imaging lumbosacral spine showed changes in L4–5 disc in the form of desiccation and compression of the thecal sac and bilateral exiting nerve roots. After routine investigations, she was planned for L4–5 discectomy surgery in prone position. Her preoperative investigations including an electrocardiography (ECG) and X-ray chest were within normal limits. General anesthesia with flexometallic endotracheal tube intubation was done (airway pressure of 18 cmH2O) and anesthesia maintained with propofol infusion and controlled ventilation with muscle relaxant. As she was to be operated on spine, the patient was turned to the prone position, and surgery went for 3 h. Throughout the surgery, her vitals parameters were within normal limits with acceptable level of blood loss. At the end of surgery, the patient was planned to turn to supine position. While turning the patient from prone to supine, the patient developed bradycardia and hypotension along with fall in oxygen saturation. Airway and ventilation were confirmed, and we were able to ventilate the patient. The changes in hemodynamics were tried to normalize with standard drugs and IV fluids. As the response was not adequate, no time was wasted and cardiopulmonary resuscitation (CPR) was done for 2 min and there was successful restoration of hemodynamics. Post CPR, she had a heart rate of 120/min; blood pressure of 94/64 mmHg; and SpO2 of 92% with controlled ventilation (100% oxygen). Arterial blood gases (ABG) analysis showed hypercarbia, hypoxemia, and raised lactate levels suggesting respiratory acidosis [Table 1]. ECG was done which showed sinus tachycardia with S1Q3T3 pattern [Figure 1].",
+    "Looking at the ABG report, a respiratory problem was suspected which was leading to the failure of exchange of gases at the level of lungs. A differential diagnosis of pulmonary embolism, aspiration pneumonitis, or some other mechanical ventilatory problem was kept in mind. Mechanical ventilation was checked again, and the patency was reconfirmed. Keeping in mind the possibility of a cardiac event, cardiologists were consulted immediately. Transthoracic echocardiography was done which showed moderately dilated right atrium and right ventricle with systolic pulmonary artery (PA) pressures of 50 mmHg [Figure 2]. Immediate coronary angiography and pulmonary angiography (diagnostic as well as therapeutic) were done. Coronary angiogram showed normal coronary vessels. Pulmonary angiogram was done to look for any mechanical obstruction due to pulmonary embolism. To our surprise and relief, the pulmonary angiogram was normal [Figure 3] and based on that, clinical diagnosis of acute pulmonary embolism was ruled out. The X-ray chest report which showed opaque shadows in the right upper and middle zone [Figure 4]. Keeping in mind a possibility of air or fat embolism, ophthalmologists were consulted for fundus examination, which was found normal. Urine examination was also normal with no evidence of hematuria or fat globules. Since the X-ray chest showed right upper and middle zone haziness [Figure 4], the patient was kept on ventilatory support. A possibility of right bronchus obstruction by pooling of secretions was aimed for further management. Ventilatory settings were adjusted accordingly. Her saturation improved gradually. Chest X-ray showed improvement as compared to the previous radiographs [Figures 5 and 6]. The ABG showed an improvement [Table 1]. By the next day, the hemodynamics improved as well. ABG report was within normal limits. The patient was gradually weaned off, and as she showed normal clinical parameters, she was extubated and maintained on oxygen therapy by face mask. High-resolution computerized tomogram (CT) chest done on postoperative day zero showed ground-glass opacities suggestive of alveolitis (most likely due to secondary to aspiration) [Figure 7] which showed improvement in repeat CT scan done on postoperative day 2 [Figure 8]. Echocardiographic evaluation also showed right side heart chamber coming to normal size with PA pressures coming down to normal value of e down to 35 mmHg. Depending on the investigations and clinical course of the disease, the final diagnosis of s aspiration of fluid along sides of endotracheal tube leading to acute cor pulmonale was made which resulted in pooling of secretions and right bronchial obstruction."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PulmonaryHeartDisease"
+    ],
+    "icd10": [
+      "I27"
+    ],
+    "stated": "spine",
+    "mesh_major": [
+      "Cardiopulmonary Resuscitation",
+      "Intraoperative Complications",
+      "Patient Positioning",
+      "Pulmonary Heart Disease",
+      "Spine"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

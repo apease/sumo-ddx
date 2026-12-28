@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9807346",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9807346/",
+    "title": "A conservative treatment for eosinophilic cystitis.",
+    "authors": [
+      "Simonato FA",
+      "Pavan N",
+      "Pinelli M",
+      "Tulone G",
+      "Giaimo R",
+      "Martorana A",
+      "Simonato A"
+    ],
+    "journal": "IJU case reports",
+    "year": 2023,
+    "doi": "10.1002/iju5.12533",
+    "pmid": "36605690",
+    "pmcid": "PMC9807346"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Simonato FA, Pavan N, Pinelli M et al. A conservative treatment for eosinophilic cystitis. IJU case reports. 2023. doi:10.1002/iju5.12533. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Hypereosinophilia (HE) is an uncommon condition that occurs most frequently in middle‐aged males. It has been first classified by Hardy and Anderson in 1968 and is defined as the presence of >1500 eosinophils/mm3 in peripheral blood in two samples taken at an interval of at least two months and/or the presence of tissue eosinophilia., HE could be associated with many different causes, such as hypereosinophilic syndrome (HES), inflammatory diseases,, neoplasia, parasites or fungal infection,, IgE‐related diseases, DRESS syndrome, or Churg‐Strauss syndrome (CSS)."
+  ],
+  "reveal": [
+    "It could lead to the development of severe systemic or isolated damages and/or multiple organ damages, such as eosinophilic cystitis (EC), but the pathophysiology is unknown., EC is a relatively rare inflammatory condition of the bladder and its association with HES is far rarer. Patients commonly present with urinary frequency, dysuria, hematuria, and supra‐pubic pain, which may lead to a wrong diagnosis of a urinary tract infection., It is difficult to distinguish EC from other forms of cystitis.,"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Cystitis"
+    ],
+    "icd10": [
+      "N30"
+    ],
+    "stated": "cystitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

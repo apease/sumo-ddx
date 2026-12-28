@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7657026",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7657026/",
+    "title": "Surgical management of complicated inflammatory glaucoma.",
+    "authors": [
+      "Espinosa-Barberi G",
+      "Galván González FJ",
+      "Peláez Viera D"
+    ],
+    "journal": "GMS ophthalmology cases",
+    "year": 2020,
+    "doi": "10.3205/oc000170",
+    "pmid": "33214983",
+    "pmcid": "PMC7657026"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Espinosa-Barberi G, Galván González FJ, Peláez Viera D. Surgical management of complicated inflammatory glaucoma. GMS ophthalmology cases. 2020. doi:10.3205/oc000170. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 26-year-old woman undergoing follow-up for acute anterior uveitis (AAU) in the right eye (OR) of 4 years of evolution, in relation to an ulcerative colitis diagnosed in 2005, with a complicated development, underwent total colectomy in 2010, emergency intestinal flange surgery in 2012, and umbilical hemorrhage in 2014. In addition to the surgical interventions, the patient had been treated with mesalazine (5-ASA) orally and rectally; and subsequently with prednisone 1 mg/kg/day, azatriopin (AZA) 150 mg/day and infliximab 5 mg/kg.",
+    "In the initial ophthalmologic examination, best corrected visual acuity (BCVA) was 20/20 in both eyes (OU). Anterior segment exploration (BMC) revealed mixed conjunctival hyperemia with + cells in OR. The intraocular pressure (IOP) was 16 mm Hg in OU. Due to the findings, treatment with corticosteroids every hour and topical mydriatics every 8 hours was initiated.",
+    "The patient had 4 episodes of AAU, developing posterior synechiae and fibrin membranes, also requiring treatment with subconjunctival injections of triamcinolone, oral prednisone (1 mg/kg/day) and methotrexate (15 mg/week).",
+    "Topical and systemic corticosteroids were suspended, using methotrexate (20 mg/week) as maintenance treatment, but a decrease in BCVA was observed in the patient’s OR (20/30). Funduscopic examination showed a cystic macular edema (CME) of aproximately 400 microns, so treatment with acetazolamide 375 mg/day was initated.",
+    "At 6 months, the BCVA decreased (20/60), and the development of a posterior subcapsular cataract was observed.",
+    "Adalimumab treatment (40 mg/2 weeks) was initiated to control intraocular inflammation. The patient presented episodes of increased IOP in the OR, ranging between 26–36 mm Hg, with no signs of intraocular inflammation. An open angle was observed in gonioscopy (Shaffer grade III), with some previous peripheral synechiae, so treatment with brimonidine, timolol, and brinzolamide was added every 12 hours. Due to inactivity, phacoemulsification was performed with iris retractors and intraocular lens implants in the capsular bag in the OR after synechiotomy (Figure 1 (Fig. 1))."
+  ],
+  "reveal": [
+    "After surgery, the BCVA improved (20/30), but adequate control of the IOP was not achieved, and signs of glaucoma progression in the OR were observed by spectral domain optical coherence tomography (SD-OCT), as well as in the visual field (VF): 24.2 (MD=–1.94 dB).",
+    "A protected sclerostomy and implant of an EXPRESS® (Optonol LTD, Kansas City, MO) was performed in 2015.",
+    "In the early postoperative period, the IOP increased to 38 mm Hg, decreasing to 33 mm Hg after massage, so topical treatment with combination of timolol and bimatoprost was initiated every 24 hours. Subconjunctival 5-fluoracil was injected in two sessions.",
+    "Although the IOP was maintained in a range between 16 and 21 mm Hg, there were signs of progression. Consequently, suspecting IOP peaks, the implantation of a XEN® stent was planned (XEN® Gel Stent, AqueSys, Wisconsin, USA) in 2017.",
+    "At two weeks after surgery, the pressure increased. In gonioscopy as well as in BMC examination, the XEN® stent was well positioned, with no signs of intraocular inflammation. However, the bleb was flat and did not rise despite the massage. On the other hand, the EXPRESS® was not functioning and superficial, with a high risk of extrusion.",
+    "Optic nerve SD-OCT showed loss of retinal nerve fiber layers thickness. In the 24.2 VF, an increase in nasal scotoma (MD=–5.42 dB) was shown (Figure 2 (Fig. 2)).",
+    "We decided to remove the EXPRESS® and to release a fibrosis that had formed in the outer third of the XEN® (two months after implantation), in combination with the implantation of an Ologen® collagen matrix implant as a sandwich, surrounding the subconjunctival portion (Figure 3 (Fig. 3)).",
+    "Currently (17 months later), the patient has a BCVA of 20/25 in the right eye (OR) and 20/20 in the left eye (OS). In BMC, there are no signs of activity, and the IOP is at levels between 10–14 mm Hg in OU (without topical or systemic hypotensive treatment) (Figure 4 (Fig. 4))."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Glaucoma"
+    ],
+    "icd10": [
+      "H40"
+    ],
+    "stated": "glaucoma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

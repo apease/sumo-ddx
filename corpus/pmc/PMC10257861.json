@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10257861",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10257861/",
+    "title": "Sporadic Hemiplegic Migraine.",
+    "authors": [
+      "Kana T",
+      "Mehjabeen S",
+      "Patel N",
+      "Kawamj A",
+      "Shamim Z"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.38930",
+    "pmid": "37309334",
+    "pmcid": "PMC10257861"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Kana T, Mehjabeen S, Patel N et al. Sporadic Hemiplegic Migraine. Cureus. 2023. doi:10.7759/cureus.38930. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 46-year-old female patient with no significant past medical history presented for evaluation of a left-sided headache which began four days before ED admission. She noted that there was a gradual onset of the headache, which was described as a throbbing sensation. The patient tried ibuprofen without alleviation of symptoms and denied trauma or any loss of consciousness. She developed right eye pressure and right-sided facial tingling in the morning which prompted her visit. The patient denied fevers, chest pain, extremity weakness, abnormal gait, recent travel or insect bites. On physical examination, the patient was able to speak in full sentences, but left facial asymmetry was present. Lyme serology was performed, and negative results were obtained. Brain tomography results were normal, and the patient was given ketorolac, methylprednisolone and metoclopramide. The patient’s symptoms improved over the next hour, and she was discharged with a diagnosis of Bell’s palsy. She was prescribed oral prednisone and acyclovir at the time of discharge.",
+    "Ten days later, the patient presented with a left-sided occipital headache and increasing weakness and numbness in her left upper and lower extremities, which had been ongoing for the last five days. She also reported left-sided facial pain, nausea, dysphagia, paresthesia and blurry vision in her left eye. On physical examination, the patient was afebrile, blood pressure was 122/75 mmHg, pulse was 59 beats per minute and respirations were 20 breaths per minute. Neurological examination revealed that the patient’s right upper and lower extremity strength was 5/5, and the left upper and lower extremity strength was 3/5. Romberg, shin-to-heel, pronator drift and Babinski testing were negative, and two-point discrimination was intact. Additionally, reflex testing was normal. An EKG revealed a normal sinus rhythm with a rate of 52 beats per minute (Figure 1). Complete blood count (CBC) and comprehensive metabolic profile (CMP) lab results were unremarkable, except for suboptimal B12 levels at 313.4 pg/mL (Table 1). A CT of the head without contrast revealed no significant intracranial findings with ventricles that were midline without evidence of hydrocephalus or shift. The left lateral ventricle was slightly larger than the right, which was considered a normal variant (Figure 2). An MRI of the brain without contrast indicated no acute intracranial hemorrhage, acute infarction, extra-axial collections or mass effect, and no acute pathology of the brain was seen. An MRI of the cervical spine with and without contrast revealed mild spondylosis throughout the cervical spine and mild broad-based disc bulging at C5-C6 without any significant neural foraminal narrowing (Figure 3).",
+    "The patient was started on IV methylprednisolone 125 mg BID and B12 1,000 mcg IM after consulting with neurology."
+  ],
+  "reveal": [
+    "Butalbital/acetaminophen/caffeine was administered throughout the hospital stay for symptomatic relief of migraine symptoms. The patient reported significant improvement in the migraine symptoms over the next three days and noted a slight improvement in hemiparesis. She was discharged with prednisone and tetrahydrozoline drops. On a two-week follow-up visit, the patient presented with full resolution of all symptoms."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Migraine"
+    ],
+    "icd10": [
+      "G43"
+    ],
+    "stated": "migraine",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

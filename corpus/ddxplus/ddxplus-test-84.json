@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-84",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 84",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 28-year-old male patient.",
+    "Do you have a known issue with one of your heart valves? Do you have severe Chronic Obstructive Pulmonary Disease (COPD)? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have diabetes? Are you significantly overweight compared to people of the same height as you? Do you feel slightly dizzy or lightheaded? Do you have high blood pressure or do you take medications to treat high blood pressure? Do you have a known heart defect? Do you feel your heart is beating very irregularly or in a disorganized pattern? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AtrialFibrillation"
+    ],
+    "icd10": [
+      "I4891"
+    ],
+    "stated": "Atrial fibrillation",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Atrial fibrillation', 0.15282062734487653], ['PSVT', 0.1402680918183331], ['Pulmonary embolism', 0.11060425980404474], ['Anemia', 0.10360346693018033], ['Guillain-Barr\u00e9 syndrome', 0.09469960363163303], ['Scombroid food poisoning', 0.06668844389403303], ['Acute dystonic reactions', 0.06668844389403303], ['Myasthenia gravis', 0.06668844389403303], ['Anaphylaxis', 0.06668844389403303], ['Myocardit"
+  ]
+}

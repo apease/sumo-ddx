@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9275530",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9275530/",
+    "title": "Rare Angina: A Case Report of Ludwig's Angina.",
+    "authors": [
+      "Sakhuja A",
+      "Shrestha DB",
+      "Aryal BB",
+      "Mir WAY",
+      "Verda L"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.25873",
+    "pmid": "35836432",
+    "pmcid": "PMC9275530"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Sakhuja A, Shrestha DB, Aryal BB et al. Rare Angina: A Case Report of Ludwig's Angina. Cureus. 2022. doi:10.7759/cureus.25873. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 54-year-old African American male with a past medical history of hypertension, heart failure with reduced ejection fraction (20%-25%), chronic obstructive pulmonary disease (COPD) on inhalers presented with a two-week history of right mouth/jaw pain, foul taste, and one week of anterior neck swelling. The jaw pain was also associated with difficulty in opening the mouth. He was febrile at 102of, tachycardic to 140, normotensive, and oxygen saturation of 92% on room air at presentation. Physical examination was significant for very poor dentition and swelling of the lower jaw. The jaw swelling was extended to his neck, overlying the clavicles laterally, and associated with diffuse tenderness to palpation over the sublingual, submandibular, and anterior neck regions. Prominent trismus and crepitus in the anterior upper chest wall were also noted. Initially, the patient was stabilized and managed symptomatically with analgesics, antipyretics, and oxygen supplementation. His laboratory indicated marked leukocytosis with a neutrophilic predominance (71%) and bandemia (13%).",
+    "Human immunodeficiency virus (HIV) and Hepatitis C virus (HCV) were negative."
+  ],
+  "reveal": [
+    "Computed tomography (CT) scan of the neck with contrast showed left sublingual space (2.5x0.8 cm) fluid collection, submandibular space collection of 2x2.1 cm (Figure 1) extending to subcutaneous fat of the neck (4x8.7 cm), extending caudally to the anterior chest wall, infiltrating mediastinum at the level of clavicles, all originating from right mandibular premolar, concerning for Ludwigs's angina. It also showed extensive dental caries throughout mandibular premolars and subcutaneous emphysema of the right supraclavicular region. He was immediately started on broad-spectrum antibiotics after blood cultures were drawn. Given the high risk of airway compromise from extensive inflammation and potential airway obstruction, he was intubated and placed on positive pressure ventilation. He was immediately taken to surgery for the debridement and drainage of the anterior neck, submental area, the floor of the mouth, bilateral submandibular space, and the anterior chest wall. Multiple drains were placed at that time. Overall, the patient did clinically improve on antibiotics but had persistent drainage from the chest drains and started to develop superficial erythema of the infraclavicular anterior chest wall area. Hence, the CT scan of the neck and chest was repeated, which showed a clear mediastinum; however, it had abscess pockets along the anterior chest wall that required further debridement and drainage. Intraoperatively, it appeared to have loculations upon palpation along the anterior chest wall both laterally and medially. These loculations were broken up digitally, and volumes of pus were noted along. Later during the hospital course, he showed a decrease in neck swelling and clinically improved. He was successfully extubated and transitioned to oral antibiotics, discharged with the continued antibiotic course for three weeks, and referred to oral surgery services for tooth extraction and oral care."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AnginaPectoris"
+    ],
+    "icd10": [
+      "I20"
+    ],
+    "stated": "angina",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

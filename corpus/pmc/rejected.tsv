@@ -501,3 +501,946 @@ pmid	sumo	reason
 40226210	Mumps	licence not publishable: CC-BY-NC-ND-4.0
 32225125	Mumps	article-type research-article
 28928593	Mumps	no case section
+35125114	TongueCancer	case section cannot be split before the diagnosis
+36386285	TongueCancer	licence not publishable: CC-BY-NC-ND-4.0
+43146192	PalateCancer	case section cannot be split before the diagnosis
+40785842	StomachCancer	case section cannot be split before the diagnosis
+34720952	SmallIntestineCancer	title suggests a differential, not a final diagnosis
+7790324	RectalCancer	article-type letter
+37757739	GallbladderCancer	no case section
+40662036	GallbladderCancer	case section cannot be split before the diagnosis
+37056222	GallbladderCancer	case section cannot be split before the diagnosis
+29147356	PancreaticCancer	title suggests a differential, not a final diagnosis
+39296748	PancreaticCancer	licence not publishable: CC-BY-NC-ND-4.0
+37942046	PancreaticCancer	licence not publishable: CC-BY-NC-ND-4.0
+41409254	LaryngealCancer	case section cannot be split before the diagnosis
+33746437	LungCancer	no case section
+29383242	LungCancer	case section cannot be split before the diagnosis
+29147454	LungCancer	case section cannot be split before the diagnosis
+30706006	LungCancer	licence not publishable: CC-BY-NC-ND-4.0
+29606126	MediastinalCancer	case section cannot be split before the diagnosis
+30484552	Melanoma	article-type letter
+28943995	Melanoma	no case section
+31644637	Melanoma	article-type research-article
+29731938	SkinCarcinoma	licence not publishable: http://creativecommons.org/licenses/CC BY-NC/4.0
+41618758	SkinCarcinoma	article-type research-article
+30915265	Mesothelioma	title suggests a differential, not a final diagnosis
+36245779	Mesothelioma	no case section
+26236600	KaposiSarcoma	title does not name the condition
+25165656	KaposiSarcoma	title suggests a differential, not a final diagnosis
+33654644	KaposiSarcoma	title does not name the condition
+33896788	KaposiSarcoma	title does not name the condition
+28806949	KaposiSarcoma	title does not name the condition
+30487992	KaposiSarcoma	title does not name the condition
+33110887	KaposiSarcoma	title does not name the condition
+33404862	KaposiSarcoma	title does not name the condition
+37250909	KaposiSarcoma	title suggests a differential, not a final diagnosis
+31031537	SoftTissueSarcoma	title suggests a differential, not a final diagnosis
+30700457	SoftTissueSarcoma	title does not name the condition
+28695109	SoftTissueSarcoma	title does not name the condition
+30671220	SoftTissueSarcoma	title does not name the condition
+38737183	SoftTissueSarcoma	title does not name the condition
+31543780	SoftTissueSarcoma	case section cannot be split before the diagnosis
+36845634	SoftTissueSarcoma	case section cannot be split before the diagnosis
+35082627	SoftTissueSarcoma	no case section
+25352714	SoftTissueSarcoma	licence not publishable: CC-BY-NC-ND-3.0
+17251660	SoftTissueSarcoma	case section cannot be split before the diagnosis
+40496406	SoftTissueSarcoma	licence not publishable: CC-BY-NC-ND-4.0
+42903405	MerkelCellCarcinoma	title suggests a differential, not a final diagnosis
+30151102	MerkelCellCarcinoma	title does not name the condition
+40046286	MerkelCellCarcinoma	no case section
+38512218	MerkelCellCarcinoma	case section cannot be split before the diagnosis
+31914497	MerkelCellCarcinoma	case section cannot be split before the diagnosis
+34295956	MerkelCellCarcinoma	licence not publishable: CC-BY-NC-ND-4.0
+34159821	MerkelCellCarcinoma	case section cannot be split before the diagnosis
+30963085	MerkelCellCarcinoma	licence not publishable: CC-BY-NC-ND-4.0
+31768244	MerkelCellCarcinoma	case section cannot be split before the diagnosis
+32140346	MerkelCellCarcinoma	case section cannot be split before the diagnosis
+42381854	MerkelCellCarcinoma	case section cannot be split before the diagnosis
+31819823	BreastCancer	title suggests a differential, not a final diagnosis
+39339989	BreastCancer	no case section
+34017657	BreastCancer	case section cannot be split before the diagnosis
+34330331	BreastCancer	case section cannot be split before the diagnosis
+38992932	BreastCancer	article-type research-article
+30167038	BreastCancer	article-type other
+31281428	BreastCancer	case section cannot be split before the diagnosis
+34458177	BreastCancer	case section cannot be split before the diagnosis
+32043897	BreastCancer	case section cannot be split before the diagnosis
+33776732	BreastCancer	no case section
+30603659	VulvarCancer	licence not publishable: CC-BY-NC-ND-4.0
+36811044	CervicalCancer	case section cannot be split before the diagnosis
+37663174	OvarianCancer	licence not publishable: CC-BY-NC-ND-4.0
+26572222	PenileCancer	no case section
+39735520	ProstateCancer	title suggests a differential, not a final diagnosis
+38013327	ProstateCancer	title suggests a differential, not a final diagnosis
+28391777	RenalPelvisCancer	case section cannot be split before the diagnosis
+31354958	BladderCancer	title suggests a differential, not a final diagnosis
+27072610	BladderCancer	article-type research-article
+31058002	BladderCancer	case section cannot be split before the diagnosis
+31309181	ThyroidCancer	licence not publishable: CC-BY-NC-ND-4.0
+37362540	ThyroidCancer	case section cannot be split before the diagnosis
+27595090	ThyroidCancer	no case section
+39404971	MalignantNeuroendocrineTumor	title suggests a differential, not a final diagnosis
+34087857	HodgkinLymphoma	title does not name the condition
+35495800	HodgkinLymphoma	title does not name the condition
+28690530	HodgkinLymphoma	title suggests a differential, not a final diagnosis
+38249266	HodgkinLymphoma	title suggests a differential, not a final diagnosis
+34976486	HodgkinLymphoma	title does not name the condition
+35251730	HodgkinLymphoma	title suggests a differential, not a final diagnosis
+30788202	HodgkinLymphoma	case section cannot be split before the diagnosis
+39569222	HodgkinLymphoma	case section cannot be split before the diagnosis
+30657128	HodgkinLymphoma	article-type other
+30560056	HodgkinLymphoma	licence not publishable: CC-BY-NC-ND-4.0
+29290758	HodgkinLymphoma	no case section
+39130763	FollicularLymphoma	licence not publishable: CC-BY-NC-ND-4.0
+30653103	FollicularLymphoma	licence not publishable: CC-BY-NC-ND-4.0
+39846605	MatureTCellLymphoma	case section cannot be split before the diagnosis
+29350666	MelanomaInSitu	title suggests a differential, not a final diagnosis
+38650592	MelanomaInSitu	title suggests a differential, not a final diagnosis
+32110438	MelanomaInSitu	no case section
+34926757	MelanomaInSitu	licence not publishable: CC-BY-NC-ND-4.0
+31408023	MelanomaInSitu	article-type letter
+39114840	BreastCarcinomaInSitu	title does not name the condition
+30899513	BreastCarcinomaInSitu	case section cannot be split before the diagnosis
+23372916	BreastCarcinomaInSitu	licence not publishable: none
+36439917	BreastCarcinomaInSitu	licence not publishable: CC-BY-NC-ND-4.0
+38146557	BreastCarcinomaInSitu	case section cannot be split before the diagnosis
+31455281	BreastCarcinomaInSitu	case section cannot be split before the diagnosis
+29021812	BreastCarcinomaInSitu	case section cannot be split before the diagnosis
+9443094	BreastCarcinomaInSitu	article-type review-article
+42094179	BreastCarcinomaInSitu	case section cannot be split before the diagnosis
+39763599	BreastCarcinomaInSitu	case section cannot be split before the diagnosis
+32874929	Lipoma	licence not publishable: CC-BY-NC-ND-4.0
+30671156	Hemangioma	no case section
+39286519	Hemangioma	licence not publishable: CC-BY-NC-ND-4.0
+31942339	Hemangioma	licence not publishable: CC-BY-NC-ND-4.0
+17143442	Hemangioma	article-type review-article
+39972709	Hemangioma	licence not publishable: CC-BY-NC-ND-4.0
+40459282	MelanocyticNevus	article-type case-study
+38500543	MelanocyticNevus	case section cannot be split before the diagnosis
+25580425	UterineLeiomyoma	title suggests a differential, not a final diagnosis
+40861708	UterineLeiomyoma	title suggests a differential, not a final diagnosis
+34253260	UterineLeiomyoma	title suggests a differential, not a final diagnosis
+30510824	UterineLeiomyoma	case section cannot be split before the diagnosis
+36407217	UterineLeiomyoma	case section cannot be split before the diagnosis
+12483013	UterineLeiomyoma	article-type research-article
+35242596	UterineLeiomyoma	licence not publishable: CC-BY-NC-ND-4.0
+31723541	MeningealBenignTumor	title suggests a differential, not a final diagnosis
+34805004	MeningealBenignTumor	title suggests a differential, not a final diagnosis
+34258825	MeningealBenignTumor	title suggests a differential, not a final diagnosis
+32595481	PolycythemiaVera	title suggests a differential, not a final diagnosis
+30899467	PolycythemiaVera	case section cannot be split before the diagnosis
+34295120	PolycythemiaVera	licence not publishable: CC-BY-NC-ND-4.0
+30593195	PolycythemiaVera	licence not publishable: CC-BY-NC-ND-4.0
+28700486	PolycythemiaVera	licence not publishable: CC-BY-NC-ND-4.0
+40411597	PolycythemiaVera	licence not publishable: CC-BY-NC-ND-4.0
+40242488	MyelodysplasticSyndrome	case section cannot be split before the diagnosis
+31929708	MyelodysplasticSyndrome	case section cannot be split before the diagnosis
+38426159	MyelodysplasticSyndrome	licence not publishable: CC-BY-NC-ND-4.0
+35317144	MyelodysplasticSyndrome	case section cannot be split before the diagnosis
+27446874	IronDeficiencyAnemia	title does not name the condition
+31106101	IronDeficiencyAnemia	title does not name the condition
+32760618	IronDeficiencyAnemia	title does not name the condition
+35047279	IronDeficiencyAnemia	title does not name the condition
+30899609	IronDeficiencyAnemia	case section cannot be split before the diagnosis
+27830072	IronDeficiencyAnemia	licence not publishable: CC-BY-NC-ND-4.0
+32884520	IronDeficiencyAnemia	case section cannot be split before the diagnosis
+32742866	IronDeficiencyAnemia	case section cannot be split before the diagnosis
+31384293	IronDeficiencyAnemia	case section cannot be split before the diagnosis
+35111433	VitaminB12DeficiencyAnemia	case section cannot be split before the diagnosis
+31735792	VitaminB12DeficiencyAnemia	licence not publishable: CC-BY-NC-ND-4.0
+37987272	Thalassemia	title suggests a differential, not a final diagnosis
+34131536	SickleCellDisease	title does not name the condition
+30305036	SickleCellDisease	title does not name the condition
+30153804	SickleCellDisease	title does not name the condition
+33941758	SickleCellDisease	title does not name the condition
+26989287	SickleCellDisease	title does not name the condition
+34159039	SickleCellDisease	title does not name the condition
+31723392	SickleCellDisease	title does not name the condition
+38808867	SickleCellDisease	title does not name the condition
+32864242	SickleCellDisease	title does not name the condition
+39351876	SickleCellDisease	title does not name the condition
+34868694	SickleCellDisease	title does not name the condition
+31949419	SickleCellDisease	title does not name the condition
+32774276	AcquiredHemolyticAnemia	case section cannot be split before the diagnosis
+31616574	PureRedCellAplasia	case section cannot be split before the diagnosis
+39578482	PureRedCellAplasia	article-type research-article
+35899083	PureRedCellAplasia	case section cannot be split before the diagnosis
+32082654	PureRedCellAplasia	case section cannot be split before the diagnosis
+29713553	PureRedCellAplasia	case section cannot be split before the diagnosis
+38149134	AplasticAnemia	title suggests a differential, not a final diagnosis
+29801443	AplasticAnemia	title suggests a differential, not a final diagnosis
+38145351	AplasticAnemia	article-type research-article
+40997850	AplasticAnemia	article-type research-article
+33948394	DisseminatedIntravascularCoagulation	case section cannot be split before the diagnosis
+33161508	DisseminatedIntravascularCoagulation	article-type review-article
+23565419	CongenitalIodineDeficiencySyndrome	no case section
+32864651	CongenitalIodineDeficiencySyndrome	licence not publishable: CC-BY-NC-ND-4.0
+22629520	CongenitalIodineDeficiencySyndrome	case section cannot be split before the diagnosis
+26566414	Hypothyroidism	case section cannot be split before the diagnosis
+31403010	Hypothyroidism	case section cannot be split before the diagnosis
+37926548	Hyperthyroidism	title suggests a differential, not a final diagnosis
+34084471	Hyperthyroidism	case section cannot be split before the diagnosis
+27594944	Thyroiditis	licence not publishable: CC-BY-NC-ND-4.0
+34377898	Thyroiditis	case section cannot be split before the diagnosis
+27746437	DiabetesType1	title suggests a differential, not a final diagnosis
+29259387	DiabetesType1	title does not name the condition
+10576158	DiabetesType1	title does not name the condition
+33471221	DiabetesType1	title does not name the condition
+33250457	DiabetesType1	licence not publishable: CC-BY-NC-ND-4.0
+30071825	DiabetesType1	case section cannot be split before the diagnosis
+39706672	DiabetesType2	title does not name the condition
+41798557	DiabetesType2	title does not name the condition
+26526202	DiabetesType2	title does not name the condition
+4090534	DiabetesType2	title does not name the condition
+24339556	Hypoparathyroidism	case section cannot be split before the diagnosis
+33790762	Hyperparathyroidism	case section cannot be split before the diagnosis
+29166761	Hyperparathyroidism	article-type research-article
+34095485	Hyperparathyroidism	licence not publishable: CC-BY-NC-ND-4.0
+39720362	Hyperparathyroidism	case section cannot be split before the diagnosis
+39741882	CushingSyndrome	title suggests a differential, not a final diagnosis
+39372381	CushingSyndrome	case section cannot be split before the diagnosis
+31427846	CushingSyndrome	licence not publishable: CC-BY-NC-ND-4.0
+33117272	AdrenogenitalDisorder	title suggests a differential, not a final diagnosis
+26107677	AdrenogenitalDisorder	title suggests a differential, not a final diagnosis
+36518257	AdrenogenitalDisorder	article-type research-article
+31611844	AdrenogenitalDisorder	case section cannot be split before the diagnosis
+30700462	AdrenogenitalDisorder	case section cannot be split before the diagnosis
+34842633	AdrenogenitalDisorder	case section cannot be split before the diagnosis
+29996815	AdrenogenitalDisorder	case section cannot be split before the diagnosis
+36816162	Hyperaldosteronism	title suggests a differential, not a final diagnosis
+31498018	Hyperaldosteronism	title suggests a differential, not a final diagnosis
+17428316	OvarianDysfunction	article-type research-article
+27092023	PolyglandularDysfunction	licence not publishable: CC-BY-NC-ND-3.0
+35519509	Kwashiorkor	title suggests a differential, not a final diagnosis
+42578059	Kwashiorkor	title suggests a differential, not a final diagnosis
+36755933	Kwashiorkor	case section cannot be split before the diagnosis
+34211663	Kwashiorkor	case section cannot be split before the diagnosis
+34607303	Kwashiorkor	article-type research-article
+37691748	Kwashiorkor	case section cannot be split before the diagnosis
+37484551	Kwashiorkor	no case section
+20824986	Kwashiorkor	case section cannot be split before the diagnosis
+33536404	Kwashiorkor	article-type research-article
+40134711	Kwashiorkor	case section cannot be split before the diagnosis
+43122925	NutritionalMarasmus	article-type research-article
+30333418	NutritionalMarasmus	licence not publishable: CC-BY-NC-ND-4.0
+27752032	NutritionalMarasmus	article-type research-article
+37408535	NutritionalMarasmus	case section cannot be split before the diagnosis
+37416003	NutritionalMarasmus	case section cannot be split before the diagnosis
+39686534	NutritionalMarasmus	article-type research-article
+25317270	NutritionalMarasmus	licence not publishable: CC-BY-NC-ND-3.0
+33728161	NutritionalMarasmus	case section cannot be split before the diagnosis
+41322831	NutritionalMarasmus	case section cannot be split before the diagnosis
+34295588	NutritionalMarasmus	case section cannot be split before the diagnosis
+36544748	VitaminADeficiency	title suggests a differential, not a final diagnosis
+31711316	VitaminADeficiency	case section cannot be split before the diagnosis
+33425420	VascularDementia	case section cannot be split before the diagnosis
+29213513	Delirium	title suggests a differential, not a final diagnosis
+34268036	Delirium	case section cannot be split before the diagnosis
+37223164	Delirium	case section cannot be split before the diagnosis
+39991410	AlcoholUseDisorder	title suggests a differential, not a final diagnosis
+41822214	AlcoholUseDisorder	case section cannot be split before the diagnosis
+38424567	AlcoholUseDisorder	case section cannot be split before the diagnosis
+41488199	NicotineDependence	no case section
+36474482	NicotineDependence	no case section
+42974167	NicotineDependence	no case section
+19412506	Schizophrenia	title suggests a differential, not a final diagnosis
+39618398	Schizophrenia	article-type review-article
+35662775	Schizophrenia	licence not publishable: CC-BY-NC-ND-4.0
+32784244	BriefPsychoticDisorder	licence not publishable: https://bmj.com/coronavirus/usage
+32761196	BriefPsychoticDisorder	article-type research-article
+33927534	SharedPsychoticDisorder	title suggests a differential, not a final diagnosis
+35492235	SharedPsychoticDisorder	title does not name the condition
+37920639	SharedPsychoticDisorder	title does not name the condition
+26257494	SharedPsychoticDisorder	title does not name the condition
+27906088	SharedPsychoticDisorder	title does not name the condition
+35774659	SharedPsychoticDisorder	title does not name the condition
+22247734	SharedPsychoticDisorder	title does not name the condition
+31737714	SharedPsychoticDisorder	title does not name the condition
+39926628	SharedPsychoticDisorder	title does not name the condition
+34616580	SharedPsychoticDisorder	case section cannot be split before the diagnosis
+35548660	SharedPsychoticDisorder	case section cannot be split before the diagnosis
+31777640	SharedPsychoticDisorder	licence not publishable: http://creativecommons.org/licenses/CC BY-NC/4.0
+22810994	SharedPsychoticDisorder	article-type research-article
+38477256	SharedPsychoticDisorder	article-type research-article
+41333621	SharedPsychoticDisorder	licence not publishable: CC-BY-NC-ND-4.0
+31403020	SchizoaffectiveDisorder	title suggests a differential, not a final diagnosis
+34466319	SchizoaffectiveDisorder	title suggests a differential, not a final diagnosis
+33138643	SchizoaffectiveDisorder	case section cannot be split before the diagnosis
+30473971	ManicEpisode	title suggests a differential, not a final diagnosis
+26816474	ManicEpisode	case section cannot be split before the diagnosis
+39205770	ManicEpisode	case section cannot be split before the diagnosis
+31909025	Depression	no case section
+31908758	Depression	case section cannot be split before the diagnosis
+17765865	PhobicAnxietyDisorder	article-type research-article
+21234166	PhobicAnxietyDisorder	case section cannot be split before the diagnosis
+34589004	AnxietyDisorder	case section cannot be split before the diagnosis
+33674294	BacterialMeningitis	licence not publishable: https://bmj.com/coronavirus/usage
+37485147	BacterialMeningitis	case section cannot be split before the diagnosis
+32566482	Encephalomyelitis	licence not publishable: CC-BY-NC-ND-4.0
+34325334	Encephalomyelitis	licence not publishable: none
+35717556	Encephalomyelitis	article-type research-article
+32482781	Encephalomyelitis	article-type brief-report
+31463290	Encephalomyelitis	case section cannot be split before the diagnosis
+27326289	Encephalomyelitis	licence not publishable: CC-BY-NC-ND-4.0
+33001220	Encephalomyelitis	article-type research-article
+36751218	Encephalomyelitis	case section cannot be split before the diagnosis
+34659929	Encephalomyelitis	case section cannot be split before the diagnosis
+36891024	Encephalomyelitis	case section cannot be split before the diagnosis
+32474657	Encephalomyelitis	article-type letter
+34377971	HuntingtonsDisease	title suggests a differential, not a final diagnosis
+29670796	HuntingtonsDisease	title suggests a differential, not a final diagnosis
+31367459	HuntingtonsDisease	no case section
+33204383	HuntingtonsDisease	licence not publishable: CC-BY-NC-ND-4.0
+34295499	HuntingtonsDisease	case section cannot be split before the diagnosis
+36778641	HuntingtonsDisease	no case section
+38567236	HuntingtonsDisease	case section cannot be split before the diagnosis
+36712421	HuntingtonsDisease	case section cannot be split before the diagnosis
+32998776	HuntingtonsDisease	case section cannot be split before the diagnosis
+26557176	HuntingtonsDisease	case section cannot be split before the diagnosis
+38897956	HuntingtonsDisease	licence not publishable: CC-BY-NC-ND-4.0
+31182894	HereditaryAtaxia	case section cannot be split before the diagnosis
+37598295	SpinalMuscularAtrophy	article-type research-article
+30809411	SpinalMuscularAtrophy	case section cannot be split before the diagnosis
+30787777	SpinalMuscularAtrophy	case section cannot be split before the diagnosis
+39955617	SpinalMuscularAtrophy	article-type research-article
+35249915	PostpolioSyndrome	licence not publishable: CC-BY-NC-ND-4.0
+25057364	PostpolioSyndrome	case section cannot be split before the diagnosis
+35693355	PostpolioSyndrome	case section cannot be split before the diagnosis
+26369561	ParkinsonsDisease	title suggests a differential, not a final diagnosis
+36376970	ParkinsonsDisease	title suggests a differential, not a final diagnosis
+40947537	ParkinsonsDisease	article-type research-article
+34336434	ParkinsonsDisease	case section cannot be split before the diagnosis
+39039238	ParkinsonsDisease	article-type research-article
+31498336	ParkinsonsDisease	article-type abstract
+33540185	ParkinsonsDisease	article-type letter
+39350203	ParkinsonsDisease	licence not publishable: CC-BY-NC-ND-4.0
+35619842	ParkinsonsDisease	case section cannot be split before the diagnosis
+31427383	ParkinsonsDisease	article-type review-article
+30397501	ParkinsonsDisease	no case section
+34754467	ParkinsonsDisease	case section cannot be split before the diagnosis
+36938289	ParkinsonsDisease	case section cannot be split before the diagnosis
+35855096	SecondaryParkinsonism	licence not publishable: CC-BY-NC-ND-4.0
+33927936	SecondaryParkinsonism	case section cannot be split before the diagnosis
+22442587	Dystonia	no case section
+33005464	AlzheimersDisease	title suggests a differential, not a final diagnosis
+34101796	AlzheimersDisease	article-type review-article
+37188781	AlzheimersDisease	article-type research-article
+31686034	AlzheimersDisease	article-type research-article
+39200239	AlzheimersDisease	no case section
+42292331	AlzheimersDisease	case section cannot be split before the diagnosis
+33585790	AlzheimersDisease	no case section
+31616673	AlzheimersDisease	case section cannot be split before the diagnosis
+37440797	AlzheimersDisease	case section cannot be split before the diagnosis
+30906389	AlzheimersDisease	case section cannot be split before the diagnosis
+26343025	AlzheimersDisease	article-type research-article
+31598433	MultipleSclerosis	title suggests a differential, not a final diagnosis
+33459292	MultipleSclerosis	title suggests a differential, not a final diagnosis
+33553701	MultipleSclerosis	title suggests a differential, not a final diagnosis
+31186973	MultipleSclerosis	title suggests a differential, not a final diagnosis
+39618752	MultipleSclerosis	title suggests a differential, not a final diagnosis
+32949546	MultipleSclerosis	article-type review-article
+35845179	MultipleSclerosis	licence not publishable: CC-BY-NC-ND-4.0
+41142945	MultipleSclerosis	no case section
+32698095	MultipleSclerosis	article-type research-article
+32331328	MultipleSclerosis	no case section
+31168218	MultipleSclerosis	licence not publishable: CC-BY-NC-ND-4.0
+38289491	MultipleSclerosis	article-type brief-report
+34786219	Epilepsy	title suggests a differential, not a final diagnosis
+37374339	Epilepsy	case section cannot be split before the diagnosis
+34131493	Epilepsy	case section cannot be split before the diagnosis
+34158727	Epilepsy	case section cannot be split before the diagnosis
+32112610	Epilepsy	no case section
+23700367	Epilepsy	licence not publishable: none
+30723672	Epilepsy	licence not publishable: CC-BY-NC-ND-4.0
+32655958	Epilepsy	no case section
+34564338	Migraine	title suggests a differential, not a final diagnosis
+41035546	Migraine	title suggests a differential, not a final diagnosis
+33163241	Migraine	title suggests a differential, not a final diagnosis
+41552155	Migraine	title suggests a differential, not a final diagnosis
+34899251	Migraine	case section cannot be split before the diagnosis
+36741284	TrigeminalNeuralgia	title suggests a differential, not a final diagnosis
+41923295	TrigeminalNeuralgia	title suggests a differential, not a final diagnosis
+41668694	TrigeminalNeuralgia	article-type research-article
+30891372	TrigeminalNeuralgia	case section cannot be split before the diagnosis
+38988760	TrigeminalNeuralgia	case section cannot be split before the diagnosis
+38239380	TrigeminalNeuralgia	case section cannot be split before the diagnosis
+31123679	TrigeminalNeuralgia	case section cannot be split before the diagnosis
+22246457	TrigeminalNeuralgia	case section cannot be split before the diagnosis
+36237778	TrigeminalNeuralgia	case section cannot be split before the diagnosis
+30193591	TrigeminalNeuralgia	case section cannot be split before the diagnosis
+37206588	TrigeminalNeuralgia	no case section
+35620256	FacialNerveDisorder	no case section
+37323361	FacialNerveDisorder	case section cannot be split before the diagnosis
+33442374	FacialNerveDisorder	no case section
+38073617	Mononeuropathy	title suggests a differential, not a final diagnosis
+38344530	InflammatoryPolyneuropathy	title does not name the condition
+39359408	InflammatoryPolyneuropathy	title does not name the condition
+34956793	InflammatoryPolyneuropathy	title does not name the condition
+41013802	InflammatoryPolyneuropathy	title does not name the condition
+34330729	InflammatoryPolyneuropathy	title does not name the condition
+32770414	InflammatoryPolyneuropathy	title does not name the condition
+34518789	InflammatoryPolyneuropathy	title does not name the condition
+34804654	InflammatoryPolyneuropathy	title does not name the condition
+33122241	InflammatoryPolyneuropathy	title does not name the condition
+21264143	InflammatoryPolyneuropathy	title does not name the condition
+32467798	InflammatoryPolyneuropathy	case section cannot be split before the diagnosis
+40416578	InflammatoryPolyneuropathy	case section cannot be split before the diagnosis
+39233785	InflammatoryPolyneuropathy	no case section
+38021856	InflammatoryPolyneuropathy	case section cannot be split before the diagnosis
+35603015	InflammatoryPolyneuropathy	case section cannot be split before the diagnosis
+37425560	MyastheniaGravis	title suggests a differential, not a final diagnosis
+34992892	MyastheniaGravis	title suggests a differential, not a final diagnosis
+39099732	PrimaryMuscleDisorder	title suggests a differential, not a final diagnosis
+32477874	PrimaryMuscleDisorder	title suggests a differential, not a final diagnosis
+39247442	PrimaryMuscleDisorder	title suggests a differential, not a final diagnosis
+35273857	PrimaryMuscleDisorder	case section cannot be split before the diagnosis
+41054283	PrimaryMuscleDisorder	article-type research-article
+24041033	PrimaryMuscleDisorder	case section cannot be split before the diagnosis
+29417026	PrimaryMuscleDisorder	case section cannot be split before the diagnosis
+31309179	PrimaryMuscleDisorder	licence not publishable: CC-BY-NC-ND-4.0
+30069101	PrimaryMuscleDisorder	no case section
+32403198	PrimaryMuscleDisorder	article-type research-article
+31788661	PrimaryMuscleDisorder	article-type research-article
+30412104	PrimaryMuscleDisorder	case section cannot be split before the diagnosis
+30279719	CerebralPalsy	title suggests a differential, not a final diagnosis
+32110443	CerebralPalsy	no case section
+33768185	CerebralPalsy	licence not publishable: CC-BY-NC-ND-4.0
+37090316	CerebralPalsy	case section cannot be split before the diagnosis
+38650790	CerebralPalsy	case section cannot be split before the diagnosis
+33531945	Hemiplegia	no case section
+34513366	Hemiplegia	case section cannot be split before the diagnosis
+30627341	Hemiplegia	licence not publishable: CC-BY-NC-ND-4.0
+39070925	Hordeolum	title suggests a differential, not a final diagnosis
+17004638	Hordeolum	case section cannot be split before the diagnosis
+42367702	Hordeolum	licence not publishable: CC-BY-NC-ND-4.0
+32377594	Conjunctivitis	title suggests a differential, not a final diagnosis
+21475603	Conjunctivitis	title suggests a differential, not a final diagnosis
+41050491	Conjunctivitis	no case section
+30197959	Conjunctivitis	licence not publishable: CC-BY-NC-ND-4.0
+31215592	Conjunctivitis	licence not publishable: https://creativecommons.org/licenses/cc-by/4.0/
+40777150	Conjunctivitis	case section cannot be split before the diagnosis
+35187461	Conjunctivitis	case section cannot be split before the diagnosis
+32536685	Conjunctivitis	article-type research-article
+36407011	Conjunctivitis	licence not publishable: CC-BY-NC-ND-4.0
+33489624	Conjunctivitis	case section cannot be split before the diagnosis
+30800230	Conjunctivitis	case section cannot be split before the diagnosis
+30900597	Keratitis	article-type other
+30574928	Keratitis	case section cannot be split before the diagnosis
+32083224	Keratitis	licence not publishable: CC-BY-NC-ND-4.0
+31650083	Keratitis	licence not publishable: CC-BY-NC-ND-4.0
+39526300	CornealOpacity	title suggests a differential, not a final diagnosis
+33015407	CornealOpacity	licence not publishable: CC-BY-NC-ND-4.0
+33324778	CornealOpacity	no case section
+32547800	CornealOpacity	case section cannot be split before the diagnosis
+29632295	CornealOpacity	article-type research-article
+39803603	CornealOpacity	licence not publishable: CC-BY-NC-ND-4.0
+34368499	CornealOpacity	licence not publishable: CC-BY-NC-ND-4.0
+29090057	Iridocyclitis	title suggests a differential, not a final diagnosis
+35274064	Iridocyclitis	licence not publishable: CC-BY-NC-ND-4.0
+36453363	Iridocyclitis	case section cannot be split before the diagnosis
+34585023	Iridocyclitis	licence not publishable: CC-BY-NC-ND-4.0
+34272354	Iridocyclitis	article-type research-article
+39091577	Iridocyclitis	case section cannot be split before the diagnosis
+39016424	Cataract	article-type research-article
+29786001	Cataract	article-type other
+31856523	Cataract	article-type other
+35992280	Cataract	no case section
+37636876	Cataract	no case section
+31856524	Cataract	article-type other
+26352323	RetinalDetachment	licence not publishable: none
+31692566	RetinalDetachment	case section cannot be split before the diagnosis
+32999678	RetinalVascularOcclusion	case section cannot be split before the diagnosis
+34054482	RetinalVascularOcclusion	case section cannot be split before the diagnosis
+31546544	Glaucoma	title suggests a differential, not a final diagnosis
+36968809	Glaucoma	case section cannot be split before the diagnosis
+38707951	Glaucoma	licence not publishable: CC-BY-NC-ND-4.0
+35350238	Glaucoma	case section cannot be split before the diagnosis
+32395666	OpticNeuritis	title suggests a differential, not a final diagnosis
+33828431	OpticNeuritis	title suggests a differential, not a final diagnosis
+29941727	OpticNeuritis	article-type other
+35950025	OpticNeuritis	no case section
+37900252	ParalyticStrabismus	case section cannot be split before the diagnosis
+39629317	ParalyticStrabismus	no case section
+33110873	Strabismus	title suggests a differential, not a final diagnosis
+22799448	Strabismus	article-type research-article
+33024884	RefractiveError	title suggests a differential, not a final diagnosis
+36760948	RefractiveError	case section cannot be split before the diagnosis
+33717740	Blind	title suggests a differential, not a final diagnosis
+31402624	Blind	article-type brief-report
+29230979	Blind	article-type brief-report
+34316782	Blind	licence not publishable: CC-BY-NC-ND-4.0
+34012551	Blind	case section cannot be split before the diagnosis
+32566420	Blind	case section cannot be split before the diagnosis
+33279355	Nystagmus	licence not publishable: none
+31923113	Nystagmus	article-type letter
+28651813	Nystagmus	article-type research-article
+30800163	RheumaticFever	no case section
+41049716	RheumaticFever	licence not publishable: CC-BY-NC-ND-4.0
+37182074	RheumaticFever	case section cannot be split before the diagnosis
+33014943	RheumaticFever	case section cannot be split before the diagnosis
+32089911	RheumaticFever	case section cannot be split before the diagnosis
+34395134	RheumaticFever	case section cannot be split before the diagnosis
+38021931	RheumaticFever	case section cannot be split before the diagnosis
+30783549	RheumaticChorea	title does not name the condition
+26788338	RheumaticChorea	title does not name the condition
+21971903	RheumaticChorea	title does not name the condition
+38911918	RheumaticChorea	title does not name the condition
+35128332	RheumaticChorea	title does not name the condition
+31637146	RheumaticChorea	case section cannot be split before the diagnosis
+34131535	RheumaticChorea	case section cannot be split before the diagnosis
+32566771	RheumaticChorea	licence not publishable: CC-BY-NC-ND-4.0
+28725330	RheumaticMitralValveDisease	title suggests a differential, not a final diagnosis
+28512104	RheumaticMitralValveDisease	article-type other
+22401306	RheumaticMitralValveDisease	article-type research-article
+37325463	RheumaticMitralValveDisease	licence not publishable: CC-BY-NC-ND-4.0
+39534628	RheumaticMitralValveDisease	licence not publishable: CC-BY-NC-ND-4.0
+31453083	RheumaticMitralValveDisease	licence not publishable: CC-BY-NC-ND-4.0
+31020194	RheumaticMitralValveDisease	case section cannot be split before the diagnosis
+23785549	RheumaticMitralValveDisease	no case section
+34263116	RheumaticAorticValveDisease	case section cannot be split before the diagnosis
+42629742	RheumaticAorticValveDisease	article-type research-article
+32042451	HighBloodPressure	no case section
+42311816	HypertensiveHeartDisease	title suggests a differential, not a final diagnosis
+22093163	HypertensiveHeartDisease	article-type research-article
+37842366	HypertensiveHeartDisease	case section cannot be split before the diagnosis
+27305288	HypertensiveHeartDisease	no case section
+40610888	HypertensiveHeartDisease	licence not publishable: CC-BY-NC-ND-4.0
+39944212	SecondaryHypertension	case section cannot be split before the diagnosis
+38975461	SecondaryHypertension	case section cannot be split before the diagnosis
+38013274	SecondaryHypertension	article-type research-article
+34277285	SecondaryHypertension	case section cannot be split before the diagnosis
+34692276	HypertensiveCrisis	case section cannot be split before the diagnosis
+30519668	HypertensiveCrisis	licence not publishable: CC-BY-NC-ND-4.0
+29538199	HypertensiveCrisis	licence not publishable: CC-BY-ND-4.0
+32015938	HypertensiveCrisis	case section cannot be split before the diagnosis
+32195440	HypertensiveCrisis	licence not publishable: CC-BY-NC-ND-4.0
+30155376	HypertensiveCrisis	case section cannot be split before the diagnosis
+37986301	HypertensiveCrisis	article-type research-article
+40951055	HypertensiveCrisis	case section cannot be split before the diagnosis
+27651893	HypertensiveCrisis	case section cannot be split before the diagnosis
+35836715	AnginaPectoris	title suggests a differential, not a final diagnosis
+36051148	AnginaPectoris	title suggests a differential, not a final diagnosis
+29062620	AnginaPectoris	case section cannot be split before the diagnosis
+38445409	AnginaPectoris	article-type research-article
+28393015	AnginaPectoris	licence not publishable: CC-BY-NC-ND-4.0
+36793528	AnginaPectoris	case section cannot be split before the diagnosis
+35784784	AnginaPectoris	case section cannot be split before the diagnosis
+36060213	AnginaPectoris	case section cannot be split before the diagnosis
+16119534	AnginaPectoris	article-type letter
+31410407	AnginaPectoris	case section cannot be split before the diagnosis
+38147842	AnginaPectoris	no case section
+35200439	MyocardialInfarction	title suggests a differential, not a final diagnosis
+37927760	MyocardialInfarction	title suggests a differential, not a final diagnosis
+30989068	MyocardialInfarction	title suggests a differential, not a final diagnosis
+30911529	MyocardialInfarction	title suggests a differential, not a final diagnosis
+34084668	MyocardialInfarction	case section cannot be split before the diagnosis
+27703795	MyocardialInfarction	case section cannot be split before the diagnosis
+41116822	MyocardialInfarction	no case section
+40124692	MyocardialInfarction	case section cannot be split before the diagnosis
+39156300	PulmonaryEmbolism	case section cannot be split before the diagnosis
+34567867	PulmonaryEmbolism	case section cannot be split before the diagnosis
+33889332	PulmonaryEmbolism	case section cannot be split before the diagnosis
+32076686	PulmonaryEmbolism	licence not publishable: CC-BY-NC-ND-4.0
+40197691	PulmonaryHeartDisease	title suggests a differential, not a final diagnosis
+36158390	PulmonaryHeartDisease	case section cannot be split before the diagnosis
+39247467	PulmonaryHeartDisease	licence not publishable: CC-BY-NC-ND-4.0
+36749541	Pericarditis	article-type review-article
+32463604	Pericarditis	article-type other
+35818601	Pericarditis	licence not publishable: CC-BY-NC-ND-4.0
+39484329	Pericarditis	licence not publishable: CC-BY-NC-ND-4.0
+40750173	Pericarditis	licence not publishable: CC-BY-NC-ND-4.0
+34316891	Pericarditis	licence not publishable: CC-BY-NC-ND-4.0
+34316824	Endocarditis	licence not publishable: CC-BY-NC-ND-4.0
+32995274	Endocarditis	licence not publishable: CC-BY-NC-ND-4.0
+38146713	Endocarditis	case section cannot be split before the diagnosis
+38361554	Endocarditis	licence not publishable: CC-BY-NC-ND-4.0
+31058042	Myocarditis	title suggests a differential, not a final diagnosis
+29340263	CommonCold	title suggests a differential, not a final diagnosis
+32766111	CommonCold	licence not publishable: CC-BY-NC-ND-4.0
+34526804	CommonCold	no case section
+37484744	CommonCold	no case section
+32506866	CommonCold	article-type research-article
+30853030	Sinusitis	title suggests a differential, not a final diagnosis
+32855797	Sinusitis	title suggests a differential, not a final diagnosis
+26213598	Sinusitis	title suggests a differential, not a final diagnosis
+34909083	Sinusitis	no case section
+41585543	Sinusitis	licence not publishable: CC-BY-NC-ND-4.0
+30425925	Sinusitis	licence not publishable: CC-BY-NC-ND-4.0
+35770808	Sinusitis	case section cannot be split before the diagnosis
+28163938	Sinusitis	case section cannot be split before the diagnosis
+39314597	Sinusitis	case section cannot be split before the diagnosis
+24925476	Pharyngitis	title suggests a differential, not a final diagnosis
+29736241	Pharyngitis	title suggests a differential, not a final diagnosis
+34084666	Pharyngitis	case section cannot be split before the diagnosis
+36684566	Pharyngitis	case section cannot be split before the diagnosis
+17356999	Pharyngitis	article-type research-article
+34646603	Tonsillitis	case section cannot be split before the diagnosis
+30656135	Tonsillitis	licence not publishable: CC-BY-NC-ND-4.0
+36822985	Tonsillitis	article-type research-article
+36114072	Laryngitis	licence not publishable: none
+26644902	Laryngitis	no case section
+25130004	Laryngitis	licence not publishable: CC-BY-NC-ND-4.0
+39114615	Laryngitis	no case section
+31805893	Laryngitis	case section cannot be split before the diagnosis
+37156683	Laryngitis	article-type research-article
+37822764	Laryngitis	licence not publishable: CC-BY-NC-ND-4.0
+30186766	Laryngitis	licence not publishable: CC-BY-NC-ND-4.0
+37727452	Laryngitis	licence not publishable: CC-BY-NC-ND-4.0
+37872902	Laryngitis	case section cannot be split before the diagnosis
+42544489	Laryngitis	article-type research-article
+28393004	Tracheitis	title suggests a differential, not a final diagnosis
+32733826	Tracheitis	title suggests a differential, not a final diagnosis
+35189677	Tracheitis	title suggests a differential, not a final diagnosis
+41436959	Tracheitis	title suggests a differential, not a final diagnosis
+28868472	Tracheitis	licence not publishable: CC-BY-NC-ND-4.0
+39092363	Tracheitis	case section cannot be split before the diagnosis
+34260545	Croup	title suggests a differential, not a final diagnosis
+32980228	Croup	licence not publishable: none
+34522603	Croup	licence not publishable: CC-BY-NC-ND-4.0
+8769531	Croup	article-type research-article
+31542653	Croup	article-type research-article
+35169346	Croup	article-type letter
+33157338	ViralPneumonia	title suggests a differential, not a final diagnosis
+34079806	ViralPneumonia	no case section
+33903839	ViralPneumonia	case section cannot be split before the diagnosis
+31813555	BacterialPneumonia	article-type review-article
+37941682	Pneumonia	no case section
+26609044	Pneumonia	article-type other
+28451433	Pneumonia	licence not publishable: CC-BY-NC-ND-4.0
+31882569	Pneumonia	article-type research-article
+33898133	Pneumonia	case section cannot be split before the diagnosis
+30155526	Pneumonia	no case section
+30643110	AcuteBronchitis	article-type research-article
+35903577	AcuteBronchitis	case section cannot be split before the diagnosis
+29441163	AcuteBronchitis	case section cannot be split before the diagnosis
+35971352	Bronchiolitis	title suggests a differential, not a final diagnosis
+38988476	Bronchiolitis	licence not publishable: CC-BY-NC-ND-4.0
+30737366	Bronchiolitis	article-type research-article
+34667050	Bronchiolitis	case section cannot be split before the diagnosis
+37663528	Bronchiolitis	licence not publishable: CC-BY-NC-ND-4.0
+37273346	Bronchiolitis	case section cannot be split before the diagnosis
+29974026	Bronchiolitis	case section cannot be split before the diagnosis
+31890707	Bronchiolitis	case section cannot be split before the diagnosis
+41168701	Bronchiolitis	licence not publishable: CC-BY-NC-ND-4.0
+27053994	AllergicRhinitis	title suggests a differential, not a final diagnosis
+28819362	AllergicRhinitis	title suggests a differential, not a final diagnosis
+37102007	AllergicRhinitis	case section cannot be split before the diagnosis
+33224144	AllergicRhinitis	case section cannot be split before the diagnosis
+31096465	AllergicRhinitis	licence not publishable: CC-BY-NC-ND-4.0
+31297265	AllergicRhinitis	no case section
+39534593	AllergicRhinitis	no case section
+37478634	AllergicRhinitis	licence not publishable: CC-BY-NC-ND-4.0
+37312188	AllergicRhinitis	case section cannot be split before the diagnosis
+21785632	AllergicRhinitis	no case section
+25473586	AllergicRhinitis	case section cannot be split before the diagnosis
+40365267	AllergicRhinitis	case section cannot be split before the diagnosis
+37724098	NasalPolyp	title suggests a differential, not a final diagnosis
+39810809	NasalPolyp	title suggests a differential, not a final diagnosis
+25191082	NasalPolyp	title suggests a differential, not a final diagnosis
+31316668	NasalPolyp	licence not publishable: http://creativecommons.org/licenses/CC BY-NC/4.0
+40474714	NasalPolyp	licence not publishable: CC-BY-NC-ND-4.0
+36698911	PeritonsillarAbscess	licence not publishable: CC-BY-NC-ND-4.0
+35350518	PeritonsillarAbscess	case section cannot be split before the diagnosis
+37621581	PeritonsillarAbscess	case section cannot be split before the diagnosis
+35237491	PeritonsillarAbscess	case section cannot be split before the diagnosis
+41607996	PeritonsillarAbscess	case section cannot be split before the diagnosis
+32855785	PeritonsillarAbscess	case section cannot be split before the diagnosis
+38721054	PeritonsillarAbscess	licence not publishable: CC-BY-NC-ND-4.0
+16941748	PeritonsillarAbscess	case section cannot be split before the diagnosis
+38765424	PeritonsillarAbscess	case section cannot be split before the diagnosis
+28884072	Bronchitis	title suggests a differential, not a final diagnosis
+31245273	Bronchitis	licence not publishable: CC-BY-NC-ND-4.0
+26556975	Bronchitis	case section cannot be split before the diagnosis
+24383434	DentalCaries	title suggests a differential, not a final diagnosis
+31372362	DentalCaries	case section cannot be split before the diagnosis
+23833508	DentalCaries	no case section
+36447773	DentalCaries	case section cannot be split before the diagnosis
+36628160	DentalCaries	case section cannot be split before the diagnosis
+27324161	DentalCaries	article-type research-article
+40017685	Stomatitis	title suggests a differential, not a final diagnosis
+31644619	Stomatitis	article-type research-article
+31636878	Stomatitis	no case section
+42499255	Stomatitis	article-type brief-report
+41863005	Esophagitis	title suggests a differential, not a final diagnosis
+31110963	Esophagitis	case section cannot be split before the diagnosis
+34841008	Esophagitis	no case section
+36818745	GastroesophagealRefluxDisease	title suggests a differential, not a final diagnosis
+41018403	GastroesophagealRefluxDisease	title suggests a differential, not a final diagnosis
+41064282	GastricUlcer	title suggests a differential, not a final diagnosis
+37335722	GastricUlcer	title suggests a differential, not a final diagnosis
+38322697	GastricUlcer	case section cannot be split before the diagnosis
+37723089	GastricUlcer	case section cannot be split before the diagnosis
+40861635	PepticUlcers	case section cannot be split before the diagnosis
+40873827	FunctionalDyspepsia	title suggests a differential, not a final diagnosis
+37216873	FunctionalDyspepsia	licence not publishable: CC-BY-NC-ND-4.0
+32309477	FunctionalDyspepsia	licence not publishable: CC-BY-NC-ND-4.0
+40771480	FunctionalDyspepsia	case section cannot be split before the diagnosis
+26331105	FunctionalDyspepsia	licence not publishable: none
+39280305	FunctionalDyspepsia	article-type research-article
+21326883	FunctionalDyspepsia	licence not publishable: CC-BY-NC-ND-3.0
+37104409	FunctionalDyspepsia	no case section
+29043228	FunctionalDyspepsia	no case section
+39220374	FunctionalDyspepsia	case section cannot be split before the diagnosis
+37854520	Appendicitis	title suggests a differential, not a final diagnosis
+35601384	Appendicitis	licence not publishable: CC-BY-NC-ND-4.0
+35322525	Appendicitis	no case section
+31035980	InguinalHernia	title suggests a differential, not a final diagnosis
+40623952	InguinalHernia	article-type case-study
+30305858	InguinalHernia	licence not publishable: CC-BY-NC-ND-4.0
+39463517	InguinalHernia	case section cannot be split before the diagnosis
+36106211	InguinalHernia	case section cannot be split before the diagnosis
+41815457	FemoralHernia	case section cannot be split before the diagnosis
+30735333	UmbilicalHernia	article-type brief-report
+39606539	UmbilicalHernia	case section cannot be split before the diagnosis
+33243954	VentralHernia	no case section
+33154811	VentralHernia	case section cannot be split before the diagnosis
+36381054	VentralHernia	licence not publishable: CC-BY-NC-ND-4.0
+18793386	DiaphragmaticHernia	title suggests a differential, not a final diagnosis
+30083643	DiaphragmaticHernia	case section cannot be split before the diagnosis
+37814652	DiaphragmaticHernia	no case section
+32417740	DiaphragmaticHernia	case section cannot be split before the diagnosis
+34055360	DiaphragmaticHernia	no case section
+30872912	CrohnsDisease	title suggests a differential, not a final diagnosis
+31455284	CrohnsDisease	title suggests a differential, not a final diagnosis
+34262987	CrohnsDisease	title suggests a differential, not a final diagnosis
+35989790	StaphylococcalScaldedSkinSyndrome	case section cannot be split before the diagnosis
+35586559	Impetigo	title suggests a differential, not a final diagnosis
+32382637	Impetigo	title suggests a differential, not a final diagnosis
+35059295	Impetigo	licence not publishable: CC-BY-NC-ND-4.0
+34540302	Cellulitis	title suggests a differential, not a final diagnosis
+33847152	Cellulitis	title suggests a differential, not a final diagnosis
+26609001	Lymphadenitis	article-type letter
+31646160	Pemphigus	title suggests a differential, not a final diagnosis
+28954128	Pemphigus	article-type letter
+31008169	Pemphigoid	licence not publishable: CC-BY-NC-ND-4.0
+32685792	Pemphigoid	no case section
+34466645	Pemphigoid	licence not publishable: CC-BY-NC-ND-4.0
+38274301	Pemphigoid	licence not publishable: CC-BY-NC-ND-4.0
+27051836	Pemphigoid	licence not publishable: CC-BY-NC-ND-4.0
+30674299	Pemphigoid	case section cannot be split before the diagnosis
+31508475	Pemphigoid	licence not publishable: CC-BY-NC-ND-4.0
+31646161	Pemphigoid	licence not publishable: CC-BY-NC-ND-4.0
+34584063	Pemphigoid	article-type research-article
+36211099	Pemphigoid	case section cannot be split before the diagnosis
+34041328	Pemphigoid	licence not publishable: CC-BY-NC-ND-4.0
+38752076	Eczema	title suggests a differential, not a final diagnosis
+41321615	Eczema	title suggests a differential, not a final diagnosis
+41190054	Eczema	no case section
+33041450	Eczema	no case section
+34277235	SeborrheicDermatitis	title suggests a differential, not a final diagnosis
+39534820	SeborrheicDermatitis	title suggests a differential, not a final diagnosis
+37288194	SeborrheicDermatitis	title suggests a differential, not a final diagnosis
+37706051	SeborrheicDermatitis	title suggests a differential, not a final diagnosis
+36582725	SeborrheicDermatitis	licence not publishable: CC-BY-NC-ND-4.0
+42569511	SeborrheicDermatitis	licence not publishable: CC-BY-NC-ND-4.0
+33015297	AllergicContactDermatitis	title suggests a differential, not a final diagnosis
+32171540	AllergicContactDermatitis	article-type brief-report
+35996399	IrritantContactDermatitis	case section cannot be split before the diagnosis
+32258308	IrritantContactDermatitis	licence not publishable: CC-BY-NC-ND-4.0
+19468653	IrritantContactDermatitis	article-type other
+35769194	IrritantContactDermatitis	licence not publishable: CC-BY-NC-ND-4.0
+35283594	IrritantContactDermatitis	no case section
+36788861	IrritantContactDermatitis	case section cannot be split before the diagnosis
+40904414	IrritantContactDermatitis	case section cannot be split before the diagnosis
+30249236	Pruritus	title suggests a differential, not a final diagnosis
+38116363	Pruritus	title suggests a differential, not a final diagnosis
+24696404	Pruritus	article-type research-article
+32269907	Pruritus	case section cannot be split before the diagnosis
+35677601	Psoriasis	licence not publishable: CC-BY-NC-ND-4.0
+29387749	PityriasisRosea	title suggests a differential, not a final diagnosis
+26729964	PityriasisRosea	title suggests a differential, not a final diagnosis
+34557507	PityriasisRosea	title suggests a differential, not a final diagnosis
+29492350	PityriasisRosea	title suggests a differential, not a final diagnosis
+40330944	PityriasisRosea	title suggests a differential, not a final diagnosis
+36843663	PityriasisRosea	licence not publishable: CC-BY-NC-ND-4.0
+36895204	PyogenicArthritis	title suggests a differential, not a final diagnosis
+34745107	PyogenicArthritis	no case section
+39091365	PyogenicArthritis	licence not publishable: CC-BY-NC-ND-4.0
+32477554	PyogenicArthritis	case section cannot be split before the diagnosis
+35414933	PyogenicArthritis	licence not publishable: CC-BY-NC-ND-4.0
+31440663	PyogenicArthritis	licence not publishable: CC-BY-NC-ND-4.0
+27530224	PyogenicArthritis	article-type research-article
+34435004	PyogenicArthritis	case section cannot be split before the diagnosis
+34577855	ReactiveArthropathy	title suggests a differential, not a final diagnosis
+34692347	ReactiveArthropathy	case section cannot be split before the diagnosis
+33653867	ReactiveArthropathy	licence not publishable: https://bmj.com/coronavirus/usage
+39534622	RheumatoidArthritis	title does not name the condition
+31700729	RheumatoidArthritis	title suggests a differential, not a final diagnosis
+39386932	RheumatoidArthritis	title suggests a differential, not a final diagnosis
+34148951	RheumatoidArthritis	licence not publishable: CC-BY-NC-ND-4.0
+34926082	RheumatoidArthritis	case section cannot be split before the diagnosis
+27833370	RheumatoidArthritis	case section cannot be split before the diagnosis
+31142731	RheumatoidArthritis	article-type research-article
+30787801	RheumatoidArthritis	case section cannot be split before the diagnosis
+41103438	RheumatoidArthritis	no case section
+39498239	RheumatoidArthritis	licence not publishable: CC-BY-NC-ND-4.0
+28072711	RheumatoidArthritis	licence not publishable: CC-BY-NC-ND-4.0
+27256084	SeronegativeRheumatoidArthritis	title does not name the condition
+30405932	SeronegativeRheumatoidArthritis	title suggests a differential, not a final diagnosis
+35028144	SeronegativeRheumatoidArthritis	licence not publishable: CC-BY-NC-ND-4.0
+37131570	SeronegativeRheumatoidArthritis	case section cannot be split before the diagnosis
+36186211	SeronegativeRheumatoidArthritis	case section cannot be split before the diagnosis
+36632251	SeronegativeRheumatoidArthritis	case section cannot be split before the diagnosis
+39109047	SeronegativeRheumatoidArthritis	case section cannot be split before the diagnosis
+35949803	SeronegativeRheumatoidArthritis	case section cannot be split before the diagnosis
+37012027	SeronegativeRheumatoidArthritis	case section cannot be split before the diagnosis
+29503893	SeronegativeRheumatoidArthritis	licence not publishable: CC-BY-NC-ND-4.0
+40843865	SeronegativeRheumatoidArthritis	case section cannot be split before the diagnosis
+27222633	SeronegativeRheumatoidArthritis	licence not publishable: none
+30410835	JuvenileArthritis	case section cannot be split before the diagnosis
+32855958	JuvenileArthritis	no case section
+31886005	JuvenileArthritis	case section cannot be split before the diagnosis
+26538944	JuvenileArthritis	case section cannot be split before the diagnosis
+37186377	JuvenileArthritis	article-type research-article
+33154973	Gout	title suggests a differential, not a final diagnosis
+31554034	Gout	title suggests a differential, not a final diagnosis
+34855717	Gout	article-type research-article
+38868124	Gout	no case section
+36204027	Gout	case section cannot be split before the diagnosis
+36970328	Gout	licence not publishable: CC-BY-NC-ND-4.0
+34386704	Gout	no case section
+32577478	Gout	licence not publishable: CC-BY-NC-ND-4.0
+30344848	Gout	article-type other
+36747909	CrystalArthropathy	title suggests a differential, not a final diagnosis
+31890437	CrystalArthropathy	title suggests a differential, not a final diagnosis
+41111803	CrystalArthropathy	title suggests a differential, not a final diagnosis
+33530050	CrystalArthropathy	title suggests a differential, not a final diagnosis
+30687658	CrystalArthropathy	title suggests a differential, not a final diagnosis
+36381947	CrystalArthropathy	title suggests a differential, not a final diagnosis
+30498647	CrystalArthropathy	title suggests a differential, not a final diagnosis
+21209737	CrystalArthropathy	title suggests a differential, not a final diagnosis
+35530843	CrystalArthropathy	title suggests a differential, not a final diagnosis
+39463633	CrystalArthropathy	title suggests a differential, not a final diagnosis
+32802536	CrystalArthropathy	title suggests a differential, not a final diagnosis
+34277244	CrystalArthropathy	title suggests a differential, not a final diagnosis
+32257485	CrystalArthropathy	case section cannot be split before the diagnosis
+30042914	Arthritis	case section cannot be split before the diagnosis
+32963683	Arthritis	no case section
+24278833	Arthritis	licence not publishable: none
+30210136	Arthritis	article-type methods-article
+37484124	Arthritis	licence not publishable: CC-BY-NC-ND-4.0
+37900407	HipOsteoarthritis	case section cannot be split before the diagnosis
+26195904	KneeOsteoarthritis	case section cannot be split before the diagnosis
+36277568	KneeOsteoarthritis	case section cannot be split before the diagnosis
+40092235	KneeOsteoarthritis	case section cannot be split before the diagnosis
+27994874	Osteoarthritis	title suggests a differential, not a final diagnosis
+28326391	Osteoarthritis	title suggests a differential, not a final diagnosis
+32642457	Osteoarthritis	case section cannot be split before the diagnosis
+31624641	Osteoarthritis	no case section
+37505813	Osteoarthritis	no case section
+40612069	Osteoarthritis	licence not publishable: CC-BY-NC-ND-4.0
+37693951	Osteoarthritis	licence not publishable: CC-BY-NC-ND-4.0
+41446009	Osteoarthritis	case section cannot be split before the diagnosis
+33194297	ChronicGout	title suggests a differential, not a final diagnosis
+37455773	ChronicGout	licence not publishable: CC-BY-NC-ND-4.0
+40255749	ChronicGout	case section cannot be split before the diagnosis
+38091276	AcquiredToeDeformity	article-type research-article
+29854697	AcquiredLimbDeformity	title does not name the condition
+39669017	AcquiredLimbDeformity	case section cannot be split before the diagnosis
+43163035	AcquiredLimbDeformity	no case section
+34313674	AcquiredLimbDeformity	case section cannot be split before the diagnosis
+32607471	MeniscalDerangement	title suggests a differential, not a final diagnosis
+39476720	MeniscalDerangement	licence not publishable: CC-BY-NC-ND-4.0
+24886556	MeniscalDerangement	case section cannot be split before the diagnosis
+38529141	MeniscalDerangement	licence not publishable: CC-BY-NC-ND-4.0
+40226832	MeniscalDerangement	case section cannot be split before the diagnosis
+35832756	MeniscalDerangement	case section cannot be split before the diagnosis
+34046548	MeniscalDerangement	no case section
+41541441	MeniscalDerangement	case section cannot be split before the diagnosis
+39449911	MeniscalDerangement	case section cannot be split before the diagnosis
+28326367	MeniscalDerangement	licence not publishable: CC-BY-NC-ND-4.0
+42516466	MeniscalDerangement	case section cannot be split before the diagnosis
+39328671	SystemicLupusErythematosus	case section cannot be split before the diagnosis
+31257359	SystemicLupusErythematosus	article-type research-article
+30863736	SystemicLupusErythematosus	case section cannot be split before the diagnosis
+30305976	SystemicLupusErythematosus	case section cannot be split before the diagnosis
+30693130	SystemicLupusErythematosus	case section cannot be split before the diagnosis
+34538958	SystemicLupusErythematosus	case section cannot be split before the diagnosis
+33205740	Dermatopolymyositis	title suggests a differential, not a final diagnosis
+33024387	Dermatopolymyositis	no case section
+31700850	SystemicSclerosis	title suggests a differential, not a final diagnosis
+21423542	SystemicSclerosis	title suggests a differential, not a final diagnosis
+35194504	SystemicSclerosis	title suggests a differential, not a final diagnosis
+31517009	SystemicSclerosis	title suggests a differential, not a final diagnosis
+38130272	SystemicSclerosis	licence not publishable: CC-BY-NC-ND-4.0
+30984507	SystemicSclerosis	case section cannot be split before the diagnosis
+28343240	Kyphosis	article-type research-article
+36704584	Glomerulonephritis	case section cannot be split before the diagnosis
+34401730	Glomerulonephritis	licence not publishable: CC-BY-NC-ND-4.0
+30983758	Glomerulonephritis	case section cannot be split before the diagnosis
+39468641	NephroticSyndrome	article-type research-article
+34912656	NephroticSyndrome	case section cannot be split before the diagnosis
+26108450	Proteinuria	case section cannot be split before the diagnosis
+34764663	Proteinuria	no case section
+42989325	Proteinuria	article-type research-article
+38686079	Pyelonephritis	title suggests a differential, not a final diagnosis
+26422167	Pyelonephritis	article-type letter
+33532239	Pyelonephritis	licence not publishable: CC-BY-NC-ND-4.0
+39015126	Pyelonephritis	case section cannot be split before the diagnosis
+33877258	Pyelonephritis	no case section
+30740344	ObstructiveUropathy	title suggests a differential, not a final diagnosis
+31305400	ObstructiveUropathy	title suggests a differential, not a final diagnosis
+31938565	ObstructiveUropathy	title suggests a differential, not a final diagnosis
+33102122	ObstructiveUropathy	licence not publishable: CC-BY-NC-ND-4.0
+25035726	ObstructiveUropathy	article-type research-article
+33489770	ObstructiveUropathy	licence not publishable: CC-BY-NC-ND-4.0
+37258208	ObstructiveUropathy	licence not publishable: CC-BY-NC-ND-4.0
+33776732	ObstructiveUropathy	no case section
+33102132	ObstructiveUropathy	licence not publishable: CC-BY-NC-ND-4.0
+32419992	AcuteKidneyFailure	case section cannot be split before the diagnosis
+30911422	AcuteKidneyFailure	case section cannot be split before the diagnosis
+36353285	AcuteKidneyFailure	article-type brief-report
+30197901	AcuteKidneyFailure	case section cannot be split before the diagnosis
+39735841	AcuteKidneyFailure	case section cannot be split before the diagnosis
+25599054	AcuteKidneyFailure	case section cannot be split before the diagnosis
+40787172	AcuteKidneyFailure	licence not publishable: CC-BY-NC-ND-4.0
+39610999	AcuteKidneyFailure	case section cannot be split before the diagnosis
+30895162	ChronicKidneyDisease	case section cannot be split before the diagnosis
+21633015	ChronicKidneyDisease	article-type research-article
+28164160	KidneyStone	title suggests a differential, not a final diagnosis
+19918475	KidneyStone	title suggests a differential, not a final diagnosis
+11801198	KidneyStone	title suggests a differential, not a final diagnosis
+36777972	KidneyStone	title suggests a differential, not a final diagnosis
+24497695	KidneyStone	title suggests a differential, not a final diagnosis
+38384421	KidneyStone	case section cannot be split before the diagnosis
+38590391	KidneyStone	no case section
+39211359	KidneyStone	case section cannot be split before the diagnosis
+29279874	KidneyStone	licence not publishable: none
+39091420	KidneyStone	licence not publishable: CC-BY-NC-ND-4.0
+39055046	KidneyStone	case section cannot be split before the diagnosis
+41162947	KidneyStone	case section cannot be split before the diagnosis
+41141545	KidneyStone	licence not publishable: CC-BY-NC-ND-4.0
+31378109	KidneyStone	case section cannot be split before the diagnosis
+27583356	KidneyStone	case section cannot be split before the diagnosis
+32761639	KidneyStone	licence not publishable: CC-BY-NC-ND-4.0
+26793503	Cystitis	title suggests a differential, not a final diagnosis
+31179381	Cystitis	title suggests a differential, not a final diagnosis
+30483676	Cystitis	no case section
+39866375	Urethritis	licence not publishable: CC-BY-NC-ND-4.0
+30623185	Urethritis	case section cannot be split before the diagnosis
+37641768	Urethritis	case section cannot be split before the diagnosis
+29971173	Urethritis	case section cannot be split before the diagnosis
+43065805	Urethritis	licence not publishable: CC-BY-NC-ND-4.0
+31002061	Urethritis	article-type brief-report
+33224732	UrethralStricture	title suggests a differential, not a final diagnosis
+31516786	UrethralStricture	case section cannot be split before the diagnosis
+26369675	UrethralStricture	case section cannot be split before the diagnosis
+40101438	UrethralStricture	licence not publishable: CC-BY-NC-ND-4.0
+39268990	UrethralStricture	case section cannot be split before the diagnosis
+36248779	UrethralStricture	licence not publishable: CC-BY-NC-ND-4.0
+32743441	UrethralStricture	case section cannot be split before the diagnosis
+38313109	UrethralStricture	case section cannot be split before the diagnosis
+36420477	UrethralStricture	licence not publishable: CC-BY-NC-ND-4.0
+22557426	UrethralStricture	no case section
+31249766	BenignProstaticHyperplasia	title suggests a differential, not a final diagnosis
+37593360	BenignProstaticHyperplasia	title suggests a differential, not a final diagnosis
+35795106	BenignProstaticHyperplasia	no case section
+31709153	BenignProstaticHyperplasia	licence not publishable: CC-BY-NC-ND-4.0
+38947583	BenignProstaticHyperplasia	case section cannot be split before the diagnosis
+37869527	BenignProstaticHyperplasia	licence not publishable: CC-BY-NC-ND-4.0
+19908092	BenignProstaticHyperplasia	article-type research-article
+31666055	BenignProstaticHyperplasia	case section cannot be split before the diagnosis
+40033986	BenignProstaticHyperplasia	article-type case-study
+37593448	PhobicAnxietyDisorder	presentation names the stated diagnosis
+34193270	GastroesophagealRefluxDisease	presentation names the stated diagnosis

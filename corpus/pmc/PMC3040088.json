@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC3040088",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3040088/",
+    "title": "JAK2 Negative Polycythemia Vera.",
+    "authors": [
+      "Geetha JP",
+      "Arathi CA",
+      "Shalini M",
+      "Srinivasa Murthy AG"
+    ],
+    "journal": "Journal of laboratory physicians",
+    "year": 2010,
+    "doi": "10.4103/0974-2727.72215",
+    "pmid": "21346910",
+    "pmcid": "PMC3040088"
+  },
+  "license": {
+    "spdx": "CC-BY-2.0",
+    "url": "https://creativecommons.org/licenses/by/2.0/",
+    "attribution": "Geetha JP, Arathi CA, Shalini M et al. JAK2 Negative Polycythemia Vera. Journal of laboratory physicians. 2010. doi:10.4103/0974-2727.72215. Licensed under CC-BY-2.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A female patient of age 50 years presented with hemiplegia to the medical ward along with visual disturbances. The patient had a history of generalized weakness since two years. There was no history of smoking or alcohol intake and the patient was not hypertensive. The respiratory system and cardiovascular system were normal. Previous investigations showed a consistent rise in hemoglobin and hematocrit, with normal total leucocyte count and platelet count. On examination, the patient had mild splenomegaly confirmed on sonography; laboratory investigation revealed Hb% 19.6 gm%, hematocrit 0.62, TLC 9,200 cells/cumm, and a platelet count of 3.29 lakhs/cmm. Coagulation assays were normal, kidney and liver function tests were normal, arterial blood gas analysis was normal, and bone marrow showed a normoblastic appearance, with slight erythroid dominance. Serum Epo level was 3.09 mIU/ml. CT and MRI of the brain revealed multiple white matter infarcts. Secondary causes of erythrocytosis were ruled out. Cytogenetic analysis for JAK2V617 mutation was done, which was negative."
+  ],
+  "reveal": [
+    "A diagnosis of polycythemia vera was made on the basis of the British Committee for Standards in Hematology (BCSH) guidelines. The discovery of JAK2 mutation in the majority of patients with PV allowed revision and simplification of the diagnostic criteria. These criteria were as given in Table 1. Diagnosis of PV was made as A1 + A2 + A3 and B3 + B4, as present in our case. The patient underwent phlebotomy and was put on hydroxyurea. The patient symptomatically responded well to the treatment."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PolycythemiaVera"
+    ],
+    "icd10": [
+      "D45"
+    ],
+    "stated": "polycythemia vera",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

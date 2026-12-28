@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9847327",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9847327/",
+    "title": "When Influenza, Bacterial Pneumonia, and COVID-19 Co-exist.",
+    "authors": [
+      "Owolabi M",
+      "Ali R",
+      "Dacosta J",
+      "Muhanna A",
+      "Slim J"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.32686",
+    "pmid": "36660508",
+    "pmcid": "PMC9847327"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Owolabi M, Ali R, Dacosta J et al. When Influenza, Bacterial Pneumonia, and COVID-19 Co-exist. Cureus. 2022. doi:10.7759/cureus.32686. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 85-year-old male with a medical history of hypertension, chronic venous insufficiency, leg ulcers, deep vein thrombosis (DVT), aortic insufficiency, and hyperlipidemia presented to the Emergency Department with complaints of fatigue, lightheadedness, and dizziness for the past two days. The patient stated that the dizziness was aggravated by walking and relieved by sitting. The patient also stated that he was experiencing decreased appetite and decreased thirst for two days due to a strange taste in his mouth. He had received two doses of the BNT162b2 vaccine, the first dose on February 26, 2021, and the second dose on March 2, 2021. However, he did not receive his influenza vaccination. The patient denied fever, chills, shortness of breath (SOB), nausea, and vomiting. On admission, his body temperature was 97°F, blood pressure was 194/77 mmHg, heart rate (HR) was 92 beats/minute, respiratory rate (RR) was 16 breaths/minute, and he was saturating 100% on room air (RA). Physical examination was unremarkable. Chest X-ray (CXR) was also unremarkable (Figure 1). Electrocardiogram (ECG) showed normal sinus rhythm with left anterior fascicular block left ventricular hypertrophy (LVH). The computed tomography (CT) scan of the head without contrast was unremarkable. CT scan of the chest without contrast showed areas of infiltrates and consolidation within the left lower lobe. No pleural effusion or lymphadenopathy was noted (Figure 2).",
+    "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) reverse transcription-polymerase chain reaction (RT-PCR) and rapid influenza B antigen were positive."
+  ],
+  "reveal": [
+    "Streptococcus pneumoniae and Legionella antigen were negative. Sputum culture was not performed. All inflammatory markers, including ferritin, procalcitonin, C-reactive protein (CRP), lactate dehydrogenase (LDH), and D-dimer, were elevated, as shown in Table 1. Clinically, elevated procalcitonin and CT of the chest led to the diagnosis of bacterial pneumonia. The patient was given intravenous (IV) remdesivir for three days as he had a mild COVID-19 infection and we wanted to prevent the progression to severe disease according to the Infectious Diseases Society of America guidelines. Remdesivir 200 mg was given on day one and 100 mg for two days. oseltamivir 30 mg twice daily for five days, and oral levofloxacin 750 mg for day one, followed by 500 mg every 48 hours for seven days was also used in his management. The patient was discharged with outpatient follow-up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "BacterialPneumonia"
+    ],
+    "icd10": [
+      "J15"
+    ],
+    "stated": "streptococcus pneumoniae",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-41",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 41",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 57-year-old female patient.",
+    "Have you been diagnosed with hyperthyroidism? Do you have a known issue with one of your heart valves? Do you have severe Chronic Obstructive Pulmonary Disease (COPD)? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you feel slightly dizzy or lightheaded? Have you ever had a heart attack or do you have angina (chest pain)? Do you have a known heart defect? Do you feel your heart is beating very irregularly or in a disorganized pattern? Have you traveled out of the country in the last 4 weeks? N. Do you have symptoms that are increased with physical exertion but alleviated with rest?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AtrialFibrillation"
+    ],
+    "icd10": [
+      "I4891"
+    ],
+    "stated": "Atrial fibrillation",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Atrial fibrillation', 0.13647424668995478], ['PSVT', 0.11916080452269509], ['Acute pulmonary edema', 0.11092661160544584], ['Myocarditis', 0.09155006128513879], ['Pulmonary embolism', 0.08373914386297893], ['Panic attack', 0.08267726311050758], ['Anemia', 0.07843880188105093], ['Guillain-Barr\u00e9 syndrome', 0.07169763394579855], ['Scombroid food poisoning', 0.05049021807238215], ['Acute dystonic r"
+  ]
+}

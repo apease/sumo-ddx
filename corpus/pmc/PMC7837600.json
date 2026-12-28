@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7837600",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7837600/",
+    "title": "Repair of a Giant Inguinal Hernia.",
+    "authors": [
+      "Misseldine A",
+      "Kircher C",
+      "Shebrain S"
+    ],
+    "journal": "Cureus",
+    "year": 2020,
+    "doi": "10.7759/cureus.12327",
+    "pmid": "33520525",
+    "pmcid": "PMC7837600"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Misseldine A, Kircher C, Shebrain S. Repair of a Giant Inguinal Hernia. Cureus. 2020. doi:10.7759/cureus.12327. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 76-year-old male with a history of mitral regurgitation, endocarditis, and a GIH was seen in the emergency department for symptoms of small bowel obstruction (SBO). On examination, he had a scaphoid abdomen with a giant, non-reducible right inguinoscrotal hernia, extending down to the level of his knee (Figure 1)."
+  ],
+  "reveal": [
+    "Computerized tomography (CT) of the abdomen and pelvis was performed, revealing a partial small bowel obstruction and a large inguinal hernia that appeared to contain the majority of the small bowel and colon (Figure 2). According to the patient, the hernia had been progressively increasing in size over the past 20 years, adversely affecting his quality of life and leading to a loss of normal micturition (due to distortion of the urethra, requiring self-catheterization), back pain, postural change, and difficulty ambulating.",
+    "The patient was admitted for a partial small bowel obstruction and a urinary tract infection, both of which were treated non-operatively. The patient was scheduled for an elective hernia repair with preoperative medical and cardiac optimization a few weeks later.",
+    "Preoperatively, the patient was placed on a gentle bowel preparation for the possibility of bowel resection. On the day of surgery, he received venous thromboembolism prophylaxis and antibiotics. Under general anesthesia, a transverse right inguinal incision was made. It was noticed that the external oblique aponeurosis was atrophic, overstretched, and adherent to the hernia sac. The sac was opened, and the spermatic cord structures were identified, dissected, and protected. The contents within the hernia sac included the majority of the small bowel, appendix, cecum, ascending and transverse colon, and most of the greater omentum (Figures 3, 4). Due to decreased abdominal cavity volume and chronicity of herniation with massive contents, the patient was placed in a Trendelenburg position during the reduction of the herniated scrotal structures. A partial omentectomy was necessary to minimize intra-abdominal pressure (Figures 5, 6).",
+    "Intra-operatively, the patient’s peak airway pressure was continuously monitored to evaluate for abdominal compartment syndrome. The patient’s pressures stayed within the normal limit. The hernia sac was then excised at the level of the internal ring and ligated using a non-absorbable suture. The resulting hernia defect measured approximately 5-6 centimeters. A tension-free repair using prolene mesh was performed (Figure 7). The external oblique aponeurosis was closed, taking care not to catch the ilioinguinal nerve. A suction drain was placed within the now huge empty right hemiscrotum. Scarpa's fascia was closed, and the skin was closed with a skin stapler (Figure 8).",
+    "Postoperatively, the patient developed early satiety. Diet was slowly advanced with the scheduling of frequent, small meals. He was discharged home on post-op day 3 with a specific diet regimen for two weeks. At a five-month follow-up, the patient is doing well. The pain has resolved, the limitation in his ambulation has resolved, and he states a significantly improved quality of life (Figure 9)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "InguinalHernia"
+    ],
+    "icd10": [
+      "K40"
+    ],
+    "stated": "inguinal hernia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

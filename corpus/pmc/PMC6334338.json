@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6334338",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6334338/",
+    "title": "Severe Eosinophilia in Myelodysplastic Syndrome With a Defined and Rare Cytogenetic Abnormality.",
+    "authors": [
+      "Rai S",
+      "Espinoza JL",
+      "Morita Y",
+      "Tanaka H",
+      "Matsumura I"
+    ],
+    "journal": "Frontiers in immunology",
+    "year": 2018,
+    "doi": "10.3389/fimmu.2018.03031",
+    "pmid": "30687305",
+    "pmcid": "PMC6334338"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Rai S, Espinoza JL, Morita Y et al. Severe Eosinophilia in Myelodysplastic Syndrome With a Defined and Rare Cytogenetic Abnormality. Frontiers in immunology. 2018. doi:10.3389/fimmu.2018.03031. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A previously healthy 67-year old male presented to another hospital complaining of dry cough, wheezing and mild dyspnea. Physical examination was unremarkable, except for the signs of bronchoconstriction. The laboratory tests revealed a marked increase in the number of eosinophils in the peripheral blood and thus a diagnosis of eosinophilic asthma was made. He was given inhaled bronchodilators and corticosteroids which induced a moderate improvement of symptoms."
+  ],
+  "reveal": [
+    "Four months later his symptoms worsened and was then diagnosed as Chronic Eosinophilic Pneumonia and oral methylprednisolone was added, which induced a minor improvement of symptoms without affecting eosinophilia. In addition, dry cough and respiratory discomfort reoccurred along with tapering the methylprednisolone to 10 mg/day. He was referred to our hospital in July 2016 for further evaluation. He had no smoking history and his medical history was unremarkable. On examination, vital signs were stable except for requiring 1L of nasal cannula oxygen. The SaO2 was 96% on 1L oxygen. He had decreased breath sounds in the lower right lung field with fine crackles. He had no raised JVP, murmurs, gallop or peripheral edema. Chest x-ray revealed right ground glass opacities (GGOs). A high-resolution CT scan revealed GGOs surrounded by consolidation in the right lower lung field.",
+    "Main laboratory findings were as follows: WBC 7,770/μl, with eosinophils 52.3%; red blood cells (RBC) 366 × 104/μl; hemoglobin (Hb) 8.6 g/dl; Platelets (Plt) 25.5 × 104/μl; C-reactive protein 2.66 mg/dl (normal <0.3 mg/dl); lactate dehydrogenase (LDH) 243 IU/L (normal range <225 IU/L); IgE 254 IU/ml (normal <232 IU/ml); Soluble IL-2 receptor (sIL-2R) 495 U/ml (normal 150–505 U/ml); serum thymus and activation-regulated chemokine (TARC) 119 pg/mL (Table 1).",
+    "Bone marrow (BM) aspirate demonstrated infiltration of eosinophils (26.2% of the total BM cells) without dysplasia. The percentage of blast cells in the BM was 2.4% with trilineage dysplasia seen in megakaryocytes, as well as in myeloid and erythroid lineages (Figures 1A,B). Chromosomal analysis of BM cells showed 46, XY, +1, der(1;7) (q10;p10) in 13 of 20 metaphases (Figure 2). He was negative for PDGFRA, PDGFRB rearrangement or FGFR1, or with JAK2 mutations. Accordingly, a diagnosis of MDS (refractory cytopenias with multilineage dysplasia type) was made, and consequently was categorized as intermediate risk, according to IPSS-R and intermediate-1 risk according to the IPSS scoring.",
+    "The patient was treated with 75 mg/m2 azacitidine (AZA) once daily for five consecutive days on a 28-day cycle based (Figure 3). After the first cycle of AZA, the number of eosinophils further increased (WBC 6,570/μl with eosinophils 60.2%), which coincided with the tapering of 10 mg/day. After completing the second cycle of AZA treatment and increasing prednisolone to 30 mg/day, we noticed a substantial decrease in the right lung infiltrate. However, before starting the third cycle of AZA, dyspnea, cough and wheezing significantly worsened and a new infiltrate was detected in the left lower lung field (Figure 4). The infiltrate was refractory to various antimicrobial regimens combined with methylprednisolone and the patient's condition deteriorated, leading to respiratory failure and death."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MyelodysplasticSyndrome"
+    ],
+    "icd10": [
+      "D46"
+    ],
+    "stated": "eosinophilia",
+    "mesh_major": [
+      "Chromosome Aberrations",
+      "Eosinophilia",
+      "Myelodysplastic Syndromes"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

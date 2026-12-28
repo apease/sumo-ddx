@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9083800",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9083800/",
+    "title": "Endobronchial lipoma.",
+    "authors": [
+      "Anbazhakan L",
+      "Ullah A",
+      "Munagala R",
+      "Bechara R",
+      "Elhelf I",
+      "Patel N",
+      "Karim NA"
+    ],
+    "journal": "Autopsy & case reports",
+    "year": 2022,
+    "doi": "10.4322/acr.2021.377",
+    "pmid": "35574045",
+    "pmcid": "PMC9083800"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Anbazhakan L, Ullah A, Munagala R et al. Endobronchial lipoma. Autopsy & case reports. 2022. doi:10.4322/acr.2021.377. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "We present a 70-year-old male patient who had progressive dyspnea on exertion, chest pain, and lightheadedness 2 months after bicuspid aortic valve replacement surgery. He had routine imaging studies pre-operatively. His past medical history was significant for hypertension, atrial fibrillation, obstructive sleep apnea, hyperlipidemia, chronic diverticulitis, and sigmoid abscess post colectomy.",
+    "CT scan of the chest revealed a hypodense lesion in the right middle lobe bronchus with negative Hounsfield values consistent with the macroscopic fat component (Figure 1A). Subsequently, endobronchial ultrasound (EBUS) was indicated, where a right middle lobe mass was found with 99% obstruction (Figure 1B).",
+    "He underwent debulking using a cryotherapy probe followed by hemostasis control with an argon plasma coagulation probe; about 50% was resected. Histopathologic examination revealed ciliated bronchial epithelial lining underneath endobronchial glands and mature adipose tissue with no cartilaginous structure (Figure 2)."
+  ],
+  "reveal": [
+    "Thus, the final diagnosis of endobronchial lipoma was rendered. On follow-up, no pulmonary nodules were noted."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Lipoma"
+    ],
+    "icd10": [
+      "D17"
+    ],
+    "stated": "lipoma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8460928",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8460928/",
+    "title": "Early-Onset Vascular Dementia in a 43-Year-Old Man with Accelerated Atherosclerotic Disease, Elevated Lipoprotein (a), and a Missense DNAJC5 Variant with Potential Association to Adult-Onset Ceroid Lipofuscinosis.",
+    "authors": [
+      "Faruq RN",
+      "D'Silva P",
+      "Lau FD",
+      "Zhao C",
+      "Majumdar S"
+    ],
+    "journal": "Case reports in neurology",
+    "year": 2021,
+    "doi": "10.1159/000518194",
+    "pmid": "34720963",
+    "pmcid": "PMC8460928"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Faruq RN, D'Silva P, Lau FD et al. Early-Onset Vascular Dementia in a 43-Year-Old Man with Accelerated Atherosclerotic Disease, Elevated Lipoprotein (a), and a Missense DNAJC5 Variant with Potential Association to Adult-Onset Ceroid Lipofuscinosis. Case reports in neurology. 2021. doi:10.1159/000518194. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 43-year-old man presented to the hospital with a history of progressive memory loss. He would get lost frequently, had trouble recalling recent events, and had been sent home from his job on several occasions due to the inability to perform his duties. Eight months prior to his presentation, he had been admitted to the hospital for a hyperosmolar hyperglycemic state and found to have a small subacute infarct involving the left posterior cerebral artery distribution. He was started on 80 mg of atorvastatin and dual antiplatelet therapy with aspirin and clopidogrel as well as insulin for diabetes. He was discharged home, yet soon after, his fiancé started noticing further progression of memory loss, and he was readmitted to the hospital for further evaluation. CT imaging showed an evolving acute to subacute right occipital lobe infarct with an acute to subacute left anterior thalamic lacunar infarct, which were new compared to prior scan. Given that his infarcts were in multiple territories, an echocardiogram was done which ruled out thrombus."
+  ],
+  "reveal": [
+    "He was diagnosed with early vascular dementia and continued on medical therapy for aggressive risk factor modification. He was discharged home to the care of his mother-in-law and fiancé for approximately 5 months. However, due to difficulties in taking care of him by his fiancé and mother-in-law, he was referred for a third admission to better define his condition and needs while the court assigned a conservator for him as psychiatric evaluation deemed him to lack capacity for medical decision-making.",
+    "His past medical history was significant for heart failure, diabetes mellitus, hypertension, hyperlipidemia, obesity, and obstructive sleep apnea. There was no history of early stroke or dementia in his parents, and he has a healthy sister without any known medical conditions. Examination revealed BP: 168/91, HR: 110, and RR: 18. Initial neurologic exam showed correct orientation to place and person and a GCS of 15. However, he was unable to state the current month, subtract serial 7s without prompting, or to tell the months of the year backwards, yet no aphasia or neglect was noted. He also failed the 3-word recall test.",
+    "CTA of the head showed multifocal moderate to severe stenosis and irregularities including bilateral distal ICA (moderate) R M1 (mild to moderate) and nearly occluded bilateral PCAs. MRI showed bilateral subcortical infarcts (as shown by a white arrow in Fig. 1) which were more pronounced compared to a previous MRI 8 months ago. There was also a new subacute posterior corpus callosum hyperintensity (as shown by a white arrow in Fig. 2) and a right cortical occipital and left pontine stroke, all of which were not seen on previous MRI. The patient was believed to have accelerated intracranial atherosclerosis, but given his age and the dramatic clinical and MRI progression over the course of only 8 months, alternative diagnoses such as vasculitis, intravascular lymphoma, sarcoidosis, and infectious etiologies were considered. Cerebrospinal fluid (CSF) studies showed clear fluid with a white cell count of 5/µL, red cell count of 2,000/µL, glucose of 74 mg/dL, and protein of 65.4 mg/dL. CSF VDRL was negative. ESR was 24 mm/h, and hsCRP was 4.4 mg/L. RF, ANA, and ANCA were negative. ACE level was <5 (units). His lipid panels before and after initiation of 80 mg of daily atorvastatin revealed a total cholesterol of 219 and 101, HDL 36 and 29, and LDL 160 and 63, in milligrams per deciliter, respectively. Homocysteine and MMA levels were normal. Lipoprotein little a (Lpa) was checked on 2 occasions while on statin therapy when his total cholesterol levels were 101 and 107 mg/dL and was found to be 267 and 287 nM (<75 nM). Ezetimibe had been added at a dose of 10 mg a day in between measures of Lp(a).",
+    "Genetic testing was performed to look for variants in Lp(a) and other genes associated with early-onset dementia and revealed a heterogeneous variant in DNAJC5 NM_025219:exon3:c.C188T:p.A63V (chr20:62560745 [hg19]), a gene commonly associated with ceroid lipofuscinosis (neuronal, 4, parry type). The variant was identified using exome sequencing where paired end sequence reads were converted to FASTQ format and were aligned to the reference human genome assembly GRCh37/hg19. Following variant annotation using a Genome Analysis Toolkit (GATK) and AnnoVar, filtering was applied against allele frequencies and disease citations using databases including the Genome Aggregation Database, an internal database of Yale DNA Diagnostics Laboratory, ClinVAR, OMIM, and other in silico predictors of functional consequences. Variants with allele frequency above 3% were excluded from further analysis. Genes of variants with an allele frequency <3% were cross-compared with panel(s) of lab-curated genes associated with condition(s) including cerebrovascular disease, hyperlipidemia, and dementia that can explain the patient's phenotype (refer to the gene list in online suppl. Section; for all online suppl. material, see www.karger.com/doi/10.1159/000518194)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "VascularDementia"
+    ],
+    "icd10": [
+      "F01"
+    ],
+    "stated": "vascular dementia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

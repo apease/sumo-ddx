@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9307397",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9307397/",
+    "title": "MuSK-Myasthenia Gravis Unmasked by Hydroxychloroquine.",
+    "authors": [
+      "Bhaskar S",
+      "Abdul Rani MFB"
+    ],
+    "journal": "Case reports in medicine",
+    "year": 2022,
+    "doi": "10.1155/2022/4802538",
+    "pmid": "35874444",
+    "pmcid": "PMC9307397"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bhaskar S, Abdul Rani MFB. MuSK-Myasthenia Gravis Unmasked by Hydroxychloroquine. Case reports in medicine. 2022. doi:10.1155/2022/4802538. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 34-year-old female university lecturer was admitted for bilateral asymmetrical drooping of eyelids with double vision of 4 weeks duration. She also had fluctuating neck muscle weakness which she thought was due to the long hours of online teaching. However, a few days later, her symptoms became progressively worse. Furthermore, she developed dysphonia, dysphagia, and generalized muscle weakness with shortness of breath on exertion.",
+    "On enquiry, she admitted to the fact that she had recently developed maculo-papular rash over her cheeks which was diagnosed as photosensitivity rash. The attending dermatologist prescribed her hydroxychloroquine (HCQ) 400 mg per day orally which she took for two weeks prior to the emergence of the neurological symptoms. She had no significant past medical illnesses except for 2 episodes of acute simple cystitis that resolved with a single dose of oral fosfomycin, and on both the occasions, no myasthenic symptoms were precipitated. Fosfomycin is a phosphonic acid derivative and has not been listed as an agent that aggravates or triggers myasthenic symptoms in a susceptible individual.",
+    "On examination, she was tachypneic with a respiratory rate of 28 breaths/min. Her oxygen saturation was fluctuating between 86% and 92% necessitating nasal oxygen administration. She had neck muscle weakness and asymmetrical external ophthalmoplegia (Figure 1). Swallowing function was impaired resulting in choking for fluids. There was fluctuating muscle fatigue and double vision on various eye gaze positions. The proximal limb muscle power over both upper and lower limbs was 3/5, and she was unable to sit upright for long. The deep tendon reflexes and sensory examination were normal."
+  ],
+  "reveal": [
+    "Based on the history and clinical signs and symptoms, a diagnosis of myasthenia gravis was made. This was substantiated by the repetitive nerve stimulation test, wherein at 1 Hz rate stimulation, the orbicularis oculi muscles showed a decremental response consistent with the diagnosis of myasthenia gravis (Figure 2). The AChR antibody titer was reported to be normal, whereas the MuSK antibody titer was high. Computed tomography (CT) of her thorax did not show any thymic enlargement. Blood tests for connective tissue disorders such as the antinuclear antibody (ANA), double-stranded DNA (dsDNA), and extractable nuclear antigen (ENA) were negative.",
+    "Based on the suspicion of HCQ-triggered myasthenia, the patient was asked to stop the HCQ tablet. She was treated concomitantly with intravenous methylprednisolone (1 gram) daily for 5 days followed by oral prednisolone (30 mg) daily along with pyridostigmine tablet (60 mg) thrice a day. After 10 days, the prednisolone dose was gradually tapered off, and oral azathioprine (50 mg daily) was started. This clinical presentation prompted us to arrive at a final diagnosis of MuSK- MG unmasked by HCQ treatment."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MyastheniaGravis"
+    ],
+    "icd10": [
+      "G70"
+    ],
+    "stated": "myasthenia gravis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

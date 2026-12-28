@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4698953",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4698953/",
+    "title": "Two cases of an atypical presentation of necrotizing stomatitis.",
+    "authors": [
+      "Magan-Fernandez A",
+      "O'Valle F",
+      "Pozo E",
+      "Liebana J",
+      "Mesa F"
+    ],
+    "journal": "Journal of periodontal & implant science",
+    "year": 2015,
+    "doi": "10.5051/jpis.2015.45.6.252",
+    "pmid": "26734496",
+    "pmcid": "PMC4698953"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "attribution": "Magan-Fernandez A, O'Valle F, Pozo E et al. Two cases of an atypical presentation of necrotizing stomatitis. Journal of periodontal & implant science. 2015. doi:10.5051/jpis.2015.45.6.252. Licensed under CC-BY-NC-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 40-year-old woman attended the School of Dentistry of the University of Granada with a 24-hour history of general discomfort, intense oral pain and halitosis. She was a non-smoker and had no medical history of interest. The results of a recent routine biochemical blood analysis had been normal but she reported experiencing work-related stress. It was not the first time she had experienced an outbreak of this type. Clinical examination revealed a fibrin-covered ulcer with an erythematous base, 1.2 cm in diameter, in the palatal rugae. Five palatal gingival papillae were also affected by ulceration, corresponding to three upper incisors and their gingival margins.",
+    "All areas showed a necrotic appearance and visible suppuration. The lesions were extremely painful, hindering periodontal probing (Figure 1A).",
+    "A 28-year-old man with no relevant medical history attended the School of Dentistry of the University of Granada reporting strong oral pain after a weekend of abundant alcohol and tobacco consumption and lack of rest. Clinical examination revealed multiple ulcers covered with a grayish pseudomembrane in the palatal rugae, papillary necrosis at teeth 21 and 22, and ulceration throughout the gingival margin and gingival papillae of the second quadrant (Figure 2A). Periodontal probing was not possible due to the intense pain.",
+    "Panoramic X-ray examination of the patients ruled out maxillary bone involvement in both cases (Figure 3A and B). Several exfoliative cytology specimens were obtained from necrotic palatal gingival papillae using sterile swabs. Samples from both cases were stained with hematoxylin-eosin to evaluate cytological features and the presence of bacteria. Histological analysis evidenced acute inflammatory cells and polymicrobial microbiota with a wide variety of bacterial morphotypes and forms compatible with spirochetes and fusobacteria (Figure 4A and B). Following Mombelli’s technique , blotting paper tips (No. 30) were inserted in the gingival sulcus for microbiological culture of the crevicular fluid in regenerated Schaedler broth supplemented with hemin and vitamin K. The isolation and identification procedures yielded no conclusive results."
+  ],
+  "reveal": [
+    "After the two cases were diagnosed with necrotizing stomatitis and written informed consent was obtained, 3% hydrogen peroxide was gently applied to the lesions using sterile swabs, for debridement of the necrotic areas. Both patients were prescribed oral 875/125 mg amoxicillin/clavulanic acid and 600 mg ibuprofen every 8 hours and oral rinses with 0.2% chlorhexidine every 12 hours. Both cases showed a rapid response to treatment, and a major improvement in symptoms was observed at 48 hours, with almost complete resolution of the ulcerated areas, which were covered by a layer of fibrin, and the detachment of necrotic areas with partial decapitation of gingival papillae (Figure 1B and 2B). Patients were recommended to return to their normal oral hygiene habits as soon as possible."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Stomatitis"
+    ],
+    "icd10": [
+      "K12"
+    ],
+    "stated": "stomatitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

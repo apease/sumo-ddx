@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-437",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 437",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 54-year-old female patient.",
+    "Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: burning. Do you feel pain somewhere? finger (ring finger)(R). Do you feel pain somewhere? finger (ring finger)(L). Do you feel pain somewhere? finger (index)(R). Do you feel pain somewhere? finger (index)(L). Do you feel pain somewhere? finger (middle)(R). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Are you significantly overweight compared to people of the same height as you? Do your lesions peel off? N. Where is the affected region located? nowhere. Is the lesion (or are the lesions) larger than 1cm? N. Have you had any vaginal discharge? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Sarcoidosis"
+    ],
+    "icd10": [
+      "D86"
+    ],
+    "stated": "Sarcoidosis",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Sarcoidosis', 0.6180273099732374], ['Myocarditis', 0.2681756469422982], ['Chagas', 0.11379704308446437]]"
+  ]
+}

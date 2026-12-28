@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11661010",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11661010/",
+    "title": "ATP1A3-Associated Paroxysmal Dystonia.",
+    "authors": [
+      "Ledoux MS"
+    ],
+    "journal": "Tremor and other hyperkinetic movements (New York, N.Y.)",
+    "year": 2024,
+    "doi": "10.5334/tohm.975",
+    "pmid": "39712145",
+    "pmcid": "PMC11661010"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Ledoux MS. ATP1A3-Associated Paroxysmal Dystonia. Tremor and other hyperkinetic movements (New York, N.Y.). 2024. doi:10.5334/tohm.975. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 36-year-old right-handed female was first seen in our movement disorders clinic at 32 years of age. She currently lives in a facility for adults with neurological disabilities. She was born full-term. She exhibited mild developmental delay. She had a single well-documented generalized seizure at 6 years of age. She was enrolled in special education classes throughout school and received an Alternate Diploma for students with Significant Cognitive Disability.",
+    "At 7 years of age, she began to manifest a paroxysmal movement disorder, mainly dystonic, initially occurring several times per week but occasionally several times per day. Video-electroencephalography showed that the paroxysmal events were not epileptic. The involuntary movements mainly affect the arms and face."
+  ],
+  "reveal": [
+    "Balance is impaired at the onset of each episode, possibly due to ataxia and mild lower extremity dystonia, and she quickly lies down to avoid hard falls. The episodes are moderately stereotypical and mainly dystonic in nature but also include a choreiform component in the arms and trunk. Severe jaw-opening dystonia is a consistent feature of each paroxysmal episode. Episodes are typically triggered by exercise, fatigue, emotional excitement, heat, cold, chocolate, and her premenstrual period. One episode occurred during teeth cleaning by a dental hygienist. Episodes typically last around 5 minutes and infrequently less than 3 minutes. Occasional episodes have been sustained for longer than 5 minutes but none for more than 15 minutes. Consciousness is preserved during these paroxysmal episodes.",
+    "Findings on clinical examination include global cognitive impairment (memory, calculations, attention, and praxis), hypotonia, gait and appendicular ataxia, mild chorea, dysarthria, mild emotional lability, and genu valgum (Video 1). There are no other overt extra-neural features. Brain magnetic resonance imaging at 32 years of age showed mild cerebellar atrophy. Genetic testing identified deleterious variants in ATP1A3, TSC1, KPNA7, DOCK7, and DIAPH1 (Table 1, Invitae [San Franciso, CA, USA] Epilepsy and Dystonia Panels). There is no family history of epilepsy, dystonia, Parkinsonism, or other neurological disorders. The patient’s father was deceased at the time of genetic testing and her mother is neurologically normal and did not undergo genetic testing. Presumably, the patient’s pathogenic variant in ATP1A3 is de novo.",
+    "The patient has been treated with numerous medications including carbidopa/levodopa, primidone, levetiracetam, and trihexyphenidyl over the course of twenty years with no clear reduction in the severity or frequency of paroxysmal events. Quetiapine (100 mg PO qhs) has been used to treat impulsive behavior, emotional lability, and insomnia with moderate benefit. A combination of oxcarbazepine (600 mg PO BID) and clonazepam (1.75 mg total daily in divided dosages) has been most effective with reductions in the frequency of paroxysmal episodes to 2 to 3 times per month (Video 2)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Dystonia"
+    ],
+    "icd10": [
+      "G24"
+    ],
+    "stated": "dystonia",
+    "mesh_major": [
+      "Sodium-Potassium-Exchanging ATPase"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

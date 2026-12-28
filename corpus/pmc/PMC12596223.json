@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12596223",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12596223/",
+    "title": "Mitral Valve-in-Ring Approach for High-Risk Pannus-Related Mitral Stenosis.",
+    "authors": [
+      "Yera HO",
+      "Azam Z",
+      "Azam NM"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.94204",
+    "pmid": "41216056",
+    "pmcid": "PMC12596223"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Yera HO, Azam Z, Azam NM. Mitral Valve-in-Ring Approach for High-Risk Pannus-Related Mitral Stenosis. Cureus. 2025. doi:10.7759/cureus.94204. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A man in his 70s presented with worsening shortness of breath even on minimal exertion, limiting his ability to walk 100 yards, with New York Heart Association (NYHA) class III/IV. Examination revealed pedal oedema and lung congestion. Chest X-ray (Figure 1) confirmed cardiomegaly and pulmonary congestion. He was admitted for heart failure and successfully diuresed.",
+    "Two decades earlier, he had undergone mitral valve repair for degenerative mitral regurgitation, which involved decalcification, para-commissural edge-to-edge suture repair, central edge-to-edge double-orifice technique with a 38 mm Physio annuloplasty ring and radiofrequency ablation for atrial fibrillation. Despite these procedures, he needed a repeat catheter ablation and, later, a permanent pacemaker. His medical history was also notable for stable stage 3b chronic kidney disease.",
+    "Investigations",
+    "Baseline blood investigations are presented in Table 1."
+  ],
+  "reveal": [
+    "Transthoracic echocardiography (TTE) (Videos 1, 2) conducted during admission revealed moderate left ventricular systolic dysfunction, significant mitral stenosis with a mean gradient of 8 mmHg and mild-to-moderate eccentric regurgitation. Severe tricuspid regurgitation and a high probability of pulmonary hypertension were noted. Transoesophageal echocardiography (TOE) confirmed severe mitral stenosis (mitral valve area, 0.9 cm²; mean gradient, 11.8 mmHg) with mild mitral regurgitation. Four-dimensional TOE imaging showed notable tissue overgrowth (Video 3), consistent with pannus, leading to obstruction. Right ventricular systolic function was severely compromised, while left ventricular systolic function was mildly reduced. Renal function remained stable throughout.",
+    "Treatment",
+    "The cardiothoracic multidisciplinary team (MDT) determined that surgical intervention carried an unacceptably high mortality risk (25%-35%) according to the Society of Thoracic Surgeons (STS) score. As a result, the only viable alternative was a transcatheter mitral valve-in-ring (MViR) procedure. The patient was informed of the associated risks and benefits and provided informed consent. A pre-procedural CT scan was performed to guide vascular access and valve sizing.",
+    "Under general anaesthesia and with transoesophageal echocardiography guidance, a trans-septal MViR procedure was performed via the right femoral vein. A 29 mm Sapien 3 valve (Edwards Lifesciences, Irvine, CA) was successfully implanted into the existing 38 mm Physio II ring. The procedure was complicated by ventricular fibrillation during valve deployment; however, spontaneous circulation was restored with brief cardiopulmonary resuscitation and defibrillation. Post-procedure echocardiography confirmed the resolution of mitral stenosis, only mild residual mitral regurgitation and a well-seated valve. The patient required a short period of postoperative intensive care monitoring before step-down to the cardiology ward in stable condition.",
+    "Outcome and follow-up",
+    "At the four-month follow-up, the patient reported significant improvement in symptoms and quality of life (QOL), classified as NYHA class I/II. Transthoracic echocardiography (TTE, Video 4) showed a non-dilated left ventricle (ejection fraction {EF}: 40%), mild mitral regurgitation, a mean gradient of 4 mmHg and moderate (previously severe) tricuspid regurgitation. At the 12-month follow-up, he continued to report good QOL with no hospitalisations for heart failure."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RheumaticMitralValveDisease"
+    ],
+    "icd10": [
+      "I05"
+    ],
+    "stated": "mitral stenosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

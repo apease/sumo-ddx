@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6075480",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6075480/",
+    "title": "Stump Appendicitis.",
+    "authors": [
+      "Essenmacher AC",
+      "Nash E",
+      "Walker SK",
+      "Pitcher GJ",
+      "Buresh CT",
+      "Sato TS"
+    ],
+    "journal": "Clinical practice and cases in emergency medicine",
+    "year": 2018,
+    "doi": "10.5811/cpcem.2018.3.37730",
+    "pmid": "30083635",
+    "pmcid": "PMC6075480"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Essenmacher AC, Nash E, Walker SK et al. Stump Appendicitis. Clinical practice and cases in emergency medicine. 2018. doi:10.5811/cpcem.2018.3.37730. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 11-year-old male presented to the emergency department (ED) with abdominal pain of one night duration causing difficulty with sleeping and ambulation. Of note, the patient denied loss of appetite, vomiting, and fever."
+  ],
+  "reveal": [
+    "Past surgical history was significant for appendectomy 19 months prior after presenting with similar symptoms and being diagnosed with appendicitis sonographically. There were no reported operative or postoperative complications.",
+    "Upon presentation the patient had not had a bowel movement in several days, and the initial leading differential diagnosis was constipation. Physical examination was significant for fever and localized peritonitis. Pertinent laboratory investigations at current presentation included leukocytosis of 13,300 per cubic millimeter (reference range 4,500–13,000), neutrophilia of 9,870 per cubic millimeter (reference range 1,700–7,500), and an elevated C-reactive peptide to 1.4 milligrams per deciliter (reference range <0.5). After antipyretics, repeat assessment showed a reduction in fever; however, the patient still had severe abdominal pain. A point-of-care ultrasound showed a normal-appearing gallbladder and no dilation of the common bile duct but demonstrated an aperistaltic mass in the right lower quadrant (RLQ).",
+    "After consulting with the pediatric surgery team, contrast-enhanced computed tomography of the abdomen and pelvis was performed and demonstrated surgical changes of appendectomy with staple lines at the blind end of the appendiceal stump. A high-density appendicolith was obstructing the base of the appendiceal stump, which was surrounded by mesenteric fat stranding (Image 1). Thickening of the appendiceal wall and the peritoneal reflection of the RLQ were additional findings consistent with acute appendicitis. There was no pneumoperitoneum. The patient was admitted and taken for laparoscopic surgery the next day. Surgical exploration revealed an inflamed appendiceal stump with pus in the right paracolic gutter. The appendiceal wall was very friable, and the stump required piecemeal removal during which time two appendicoliths were discovered in the lumen. The base was stapled flush with the cecum ensuring that no residual appendicoliths were present. The patient was discharged on postoperative day 3 and reported good recovery at follow-up appointments.",
+    "Pathology confirmed that the stump was necrotic, in two 2 cm long portions, with one portion containing a large appendicolith.",
+    "An 11-year-old female patient with a past medical history significant for appendicitis treated with laparoscopic appendectomy two months prior presented to a local ED with a one-day history of epigastric and right-sided abdominal pain, poor oral intake, and emesis. Prior to transfer to the university hospital, contrast-enhanced computed tomography of the abdomen and pelvis demonstrated a fluid collection in the right pericolic gutter at the site of surgical changes of appendectomy. The collection contained small stones (Image 2) and small foci of extraluminal air. There was also a small amount of frank pneumoperitoneum consistent with rupture of the appendiceal stump or dehiscence of the sutures.",
+    "Upon transfer, the patient was febrile and tachycardic. She was taken for laparoscopic appendectomy during which an inflamed, approximately 5 cm-long stump was encountered with an obvious appendicolith at its base adjacent to the cecum. The site of perforation was not readily evident, but there was evidence of recent peritoneal spillage and contamination. The previous staple line was readily apparent at the end of the stump. The appendectomy was completed by passing a stapling device proximal to the appendicolith and resecting the stump.",
+    "Pathology confirmed an inflamed, 5 cm appendix containing two large fecoliths. After gradual clinical improvement, she was discharged on postoperative day 4. Residual postoperative pain was well controlled with acetaminophen."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Appendicitis"
+    ],
+    "icd10": [
+      "K35",
+      "K36",
+      "K37"
+    ],
+    "stated": "appendicitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-9",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 9",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 50-year-old male patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: haunting. Characterize your pain: sensitive. Characterize your pain: burning. Characterize your pain: sickening. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? hypochondrium(R). Do you feel pain somewhere? hypochondrium(L). Do you feel pain somewhere? belly. Do you feel pain somewhere? epigastric. Does the pain radiate to another location? upper chest. Do you drink alcohol excessively or do you have an addiction to alcohol? Do you smoke cigarettes? Do you have a hiatal hernia? Do you have asthma or have you ever had to use a bronchodilator in the past? Have you recently had stools that were black (like coal)? Do you have a burning sensation that starts in your stomach then goes up into your throat, and can be associated with a bitter taste in your mouth? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Do you have symptoms that get worse after eating? Are your symptoms worse when lying down and alleviated while sitting up?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "GastroesophagealRefluxDisease"
+    ],
+    "icd10": [
+      "K21"
+    ],
+    "stated": "GERD",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['GERD', 0.19295990185436054], ['Bronchitis', 0.15265157231598356], ['Pericarditis', 0.13314773370230099], ['Spontaneous rib fracture', 0.10157147150232512], ['Unstable angina', 0.10147987407471523], ['Anemia', 0.07324048493343574], ['Possible NSTEMI / STEMI', 0.07023083501924977], ['Tuberculosis', 0.06232180094615439], ['Stable angina', 0.05650639183764853], ['Pancreatic neoplasm', 0.05588993381"
+  ]
+}

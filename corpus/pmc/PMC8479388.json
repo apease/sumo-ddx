@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8479388",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8479388/",
+    "title": "Pan-urethral stricture with epidermolysis bullosa (EB): A case report.",
+    "authors": [
+      "Sharifian R",
+      "Abouei S",
+      "Moftakhari Hajimirzaei S",
+      "Hosseini J",
+      "Mirjalili AM"
+    ],
+    "journal": "Urology case reports",
+    "year": 2021,
+    "doi": "10.1016/j.eucr.2021.101855",
+    "pmid": "34621622",
+    "pmcid": "PMC8479388"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Sharifian R, Abouei S, Moftakhari Hajimirzaei S et al. Pan-urethral stricture with epidermolysis bullosa (EB): A case report. Urology case reports. 2021. doi:10.1016/j.eucr.2021.101855. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 32-year old man was born without prenatal complications. The first episode of skin lesions has appeared since he was six-month-old and the diagnosis of EB was achieved. His mild obstructive urinary symptoms have begun twelve years ago and he has gone several cystoscopy and urethral dilation. Five years ago, the patient visited our clinic while the symptoms got worse requiring cystostomy. Another cystoscopy dilation was done initiating by 8 French to 16 French and the stricture involving from meatus till prostatic urethra was noticed. He was doing clean intermittent catheterization (CIC) every day. Physical examination revealed several bullous lesions on different parts of his body and a chronic scar on the head (left parietal side) (Fig. 1). Despite of recommendation of further investigation of it, he had sufficed with home remedies and ultimately it was diagnosed as squamous cell carcinoma. Lesion resection in conjunction with radical axillary lymphadenectomy was done for him. Laboratory data was normal."
+  ],
+  "reveal": [
+    "Retrograde urography (RUG) revealed several strictures in bulbar, membranous and penile urethra secondary to urethritis or post-traumatic urethral stricture (Fig. 2). Finally, it should be mentioned that his brother had also referred with EB & urogenital complications (meatal stenosis, urinary tract infection and ureteral stenosis) that underwent marsupialization (opening meatal orifice in penoscrotal region)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "UrethralStricture"
+    ],
+    "icd10": [
+      "N35"
+    ],
+    "stated": "urethral stricture",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

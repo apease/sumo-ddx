@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-277",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 277",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 71-year-old female patient.",
+    "Do you have swollen or painful lymph nodes? Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: burning. Do you feel pain somewhere? finger (little finger)(L). Do you feel pain somewhere? finger (index)(R). Do you feel pain somewhere? finger (middle)(R). Do you feel pain somewhere? finger (middle)(L). Do you feel pain somewhere? shoulder(R). Does the pain radiate to another location? nowhere. Are you significantly overweight compared to people of the same height as you? Do your lesions peel off? N. Where is the affected region located? nowhere. Is the lesion (or are the lesions) larger than 1cm? N. Have you had any vaginal discharge? Do you work in agriculture? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Sarcoidosis"
+    ],
+    "icd10": [
+      "D86"
+    ],
+    "stated": "Sarcoidosis",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Sarcoidosis', 0.430253710176711], ['Possible NSTEMI / STEMI', 0.3112357008903019], ['Unstable angina', 0.15173390954409213], ['Stable angina', 0.1067766793888948]]"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-45",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 45",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 31-year-old male patient.",
+    "Do you have an active cancer? Have you been coughing up blood? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: sharp. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? scapula(R). Do you feel pain somewhere? scapula(L). Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? side of the chest(R). Does the pain radiate to another location? side of the chest(L). Does the pain radiate to another location? scapula(R). Does the pain radiate to another location? posterior chest wall(R). Does the pain radiate to another location? posterior chest wall(L). Are you experiencing shortness of breath or difficulty breathing in a significant way? Have you ever had deep vein thrombosis (DVT)? Have you been unable to move or get up for more than 3 consecutive days within the last 4 weeks? Where is the swelling located? nowhere. Did you lose consciousness? Have you had surgery within the last month? Have you traveled out of the country in the last 4 weeks? N. Do you have pain that is increased when you breathe in deeply?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PulmonaryEmbolism"
+    ],
+    "icd10": [
+      "I26"
+    ],
+    "stated": "Pulmonary embolism",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pulmonary embolism', 0.12119456135265556], ['Spontaneous pneumothorax', 0.09719323495271803], ['Possible NSTEMI / STEMI', 0.09069578186291158], ['Panic attack', 0.0893035351880151], ['Unstable angina', 0.07970425705265569], ['Acute pulmonary edema', 0.07172266498212888], ['Myocarditis', 0.06994189568256992], ['Stable angina', 0.06477357306184564], ['Guillain-Barr\u00e9 syndrome', 0.0628343857528713]"
+  ]
+}

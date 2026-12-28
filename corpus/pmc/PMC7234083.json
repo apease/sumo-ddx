@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7234083",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7234083/",
+    "title": "Postcolonoscopy Appendicitis: A Delayed Complication.",
+    "authors": [
+      "Al Hillan A",
+      "Mohamed M",
+      "Chien D",
+      "Alshami A",
+      "Arif F"
+    ],
+    "journal": "Cureus",
+    "year": 2020,
+    "doi": "10.7759/cureus.7716",
+    "pmid": "32431994",
+    "pmcid": "PMC7234083"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Al Hillan A, Mohamed M, Chien D et al. Postcolonoscopy Appendicitis: A Delayed Complication. Cureus. 2020. doi:10.7759/cureus.7716. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 33-year-old man with a past medical history of ulcerative colitis underwent a routine colonoscopy where a benign polyp was found and removed with no complications. Approximately 15 days after the colonoscopy, the patient presented with lower mid-abdominal pain that radiated to the right lower quadrant. He described the pain as feeling like he needed to pass gas. Four days later, he arrived in the emergency room due to worsening pain. His vitals on admission showed a temperature of 98.8°F, a blood pressure of 129/66 mmHg, a heart rate of 80 beats/minute, and a respiratory rate of 18 cycles/minute. The white blood cell count was 11,100 cells/mm3; inflammatory markers including C-reactive protein and erythrocyte sedimentation rate were both unremarkable (Table 1)",
+    "Physical exam showed tenderness of the right lower quadrant without guarding."
+  ],
+  "reveal": [
+    "Axial computed tomography of the abdomen and pelvis with contrast showed dilated appendix measuring 21 mm with periappendiceal stranding consistent with acute appendicitis. The base of the appendix showed appendicolith, which is a calcified deposit within the appendix, 11 mm in diameter. There were no coexisting findings of colitis suggesting a flare-up (Figure 1)",
+    "There was no evidence of an abscess. The patient underwent a laparoscopic appendectomy, which was converted to an open appendectomy due to significant adherence of the appendix to the retroperitoneum. Surgery was successful after the open appendectomy, and the patient is currently recovering well."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Appendicitis"
+    ],
+    "icd10": [
+      "K35",
+      "K36",
+      "K37"
+    ],
+    "stated": "appendicitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

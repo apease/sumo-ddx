@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-299",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 299",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 55-year-old male patient.",
+    "Have you started or taken any antipsychotic medication within the last 7 days? Are you experiencing shortness of breath or difficulty breathing in a significant way? Have you ever felt like you were suffocating for a very short time associated with inability to breathe or speak? Have you been treated in hospital recently for nausea, agitation, intoxication or aggressive behavior and received medication via an intravenous or intramuscular route? Do you have a hard time opening/raising one or both eyelids? Are you unable to control the direction of your eyes? Do you have annoying muscle spasms in your face, neck or any other part of your body? Have you traveled out of the country in the last 4 weeks? N. Do you suddenly have difficulty or an inability to open your mouth or have jaw pain when opening it?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Dystonia"
+    ],
+    "icd10": [
+      "G2402"
+    ],
+    "stated": "Acute dystonic reactions",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Acute dystonic reactions', 0.1602509296547513], ['Myasthenia gravis', 0.12825194210388244], ['Pulmonary embolism', 0.1020822908339624], ['Acute pulmonary edema', 0.09562090340201085], ['Guillain-Barr\u00e9 syndrome', 0.08740307558598934], ['Atrial fibrillation', 0.08348574247157968], ['Myocarditis', 0.08244797619472219], ['Anemia', 0.06155015310365207], ['Anaphylaxis', 0.06155015310365207], ['Scombr"
+  ]
+}

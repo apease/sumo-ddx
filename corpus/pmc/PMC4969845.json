@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4969845",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4969845/",
+    "title": "Herpetic tracheitis in association with rituximab therapy.",
+    "authors": [
+      "Thong L",
+      "Plant BJ",
+      "McCarthy J",
+      "Murphy DM"
+    ],
+    "journal": "Respirology case reports",
+    "year": 2016,
+    "doi": "10.1002/rcr2.158",
+    "pmid": "27512561",
+    "pmcid": "PMC4969845"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Thong L, Plant BJ, McCarthy J et al. Herpetic tracheitis in association with rituximab therapy. Respirology case reports. 2016. doi:10.1002/rcr2.158. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 58‐year old lady was under respiratory follow‐up at our institution for bronchiectasis, which had developed secondary to hypogammaglobulinaemia. At one of her routine outpatient visits, she complained of a one‐week history of hoarseness and general malaise. She had a single episode of haemoptysis. Furthermore, she reported an increased exacerbation frequency in the preceding months. She had received rituximab therapy 1 week prior to her clinic review. She had started on maintenance rituximab therapy approximately 6 months prior to that, and received at total of 3 cycles of same.",
+    "Other than her bronchiectasis and follicular lymphoma, her past medical history was notable for cryoglobulinaemia, previous breast cancer, and chronic kidney disease.",
+    "Her other regular medications included azithromycin, tiotropium inhaler, montelukast, salmeterol/fluticasone inhaler, pravastatin, and nitrofurantoin.",
+    "At clinical presentation, the physical examination demonstrated oxygen saturations of 93% on room air, a pulse rate of 90 beats per minute, and a blood pressure of 120/80 mmHg. Apart from mild expiratory wheeze and scattered inspiratory crackles on the auscultation of her lung fields, the physical examination was unremarkable.",
+    "Initial haematological investigations revealed lymphopenia (0.38 × 109/L), raised C‐reactive protein (126 mg/L), and lactate dehydrogenase (989 U/L). The computed tomography of the thorax performed was notable for two left upper lobe nodules, one measuring 15 mm with central cavitation, and the second measuring 8 mm with a surrounding ground glass halo.",
+    "Intravenous piperacillin/tazobactam was empirically commenced prior to a bronchoscopy. The bronchoscopy revealed the presence of vesicular tracheal lesions (see Fig. 1)."
+  ],
+  "reveal": [
+    "Endobronchial brushings confirmed a diagnosis of herpetic tracheitis (see Fig. 2). She was commenced on intravenous valacyclovir. Piperacillin/tazobactam was continued, and an antifungal agent, intravenous caspofungin, was added to her therapeutic regimen‐pending cultures. Bronchoalveolar lavage subsequently grew Pseudomonas aeruginosa. She completed a 2‐week course of intravenous antimicrobial therapy. A repeat bronchoscopy‐performed post‐treatment revealed a complete resolution of her tracheal lesions. She was discharged well on long term prophylactic antiviral therapy thereafter, and remained on rituximab therapy."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Tracheitis"
+    ],
+    "icd10": [
+      "J04"
+    ],
+    "stated": "tracheitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

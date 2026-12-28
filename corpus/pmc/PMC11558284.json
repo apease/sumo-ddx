@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11558284",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11558284/",
+    "title": "Radiolunate Fusion After Pyogenic Arthritis Caused by Pinning for Scapholunate Dissociation.",
+    "authors": [
+      "Ogawa T",
+      "Iwabuchi S",
+      "Yoshii Y"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.71417",
+    "pmid": "39539859",
+    "pmcid": "PMC11558284"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Ogawa T, Iwabuchi S, Yoshii Y. Radiolunate Fusion After Pyogenic Arthritis Caused by Pinning for Scapholunate Dissociation. Cureus. 2024. doi:10.7759/cureus.71417. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 26-year-old female dietitian sustained a compressive injury to her right hand, caught between a catering truck and a wall. Clinical examination revealed marked tenderness in the SL region, and radiographic imaging in the ulnar flexion position showed an increased SL interval (Figures 1a-1c).",
+    "The patient was diagnosed with SL dissociation, classified as Garcia-Elias stage 2, and subsequently underwent surgery . Under general anesthesia, arthroscopic evaluation of SL instability was performed using the Geissler classification , revealing grade 3 instability at the SL joint and grade 1 instability at the lunotriquetral joint (Figures 2a, 2b).",
+    "Stabilization of the SL joint was achieved using two 1.5-mm Kirschner wires (K-wires) (Figures 3a, 3b), which were placed percutaneously and scheduled for removal after eight weeks.",
+    "Despite the patient reporting persistent postoperative pain, immobilization with a splint was continued. At five weeks postoperatively, the wrists were a little swollen overall; however, there was no redness or heat. Additionally, clear yellow exudate was observed at the K-wire entry site. The patient did not exhibit signs of systemic infection, and no worsening of symptoms occurred after showering, administration of nonsteroidal anti-inflammatory drugs (NSAIDs), or oral antibiotic therapy. The K-wire was removed at seven weeks postoperatively (Figure 4a).",
+    "Three weeks post-removal, the patient experienced an exacerbation of swelling and increased warmth around the wrist (Figures 5a-5c).",
+    "Radiographic evaluation revealed irregularities of the proximal lunate articular surface (Figure 4b). Laboratory investigations showed a white blood cell (WBC) count of 8.5 × 109/L and a CRP level of 2.43 mg/dL. Computed tomography (CT) imaging showed osseous destruction of the lunate and irregularity of the radial lunate fossa (Figures 6a, 6b), whereas magnetic resonance imaging (MRI) revealed bone marrow edema in the lunate and inflammatory changes extending to the palmar aspect of the wrist joint and surrounding flexor tendons (Figures 7a-7c).",
+    "Consequently, a diagnosis of lunate osteomyelitis with progression to pyogenic wrist arthritis was made, necessitating urgent surgical intervention. The patient underwent synovectomy of the inflamed synovial tissue around the flexor tendons via a palmar approach to the wrist joint. Extensive debridement and lavage of the wrist joint were performed (Figure 8a). Additionally, a portion of the infected and compromised palmar joint capsule of the distal radioulnar joint (DRUJ) was excised (Figure 8b), and external fixation was applied for wrist stabilization (Figure 9a). The palmar capsule of the DRUJ was left partially defective, resulting in dorsal dislocation of the ulnar head (Figures 9b, 9c)."
+  ],
+  "reveal": [
+    "Methicillin-sensitive Staphylococcus aureus (MSSA) was detected in the debridement tissues. Therefore, the patient received intravenous cefazolin (CEZ) 4 g/day, targeting MSSA. After three weeks, a second debridement and DRUJ stabilization were performed. The infection resolved, and DRUJ stability was reestablished by suturing the distal radioulnar ligament and joint capsule to the ulnar border of the radius (Figures 10a, 10b).",
+    "Post-treatment laboratory results showed a WBC count of 4.6 × 109/L and a CRP level of 0.11 mg/dL. Two K-wires were temporarily placed between the radius and ulna and removed after five weeks, followed by external fixation for two months. The patient received intravenous CEZ for six weeks, followed by oral cefaclor for one year. Six months postoperatively, there was no recurrence of infection, and DRUJ stability was maintained (Figures 11a-11c).",
+    "However, the patient continued to experience pain and exhibited a significantly restricted range of motion (ROM): 20° dorsiflexion, 10° palmar flexion, 10° external rotation, and 45° internal rotation. Two years post-injury, MRI showed normalization of the marrow signal in the lunate and radius (Figure 12a); however, progressive cartilage degradation of the lunate and radial lunate fossa was noted, with CT imaging indicating a tendency toward lunate-radius fusion (Figures 12b, 12c).",
+    "Three years post-injury, complete fusion of the radius and lunate was observed (Figures 13a, 13b).",
+    "At five years, there was no recurrence of infection, and the patient resumed her professional duties as a dietitian, with a grip strength of 20 kg (77% of normal). Nevertheless, her ROM remained limited to 40° dorsiflexion, 20° palmar flexion, 90° external rotation, and 60° internal rotation of the right wrist (Figures 14a-14d).",
+    "Her Mayo wrist score was 70 points, and her Disability of the Arm, Shoulder, and Hand (DASH) score was 6.25, with noted improvement in her subjective symptoms."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PyogenicArthritis"
+    ],
+    "icd10": [
+      "M00"
+    ],
+    "stated": "staphylococcus aureus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11571608",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11571608/",
+    "title": "Bilateral Bell's Palsy With Herpes Zoster Virus.",
+    "authors": [
+      "Palit P",
+      "Shaik NM",
+      "Daniel B",
+      "Al-Jizani AS",
+      "Achufusi N"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.73878",
+    "pmid": "39559438",
+    "pmcid": "PMC11571608"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Palit P, Shaik NM, Daniel B et al. Bilateral Bell's Palsy With Herpes Zoster Virus. Cureus. 2024. doi:10.7759/cureus.73878. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Medical history and demographics",
+    "A 33-year-old man presented to the emergency department with a two- to three-day history of intermittent bitemporal headaches, difficulty closing his left eye, drooping of the left eyelid, and slurred speech. Five days prior, he had initially presented with a strange sensation on the right side of his face, insomnia, difficulty rinsing his mouth as water trickled out, and an inability to properly close his right eye, along with right auricular and posterior auricular pain. He also reported difficulty chewing, drooling on the right side, numbness and tingling on the right side of his face, a change in taste, and difficulty with articulation over the past five days. He exhibited symptoms of right-sided facial muscle weakness, including drooping of the right side of the mouth, loss of the nasolabial fold, and an inability to close his right eye. He was able to swallow and denied any dysphagia. Blood tests were unremarkable, and vital signs were normal."
+  ],
+  "reveal": [
+    "A diagnosis of right Bell's palsy was made, and he was discharged with oral acyclovir and prednisolone 60 mg.",
+    "Following reassessment, the patient exhibited bilateral facial droop and lid lag, an inability to blow out his cheeks and show his teeth, an inability to wrinkle his forehead, and an inability to close both eyes. His facial sensation was normal. He had a full range of eye movements, normal visual fields, normal movement of the tongue and palate, and normal power, coordination, and sensations in all limbs. Reflexes were present, and there was no evidence of meningitis or encephalitis. The patient’s bilateral facial nerve palsy had started on the right side and then developed on the left. He also had a widespread rash with vesicles that were scabbed over, normal vital signs, and no significant past medical history apart from a recent varicella-zoster infection that led to chickenpox (Figure 1). He was not on any medications, worked as a retail supervisor, was a non-smoker and non-alcoholic, and denied any drug use.",
+    "Investigation",
+    "Initial blood tests showed a slightly raised white cell count of 12.6 x 109/L, C-reactive protein levels of 1 mg/L, normal urea and electrolytes, creatinine 82 mmol/L, an estimated glomerular filtration rate of >90 ml/min, and normal liver enzymes. The human immunodeficiency virus screen was negative (Table 1).",
+    "A magnetic resonance imaging scan of the head with contrast performed the following day revealed a prominent ventricular system and cortical sulci, greater than expected for the patient’s age. It did not show cerebral infarction, acoustic nerve tumor, or cerebellar atrophy. A magnetic resonance imaging scan of the brain was normal, thereby ruling out central lesions causing facial palsy (Figure 2). A diagnosis of post-varicella-zoster virus infection bilateral facial palsy was established.",
+    "Treatment",
+    "The patient was discharged with a tapering dose of prednisolone 60 mg once daily, a full one-week course of acyclovir 800 mg five times daily, and carmellose sodium 0.5% eye drops every two hours for eye care.",
+    "Outcome and follow-up",
+    "At a follow-up appointment in the neurology clinic four months later, the patient reported significant improvement in his symptoms over the course of a month. He now experiences minimal residual effects, including very subtle left-sided difficulty in sealing his mouth and a slightly reduced blink on the left with Bell’s phenomenon, neither of which cause him any significant issues."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "FacialNerveDisorder"
+    ],
+    "icd10": [
+      "G51"
+    ],
+    "stated": "bell's palsy",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

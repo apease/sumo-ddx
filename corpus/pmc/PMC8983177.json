@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8983177",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8983177/",
+    "title": "A \"Boil\" Being the Clue to Think beyond Typical Bacterial Pathogens in Community-Acquired Pneumonia.",
+    "authors": [
+      "Auriemma J"
+    ],
+    "journal": "Case reports in pediatrics",
+    "year": 2022,
+    "doi": "10.1155/2022/8984170",
+    "pmid": "35391757",
+    "pmcid": "PMC8983177"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Auriemma J. A \"Boil\" Being the Clue to Think beyond Typical Bacterial Pathogens in Community-Acquired Pneumonia. Case reports in pediatrics. 2022. doi:10.1155/2022/8984170. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 13-year-old young man presents to the emergency department with cough, fever, and chest pain. Four weeks previously, he had an acute onset of nonproductive cough and subjective fever. He was diagnosed clinically with pneumonia and treated as an outpatient. He completed a 7-day course of oral levofloxacin. His cough persisted after treatment, but he was not having any further fevers. Two days ago, he developed new fever and left lateral chest pain.",
+    "He currently reports pain with deep respirations that fails to improve with acetaminophen. His appetite has decreased, and he has lost 10 pounds over the past month.",
+    "He has no long-term medical problems and has had no previous hospitalizations or surgeries. Two months ago, he had a superficial abscess over his left chest wall which was incised and drained by his primary care physician. He took 10 days of clindamycin, and his skin has healed completely since that time. A wound culture from the drained purulence only grew normal skin flora."
+  ],
+  "reveal": [
+    "He denies previous skin and soft tissue infections, and there is no history of methicillin-resistant Staphylococcus aureus (MRSA) among household contacts. He has had no foreign travel or unusual environmental or animal exposures. His review of systems is otherwise negative.",
+    "In the emergency department, he is afebrile with a normal heart rate and blood pressure. He is breathing between 14 and 20 times per minute and has oxygen saturations over 95% on room air.",
+    "On examination, he is nontoxic in appearance. He is breathing comfortably without use of accessory muscles. Lung auscultation reveals greatly diminished breath sounds throughout the left lung with no adventitious sounds. He has egophany when performed over the left lung. His right lung examination is normal. He has no skin lesions, nasal congestion, dental caries or other evidence of poor dental hygiene, or other pertinent findings.",
+    "Labs are significant for a white blood cell count of 16,100/mm3 with a neutrophilic predominance and mild normocytic anemia of 11.6 g/dL. A basic metabolic panel including electrolytes and renal function is unremarkable. C-reactive-protein (CRP) is 73.6 mg/L. A blood culture is obtained which ultimately returned negative.",
+    "His chest radiograph shows a loculated pleural effusion in the left hemithorax concerning for empyema. A chest CT reveals the fluid collection has peripheral rim enhancement with a bi-lobed appearance, with the superior lobe measuring 7 cm in axial dimension and the inferior lobe measuring 8.6 cm. The total length is 12.5 cm in the craniocaudal dimension (Figure 1). There is an associated area of consolidation in the left lower lobe with air bronchograms consistent with pneumonia as well as reactive mediastinal lymphadenopathy.",
+    "He is empirically started on intravenous (IV) vancomycin and ceftriaxone for presumed complicated community-acquired pneumonia. Due to the size of the presumed empyema, he is taken to the operating room for chest tube placement. The empyema is successfully drained with 250 mL of foul smelling pus removed from his left chest and a bacterial culture is obtained. The culture became positive revealing the diagnosis, and his antibiotics are adjusted accordingly."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Furuncle"
+    ],
+    "icd10": [
+      "L02"
+    ],
+    "stated": "staphylococcus aureus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

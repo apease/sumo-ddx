@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5176076",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5176076/",
+    "title": "Severe protein-calorie malnutrition in two brothers due to abuse by starvation.",
+    "authors": [
+      "Barroso MM",
+      "Salvador LM",
+      "Fagundes Neto U"
+    ],
+    "journal": "Revista paulista de pediatria : orgao oficial da Sociedade de Pediatria de Sao Paulo",
+    "year": 2016,
+    "doi": "10.1016/j.rpped.2016.05.001",
+    "pmid": "27452429",
+    "pmcid": "PMC5176076"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Barroso MM, Salvador LM, Fagundes Neto U. Severe protein-calorie malnutrition in two brothers due to abuse by starvation. Revista paulista de pediatria : orgao oficial da Sociedade de Pediatria de Sao Paulo. 2016. doi:10.1016/j.rpped.2016.05.001. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "The two patients were simultaneously referred from the Hospital Municipal de Diadema (HMD), where they were admitted to the Pediatric Gastroenterology Clinic of Escola Paulista de Medicina for diagnostic investigation of the severe protein-calorie malnutrition causes.",
+    "The mother reported that her younger son, 4 years and 8 months, was feeling fine at home, when suddenly he went into “respiratory arrest” (sic); so she called the Mobile Emergency Service (SAMU) and there was need for resuscitation maneuvers (sic). After that, the patient was taken to HMD, where it was decided to admit him, together with his older brother, due to a picture of severe malnutrition.",
+    "Since then, children started being followed at our outpatient clinic every 15 days for diagnostic investigation and clinical follow-up.",
+    "Male patient, aged 6 years and 11 months, with good weight/height gain up to approximately 2 years old. After that time, there was an evident weight gain deceleration, which apparently occurred without any definite cause. It was also observed that between 2 and 4 years of age there was no record of weight and height, because the patient stopped attending the Basic Health Unit (BHU).",
+    "After 4 years of age, these measures were again recorded in the vaccination card, which showed evident weight and growth impairment.",
+    "According to the mother's report, the patient had an adequate diet (evaluated by a nutrition team). She denied the occurrence of diarrhea, constipation, abdominal pain and/or distension or any other gastrointestinal symptoms.",
+    "Regarding the family history, the patient has a brother aged 4 years and 8 months with a similar picture. The father is healthy and the mother was followed at the Psychiatry Service, used medications, but had no definitive diagnosis. At the first visit, the mother said her name was Maria das Graças; however, in subsequent consultations, we realized that their children called her Ana Paula. The mother was investigated on suspicion of mistreatment and accompanied the children during hospitalization at HMD.",
+    "The family lived in a house with basic sanitation, with running water and sewage systems. Family income varied from 1 to 5 minimum wages.",
+    "On physical examination, the patient showed a regular general status, extremely emaciated, pale (+/4+), apathetic, with scarce subcutaneous tissue, muscle atrophy of the gluteal region and abdominal distension. Weight=8.5kg (W/A Z-score=−6.56) and height=87cm (height/age Z-score=−6.21).",
+    "The patient had the following laboratory tests: hemoglobin 9.4g/dL; hematocrit 28.9%; leukocytes 2680; platelets 148,000; serum glutamic oxaloacetic transaminase (SGOT) 1.191U/L; serum glutamic pyruvic transaminase (SGPT) 1.043U/L. These changes were attributed to a picture of severe protein-calorie malnutrition.",
+    "At the first consultation, the diagnosis of severe protein-calorie malnutrition was characterized and the patient started being investigated for the following causes: celiac disease, cystic fibrosis of the pancreas and environmental enteropathy, among others.",
+    "The following laboratory tests were requested: anti-transglutaminase antibody, sweat test (sodium and chloride in sweat) and upper endoscopy with duodenal biopsy. Laboratory tests were negative for the suspected diagnoses and duodenal biopsy disclosed fingerlike villi and celiac disease was ruled out (Fig. 1).",
+    "The patient was hospitalized for two months at HMD and during the hospitalization period, he received a high-calorie and high-protein diet. The patient showed excellent nutritional recovery (Fig. 2) and considerable improvement in mood and physical activity, with the disappearance of the initial apathy (Fig. 3)."
+  ],
+  "reveal": [
+    "The excellent clinical outcome triggered exclusively by a high-calorie and high-protein diet reinforced the diagnostic suspicion of mistreatment, with subsequent progression to severe protein-calorie malnutrition by starvation. The child was legally removed from their parents and is, together with his brother, in a shelter.",
+    "Male patient, aged 4 years and 8 months, born and residing in the municipality of Diadema, was referred to our service from HMD, where he was hospitalized.",
+    "The mother reported that the BHU pediatrician started to realize that the patient did not gain weight after 3 years of age. She denied abdominal distension and diarrhea. She reported that the patient ate adequately and, according to the nutrition team assessment, it was not possible to identify any protein-calorie restriction in relation to age.",
+    "On physical examination, the child showed regular general status, was very emaciated, weight=7.585kg (weight/age Z-score=−5.73) and height=80cm (height/age Z-score=−6.35).",
+    "At the first consultation, the diagnosis of severe protein-calorie malnutrition was made and the patient started to be investigated for the same causes of malabsorptive diseases that his brother was undergoing, with negative test results. The duodenal biopsy disclosed fingerlike villi and celiac disease was ruled out (Fig. 4).",
+    "The patient remained hospitalized for two months at HMD with his brother, receiving a high calorie and high-protein diet, showing excellent nutritional recovery (Figs. 5 and 6), which reinforced the diagnostic suspicion of abuse.",
+    "During one of the visits to our clinic, when the children were already living in the shelter, we asked the social worker about the fact that her mother sometimes said her name was Maria das Graças and, sometimes, Ana Paula. The social worker informed us that up until the older brother was aged 2 and a half years, the children and their parents lived near the rest of the relatives; however, they moved to an unknown destination and lost contact with the family. In this new home, the patient's mother told the neighbors her name was Ana Paula.",
+    "Regarding the children's father, he said that he worked all day and did not realize that the mother did not feed children adequately. He was considered an accomplice and the children were kept away from him."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "NutritionalMarasmus"
+    ],
+    "icd10": [
+      "E41"
+    ],
+    "stated": "starvation",
+    "mesh_major": [
+      "Child Abuse",
+      "Protein-Energy Malnutrition",
+      "Starvation"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

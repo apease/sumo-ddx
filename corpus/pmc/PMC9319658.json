@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9319658",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9319658/",
+    "title": "Darier Disease with Psoriasis.",
+    "authors": [
+      "Kang SY",
+      "Lee SY",
+      "Park JS",
+      "Kim JC",
+      "Chung BY",
+      "Park CW",
+      "Kim HO"
+    ],
+    "journal": "Medicina (Kaunas, Lithuania)",
+    "year": 2022,
+    "doi": "10.3390/medicina58070902",
+    "pmid": "35888621",
+    "pmcid": "PMC9319658"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kang SY, Lee SY, Park JS et al. Darier Disease with Psoriasis. Medicina (Kaunas, Lithuania). 2022. doi:10.3390/medicina58070902. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 48-year-old male patient presented skin lesions with pruritus on the trunk and both upper and lower extremities. He first noticed the lesion 15 years before. The patient was treated for a long time at a local clinic for seborrheic dermatitis with little improvement. The patient’s family did not have any malignancies or other specific disease history. On physical and clinical examination, there were multiple erythematous papules with crust on the trunk. In addition, both upper and lower extremities exhibited red-brown colored keratotic plaque (Figure 1A). The patient gave us written consent to publish all photographic materials."
+  ],
+  "reveal": [
+    "Atopic dermatitis, nummular eczema, and psoriasis were clinically suspected, and a punch biopsy was performed on a skin lesion on the left upper arm. In the histopathologic examination, hyperkeratosis, acanthosis, and rete ridge elongation were present in the epidermis (H&E Scout view, Figure 1B). Psoriasiform hyperplasia, vasodilatation of the papillary dermis, and lymphocyte infiltration were observed in the dermis (H&E 100×, Figure 1C). In the epidermis at high magnification (H&E 400×, Figure 1D), Munro’s micro abscess with neutrophil dominance and parakeratosis was observed in the stratum corneum.",
+    "The suspected histopathological diagnosis was psoriasis vulgaris. The patient started treatment with cyclosporine (150 mg/day) and narrow-band ultraviolet B every week for three months. After that, the patient’s skin lesions and pruritus were significantly improved and the patient himself discontinued visiting as an outpatient for treatment. Four months after discontinuation of treatment, he visited as an outpatient due to aggravation of the prior skin lesions and resumed treatment with cyclosporine (100 mg/day). Despite continuous treatment, the hand area deteriorated (Figure 2A) and additional treatment with alitretinoin (30 mg/day) and excimer laser was performed. After 8 months of treatment, partial skin lesions improved, and after ixekizumab was administered to the patient for psoriasis, skin lesions of both upper and lower extremities and pruritus were significantly improved (Figure 2B). While continuing the ixekizumab treatment for 18 months, the patient showed sudden worsening of the skin lesions on the scalp, abdomen, and fingernails (V-shaped nicks) with pruritus (Figure 2C).",
+    "The treatment was changed to guselkumab, after which he improved for 4 months; however, the condition of the skin lesions waxed and waned repeatedly. A punch biopsy was performed on the abdominal lesion. Focal acantholysis was present in the suprabasal layer of the epidermal erosion area (Figure 3A). Dyskeratosis and corps ronds, pyknotic nuclei, and a clear perinuclear halo (Figure 3B) were observed in the epidermis. Corps grain compressed cells with elongated nuclei were seen in the stratum corneum and granular layer (Figure 3C).",
+    "The final diagnosis of the abdominal lesion was Darier disease, and the patient was then treated using alitretinoin (30 mg/day) while maintaining the use of guselkumab for psoriasis. The patient has been followed up and is now an outpatient with complete remission of psoriasis on the upper and lower extremities without recurrence. However, skin lesions on the scalp and abdomen with pruritus continued to wax and wane repeatedly. The patient recently presented partial remission with the addition of isotretinoin for the treatment of Darier disease and receives ongoing outpatient treatment."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Psoriasis"
+    ],
+    "icd10": [
+      "L40"
+    ],
+    "stated": "psoriasis",
+    "mesh_major": [
+      "Darier Disease",
+      "Psoriasis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

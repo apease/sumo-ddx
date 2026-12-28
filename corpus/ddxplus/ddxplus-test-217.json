@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-217",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 217",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 27-year-old female patient.",
+    "Do you feel anxious? Do you regularly drink coffee or tea? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: haunting. Characterize your pain: burning. Do you feel pain somewhere? temple(R). Does the pain radiate to another location? nowhere. Do you consume energy drinks regularly? Do you feel slightly dizzy or lightheaded? Do you feel lightheaded and dizzy or do you feel like you are about to faint? Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ParoxysmalTachycardia"
+    ],
+    "icd10": [
+      "I471"
+    ],
+    "stated": "PSVT",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['PSVT', 0.22115816674526986], ['Atrial fibrillation', 0.1698272107892243], ['Anemia', 0.1574460802974837], ['Panic attack', 0.13945302146949543], ['Cluster headache', 0.11435628282457817], ['Anaphylaxis', 0.11061490935033484], ['Scombroid food poisoning', 0.06937584397683354], ['Chagas', 0.01776848454678026]]"
+  ]
+}

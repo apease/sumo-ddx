@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-562",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 562",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 1-year-old female patient.",
+    "Have you been coughing up blood? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sharp. Do you feel pain somewhere? side of the chest(R). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a cough that produces colored or more abundant sputum than usual? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you smoke cigarettes? Do you have a fever (either felt or measured with a thermometer)? Have you had chills or shivers? Do you have Parkinson\u2019s disease? Have you ever had a stroke? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? pink. Do your lesions peel off? Y. Where is the affected region located? back of the neck. Where is the affected region located? cervical spine. Is the lesion (or are the lesions) larger than 1cm? N. Do you have diffuse (widespread) muscle pain? Have you had surgery within the last month? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight? Are your symptoms more prominent at night? Do you have pain that is increased when you breathe in deeply?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pneumonia"
+    ],
+    "icd10": [
+      "J17",
+      "J18"
+    ],
+    "stated": "Pneumonia",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pneumonia', 0.11507734315059055], ['Bronchitis', 0.10333595653256793], ['Pulmonary embolism', 0.09410868443962091], ['Tuberculosis', 0.09394231810098987], ['Influenza', 0.08504267311860071], ['Croup', 0.07011702339239746], ['HIV (initial infection)', 0.06495908434631849], ['Acute otitis media', 0.05901968949569067], ['Myocarditis', 0.05587711258171757], ['Bronchospasm / acute asthma exacerbatio"
+  ]
+}

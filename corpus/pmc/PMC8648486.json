@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8648486",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8648486/",
+    "title": "Coronavirus Disease 2019 Presenting as Conjunctivitis.",
+    "authors": [
+      "Ying NY",
+      "Idris NS",
+      "Muhamad R",
+      "Ahmad I"
+    ],
+    "journal": "Korean journal of family medicine",
+    "year": 2021,
+    "doi": "10.4082/kjfm.20.0090",
+    "pmid": "32475104",
+    "pmcid": "PMC8648486"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Ying NY, Idris NS, Muhamad R et al. Coronavirus Disease 2019 Presenting as Conjunctivitis. Korean journal of family medicine. 2021. doi:10.4082/kjfm.20.0090. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 54-year-old Malay woman presented to the primary care clinic on March 31, 2020, with bilateral redness of her eyes lasting for 2 days. The redness started initially over her left eye for 1 day (Figure 1) and then spread to her right eye on the next day. These symptoms were associated with watery eyes and mild swelling over both eyelids. She denied any purulent eye discharge, eye pain, or blurring of vision. She also had no fever or any respiratory symptoms such as cough, sore throat, runny nose, or shortness of breath."
+  ],
+  "reveal": [
+    "She denied a history of recent contact with any conjunctivitis patient, allergies, or possible COVID-19 risk. Her history of travel to Egypt from March 10–20, 2020, was not disclosed, as Egypt was not one of the countries listed in the checklist of COVID-19-affected countries at that time.",
+    "On examination, she was alert and conscious. Her conjunctivae were hyperemic bilaterally and there was mild swelling over her eyelids. Otherwise, her corneas were clear and her pupils were bilaterally reactive. Her vital signs were stable and she was afebrile. The patient was advised to perform cold compression and was prescribed artificial eye drops. Her eye symptoms gradually improved after 2 days.",
+    "The patient was then called by health authorities for COVID-19 testing together with her husband on April 8, 2020, after her husband developed acute respiratory symptoms starting on day 13 after travel. After 3 days, the results of her oropharyngeal and nasopharyngeal swab tests of SARS-CoV-2 by qualitative real-time reverse-transcriptase-polymerase-chain-reaction (RT-PCR) assay were positive, while those of her husband were negative. She denied any respiratory symptoms or fever during this period. She was then admitted to a COVID-19-treating hospital for further management. Subsequently, five of our managing staff who had had close contact with the patient during her visit to Hospital Universiti Sains Malaysia Outpatient Clinic were subjected to COVID-19 tests as an extra precaution even though they wore complete personal protective equipment including face shields, surgical masks, and aprons during that consultation. Their results were all negative.",
+    "In summary, our patient presented with conjunctivitis lasting for 4 days that had started on day 11 after returning from travel abroad. She was incidentally found to be positive for COVID-19 because her husband presented with acute respiratory infection with travel history. None of the managing team members were infected despite having direct contact with her due to adequate safety practices.",
+    "Informed consent was obtained from the patient for publication of this case report and accompanying images."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Conjunctivitis"
+    ],
+    "icd10": [
+      "H10"
+    ],
+    "stated": "conjunctivitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

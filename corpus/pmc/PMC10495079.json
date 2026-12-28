@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10495079",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10495079/",
+    "title": "Polymyositis: A Case Report.",
+    "authors": [
+      "Rios-Gomez M",
+      "Villanueva-Salinas A",
+      "Arias-Martinez S",
+      "Pimentel-Esparza JA",
+      "Aguirre-Sanchez A",
+      "Delgado-Villafaña J",
+      "Perez-Santana ME",
+      "Montes-Ramirez JE"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.43337",
+    "pmid": "37700938",
+    "pmcid": "PMC10495079"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Rios-Gomez M, Villanueva-Salinas A, Arias-Martinez S et al. Polymyositis: A Case Report. Cureus. 2023. doi:10.7759/cureus.43337. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 61-year-old male patient arrived at the Emergency Room due to a three-week history of progressive generalized weakness and dysphagia of solids. The patient’s weakness predominantly affected the proximal upper limbs symmetrically. The patient had a medical history of type 2 diabetes mellitus treated with 12 units of insulin glargine once daily, diabetic neuropathy treated with gabapentin 300 milligrams once daily, hypertension treated with metoprolol 100 milligrams once daily and nifedipine 30 milligrams twice daily, and end-stage kidney disease on peritoneal dialysis.",
+    "Physical examination revealed proximal upper limb weakness, a Medical Research Council Scale (MRC) global strength of 21, diffuse decreased deep tendon reflexes (1+), and normal muscle tone and sensation. The patient was admitted to the hospital for an adequate diagnostic approach.",
+    "The laboratory tests showed leukocytosis of 16.89 10^3/uL (4.6 - 10.4 10^3/uL), but no apparent source of infection could be found (negative cultures). The patient's leukocytosis continued during the hospitalization. To rule out a leukemoid reaction, tumor markers were requested, of which carcinoembryonic antigen 10.2 ng/ml (0-3 ng/ml) and CA-19.9 (142.5 U/ml) (0-35 U/ml) were found to be elevated. A contrasted tomography scan was performed, which didn't show any significant findings. Bone marrow aspirations were taken, and no abnormalities could be found. Other relevant test results were an elevated aspartate transaminase of 208 U/L (10-40 U/L), alanine transaminase of 93 U/L (10-40 U/L), and creatine phosphokinase (CK) of 1521 U/L (26-308 U/L). Due to the cholestatic pattern (R Factor 0.2) found in the liver tests, a liver and bile duct ultrasound was performed; however, no abnormalities were found. Viral panels, including Hepatitis B Virus, Hepatitis C Virus, Human Immunodeficiency Viruses 1 and 2, Cytomegalovirus, and Epstein-Barr Virus, were non-reactive. The laboratory studies during hospitalization can be seen in Tables 1-3 and Figure 1.",
+    "Three days after hospital admission, the patient's upper limb weakness worsened to an MRC of 11, and his dysphagia worsened due to secretion mismanagement. The patient was admitted to the ICU with advanced airway management. A neuromuscular disease was suspected, so a lumbar puncture, nerve conduction velocities (NCV), and electromyography (EMG) were performed at week one of hospitalization. The cerebrospinal fluid (CSF) results were within normal parameters. NCV showed reduced amplitude in compound muscle action potential (CMAP) and nerve conduction failure consistent with axonal polyneuropathy. EMG showed increased activity, positive sharp waves, and fibrillation. During slight muscle contraction, the Motor Unit Action Potential (MUAP) was short duration, polyphasic, and with a small amplitude. These findings should not be present in a demyelinating polyneuropathy (Figure 2). Despite these findings, the ICU decided to use IV Immunoglobulin (24 gr/day) for five days without achieving clinical improvement. The patient developed sinus tachycardia and ventricular extrasystoles. The electrocardiogram (EKG) showed inversion of the T wave on the anterior leads (Figure 3), and his cardiac enzymes showed increased troponin I of 11 ng/ml (0.0 - 0.04 ng/ml). Therefore, management with antiarrhythmic and anti-ischemic drugs was started. Statins were withheld since the patient’s creatine phosphokinase kept rising.",
+    "An autoimmune disease was suspected, and antibodies were requested (Table 1). Laboratory tests showed a decrease in Complement C3 and positive anti-signal recognition particle antibodies. These findings suggested an inflammatory myopathy, so treatment with 1 gram of rituximab was initiated, and a biopsy of the anterior tibial muscle was taken. One week after rituximab, the patient showed significant improvement in strength (MRC 18)."
+  ],
+  "reveal": [
+    "The muscle biopsy showed endomysial mononuclear and polymorphonuclear infiltration indicative of polymyositis (Figure 4).",
+    "Unfortunately, the patient continued on prolonged invasive mechanical ventilation; he developed fever, bilateral lung rattles, and increased oxygen requirements. Ventilator-associated pneumonia due to Stenotrophomonas Maltophilia was diagnosed, and treatment with trimethoprim-sulfamethoxazole was started. The patient’s clinical condition worsened, developing disseminated intravascular coagulation, non-variceal upper gastrointestinal tract bleeding, septic shock, multiple organ failure, and eventually death."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Dermatopolymyositis"
+    ],
+    "icd10": [
+      "M33"
+    ],
+    "stated": "polymyositis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8346271",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8346271/",
+    "title": "Caffeine-Induced Severe Erosive Esophagitis.",
+    "authors": [
+      "Arhinful JS",
+      "Arhinful B",
+      "Akins TA",
+      "Hossain S"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.16253",
+    "pmid": "34373814",
+    "pmcid": "PMC8346271"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Arhinful JS, Arhinful B, Akins TA et al. Caffeine-Induced Severe Erosive Esophagitis. Cureus. 2021. doi:10.7759/cureus.16253. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 43-year-old male with a past medical history of paranoid schizophrenia presented to the emergency department (ED) with esophageal symptoms (throat pain, dysphagia/odynophagia, nausea, and vomiting) two days after ingesting a bottle of caffeine pills (about 30 g of caffeine) in an apparent suicide attempt. His vital signs on presentation to the ED included a blood pressure of 106/70 mmHg, heart rate of 136 beats per minute, body temperature of 98.5°F, and saturation of 91% on room air. His abdomen was soft and non-distended but was mildly tender to palpation in the epigastric region with no rebound or guarding; his bowel sounds were normal. There were no respiratory or cardiovascular findings. His Glasgow Coma Scale was 15. All other physical examination findings were normal.",
+    "Pertinent laboratory findings were white blood cell count of 11.9 × 109/L (neutrophils 89.9%, lymphocytes 3.7%, monocytes 5.7%), hemoglobin 20.0 g/L, platelet 241 × 109/L, sodium 134 mEq/L, potassium 3.7 mEq/L, chloride 86 mEq/L, bicarbonate 40 mEq/L, blood urea nitrogen 44 mg/dL, creatinine 3.9 mg/dL, aspartate aminotransferase 83 U/L, alanine aminotransferase 44 U/L, and creatinine kinase of 2,588 U/L. The urine drug screen was negative. Urine chemistry was suggestive of acute tubular necrosis. Urinalysis showed 2+ proteinuria and trace ketonuria, but was otherwise unremarkable. Electrocardiography showed a normal sinus rhythm. The patient’s blood caffeine level was not assessed.",
+    "He was found to have rhabdomyolysis and acute renal failure. Despite receiving aggressive intravenous fluid hydration in the ED with 2 L of normal saline intravenous (IV) bolus followed by lactated ringers at 125 cc/hour on the medical floor, his renal function continued to worsen peaking at 7.61 mg/dL on day three of the admission, warranting initiation of hemodialysis. His renal failure gradually recovered after three months of intermittent hemodialysis. A renal biopsy was not performed."
+  ],
+  "reveal": [
+    "Esophagogastroduodenoscopy (EGD) done on day seven of hospital stay due to persistent esophageal symptoms despite being on famotidine showed severe erosive esophagitis (Figure 1) and gastric subepithelial lesion​. Pathology reports of the gastric biopsy were consistent with mild chronic inactive gastritis, while that of the gastric subepithelial lesion was consistent with leiomyoma. His esophageal symptoms markedly improved following the initiation of proton pump inhibitor (pantoprazole 40 mg IV twice daily). He did not show up for a repeat EGD. This case highlights the risk of concurrent renal and gastrointestinal injuries after ingesting excessive caffeine tablets. Our experience suggests that for patients who have ingested excessive caffeine tablets, endoscopic evaluation is advisable in the setting of persistent esophageal symptoms to evaluate for chemical esophagitis."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Esophagitis"
+    ],
+    "icd10": [
+      "K20"
+    ],
+    "stated": "esophagitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

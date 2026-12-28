@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7268164",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7268164/",
+    "title": "Ventral incisional hernia case report: A therapeutic challenge.",
+    "authors": [
+      "de Oliveira Leite TF",
+      "Pires LAS",
+      "Chagas CAA"
+    ],
+    "journal": "SAGE open medical case reports",
+    "year": 2020,
+    "doi": "10.1177/2050313X20927624",
+    "pmid": "32537165",
+    "pmcid": "PMC7268164"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "de Oliveira Leite TF, Pires LAS, Chagas CAA. Ventral incisional hernia case report: A therapeutic challenge. SAGE open medical case reports. 2020. doi:10.1177/2050313X20927624. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "The patient signed an informed consent form and no information presented herein was written without consent of the patient.",
+    "A 37-year-old patient victim of a motorcycle accident was presented to the emergency room with shortness of breath, pale and unstable, with a 155 bpm, 96% O2 saturation, a blood pressure of 90 × 60 mmHg and a Glasgow score of 12. Furthermore, the patient presented a blunt abdominal trauma and advanced trauma life support (ATLS) was promptly initiated.",
+    "The patient was rushed to the operating room and submitted to an exploratory laparotomy. A considerable amount of blood was found inside the abdominal cavity. Lesions of the liver (grade 3), spleen (grade 5) and mesentery were also found. Repairs of the liver and mesentery were performed together with an emergency splenectomy. During the surgery, the patient needed blood transfusion and vasoactive drugs.",
+    "After the surgery, the patient was moved to the intensive care unit (ICU) in a severe general state and clinically unstable, even though high doses of adrenaline were administered. After 3 weeks at the ICU, the patient did not improve and was put on a ventilator; however, his gut eviscerated and he was submitted to a peritoneostomy (Bogota bag technique). Due to the severity of the case and his long hospital stay, the surgical team opted to close the abdominal wall by second intention, as the wound had a good amount of granulation tissue and a good overall aspect (Figure 1).",
+    "Ten months after the initial trauma, the patient had a consult with the plastic surgery service for wound evaluation. The plastic surgery team performed a partial graft from the patient’s lumbar region. The surgery was uneventful and there was a good clinical outcome and scar evaluation showed improvement."
+  ],
+  "reveal": [
+    "However, the patient presented an incisional ventral hernia (Figure 2) with a longitudinal diameter of 10.3 cm and a transverse diameter of 5.4 cm. It was necessary to use a compressive strap or elastic abdominal band in order to avoid hernia expansion and abdominal discomfort. The patient complained that the strap and the band were uncomfortable and he stated that “he wasn’t able to stay shirtless due to shame,” as well as “not performing any physical activities due to fear of increasing the size of the hernia or causing other injuries.”",
+    "The patient was sent to a surgical service and his hernia was evaluated for possible correction. He was then submitted to a herniorrhaphy according to the Alcino-Lázaro technique (Figure 3), since the public health service of Brazil does not cover the cost for mesh. The surgery was uneventful and the hernia was successfully operated (Figures 4 and 5).",
+    "One year after the surgery, the patient was contacted by telephone and responded to a quality of life questionnaire which showed significant improvement and a better quality of life after the treatment. The patient reported that the elastic band was not necessary and that he was able to maintain physical activity."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "VentralHernia"
+    ],
+    "icd10": [
+      "K43"
+    ],
+    "stated": "ventral hernia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

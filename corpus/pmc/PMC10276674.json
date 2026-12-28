@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10276674",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10276674/",
+    "title": "Dry eye in thalassemia.",
+    "authors": [
+      "Ravishankar R",
+      "Parab A",
+      "Christy JS"
+    ],
+    "journal": "Indian journal of ophthalmology",
+    "year": 2023,
+    "doi": "10.4103/IJO.IJO_2811_22",
+    "pmid": "37026319",
+    "pmcid": "PMC10276674"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Ravishankar R, Parab A, Christy JS. Dry eye in thalassemia. Indian journal of ophthalmology. 2023. doi:10.4103/IJO.IJO_2811_22. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 2-year-old boy was brought by his mother with complaints of intolerance to light. Ocular examination showed diffuse corneal punctate epithelial erosions, immediate break up of tear film, corneal haze, and severe intolerance to light. The systemic evaluation revealed frontal bossing and malar prominence [Fig. 1c] suggestive of hemolytic facies, pallor, cutaneous xerosis [Fig. 1d], hepatosplenomegaly, developmental delay, and microcephaly."
+  ],
+  "reveal": [
+    "Thalassemia screening performed at 1 year of age showed microcytic hypochromic anemia, anisopoikilocytosis, and tear-drop cells on a peripheral blood smear. Although his serum ferritin level was 20.2 ng/ml, his Mentzer index (11.2) was strongly suggestive of thalassemia. High-performance liquid chromatography (HPLC) showed a low fetal hemoglobin (<0.8%) and elevated HbA2 level (3.4%). Following this evaluation, the child had been started on oral iron and folate therapy. His mother also had chronic dry eye and typical facial features of thalassemia [Fig. 1e] along with a history of chronic anemia for which she was put under treatment with oral iron supplements by her treating physician. Her ocular examination revealed pallor of the palpebral conjunctiva, decreased tear film height, diffuse corneal epithelial erosions with scarring, and peripheral conjunctivalization [Fig. 1a and b]. Fundus examination was normal in both eyes, and the best corrected visual acuity was 6/12 in the right eye and 6/18 in the left eye. Both the mother and child were treated with preservative-free eye drops and lubricants along with supportive lifestyle measures. In concurrence with the clinical and hematological picture, a differential diagnosis of TI was made, and they were referred to a higher center for further management."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Thalassemia"
+    ],
+    "icd10": [
+      "D56"
+    ],
+    "stated": "thalassemia",
+    "mesh_major": [
+      "Dry Eye Syndromes",
+      "Thalassemia"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

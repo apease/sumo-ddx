@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7772176",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7772176/",
+    "title": "Emphysematous Cystitis.",
+    "authors": [
+      "Adeyemi OA",
+      "Flaherty JP"
+    ],
+    "journal": "Cureus",
+    "year": 2020,
+    "doi": "10.7759/cureus.11723",
+    "pmid": "33403160",
+    "pmcid": "PMC7772176"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Adeyemi OA, Flaherty JP. Emphysematous Cystitis. Cureus. 2020. doi:10.7759/cureus.11723. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 76 year-old-man with DM controlled on metformin was admitted for a decline in his overall well-being. His friends reported he had become fatigued, forgetful, less involved, missed medications, and had lost some weight. He reported passing foul-smelling dark urine but denied dysuria, frequency, fevers, chills, or rigors. He denied abdominal pain, nausea, vomiting, or a history of recent urinary bladder instrumentation.",
+    "On admission, his oral temperature was 98°F, blood pressure was 166/94 mmHg, pulse was 66 beats per minute and the respiratory rate was 18 breaths per minute. His physical examination was unremarkable, and he was alert and oriented to person, place and year. Complete blood count was normal, but serum creatinine was 1.7 mg/dl. Other electrolytes, including sodium, were normal. His glycosylated hemoglobin was 5.6%. Computed tomography (CT) of the brain showed moderate to severe small vessel ischemic changes but no acute abnormality. Rapid plasma reagin (RPR) was negative, and vitamin B12 and thyroid-stimulating hormone levels were normal."
+  ],
+  "reveal": [
+    "Urinalysis revealed pyuria and urine culture grew > 100,000 CFU/mL Escherichia coli and Klebsiella pneumoniae. Blood cultures obtained on admission were negative. CT images of the chest, abdomen, and pelvis performed to rule out malignancy showed diffuse bladder wall thickening with air seen circumferentially within the bladder wall (Figures 1-2).",
+    "Based on his clinical presentation, microbiologic and radiologic findings, he was diagnosed with emphysematous cystitis, a rare complication of lower urinary tract infection. He was initially treated with empiric intravenous piperacillin/tazobactam then discharged to a nursing facility on ertapenem (Escherichia coli strain was an extended spectrum beta-lactamase producer). A urinary catheter was inserted for effective bladder drainage, and he completed a total of 14 days of antibiotic therapy. After completion of antibiotic therapy, a repeat CT of the abdomen and pelvis showed complete resolution of the bladder wall emphysematous changes."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Cystitis"
+    ],
+    "icd10": [
+      "N30"
+    ],
+    "stated": "escherichia coli",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

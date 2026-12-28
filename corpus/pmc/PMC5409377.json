@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5409377",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5409377/",
+    "title": "Bilateral platysma dystonia.",
+    "authors": [
+      "Fahmi A",
+      "Mandai A",
+      "Mitsuyama T",
+      "Goto S",
+      "Taira T"
+    ],
+    "journal": "Asian journal of neurosurgery",
+    "year": 2017,
+    "doi": "10.4103/1793-5482.144152",
+    "pmid": "28484541",
+    "pmcid": "PMC5409377"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Fahmi A, Mandai A, Mitsuyama T et al. Bilateral platysma dystonia. Asian journal of neurosurgery. 2017. doi:10.4103/1793-5482.144152. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 58-year-old woman was presented to this department with involuntary jerking movements of her bilateral platysma muscles [Figure 1]."
+  ],
+  "reveal": [
+    "The patient had normal laboratory test result, euthyroid and never used psychotropic drugs before, that can cause tardive dystonia or cervical dystonia induced by that drugs. Oral medication was administered for 8 years and already performed botox local injection for many times, but had not been effective.",
+    "The platysma muscle is a broad and thin superficial muscle that overlaps the sternocleidomastoid muscle spreading from the upper pectoral and deltoid regions.",
+    "Functions of the platysma muscle are to wrinkle the surface of the skin of the neck in an oblique direction, to depress the lower jaw, and to pull down the lower lip and angle of the mouth in the expression of melancholy, i.e., grimacing.",
+    "In this condition of dystonia, the platysma muscles make involuntary jerking movements that are uncontrollable by the patient.",
+    "Motor branch of the platysma comes from cervicofacial division of the facial nerve. The proximal of platysma branch arrives from approximately 1.8 cm lateral from angulus of mandible. In this site, facial nerve divided into mandibular branches and platysma branches. Platysma branches innervate the platysma muscle from under the muscle. It is more superficial than the retromandibular veins, facial veins, and the facial artery.",
+    "Cervical dystonia was mainly treated effectively with selective peripheral denervation, and task-specific focal dystonia of the hand (writer's cramp) was effectively alleviated by stereotactic ventro-oral thalamotomy. Generalized dystonia was improved with deep brain stimulation of the globus pallidus interna.",
+    "In this case, we performed bilateral selective nerve denervation for bilateral focal platysma dystonia, and immediately after surgery, the patient showed considerable improvement. There were no complications. The platysma did not have any involuntary jerking movements again, and was already controlled by the patient, with 4 days follow-up [Figure 2].",
+    "The patient was operated on under general anesthesia in the supine position. Muscle relaxant was not used to enable monitoring of intraoperative contraction of the platysma muscles.",
+    "We did not use local infiltration anesthesia or vasoconstrictors to avoid the relaxant effect of the anesthetic drug from the local infiltration injection. A skin incision 2 cm in length was made 1 cm below the angulus mandibulae [Figure 3]. The subcutaneous tissue was dissected microscopically. And platysma muscles dissected with blunt dissection carefully.",
+    "The facial nerve that innervated the platysma muscles was identified with monopolar electrical stimulation (Medtronic test stimulator model 3625 with 25 pulses per second, 200 micro seconds pulse width, 10 to 1 volts). Voltage was decreased gradually from 10 volts to 1 volt to find the nerve and to avoid the spread of stimulator electricity. The platysma motor branch remained superficial to the retromandibular and facial veins and to the facial artery. The facial nerve innervated the platysma muscles under the muscle. Before it branches to the platysma, it has branches that innervated other muscles in the mandibular area and it was preserved carefully.",
+    "Under an operative microscope, the facial nerve that innervated the platysma muscles was cut by bipolar coagulation and scissors [Figure 4a and b]. The nerve stimulator was used again to make sure that there were no nerves that innervated the platysma muscles bilaterally. The operating wound was sutured by absorbable suture, layer by layer, and a liquid bonding agent was used to close the skin."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Dystonia"
+    ],
+    "icd10": [
+      "G24"
+    ],
+    "stated": "dystonia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

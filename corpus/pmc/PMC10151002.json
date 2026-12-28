@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10151002",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10151002/",
+    "title": "A Case Report: Acute Rheumatic Fever or Something More?",
+    "authors": [
+      "Sejeeni NF",
+      "Alfahmi SS",
+      "Alzhrani RM",
+      "Almatrafi MK",
+      "Hussain AA"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.36967",
+    "pmid": "37139274",
+    "pmcid": "PMC10151002"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Sejeeni NF, Alfahmi SS, Alzhrani RM et al. A Case Report: Acute Rheumatic Fever or Something More?. Cureus. 2023. doi:10.7759/cureus.36967. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 13-year-old girl presented with complaints of dyspnea, subcutaneous nodules, and joint pain for the last three months. Joint pain developed over three months, affecting her knees, ankles, elbows, wrists, and fingers. The pain was bilateral, non-migratory, on the right side more than the left, and gradually worsened enough to affect her daily activities. The pain was severe during night and dawn, which incapacitated her and led her to skip school. She initially showed improvement with the non-steroidal anti-inflammatory drug (NSAID) Ibuprofen, but eventually, she stopped responding to it. The pain was associated with swelling and erythema around the joints.",
+    "After two months of joint pain, the mother noticed small, round, non-tender, skin-colored subcutaneous nodules on both elbows and arms while massaging her daughter to reduce her pain. Over time she started complaining of chest pain and exertional dyspnea that increased with lying down.",
+    "The patient had a history of upper respiratory tract infection and high-grade fever (39-40ºC) about two weeks preceding the joint pain, which lasted for a week and improved with antipyretic medications. She visited several hospitals and primary health care before being referred to our hospital to be investigated for rheumatic heart disease. Over the last three months, she has been experiencing joint pain, subcutaneous nodules, and exertional dyspnea. She was admitted to our hospital for management and investigation. However, there was no recent history of palpitations, rash, hemoptysis, lability, or abnormal movement.",
+    "On physical examination, she appeared in pain, with a temperature of 37ºC. Respiratory rate, heart rate, and blood pressure were 28/min, 129/min, and 126/70 mmHg, respectively. Her height was 153 cm, weight was 81 kg, and her BMI was 35. Cardiovascular examination was normal except for a grade 3 holosystolic murmur with the highest intensity at the apex.",
+    "She had an antalgic gait, subcutaneous nodules at the extensor surface of the right elbow, and interphalangeal joints with no sign of arthritis (Figure 1, 2). Upon investigation, a complete blood count revealed hemoglobin = 11.0 g/dL, white cell count = 13,4*1000 uL, platelets = 483*1000 uL, a blood culture showed no growth, COVID-19 was negative, rheumatoid factors were negative, erythrocyte sedimentation rate (ESR) = 120 mm/hr, C reactive protein (CRP) was 2.3 mg/dl, and throat culture was negative for group A Streptococcus, but she had elevated titers of anti-streptolysin O titer (ASO) (832 IU/ml). Echocardiography revealed severe mitral regurgitation (MR), mild aortic regurgitation (AR), and diffuse mild pericardial effusion. Chest x ray and electrocardiogram (ECG) were normal."
+  ],
+  "reveal": [
+    "Based on the revised Jones criteria for moderate to high-risk populations, she had evidence of a recent streptococcal infection with three major criteria (presence of polyarthralgia, carditis, and subcutaneous nodules) and two minor criteria (fever of ≥38.5°C and ESR of ≥60 mm), for which a diagnosis of acute rheumatic fever was made.",
+    "She was treated with intramuscular (IM) 1200000 U of benzathine penicillin every three weeks and will continue for five years with a probability of lifelong use. Captopril 12.5 mg every eight hours, Lasix 40 mg twice a day, and naproxen at a dose of 500 twice a day for three weeks were started. After one month, the nodules disappeared."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RheumaticFever"
+    ],
+    "icd10": [
+      "I00"
+    ],
+    "stated": "rheumatic fever",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6505229",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6505229/",
+    "title": "Twenty-Eight-Day-Long Delirium Tremens.",
+    "authors": [
+      "Kafle P",
+      "Mandal AK",
+      "Shrestha B",
+      "Bhattrai B",
+      "Bhandari M",
+      "Bhagat S",
+      "Shankar Kar B",
+      "Sharma D",
+      "Gayam V"
+    ],
+    "journal": "Journal of investigative medicine high impact case reports",
+    "year": 2019,
+    "doi": "10.1177/2324709619847228",
+    "pmid": "31053040",
+    "pmcid": "PMC6505229"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kafle P, Mandal AK, Shrestha B et al. Twenty-Eight-Day-Long Delirium Tremens. Journal of investigative medicine high impact case reports. 2019. doi:10.1177/2324709619847228. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 48-year-old male from Veteran shelter with a history of hypertension, alcohol dependence, and alcohol withdrawal seizures presented to the emergency department for worsening tremors and inability to walk well due to severe shakiness and unsteady gait for 1 week. On admission, he reported feeling anxious, agitated, and excessive sweating but denied nausea, vomiting, headache, auditory, visual, or tactile hallucinations. Review of the system was otherwise negative. He was not taking any medication and denied smoking or using illicit drug use. He endorsed drinking around 4 cans of 24 ounces of liquor daily and had been doing so for the last 20 years, with his last drink being on the day of admission. He had multiple detox admissions at our facility, with the last one being 6 months prior to the admission. Physical examination revealed an anxious-looking white Hispanic male with mild diaphoresis, tachycardia, tachypnea, and tremulousness. Computed tomography scan of the head on admission did not reveal any intracranial pathology. We excluded alcohol-related dementia and hepatic encephalopathy, based on his mentation, Mini-Mental State Examination, mild ammonia elevation, ultrasonographic evidence of mild hepatic steatosis without any increased nodularity of the liver, and a viral serology that was negative for hepatitis panel including hepatitis A, hepatitis B, and hepatitis C. The patient got admitted to step-down unit and intensive care unit (ICU) for severe alcohol withdrawal and was managed with lorazepam tapering as per hospital protocol. Along with fluid resuscitation, thiamine and folic acid were supplemented. The first 2 days of the hospital stay were unremarkable; however, on the third day, his condition deteriorated. He gradually started to get confused, and by night, he was agitated and grossly disoriented while he was being treated with scheduled intravenous (IV) lorazepam at a dose 2 mg every 6 hours along with as-needed doses. Clinical deterioration warranted upgraded to ICU for DTs for close monitoring on the same day. Despite the ICU standards of care, the patient clinically worsened with marked confusion, complete disorientation, agitation, aggressive behavior, and intense tactile hallucinations—the hallmarks of DTs despite being on escalating doses of IV lorazepam. Regular laboratory draws did not reveal any metabolic abnormalities. Neurology team was on board who suggested the possibility of Wernicke’s encephalopathy despite the patient being on IV thiamine. Other differentials included alcohol-induced dementia/amnestic syndrome; however, our treatment continued along the lines of alcohol withdrawal. With every passing day, the dose of benzodiazepines escalated, and lorazepam was subsequently replaced with continuous IV infusion of midazolam on the 9th day. He showed some improvement over the next 5 days and midazolam infusion was transitioned to lorazepam every 2 hours. However, on the 16th day of admission, he once again started manifesting the classic sign of DTs. Lorazepam dosing escalated again, and on the same day, he had to be restarted on midazolam infusion as he was not improving despite being on 2 mg of lorazepam every 15 minutes for an hour. The neurology team suggested other possibilities as the source of his confusion."
+  ],
+  "reveal": [
+    "There were no signs of infection or any other cause of worsening delirium. Strong history of drinking and classic presentation of DTs in the absence of any obvious metabolic, organic, or infective causes with normal complete blood count, complete metabolic panel, computed axial tomography scan of the head (Figure 1), and a negative lumbar puncture/cerebrospinal fluid analysis.",
+    "We reconsidered to continue the treatment of DTs and restarted him on midazolam IV infusion, which plateaued his symptoms, but he worsened with multiple attempts to taper midazolam. Given the circumstances, on the 24th day of his admission, we added phenobarbitone to the mix, starting at 60 mg every 8 hours while continuing midazolam infusion. Within 2 days of starting this new combination, we were able to taper off both the medications, and he was effectively transitioned to intermittent lorazepam infusion. Any attempts to escalate tapering were met with new symptoms of severe alcohol withdrawal. We subsequently were able to discontinue lorazepam following 28 days of minimal tapering. Significant improvement of his symptoms with eventual discharge to an inpatient drug rehabilitation program. He completed his inpatient drug rehabilitation of 28 days and was devoid of any alcohol withdrawal symptoms throughout his stay, before relapsing back to drinking again following discharge."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Delirium"
+    ],
+    "icd10": [
+      "F05"
+    ],
+    "stated": "delirium",
+    "mesh_major": [
+      "Alcohol Withdrawal Delirium"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4650989",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4650989/",
+    "title": "Multifocal BRAF(V600E)-Mutated Melanoma in situ on the Foot.",
+    "authors": [
+      "Iwama E",
+      "Fujimura T",
+      "Kusakari Y",
+      "Haga T",
+      "Aiba S"
+    ],
+    "journal": "Case reports in dermatology",
+    "year": 2015,
+    "doi": "10.1159/000441601",
+    "pmid": "26594172",
+    "pmcid": "PMC4650989"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Iwama E, Fujimura T, Kusakari Y et al. Multifocal BRAF(V600E)-Mutated Melanoma in situ on the Foot. Case reports in dermatology. 2015. doi:10.1159/000441601. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 61-year-old Japanese woman visited our outpatient clinic with a 20-year history of multiple black plaques. On her initial visit, physical examination revealed multiple, black, pigmented plaques on the lateral side of her left dorsal foot (fig. 1a). Dermoscopic findings revealed an atypical reticular pattern, asymmetric globules and dots, irregular streaks, and blue-white veil (fig. 1b). A biopsy specimen showed markedly atypical melanocytes arranged in irregular nests and solitary units in all levels of the epidermis, which is demarcated by normal skin (fig. 2). Notably, in all spotted, pigmented lesions, there were no signs of dermal invasion of melanoma cells or spontaneous regression. Immunohistochemical staining revealed that these atypical melanocytes were positive for Melan A (fig. 3a) and S100 (data not shown)."
+  ],
+  "reveal": [
+    "From the above findings, we diagnosed this patient as having multifocal melanoma in situ and excised the tumor with a 5-mm margin. We screened for possible internal malignancy with computed tomography and found no evidence of metastasis. In addition, a genomic analysis of BRAFV600E mutation in melanoma cells by immunohistochemical staining was performed (fig. 3b), and immunohistochemical staining for PD-L1 revealed a faint expression of PD-L1 on melanoma cells compared with the surrounding keratinocytes (fig. 3c)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MelanomaInSitu"
+    ],
+    "icd10": [
+      "D03"
+    ],
+    "stated": "melanoma in situ",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

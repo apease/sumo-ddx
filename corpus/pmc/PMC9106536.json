@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9106536",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9106536/",
+    "title": "Immunotherapy-Induced Eosinophilic Tracheitis.",
+    "authors": [
+      "Tellez-Garcia E",
+      "Valdivia Padilla A",
+      "Grosu H"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.24130",
+    "pmid": "35573537",
+    "pmcid": "PMC9106536"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Tellez-Garcia E, Valdivia Padilla A, Grosu H. Immunotherapy-Induced Eosinophilic Tracheitis. Cureus. 2022. doi:10.7759/cureus.24130. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 27-year-old male was diagnosed with metastatic melanoma in September 2018 and started on treatment with immune checkpoint inhibitors ipilimumab and nivolumab. His treatment was complicated by immunotherapy-induced hepatitis, which required holding of treatment and a prolonged course of steroids. His immunotherapy-induced hepatitis improved significantly, but because of disease progression, he was started on encorafenib and binimetinib and challenged with nivolumab. Later on, he devolved recurrent bloody diarrhea; thus, an abdominal computer tomography (CT) scan was obtained, which showed abdominal wall thickening suggestive of colitis. A colonoscopy was performed, and biopsies were taken. Pathology was consistent with immune-induced colitis, once more requiring a treatment hold and steroids. His condition improved, and he was again rechallenged with nivolumab. The possible risks of this were explained thoroughly to the patient, and he consented to it. Some months after, while on nivolumab, he developed a cough; however, imaging showed no evidence of pneumonitis, and pulmonary function test results were normal. A few months into his treatment with nivolumab, his cough worsened and was accompanied by low-grade fever. Antibiotic treatment was administered, with only a slight clinical improvement. Additionally, a chest CT scan demonstrated a right lower lobe lung abscess. In view of this, a bronchoscopy with bronchoalveolar lavage was performed. The bronchoscopy showed significant erythema and a nodular appearance in the subglottic space, trachea, and main carina (Figure 1A, 1B). Biopsy of the trachea showed the formation of granulation tissue with florid eosinophilic inflammation (Figure 1D, 1E)."
+  ],
+  "reveal": [
+    "The patient was diagnosed with immunotherapy-induced tracheitis, and immunotherapy was once more placed on hold and steroids initiated, with significant improvement in symptoms (Figure 1C). Unfortunately, the patient’s cancer progressed, and he died shortly thereafter."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Tracheitis"
+    ],
+    "icd10": [
+      "J04"
+    ],
+    "stated": "tracheitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

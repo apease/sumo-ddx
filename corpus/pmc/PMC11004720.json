@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11004720",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11004720/",
+    "title": "Laparoscopic Radical Total Gastrectomy and Pancreatosplenectomy for Synchronous Cancer of the Stomach and Pancreas.",
+    "authors": [
+      "Ebihara M",
+      "Fujisawa K",
+      "Haruta S",
+      "Uruga H",
+      "Ueno M"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.55927",
+    "pmid": "38601428",
+    "pmcid": "PMC11004720"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Ebihara M, Fujisawa K, Haruta S et al. Laparoscopic Radical Total Gastrectomy and Pancreatosplenectomy for Synchronous Cancer of the Stomach and Pancreas. Cureus. 2024. doi:10.7759/cureus.55927. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "The patient was a 59-year-old male with a history of being a hepatitis B virus (HBV) carrier after R-CHOP (rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisolone) treatment for diffuse large B-cell lymphoma (DLBCL). The patient was referred to our hospital after a submucosal lesion was detected during an upper endoscopy as part of a routine medical checkup. The patient was obese (height: 175.5 cm; weight: 108.5 kg; BMI: 35.2). Blood tests showed slightly elevated levels of liver enzymes (aspartate aminotransferase: 54 U/L; alanine aminotransferase: 59 U/L) but no other abnormalities. The tumor marker levels were within normal limits: carcinoembryonic antigen (CEA): 1.6 ng/mL; cancer antigen 19-9 (CA 19-9): 24 U/mL; alpha-fetoprotein (AFP): 9.2 ng/mL."
+  ],
+  "reveal": [
+    "Antibodies against Helicobacter pylori were elevated at 12 U/mL.",
+    "Preoperative upper endoscopy revealed erythematous mucosa with small ulcers on the anterior wall of the upper gastric body of the greater curvature (Figure 1). Ultrasound endoscopy showed wall thickening and a heterogeneous internal structure (Figure 2). Extramural observations and assessment of disease depth were difficult. The advanced carcinoma originated from the submucosa of the stomach, consistent with the initial diagnosis of skilled gastric carcinoma. Biopsy confirmed a diagnosis of poorly differentiated adenocarcinoma.",
+    "A computed tomography scan revealed a 37 mm-sized cyst and tumor with a substantial component in the pancreatic tail, indicating a possible invasion of gastric cancer into the pancreatic tail or pancreatic cancer invasion into the stomach (Figure 3).",
+    "Laparoscopic radical total gastrectomy, pancreatosplenectomy, lymph node dissection, and Roux-en-Y reconstruction were performed. Five abdominal ports were inserted, and surgery commenced (Figure 4). There was no intra-abdominal dissemination, and ascites cytology was negative.",
+    "The greater omentum was dissected. When the omentum was dissected to the left and the omental bursa was opened, a hard tumor with white degeneration was found in the pancreatic tail, which was judged to be a synchronous cancer of the stomach and pancreas (Figure 5). We decided to perform total gastrectomy and distal pancreatosplenectomy.",
+    "The pancreas was extensively dissected dorsally at the Gerota's fascia layer connected to the suprapancreatic margin. At the suprapancreatic margin, the layer in front of the Gerota was extensively dissected using a medial approach and joined to the layer from the pancreatic inferior margin. By connecting this layer to the left and cephalic sides, almost total resection of the dorsal mesentery of the stomach could be performed. The operative time was six hours and 54 minutes, and the blood loss was 300 mL.",
+    "Postoperative fluoroscopy was conducted on the third postoperative day and confirmed that there were no issues at the anastomosis site. The patient began eating on the sixth day, and the drain at the anastomosis was removed on the seventh postoperative day. Although the patient developed a pancreatic fistula postoperatively, the overall postoperative course was favorable, and the pancreatic drain was removed on day 17.",
+    "Pathological examination revealed adenocarcinoma of the stomach: u/Gre, type 3, 29 × 22 mm, por+sig>tub2, pT3 (SS), pN0 (0/50) (Figure 6). It also revealed invasive ductal carcinoma of the pancreatic tail: Pt, 41 × 27 × 22 mm, pT3, N1a (Figure 7).",
+    "Following discharge from the hospital, the patient received tegafur-gimeracil-oteracil-potassium (S-1) as a postoperative adjuvant chemotherapy regimen. Subsequent postoperative follow-up CT scan and positron emission tomography (PET)-CT scan revealed cystic changes, yet no evidence of recurrence was observed (Figure 8)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "StomachCancer"
+    ],
+    "icd10": [
+      "C16"
+    ],
+    "stated": "helicobacter pylori",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

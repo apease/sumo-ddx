@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8505081",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8505081/",
+    "title": "Severe Iron Deficiency Anemia Leading to Thrombocytosis With Arterial and Venous Thrombosis.",
+    "authors": [
+      "Venugopalan Pathiyil D",
+      "Henry RA",
+      "Joseph J",
+      "Oomen AT",
+      "Janardhanan Kakkra J"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.17893",
+    "pmid": "34660091",
+    "pmcid": "PMC8505081"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Venugopalan Pathiyil D, Henry RA, Joseph J et al. Severe Iron Deficiency Anemia Leading to Thrombocytosis With Arterial and Venous Thrombosis. Cureus. 2021. doi:10.7759/cureus.17893. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "The patient was a 45-year-ld female and a teacher by profession. She had no documented comorbidities except for a history of chronic anemia since the age of 21. As she remained asymptomatic from her anemia, she did not seek evaluation. She presented with intermittent fever and worsening dyspnea on exertion for the last three weeks and left upper limb edema since four days. Prior to presenting in our hospital, she was admitted and worked up in another hospital. There was significiant anemia and thromobocytosis on her complete blood count. The liver, renal, and thyroid function tests were normal and the peripheral blood smear showed microcytic hypochromic anemia with thrombocytosis. An ultrasound scan of the abdomen showed a mild fatty liver with minimal splenomegaly with multiple irregular hypoechoic lesions in the spleen. There was also a dilated small bowel and enlarged cystic right ovary. A CT abdomen showed splenomegaly with diffuse nonenhancing hypodensities and scarce normal enhancing parenchyma suspicious of extensive infarct which could be acute/subacute. There was also a suspicion of focal irregular filling defect in upper abdominal aorta suggestive of a thrombus. There was also a right ovarian cyst and left-sided moderate pleural effusion with basal consolidation. Her bone marrow aspiration and biopsy showed a normal picture.",
+    "On examination, the patient was conscious, oriented and hemodynamically stable. She had significant pallor, bilateral pitting edema on both lower limbs and she also left upper limb edema. The left upper limb was tender and red. There was no icterus or cyanosis. Her tongue was fissured and dry. Abdominal examination revealed a mildly enlarged tender spleen. Bowel sounds were present. Her respiratory examination showed that air entry was absent on the left side with a stony dull percussion note. Her cardiovascular and nervous system were within normal limits. A vast array of blood tests were done at admission and during initial workup and are detailed in Table 1.",
+    "Bi-directional endoscopy revealed antral gastritis and external hemorrhoids. Biopsies taken at this point were normal. Hence, the impression of her anemia was likely secondary to iron deficiency.",
+    "Her chest X-ray showed the presence of a left sided pleural effusion (Figure 1) and a CT chest and abdomen with contrast was done which showed a left sided pleural effusion (Figure 2) and the entire spleen was replaced by a necrotic collection measuring 13 cm x 11 cm (Figure 3). This collection showed air foci within. Abdominal aorta showed an eccentric filing defect involving the suprarenal aorta (Figure 4). A splenic artery filling defect was also seen. This was reported as findings consistent with an abdominal aortic thrombus, a splenic artery infarct, and a splenic abscess probably secondary to the infarct.",
+    "As she was having significant edema of the left upper limb, a Doppler of her upper limbs was also done. It showed that the radial, ulnar, brachial, axillary vein, subclavian and proximal part of the internal jugular vein showed no flow augmentation or compressibility and showed echogenic thrombus within. These were consistent with the findings of a DVT of the left upper limb veins. The pleural fluid analysis of the left sided effusion showed total count of 300 (cells/mm3) (N60L40), BF-Protein 3.01, BF-LDH 333.3 (IU/L), BF-Glucose 102.6, and BF-ADA 7.2 (less than 40 U/L). This was conclusively an exudative picture based on lights criteria. Various tests were done on the pleural fluid including a Gram smear, acid-fast bacillus (AFB) smear, fungal smear, AFB culture, GeneXpert, routine culture and it all came back as negative. The cytology analysis was also negative.",
+    "A CT guided pigtail was put by the gastroenterology team in order to drain the splenic abscess. Some 1.5 L of frank pus was drained and she was started on broad spectrum antibiotics. The pus that drained via the drain was sent for Gram smear, AFB smear, fungal smear, AFB culture, GeneXpert, routine culture and it all came back as negative. She was also started on low molecular weight heparin (LMWH) and was bridged with warfarin to combat the arterial and venous thrombi. She was started on oral iron supplements. Malignancy markers (Ca 125, Ca 15-3, Ca 19-9, carcinoembryonic antigen, CEA) were checked and were all normal except for a mildly raised Ca 125 level of 114.5 U/mL (less than 46 U/mL). A pap smear and trans vaginal ultrasound were done which were both normal. After discussion with Hematology and Gynecology, this was opined to be a likely false positive level due to the splenic abscess. A V617F JAK2 mutation analysis was also done and was negative. Congenital causes for thrombocytosis were also considered such as Factor V Leiden mutation, protein C&S deficiency, and hyperhomocysteinemia and were all normal. A capsule endoscopy showed no evidence of small bowel disease."
+  ],
+  "reveal": [
+    "At this point, after a multi-disciplinary team meeting involving Hematology, Gastroenterology, Infectious disease and Internal Medicine, it was decided that the cause of her symptoms was secondary to iron deficiency anemia. As no cause for anemia was identified, we attributed it to possible long-standing menorrhagia and dietary deficiency. We then attributed the iron deficiency anemia to be causing reactive thrombocytosis. As procoagulant workup was also negative, the thrombocytosis was considered to be the cause for her arterial and venous thrombosis. Hence, we started treating her iron deficiency anemia with initially IV and subsequently oral replacement. We also continued anticoagulation for the thrombosis and continued antibiotics for a period of two weeks. Over the next few months, she made significant progress both clinically and in terms of her lab reports. Figure 5 shows improvement in the patient’s hemoglobin levels post treatment with iron supplements and Figure 6 shows the normalizing of platelet levels corresponding to the improving hemoglobin levels during this time. Figures 7-8 also shows a normal CT chest and abdomen picture six months after initiation of treatment, with complete resolution of pleural effusion and splenic abscess.",
+    "Over the next three years the patient led a relatively normal life which was intermittently punctuated by worsening of anemia. Hence, the patient had yearly endoscopies, colonoscopies, and CT and capsule studies to ascertain any possible cause for her anemia. All of them were normal until the patient eventually underwent a push enteroscopy and biopsy. The patient was initially apprehensive about the risks of the procedure but after finally undergoing the intervention, the evidence of Crohn's disease was revealed. She was hence started on immunosuppressive medication and currently continues to be on the same. She has not had any further adverse issues."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "IronDeficiencyAnemia"
+    ],
+    "icd10": [
+      "D50"
+    ],
+    "stated": "iron deficiency anemia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

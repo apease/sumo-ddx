@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-389",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 389",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 22-year-old male patient.",
+    "Are you infected with the human immunodeficiency virus (HIV)? Have you had significantly increased sweating? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: heavy. Characterize your pain: sharp. Characterize your pain: sickening. Characterize your pain: scary. Do you feel pain somewhere? biceps(L). Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? upper chest. Do you feel pain somewhere? breast(R). Do you feel pain somewhere? breast(L). Does the pain radiate to another location? thyroid cartilage. Does the pain radiate to another location? thoracic spine. Does the pain radiate to another location? under the jaw. Does the pain radiate to another location? shoulder(R). Does the pain radiate to another location? shoulder(L). Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have diabetes? Are you significantly overweight compared to people of the same height as you? Do you have high cholesterol or do you take medications to treat high cholesterol? Do you constantly feel fatigued or do you have non-restful sleep? Do you have high blood pressure or do you take medications to treat high blood pressure? Do you have a problem with poor circulation? Have you recently had a loss of appetite or do you get full more quickly then usually? Are you a former smoker? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MyocardialInfarction"
+    ],
+    "icd10": [
+      "I21"
+    ],
+    "stated": "Possible NSTEMI / STEMI",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Possible NSTEMI / STEMI', 0.1330419824380805], ['SLE', 0.08910917448985461], ['Anemia', 0.08892783147991838], ['Panic attack', 0.08445352274012345], ['Guillain-Barr\u00e9 syndrome', 0.08128521798063222], ['Myocarditis', 0.07400029075526637], ['GERD', 0.0727371261006037], ['Chagas', 0.058141499714319485], ['Acute dystonic reactions', 0.05724189427235261], ['Myasthenia gravis', 0.05724189427235261], ["
+  ]
+}

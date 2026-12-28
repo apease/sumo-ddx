@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC2729276",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2729276/",
+    "title": "Benzylthiouracil-induced glomerulonephritis.",
+    "authors": [
+      "Trimeche Ajmi S",
+      "Braham R",
+      "Toumi S",
+      "Chadli Chaieb M",
+      "Maaroufi A",
+      "Ach K",
+      "Chaieb L"
+    ],
+    "journal": "Case reports in medicine",
+    "year": 2009,
+    "doi": "10.1155/2009/687285",
+    "pmid": "19721711",
+    "pmcid": "PMC2729276"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Trimeche Ajmi S, Braham R, Toumi S et al. Benzylthiouracil-induced glomerulonephritis. Case reports in medicine. 2009. doi:10.1155/2009/687285. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 50-year-old man was admitted to the hospital because of general malaise and haematuria. He has a history of Graves disease diagnosed in 2004 and treated with Benzylthiouracile (Basdène) 300 mg/d for 8 months. On admission, his blood pressure was 120/70 mmHg and his pulse was regular at 108/min with no fever. On physical examination, the patient looked pale and his conjunctivas were anaemic. His thyroid gland was enlarged and there were no exophthalmia, skin rash or edema in lower extremities. Cardiovascular examination was normal.",
+    "Urine analysis showed haematuria (4+) and proteinuria (2+). Laboratory data at admission showed: hemoglobin 9.4 g/dL, serum urea 19.7 mmol/L (normal range: 2.5–7.5 mmol/L ), serum creatinine 413 μmol/L (normal range: 70–130 μmol/L); it was 54 μmol/L 8 months before, Proteinuria 1.1 g/d, haematuria 800 0000 red blood cells/mL, erythrocyte sedimentation rate 102 at 1 hour. Serum concentrations of CH50, C3 and C4 were in normal range. Thyroid function was normal with negative antithyroglobulin (anti-TG), antiperoxydase (anti-TPO) antibodies, and positive antithyrotropin receptor antibodies (TRAb) (range 40 UI/mL). Antinuclear and antiglomerular basement membrane antibodies were negative. An indirect immunofluorescence test for ANCA was positive, showing a perinuclear pattern with specificity antimyeloperoxydase (MPO). A renal biopsy was performed and revealed pauci-immune extracapillary glomerular nephropathy and necrotic vasculitis lesions."
+  ],
+  "reveal": [
+    "Based on these findings the diagnosis of rapidly progressive glomerulonephritis associated with ANCA induced by BTU therapy was strongly suggested. The drug was therefore discontinued and patient was treated with pulse of methyl prednisolone (500 mg/d for 3 days) followed by oral prednisolone (60 mg/d) and monthly intravenous pulses of cyclophosphamide during 3 months. Renal failure, proteinuria and haematuria significantly improved within 2 months. Serum creatinine level decreased to 84 μmol/L and urine analysis revealed no proteinuria or haematuria. However, P-ANCA remained positive until 10 months after drug withdrawal. Thyroid function was kept within normal range using iodine solution."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Glomerulonephritis"
+    ],
+    "icd10": [
+      "N00",
+      "N03"
+    ],
+    "stated": "glomerulonephritis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

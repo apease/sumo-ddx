@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-1134",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 1134",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 30-year-old female patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: a knife stroke. Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? upper chest. Do you feel pain somewhere? breast(L). Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you smoke cigarettes? Have you had chills or shivers? Do you have Parkinson\u2019s disease? Do you have heart failure? Have you ever had a stroke? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? pink. Do your lesions peel off? Y. Where is the affected region located? commissure(R). Where is the affected region located? side of the neck(R). Where is the affected region located? side of the neck(L). Where is the affected region located? buttock(L). Where is the affected region located? shoulder(R). Is the lesion (or are the lesions) larger than 1cm? N. Do you have diffuse (widespread) muscle pain? Have you recently had a loss of appetite or do you get full more quickly then usually? Do you have nasal congestion or a clear runny nose? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight? Do you have pain that is increased when you breathe in deeply?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pneumonia"
+    ],
+    "icd10": [
+      "J17",
+      "J18"
+    ],
+    "stated": "Pneumonia",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pericarditis', 0.06641216540575332], ['Spontaneous pneumothorax', 0.06593909438806847], ['Possible NSTEMI / STEMI', 0.05799670851427587], ['Bronchitis', 0.05617123368829893], ['URTI', 0.052797903581534605], ['Pneumonia', 0.0524883045541039], ['Influenza', 0.049778108310160524], ['Panic attack', 0.04889782012033119], ['Spontaneous rib fracture', 0.048580770256162316], ['Tuberculosis', 0.04479913"
+  ]
+}

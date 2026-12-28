@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8593532",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8593532/",
+    "title": "Isolated Intraconal Meningioma.",
+    "authors": [
+      "Rajabi MT",
+      "Cheraqpour K",
+      "Mohammadi SS",
+      "Veshagh M",
+      "Lazarjani SZP",
+      "Hosseinzadeh F",
+      "Amoli FA",
+      "Hosseini S"
+    ],
+    "journal": "Journal of ophthalmic & vision research",
+    "year": 2021,
+    "doi": "10.18502/jovr.v16i4.9759",
+    "pmid": "34840690",
+    "pmcid": "PMC8593532"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Rajabi MT, Cheraqpour K, Mohammadi SS et al. Isolated Intraconal Meningioma. Journal of ophthalmic & vision research. 2021. doi:10.18502/jovr.v16i4.9759. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 24-year-old woman presented with painless proptosis in her left eye, which started and progressed during her pregnancy about 10 months ago. Her uncorrected- and best-corrected visual acuity (UCVA and BCVA) were 20/25 and 20/20, respectively. In addition, the relative afferent pupillary defect (RAPD) in the left eye was negative. While the Hertel exophthalmometry revealed an anterior displacement of the globe with 4 mm of proptosis, the fundoscopy showed a left optic disc edema. Other slit-lamp examinations were normal.",
+    "Magnetic resonance imaging (MRI) demonstrated an intraconal circumscribed oval-shaped mass with hypointense signals on T1-weighted images and hyperintense signals on T2-weighted images [Figure 1] mimicking cavernous hemangioma.",
+    "As a consequence, the patient underwent uncomplicated superomedial orbitotomy which resulted in the removal of a 3 × 1 × 0.5 cm necrotic white mass without any bleeding and which was also free of connections to the optic nerve sheath.",
+    "A histopathological examination showed tumoral cells with syncytial and whirling arrangement, indistinct cell membranes, eosinophilic cytoplasma, and rather uniform nuclei. Some intranuclear pseudoinclusions were also present. Mitotic figures were rare. Immunohistochemistry revealed positive staining for epithelial membrane antigen (EMA) a progesterone receptor (PR) [Figure 2] and negative staining for S100, CD34, and BCL2. Ki67 showed proliferative activity in about 1–2% of tumor cells."
+  ],
+  "reveal": [
+    "As a result, a meningotheliomatous meningioma (WHO grade 1) diagnosis was made.",
+    "Postoperative radiotherapy was performed on the orbital tumor bed. After a one-year follow-up, no complications or changes in the patient's perimetry, visual acuity, and RAPD were detected."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MeningealBenignTumor"
+    ],
+    "icd10": [
+      "D32"
+    ],
+    "stated": "meningioma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

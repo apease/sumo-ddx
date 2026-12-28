@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5470564",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5470564/",
+    "title": "Malignant paratesticular mesothelioma.",
+    "authors": [
+      "da Fonseca LG",
+      "Marques DF",
+      "Takahashi TK",
+      "Aguiar FN",
+      "Ravanini JN",
+      "Saragiotto DF"
+    ],
+    "journal": "Autopsy & case reports",
+    "year": 2014,
+    "doi": "10.4322/acr.2014.007",
+    "pmid": "28652992",
+    "pmcid": "PMC5470564"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "attribution": "da Fonseca LG, Marques DF, Takahashi TK et al. Malignant paratesticular mesothelioma. Autopsy & case reports. 2014. doi:10.4322/acr.2014.007. Licensed under CC-BY-NC-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 62-year-old man sought the Urology Department complaining of progressive enlargement of the left testicle during the last 12 months associated with 5 kg of weight loss (7.3% of total body weight). He denied fever, testicular pain, or other local inflammatory sign. His past medical history included hypertension and diabetes mellitus. He had been a smoker of 20 packs/year but was abstinent for years. There was no reported history of cancer in his family; neither was there an occupation related to asbestos exposure.",
+    "The physical examination was normal except for thickening of the scrotal skin accompanied by left testicle enlargement. Neither hernias nor lymphadenopathy were present bilaterally in the inguinal region.",
+    "An ultrasonogram revealed a mild hydrocele on the right scrotal sac, and a heterogeneous testicular mass interspersed with some cystic areas on the left. The tumor measured 11.6 × 9.5 × 6.8 cm (Figure 1).",
+    "Serum chorionic gonadotropin was <3 IU/L (reference value [RV] for men <3 IU/L), alpha-fetoprotein was 2.5 ng/mL (RV: <10 ng/mL) and lactic dehydrogenase was 310 U/L (RV: 240-480 U/L). Complementary laboratory workup was normal. Abdominal computed tomography (CT) showed a single periaortic lymph node, which measured 2.8 cm at its longest axis.",
+    "An uneventful inguinal left orchiectomy was performed 10 days after the first visit. The left testicle and part of the scrotal sac, weighting 430 g and measuring 13,5 × 8,5 × 7,0 cm constituted the surgical specimen. At cut surface, a tumoral mass, of firm consistency, predominantly paratesticular involved the testicle and the spermatic cord, displacing them inferiorly. The epididymis was non-identified (Figure 2)."
+  ],
+  "reveal": [
+    "The morphological features (Figure 3), associated to the Immunohistochemical panel (Table 1) were compatible with the diagnosis of biphasic (epithelioid and sarcomatoid) malignant paratesticular mesothelioma with desmoplasic areas. The tumoral infiltration spread to testicular parenchyma, rete testis, epididymis, tunica vaginalis and albuginea and spermatic cord. Angiolymphatic infiltration was present as well as intratumoral necrosis.",
+    "The patient was referred to the clinical oncology department for post-surgery follow-up. After 3 months, he complained of pain and bulging in the left groin. A physical examination revealed an enlarged inguinal lymph node measuring 8 × 4 cm. Abdominal, thoracic, and pelvic CT showed multiple and confluent enlarged lymph nodes in the posterior mediastinum, retrocrural space, periaortic, along the left gonadal vein, iliac chains, and in the left groin. The largest lymph node measured 10 × 6.4 cm. An impairment of concentration and elimination of intravenous contrast by the left kidney accompanied by moderate hydronephrosis were found, as well as a few non-calcified pulmonary nodules scattered bilaterally with up to 1.1 cm in the superior segment of the right lower lobe (Figure 4).",
+    "The patient received two cycles of chemotherapy, which included pemetrexed and cisplatin. After 20 days, he returned with a marked decline in performance status, complaining of weakness and intense abdominal pain due to the progression of the disease. Considering this scenario, he was referred to exclusive palliative care and died after 24 days."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Mesothelioma"
+    ],
+    "icd10": [
+      "C45"
+    ],
+    "stated": "mesothelioma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

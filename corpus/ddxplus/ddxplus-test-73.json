@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-73",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 73",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 51-year-old male patient.",
+    "Do you regularly drink coffee or tea? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: haunting. Characterize your pain: a cramp. Characterize your pain: heavy. Do you feel pain somewhere? back of head. Do you feel pain somewhere? temple(R). Does the pain radiate to another location? nowhere. Do you feel slightly dizzy or lightheaded? Do you feel lightheaded and dizzy or do you feel like you are about to faint? Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Have you traveled out of the country in the last 4 weeks? N. Have you recently taken decongestants or other substances that may have stimulant effects?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ParoxysmalTachycardia"
+    ],
+    "icd10": [
+      "I471"
+    ],
+    "stated": "PSVT",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['PSVT', 0.2641719388249894], ['Anemia', 0.15703738239683548], ['Atrial fibrillation', 0.1556263494665227], ['Anaphylaxis', 0.15001931381022587], ['Cluster headache', 0.12180768126425241], ['Scombroid food poisoning', 0.09408963556121518], ['Panic attack', 0.03314953799570982], ['Chagas', 0.024098160680249274]]"
+  ]
+}

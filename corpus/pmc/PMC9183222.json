@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9183222",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9183222/",
+    "title": "Pulmonary atelectasis in a young dog with Cor pulmonale: clinical and radiographic follow-up.",
+    "authors": [
+      "Mendonça DDA",
+      "Ballot S",
+      "Saiki DC",
+      "Santos GF",
+      "Fernandes LC",
+      "Amorim CO",
+      "Bendas AJR",
+      "Alberigi B"
+    ],
+    "journal": "Brazilian journal of veterinary medicine",
+    "year": 2022,
+    "doi": "10.29374/2527-2179.bjvm004921",
+    "pmid": "35749087",
+    "pmcid": "PMC9183222"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Mendonça DDA, Ballot S, Saiki DC et al. Pulmonary atelectasis in a young dog with Cor pulmonale: clinical and radiographic follow-up. Brazilian journal of veterinary medicine. 2022. doi:10.29374/2527-2179.bjvm004921. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 4-month-old, unvaccinated female Labrador retriever was treated at the veterinary clinic Rj Vet Diagnóstico, presenting with coughing, exercise intolerance, and tachypnea at rest, and was skinny with difficulty gaining weight. According to the owner, the patient was born prematurely and needed to be bottle-fed with a milk replacer after the mother's rejection and the death of the siblings. According to the owner, aspiration pneumonia was detected by another veterinarian 30 days after birth.",
+    "The patient had been under treatment since the first month of life with amoxicillin/clavulanic acid (15 mg/kg/BID/PO) for 10 days, followed by enrofloxacin (5 mg/kg/SID/PO) for 7 days, and prednisone (1 mg/kg/SID/PO) for 7 days, with unsatisfactory clinical response. The most recent complete blood count (CBC) test that was brought to the appointment was done when the patient was 90 days old, and revealed neutrophilic leukocytosis with a left shift, in addition to the presence of reactive lymphocytes and activated monocytes (Table 1). The previous radiograph was performed concurrently as the CBC and showed an interstitial-alveolar pattern associated with atelectasis of the middle lobe of the right lung, in addition to a diffuse interstitial bronchial pattern throughout the other lung fields (Figure 1A and 1B).",
+    "On physical examination, the patient had tachypnea through thoracic auscultation of pulmonary crackles in the inspiratory moment, with no other abnormalities detected on physical examination. Echodopplercardiography was also performed to rule out possible congenital heart disease that could be present at the same time."
+  ],
+  "reveal": [
+    "No congenital abnormalities were detected; however, signs of pulmonary hypertension, such as an increase in the main pulmonary artery and decreased distensibility of the right pulmonary artery (27%), were present, consistent with cor pulmonale.",
+    "Although antimicrobial therapy was previously unsuccessful, the owner did not consent to bronchoalveolar lavage due to financial issues. Therefore, empirical therapy was instituted with doxycycline (10 mg/kg/BID /PO) for 30 days, aminophylline (5 mg/kg/BID /PO) for 30 days, acetylcysteine (10 mg/kg/BID /PO) for 30 days, maropitant (2 mg/kg/SID/PO) for 14 days, and fluticasone propionate 50 µg (SID/INHALATION) for 14 days. The patient was re-evaluated after 30 days of treatment and showed clinical improvement of symptoms at home according to the owner. This clinical recovery was also observed during pulmonary auscultation, although slight abnormal sounds were still present. Treatment was sustained for 60 consecutive days with aminophylline, acetylcysteine, and doxycycline. Chest radiography and CBC were performed at the end of 2 months of treatment. Radiographic examination showed improvement in the pulmonary pattern with resolution of pulmonary atelectasis (Figure 2A and 2B), no suggestive signs of infection were seen, and the CBC was within the normal range. On echocardiography, previous signs of pulmonary hypertension were absent. The patient no longer had symptoms related to pulmonary alterations, was released from treatment, and has remained stable so far."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PulmonaryHeartDisease"
+    ],
+    "icd10": [
+      "I27"
+    ],
+    "stated": "cor pulmonale",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

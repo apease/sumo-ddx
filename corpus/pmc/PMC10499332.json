@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10499332",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10499332/",
+    "title": "Scedosporium Sinusitis: A Rare Opportunistic Infection.",
+    "authors": [
+      "Ayyar S",
+      "Lantz R",
+      "Khan A"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.43475",
+    "pmid": "37711912",
+    "pmcid": "PMC10499332"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Ayyar S, Lantz R, Khan A. Scedosporium Sinusitis: A Rare Opportunistic Infection. Cureus. 2023. doi:10.7759/cureus.43475. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 38-year-old Caucasian male with a medical history of HIV (CD4+ 81/uL) on antiviral treatment, diffuse large B-cell lymphoma (DLBCL) on chemotherapy, and hemophagocytic lymphohistiocytosis (HLH) presented to the emergency department due to right frontal headache, right-sided jaw pain, and fever. On arrival, the patient was found to be febrile with a temperature of 102.8°F and tachycardic in the low 100s. He did not have any focal neurologic signs or meningismus concerning for central nervous system (CNS) involvement. The presentation was initially attributed to oral thrush, fungal skin infection, and neutropenic fever. He had completed cycle 5 of pegfilgrastim just prior to admission. Empiric intravenous vancomycin, cefepime, and fluconazole were started for neutropenic fever and suspected fungal source. Computed tomography (CT) was obtained (Figure 1) followed by a more detailed magnetic resonance image (MRI) brain as well as an orbit face and neck with and without contrast (Figure 2).",
+    "His prophylactic doses of sulfamethoxazole/trimethoprim and acyclovir were continued as well as IV fluconazole. An infectious disease specialist recommended a prolonged course of fluconazole swish and swallow for 10 months and topical triamcinolone as the patient was at risk of fungal infection, though a fixed drug reaction as a cyclical rash related to chemotherapy cycles was considered. The lesion was described as a maculopapular rash with circular and serpiginous distribution and central clearing with a scale on his arms and extremities (Figure 3). Dermatology suggested a diagnosis of Majocchi’s granuloma, with a plan to follow culture results and obtain an outpatient biopsy. The patient remained leukopenic and neutropenic through his hospital course.",
+    "The otorhinolaryngologist, ear-nose-throat (ENT) provider, was consulted and a nasal debridement was done by endoscopy. Subsequent CT showed post-operative findings of bony osteotomy, partial ethmoidectomy, and bone resection of the sphenoid sinus drainage tract. There appeared to be soft tissue obstruction of the osteomeatal unit on the left but without gas. He had notable dental caries of #13 and adjacent soft tissue abscess. This was associated with gas and cellulitis (Figures 4-5). The dental specialist assessed the patient and #7 and #12 were intraorally incised and drained at bedside."
+  ],
+  "reveal": [
+    "The sinus findings were suggestive of persistent right sphenoethmoidal fungal sinusitis and ENT reoperated with stereotactic navigation and endoscopic endonasal expansion approach to the skull base with a similar postoperative diagnosis.",
+    "Blood cultures were ultimately negative including acid staining. Intraoperative cultures were consistent with Streptococcus and Staphylococcus flora on aerobic and anaerobic cultures. Right sphenoid culture grew Scedosporium species without determined sensitivities. Infectious Diseases recommended discontinuation of vancomycin after culture results. Cefepime was considered sufficient and discontinued after his 10-day hospitalization. Oral voriconazole was given for a three-month course."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Sinusitis"
+    ],
+    "icd10": [
+      "J01"
+    ],
+    "stated": "sinusitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

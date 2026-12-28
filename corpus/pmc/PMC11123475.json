@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11123475",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11123475/",
+    "title": "Carboplatin-Induced Hematuria With Obstructive Acute Kidney Injury.",
+    "authors": [
+      "Nallathambi N",
+      "Chinnadurai A",
+      "S Y"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.58931",
+    "pmid": "38800179",
+    "pmcid": "PMC11123475"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Nallathambi N, Chinnadurai A, S Y. Carboplatin-Induced Hematuria With Obstructive Acute Kidney Injury. Cureus. 2024. doi:10.7759/cureus.58931. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "Our patient was a 63-year-old female with a past medical history of type 2 diabetes and hypertension with no significant family history. She had a history of alcohol and nicotine use in the past. She had a lump in her breast for six months. On clinical examination, a 6 cm x 10 cm mass was palpable in the left breast with palpable axillary lymph nodes. She underwent an excision biopsy of the lump with lymph node dissection, and the biopsy revealed triple-negative breast malignancy (ER-, PR-, and HER2-). Owing to the lymph nodal involvement and basal type of breast carcinoma, adjuvant chemotherapy with 700 mg carboplatin and 250 mg paclitaxel was initiated."
+  ],
+  "reveal": [
+    "The patient developed gross hematuria after receiving the carboplatin on the following day. Then the patient developed loin pain progressed to a decrease in urine output. Baseline investigations revealed anemia, and creatinine was normal before initiation of carboplatin (Figure 1; Table 1). After receiving carboplatin, renal functions started to decline with increasing creatinine.",
+    "An ultrasonogram of the abdomen demonstrated hydroureteronephrosis and an empty bladder. CT scan of the abdomen showed bilateral hydroureteronephrosis, with an isodense obstruction within the upper ureter, the bladder was empty, suggesting the possibility of ureteral obstruction, as seen in Figure 2.",
+    "Urine output remained around 300-400 mL/day. Despite declining renal function, she had urine output with no evidence of hyperkalemia and metabolic acidosis. Hence, the renal replacement therapy was not initiated. Given ureteral obstruction due blood clot, she was initially managed symptomatically with intravenous analgesics. The patient continued to exhibit a rise in creatinine levels and worsening loin pain. Ureteral stenting was performed to relieve the obstruction, as depicted in Figure 1. Postprocedure, she had brisk urine output, with daily output ranging from 2.5 to 3.5 L. Adequate hydration was ensured to balance the post-obstructive diuresis. Creatinine started trending down besides improving the urine output. The patient improved completely and was discharged successfully. On further follow-up, the stent was removed with the return of creatinine to baseline, as seen in Figure 1."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hematuria"
+    ],
+    "icd10": [
+      "N02"
+    ],
+    "stated": "hematuria",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

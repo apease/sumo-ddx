@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7722270",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7722270/",
+    "title": "Reactive arthritis after COVID-19 infection.",
+    "authors": [
+      "Ono K",
+      "Kishimoto M",
+      "Shimasaki T",
+      "Uchida H",
+      "Kurai D",
+      "Deshpande GA",
+      "Komagata Y",
+      "Kaname S"
+    ],
+    "journal": "RMD open",
+    "year": 2020,
+    "doi": "10.1136/rmdopen-2020-001350",
+    "pmid": "32763956",
+    "pmcid": "PMC7722270"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Ono K, Kishimoto M, Shimasaki T et al. Reactive arthritis after COVID-19 infection. RMD open. 2020. doi:10.1136/rmdopen-2020-001350. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "This male patient is in his 50s who was admitted for COVID-19 pneumonia. He had a medical history of steatohepatitis. He was in his usual state of health until 5 days prior to admission when he developed fever with chills and severe fatigue. He was referred to our hospital from a neighbouring clinic for unremitting symptoms. At admission, he was mildly hypoxic (SpO2 of 93% in room air) and laboratory tests showed white blood cell (WBC) of 3.6×103/μL, platelet of 12.3×104/μL, serum creatinine of 1.85 mg/dL, lactic dehydrogenase (LDH) of 39 8IU/L and C-reactive protein (CRP) of 8.31 mg/dL (table 1). Chest CT scan revealed bilateral ground-glass opacities, and he was admitted to the high care unit for suspected COVID-19 pneumonia. On the second day of admission, SARS-CoV-2 PCR was positive from nasopharyngeal swab specimen. Despite starting standard dose of favipiravir, his respiratory condition deteriorated during hospitalisation."
+  ],
+  "reveal": [
+    "On the fourth hospital day, he developed acute respiratory distress syndrome and was intubated, receiving supportive care with empiric cefepime and vancomycin. After confirming negative sputum and blood cultures, both antibiotics were stopped after 5 and 2 days of therapy, respectively. On day 11, he was successfully extubated and completed a 14-day course of favipiravir with clinical resolution of pneumonia. On day 21, 1 day after starting physical therapy, he developed acute bilateral arthritis in his ankles, with mild enthesitis in his right Achilles tendon. He had no rash, conjunctivitis, or preceding diarrhoea or urethritis. Arthrocentesis of his left ankle revealed mild inflammatory fluid without monosodium urate (MSU) and calcium pyrophosphate crystals. Culture of synovial fluid was also negative. Plain X-rays of his ankles and feet showed no erosive changes or enthesophytes. Tests for syphilis, HIV, ASO, Mycoplasma, Chlamydia pneumoniae, antinuclear antibody, rheumatoid factor, anticyclic citrullinated peptide antibody and HLA-B27 were negative (table 2). Gonococcal and Chlamydia trachomatis urine PCR were also negative. He was diagnosed with ‘ReA’; NSAIDs and intra-articular corticosteroid injection resulted in moderate improvement."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ReactiveArthropathy"
+    ],
+    "icd10": [
+      "M02"
+    ],
+    "stated": "respiratory distress syndrome",
+    "mesh_major": [
+      "Ankle Joint",
+      "Arthritis, Reactive",
+      "Coronavirus Infections",
+      "Pneumonia, Viral",
+      "Respiratory Distress Syndrome"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7690502",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7690502/",
+    "title": "Zoledronic acid induced unilateral anterior uveitis.",
+    "authors": [
+      "Gupta S",
+      "Onkar A",
+      "Vashisht T"
+    ],
+    "journal": "Indian journal of ophthalmology",
+    "year": 2020,
+    "doi": "10.4103/ijo.IJO_1654_19",
+    "pmid": "32823458",
+    "pmcid": "PMC7690502"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Gupta S, Onkar A, Vashisht T. Zoledronic acid induced unilateral anterior uveitis. Indian journal of ophthalmology. 2020. doi:10.4103/ijo.IJO_1654_19. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 66-year-old woman with osteoporosis came for her first zoledronic acid infusion. Her past history was negative for any ocular disease and allergy. She had no history of any co-morbid disease. After 72 hours of the zoledronic acid injection, she developed her symptoms. She did not use any concomitant drug. She came to the eye outpatient department (OPD) 2 days post-development of her symptoms. On ocular examination, there was unilateral conjunctival suffusion. Her best-corrected visual acuity was 20/30 and 20/120 for right and left eye, respectively. Her intraocular pressure (IOP) was 12 and 7 mm Hg for right and left eye, respectively. There was circumciliary congestion in the left eye and pain during the movement of the left eyeball. Biomicroscopic anterior segment examination showed 3+ anterior segment cells with flare, the anterior chamber had fibrinous exudate, fresh keratic precipitates were observed in the whole of the cornea, but no vitreous inflammation was observed [Fig. 1]. The ocular examination of the right eye was normal. The dilated retinal examination was bilaterally normal. Laboratory evaluation including serum chemistries and complete blood count was unremarkable."
+  ],
+  "reveal": [
+    "A diagnosis of acute anterior uveitis secondary to zoledronic acid was made and she was treated with topical prednisolone e/d (1%) 8 times and atropine e/d 3 times after which there was a prompt resolution of all symptoms on her second follow-up visit after 7 days with only 1+ aqueous cells [Fig. 2]. She was continued on the same for five weeks on a tapering basis. She received no further doses of zoledronic acid. Her condition resolved completely in 20 days with best-corrected visual acuity of left eye recorded as 6/9."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Iridocyclitis"
+    ],
+    "icd10": [
+      "H20"
+    ],
+    "stated": "anterior uveitis",
+    "mesh_major": [
+      "Bone Density Conservation Agents",
+      "Uveitis, Anterior"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

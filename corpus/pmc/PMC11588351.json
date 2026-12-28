@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11588351",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11588351/",
+    "title": "Primary pulmonary follicular lymphoma.",
+    "authors": [
+      "Kim SE",
+      "Steeno D",
+      "Lynch AP",
+      "Podbielski FJ"
+    ],
+    "journal": "Journal of surgical case reports",
+    "year": 2024,
+    "doi": "10.1093/jscr/rjae730",
+    "pmid": "39588224",
+    "pmcid": "PMC11588351"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kim SE, Steeno D, Lynch AP et al. Primary pulmonary follicular lymphoma. Journal of surgical case reports. 2024. doi:10.1093/jscr/rjae730. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 74-year-old man with medical history notable for long-term tobacco use and prostate cancer status post radical prostatectomy and radiation who was found on CT scan to have a ground glass opacity measuring 1.2 cm in his right upper lobe of his lung. Further imaging with positron emission tomography (PET)/CT scan showed an elevated standardized uptake at the site of the right upper lung nodule. A CT-guided biopsy showed atypical cells, however, was not diagnostic for malignancy. Due to the possibility of underlying malignancy, the patient elected to undergo operative resection.",
+    "He underwent a right posterolateral thoracotomy, right upper lobe wedge resection, and mediastinal node biopsy. Upon entering the chest, the patient was found to have several areas of filamentous adhesions that were divided. The inferior pulmonary ligament and the pleural reflection around the hilum were divided, and the lymphatic nodal tissue was sampled. The nodule was readily palpable in the posterior segment of the upper lobe, and a stapled wedge resection was performed. Gross examination of the specimen in the operating room revealed a well-circumscribed nodule from which material was collected for culture. A section of a wedge resection along with the nodule was sent to pathology for a frozen section and showed only lymphoid tissue without evidence of gross malignancy. Palpation of the remainder of the lungs did not yield any additional suspicious nodules. The patient was extubated in the operating room having tolerated the procedure well and discharged after several days after an uneventful postoperative course."
+  ],
+  "reveal": [
+    "Final pathology with immunostaining ultimately revealed a follicular lymphoma. Figure 1 highlights the neoplastic follicles within the lung tissue with decreased macrophage bodies. Immunostains for CD 20 and CD3 highlighted B cells and reactive T cells around the neoplastic follicles (Fig. 2a and b). Other immunohistochemistry findings were notable for negative BCL2 and CD10. Molecular fluorescence in situ hybridization testing also detected BCL6 gene rearrangements. Overall, the histology and immunohistochemical findings are diagnostic of atypical follicular process combined with monoclonal IgH gene and BCL6 positive gene rearrangements, consistent with follicular lymphoma.",
+    "The hematology/oncology service was consulted given pathology findings of follicular lymphoma, with plans for post-operative surveillance laboratory testing every 3–6 months for 5 years and then annually or as clinically indicated. He was also recommended to undergo surveillance CT scans every 6 months for 5 years, followed by annual surveillance CT imaging."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "FollicularLymphoma"
+    ],
+    "icd10": [
+      "C82"
+    ],
+    "stated": "follicular lymphoma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10836936",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10836936/",
+    "title": "High Risk of Acute Kidney Failure in Kidney Transplant Recipients Early after Bariatric Surgery.",
+    "authors": [
+      "Moreau K",
+      "Couzi L",
+      "Kaminski H",
+      "Merville P",
+      "Monsaingeon-Henry M",
+      "Pupier E",
+      "Gronnier C",
+      "Gatta-Cherifi B"
+    ],
+    "journal": "Obesity facts",
+    "year": 2024,
+    "doi": "10.1159/000533710",
+    "pmid": "38043514",
+    "pmcid": "PMC10836936"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Moreau K, Couzi L, Kaminski H et al. High Risk of Acute Kidney Failure in Kidney Transplant Recipients Early after Bariatric Surgery. Obesity facts. 2024. doi:10.1159/000533710. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 50-year-old woman with a history of nephroangiosclerosis received her first kidney transplant in 2008. At the time of KT, her body weight (BW) was 99 kg and body mass index (BMI) 32 kg/m2. Maintenance immunosuppression associated tacrolimus BID and azathioprine. After KT, weight gain occurred rapidly to a maximum of 153 kg, i.e., BMI 50 kg/m2 82 months later, and she developed a post-transplant diabetes mellitus (PTDM). Sleeve gastrectomy was then performed. At the time of BS, serum creatinine was 1.45 mg/dL and at day 16 post-BS, while the patient had lost 17 kg, she had ARF (serum creatinine 1.79 mg/dL) with dehydration. After intravenous rehydration, serum creatinine slowly recovers. No kidney biopsy was performed. Tacrolimus trough levels were always in the therapeutic range (6–8 ng/mL). At month 12, BW was 101 kg (BMI 33 kg/m2) and serum creatinine 1.53 mg/dL. All the antidiabetic treatments were stopped.",
+    "A 43-year-old woman with a polycystic disease received a kidney transplant from a living donor in 2009. Before transplantation, her BW was 103 kg and BMI was 35.6 kg/m2. BW then increased to its highest point in month 49 after KT (129 kg, BMI 44.6 kg/m2) with development of PTDM. Sleeve gastrectomy occurred at month 57 after KT (125 kg, BMI 43.3 kg/m2). Eighteen days after BS, serum creatinine increased from 0.8 mg/dL to 1.5 mg/dL. The patient was admitted into the renal transplant unit to start intravenous rehydration, with a rapid recovery of renal function. At month 12, BW was 101 kg (BMI 34.9 kg/m2) and serum creatinine 1.01 mg/dL. Discontinuation of insulin therapy was followed by use of oral antidiabetic medication.",
+    "A 22-year-old woman with nephronophthisis received a first kidney transplant from a deceased donor in 2009. At the time of KT, her BW was 94 kg (BMI 37.7 kg/m2). BW increased to reach a maximum level 2 years after KT (105 kg, BMI 42.1 kg/m2), without PTDM. Sleeve gastrectomy was performed 26 months after KT (2011)."
+  ],
+  "reveal": [
+    "Fourteen days later, after a BW loss of 10 kg, the patient experienced acute renal failure and serum creatinine increased from 1.04 to 4.14 mg/dL. Intravenous rehydration was initialized during a 5-day hospitalization. Serum creatinine slowly decreased to 1.92 mg/dL. The patient declined kidney graft biopsy. With dietary counseling after returning home, serum creatinine decreased to its reference value at month 6 and then remained stable (1.03 mg/dL at month 12). BW decreased to 84 kg (BMI 33.6 kg/m2) at month 12 post-SG. Nine years later, after two pregnancies, BW increased steadily up to 102 kg (BMI 40.9 kg/m2). Roux-en-Y gastric bypass surgery was performed in 2020, January. Serum creatinine was 1.22 mg/dL at the time of surgery. BW decreased (92 kg at month 1, 87 kg at month 3, 85 kg at month 6, and 82 kg at month 12). No significant change in serum creatinine occurred during this period (1.19 mg/dL at month 1, 1.13 mg/dL at month 3, 1.16 mg/dL at month 6, and 1.12 mg/dL at month 12).",
+    "A 35-year-old man suffering from obesity-related focal segmental glomerulosclerosis received a first kidney transplant from a deceased donor in 2017. The maximum BW before transplantation was 150 kg (BMI 50.7 kg/m2). The patient lost BW and BW was 100 kg (BMI 33.8 kg/m2) at the time of KT. Soon after transplantation, BW increased to 131 kg (BMI 44.3 kg/m2) when Roux-en-Y gastric bypass surgery was performed (2021, February) and serum creatinine at this time was 1.46 mg/dL. A few days later (day 19 post-BS), the patient was hospitalized with a severe dehydration and acute renal injury (BW 121 kg, serum creatinine 4.23 mg/dL). Dietary counseling was provided, with intravenous saline rehydration. At discharge, creatinine was 1.78 mg/dL. Ten days later, creatinine increased again (3.05 mg/dL) and the patient was back in hospital. Hydration was initialized intravenously with subcutaneous relay at home. Recovery of renal function was not obtained after 10 days and a kidney biopsy was performed revealing tubular necrosis. After 3 months, serum creatinine was still higher than prior to surgery (1.64 mg/dL). Functional recovery was observed at month 6."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AcuteKidneyFailure"
+    ],
+    "icd10": [
+      "N17"
+    ],
+    "stated": "acute renal failure",
+    "mesh_major": [
+      "Kidney Transplantation",
+      "Bariatric Surgery",
+      "Acute Kidney Injury"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5078903",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5078903/",
+    "title": "Scleroderma and dentistry: Two case reports.",
+    "authors": [
+      "Dixit S",
+      "Kalkur C",
+      "Sattur AP",
+      "Bornstein MM",
+      "Melton F"
+    ],
+    "journal": "Journal of medical case reports",
+    "year": 2016,
+    "doi": "10.1186/s13256-016-1086-1",
+    "pmid": "27776552",
+    "pmcid": "PMC5078903"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Dixit S, Kalkur C, Sattur AP et al. Scleroderma and dentistry: Two case reports. Journal of medical case reports. 2016. doi:10.1186/s13256-016-1086-1. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 20-year-old man of Dravidian origin presented to our Department of Oral Medicine and Radiology with the chief complaint of facial asymmetry over the past 2 years. According to him, and on review of photographs he had brought, his facial symmetry was within normal limits prior to these past 2 years. He also reported difficulty in articulation and a loss of taste sensation. He also presented with skin lesions on his trunk (abdomen and back).",
+    "His medical and family histories were noncontributory. On general examination, he was found to be conscious and oriented. His vital signs were within normal range. He had limited, well-circumscribed, and oval-shaped hyperpigmented lesions on his abdomen and back (Fig. 1). These lesions appeared fibrotic on palpation. A head and neck examination revealed gross asymmetry of the left side of his face and there was a sharp demarcation on his chin, separating the normal and abnormal side (Fig. 2).",
+    "A visually evident loss of fat, muscles, and subcutaneous tissue resulted in a shrunken appearance to the left side of his face. His left ear pinna appeared to be fibrosed on palpation. Skin on the affected side appeared to be sclerotic. An ocular examination disclosed no abnormalities. An intraoral examination revealed shrunken and rigid left side of his tongue otherwise his mucosa appeared to be normally moist (Fig. 3). A hard tissue examination offered no relevant findings."
+  ],
+  "reveal": [
+    "Hence, our provisional diagnosis was facial hemiatrophy with plaque morphea and further investigation was recommended.",
+    "Panoramic view showed relative microdontia on the left side, with a thinning of his mandibular body and ramus (Fig. 4). Submentovertex and posteroanterior views also revealed gross asymmetry of the left side of his jaw. Serological investigations were positive for double-stranded deoxyribonucleic acid (DNA) and antimitochondrial antibody; however, his erythrocyte sedimentation rate (ESR) levels were normal.",
+    "Fundoscopic examination of his eyes and audiometry showed no abnormalities. Ultrasonography examinations of his bilateral buccal mucosa and parotid glands were normal. A skin biopsy revealed a thickened epidermis with sparse adnexal structures. Thickened and closely packed collagen bundles in reticular dermis, along with hypocellularity and sparse lymphoplasmacytic infiltrate in the dermis, were suggestive of morphea.",
+    "After correlating these findings with the available literature, the final diagnosis of mixed morphea with Parry–Romberg syndrome was given.",
+    "A 53-year-old woman of Dravidian origin visited our department complaining of difficulty in using her complete dentures as a result of the gradual reduction in mouth opening over the previous 7 years. She also complained of a burning sensation of her oral mucosa (predominantly in her palate) and a tightness of the skin in her perioral and neck regions. On clinical examination we found her face to be expressionless. On palpation, the skin of her perioral and neck regions was sclerotic (Fig. 5). The skin on her fingers also appeared to be pale on inspection and indurated when palpated. According to our patient, this paleness spreads symmetrically to all ten fingers when exposed to cold, suggestive of Raynaud’s phenomenon. Her fingers also showed areas of telangiectasia (Fig. 6). An oral examination revealed completely edentulous maxillary and mandibular arches, microstomia due to rigid perioral skin, xerostomia (positive tongue blade test), and an erythematous patch on her palate. The clinical findings were suggestive of progressive systemic sclerosis; hence, we recommended radiological and serological investigations. For the erythematous lesion, a swab was taken and was sent for culture. These investigative reports were consistent with our provisional diagnosis.",
+    "The serological reports were positive for increased serum C3 level and a ribonucleic acid (RNA) profile was positive for centromere B, Scl-70, and Ro-52, explaining her inability to use her prostheses with which she had been comfortable 7 years prior. In addition, a radiograph of her hand and wrist revealed reabsorption of the terminal phalanges (acro-osteolysis) of the middle finger on her right hand (Fig. 7). A swab culture was positive for candidiasis, which reflected alteration of her oral microflora secondary to xerostomia, resulting in a burning sensation."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SystemicSclerosis"
+    ],
+    "icd10": [
+      "M34"
+    ],
+    "stated": "facial hemiatrophy",
+    "mesh_major": [
+      "Dentistry",
+      "Facial Hemiatrophy",
+      "Referral and Consultation",
+      "Rheumatology",
+      "Scleroderma, Localized"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

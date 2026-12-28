@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11087222",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11087222/",
+    "title": "Septic pulmonary embolism arising from a small temporal boil in a patient with diabetes mellitus type 2: A rare case report.",
+    "authors": [
+      "Yildirim S",
+      "Yigit Y",
+      "Alkahlout BH",
+      "Mohamed EH",
+      "Azad AM"
+    ],
+    "journal": "Clinical case reports",
+    "year": 2024,
+    "doi": "10.1002/ccr3.8790",
+    "pmid": "38736572",
+    "pmcid": "PMC11087222"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Yildirim S, Yigit Y, Alkahlout BH et al. Septic pulmonary embolism arising from a small temporal boil in a patient with diabetes mellitus type 2: A rare case report. Clinical case reports. 2024. doi:10.1002/ccr3.8790. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 44‐year‐old male with poorly controlled diabetes mellitus type 2 on metformin presented to the Emergency Department with a two‐day history of right‐sided chest pain and shortness of breath."
+  ],
+  "reveal": [
+    "Remarkably, the patient had a 1 cm boil on his forehead (Figure 1) with minimal pus formation, which he had noticed a few days earlier. Upon presentation, vital signs indicated hypotension, tachycardia, tachypnea, and fever consistent with sepsis: Blood Pressure 94/53 mmHg, Heart Rate 102 bpm, respiratory rate 26 breaths per minute, oxygen saturation 98%, temperature 38.2°C."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Furuncle"
+    ],
+    "icd10": [
+      "L02"
+    ],
+    "stated": "boil",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

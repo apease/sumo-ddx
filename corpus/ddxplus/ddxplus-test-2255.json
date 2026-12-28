@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-2255",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 2255",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 8-year-old male patient.",
+    "Do you have a fever (either felt or measured with a thermometer)? Do you have nasal congestion or a clear runny nose? Have you noticed that you produce more saliva than usual? Have you noticed a high pitched sound when breathing in? Does the person have a whooping cough? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Croup"
+    ],
+    "icd10": [
+      "J050"
+    ],
+    "stated": "Croup",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Croup', 0.14303855252304765], ['Epiglottitis', 0.12087957014886531], ['Influenza', 0.11926540154254073], ['Pneumonia', 0.11468961741021563], ['URTI', 0.11217614176058739], ['Bronchitis', 0.10779087317808811], ['HIV (initial infection)', 0.08773378179792053], ['Larygospasm', 0.08646993686778372], ['Tuberculosis', 0.08010651691120745], ['Chagas', 0.02784960785974349]]"
+  ]
+}

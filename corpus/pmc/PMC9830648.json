@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9830648",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9830648/",
+    "title": "A Case of Non-cutaneous Kaposi Sarcoma.",
+    "authors": [
+      "Osei N",
+      "Fletcher G",
+      "Showunmi A",
+      "Ahluwalia M"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.32394",
+    "pmid": "36636532",
+    "pmcid": "PMC9830648"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Osei N, Fletcher G, Showunmi A et al. A Case of Non-cutaneous Kaposi Sarcoma. Cureus. 2022. doi:10.7759/cureus.32394. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 31-year-old African American man, newly diagnosed with HIV, presented to the hospital with a five-month history of throat mass associated with hoarseness of voice without stridor or dysphagia. He also reported a 30-pound weight loss over a six-month period, lethargy, and anorexia. He had never sought medical attention in the past. Physical examination showed temporal wasting, a muffled voice, and a mass protruding from the posterior pharynx. Submandibular lymphadenopathy was palpable. No skin lesions were found on examination.",
+    "Routine blood tests showed a CD4 count of 28 cells/µL and an HIV viral load of 221,000 copies/mL. CT scan of the neck showed a large lobulated, heterogeneous, enhancing, mass-like lesion, likely arising from the epiglottis measuring approximately 4.2 × 3.7 × 6.7 cm, extending to the hypopharynx and supraglottic/glottic larynx, and effacing the bilateral vallecula and left pyriform sinus. The lesion was causing near-complete obstruction of the upper airway at the level of the supraglottic larynx, posterior to the epiglottis (Figures 1-3).",
+    "A multidisciplinary team meeting recommended elective tracheostomy before laryngoscopy due to the high risk of airway compromise. The tracheostomy tube was secured before direct laryngoscopy, which revealed a large 5 cm exophytic, friable, necrotic mass centered in the midline vallecula. Sections of the laryngeal mass showed a monotonous proliferation of neoplastic spindle cells with a somewhat fascicular growth pattern, frequent ectatic vascular spaces, and extravasation of red blood cells (Figures 4, 5). Occasional intracellular and extracellular hyaline globules were present, along with scattered lymphocytes (Figure 5).",
+    "The neoplastic spindle cells were positive for CD31 (Figure 6), erythroblast transformation specific-related gene (ERG) (Figure 7), and LANA stain for HHV8 was positive (Figure 8). There was no immunomorphologic evidence of lymphoma."
+  ],
+  "reveal": [
+    "These findings were consistent with Kaposi sarcoma.",
+    "He was treated with bictegravir, emtricitabine, and tenofovir alafenamide as antiretroviral therapy. In addition, he was started on oral fluconazole and Bactrim as prophylaxis for AIDS-associated opportunistic infections. He underwent a percutaneous endoscopic gastrostomy (PEG) tube placement due to the dysphagia resulting from the mass effect of the lesion on the esophagus. The patient was later referred to an oncology center where he is currently receiving systemic chemotherapy consisting of liposomal anthracycline (doxorubicin) in addition to HAART. His CD4 count improved from 28 cells/µL at the time of admission to 115 cells/µL at the time of transfer."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "KaposiSarcoma"
+    ],
+    "icd10": [
+      "C46"
+    ],
+    "stated": "kaposi sarcoma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

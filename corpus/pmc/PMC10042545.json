@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10042545",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10042545/",
+    "title": "Herpes Simplex Virus-Associated Aplastic Anemia.",
+    "authors": [
+      "Hinojosa OA",
+      "Ammari O"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.35320",
+    "pmid": "36994301",
+    "pmcid": "PMC10042545"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Hinojosa OA, Ammari O. Herpes Simplex Virus-Associated Aplastic Anemia. Cureus. 2023. doi:10.7759/cureus.35320. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 56-year-old African American female with a history of end-stage renal disease (ESRD) on hemodialysis for several years, hypertension, and diabetes presented with a three-day history of odynophagia, dysphagia, fever (101.3°F/38.5°C), and blood-tinged sputum. On physical examination, she was found to have severe mucositis, characterized by significant edema and bleeding ulcers affecting her oral mucosa, tongue, tonsils, and oropharynx. An oropharyngeal endoscopy revealed extensive desquamation and erythema of the buccal and soft palate mucosa, petechiae, and multiple, bilateral, diffuse, gray plaques of necrotic appearance in the hard palate (Figure 1). Multiple biopsies were taken from the hard palate and oropharynx.",
+    "The initial workup revealed pancytopenia: hemoglobin (Hgb), 8.9 g/dL; white blood cell (WBC), 1.1 K/uL, with an absolute neutrophil count (ANC) of 0.53 K/uL; and platelets, 84 K/uL. The absolute reticulocyte count was 4-6 K/uL with a reticulocyte index (RTI) of 0.04, indicating a hypoproliferative state. Within 72 hours of the initial presentation, the blood cell count would reach its nadir (Table 1).",
+    "The initial frozen section biopsy was concerning for features of a possible invasive fungal infection, which was eventually ruled out on further microscopic analysis by the pathology department. A bilateral nasal endoscopy did not show any significant findings. The patient met the criteria for febrile neutropenia and was placed on broad-spectrum antibiotics, including piperacillin/tazobactam and vancomycin. Due to the concern for Mucor infection, amphotericin B was also added to the regimen. Despite these measures, the pancytopenia and stomatitis worsened, requiring multiple transfusions.",
+    "Blood and final tissue aerobic, anaerobic, and fungal cultures were negative. The bacterial and viral panel (Table 2) revealed the presence of herpes virus type 1 (HSV-1) in a sample obtained from the oral mucosa.",
+    "Due to the worsening pancytopenia, further workup was done. A peripheral smear revealed marked anemia, neutropenia, and thrombocytopenia, without remarkable changes in morphology. Due to the suggestion of hypoproliferation based on the RTI and the peripheral smear findings, a bone marrow biopsy was obtained, which revealed a hypocellular bone marrow (<5% cellularity) without dysplastic or lymphoproliferative features, as well as a normal XX karyotype and no chromosomal or immunophenotypic abnormalities, suggestive of lymphoproliferation. A fluorescent in situ hybridization (FISH) test was negative for mutations on the retinoic acid receptor alpha (RARA) and promyelocytic leukemia protein (PML) genes. A next-generation sequencing assay was negative for mutations on the following genes: colony-stimulating factor 3 receptor (CSF3R), neuroblastoma rat sarcoma virus (NRAS), CCAAT box enhancer-binding protein alpha (CEBPA), deoxyribonucleic acid (cytosine-5)-methyltransferase 3A (DNMT3A), runt-related transcription factor 1 (RUNX1), GATA box binding protein 2 (GATA2), cut-like homeobox 1 (CUX1), enhancer of zeste homolog 2 (EZH2), B-cell lymphoma corepressor (BCOR), stromal antigen 2 (STAG2), and BCOR ligand 1 (BCORL1). The bone marrow was also negative for HSV on the immunohistochemical stain. Based on the findings of HSV-1 on the oral mucosa, an acyclovir regimen (dose of 5 mg/kg) was administered for seven days, resulting in rapid symptomatic improvement and recovery of all cell lines as displayed in Figure 2.",
+    "A second bone marrow biopsy confirmed the rapid recovery in cellularity (20%-30%) with unchanged immunophenotypic, chromosomal, and genetic profiles.",
+    "The patient did not have any known exposure to radiation or associated anti-inflammatory, antimicrobial, anticonvulsant, or chemotherapeutic agents. No heavy metal levels were measured. The patient had no history of autoimmune/connective tissue disorders. An autoimmune panel revealed the presence of antinuclear antibodies (ANA) on a homogeneous pattern, with a 1:160 titer. The rest of the workup was noncontributory (Table 3)."
+  ],
+  "reveal": [
+    "Based on the rapid recovery of the cell counts in the peripheral blood as well as in the bone marrow biopsy samples, with normal cytogenetics, after the antiviral treatment was started, the patient was diagnosed with aplastic anemia likely provoked by HSV-1 infection. Although the patient had an elevated ANA titer, an autoimmune condition was deemed less likely based on the absence of other features of autoimmune conditions and the fact that the stomatitis and pancytopenia improved without corticosteroid or immunosuppressant administration."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AplasticAnemia"
+    ],
+    "icd10": [
+      "D61"
+    ],
+    "stated": "aplastic anemia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

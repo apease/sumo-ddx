@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10141468",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10141468/",
+    "title": "Autoimmune Thyroiditis Shifting from Hashimoto's Thyroiditis to Graves' Disease.",
+    "authors": [
+      "Daramjav N",
+      "Takagi J",
+      "Iwayama H",
+      "Uchino K",
+      "Inukai D",
+      "Otake K",
+      "Ogawa T",
+      "Takami A"
+    ],
+    "journal": "Medicina (Kaunas, Lithuania)",
+    "year": 2023,
+    "doi": "10.3390/medicina59040757",
+    "pmid": "37109715",
+    "pmcid": "PMC10141468"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Daramjav N, Takagi J, Iwayama H et al. Autoimmune Thyroiditis Shifting from Hashimoto's Thyroiditis to Graves' Disease. Medicina (Kaunas, Lithuania). 2023. doi:10.3390/medicina59040757. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 50-year-old woman presented at our hospital with complaints of ongoing fatigue for 2 months, a 7 kg weight loss, and trunk muscle cramps. The patient had no notable medical or family history of thyroid disease. Physical examination showed myxedema of the face and legs, and biochemical examination revealed elevated blood TSH and low blood triiodothyronine (T3) and thyroxine (T4) levels (Table 2)."
+  ],
+  "reveal": [
+    "The thyroid autoantibody profile was positive for TPOAb, TgAb, and TSAb and negative for TRAb, and the patient was diagnosed with primary hypothyroidism due to HT. Initiation of 50 μg levothyroxine supplementation resulted in a rapid resolution of symptoms and thyroid function normalized. Nine weeks after treatment, the patient experienced palpitation and hyperhidrosis. Consequently, she was diagnosed with clinical hyperthyroidism based on low TSH levels and high T3 and T4 levels. Subsequent discontinuation of levothyroxine for 5 weeks did not affect thyroid function, and serum thyroglobulin (Tg) levels were within the reference range, ruling out iatrogenic hyperthyroidism and destructive thyroiditis. TSAb, TPOAb, and TgAb were consistently positive at the time of HT diagnosis. Thyroid ultrasonography (US) showed mild hypervascularity in the thyroid (Figure 1), as seen in GD, and a technetium-99m pertechnetate (99mTc) scan displayed normal uptake, different from nodular accumulation as a functional tumor or decreased accumulation as destructive thyroiditis (Figure 2).",
+    "Based on the above, the patient was diagnosed with GD, and treatment with methimazole (MMI) 5 mg began on day 129 of the HT diagnosis. Thyroid function normalized on day 150; however, mild neutropenia and elevated TSH levels developed on day 171, and the dose of MMI was reduced to 2.5 mg. On day 198, TSH levels decreased back within the reference range, and MMI treatment was withdrawn. Thus, neutropenia was treated. TSAb levels decreased gradually during the treatment period but remained positive 7 months after HT diagnosis."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Thyroiditis"
+    ],
+    "icd10": [
+      "E06"
+    ],
+    "stated": "hypothyroidism",
+    "mesh_major": [
+      "Hashimoto Disease",
+      "Thyroiditis, Autoimmune",
+      "Graves Disease",
+      "Hypothyroidism",
+      "Hyperthyroidism"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-8",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 8",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 61-year-old female patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: burning. Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? upper chest. Do you feel pain somewhere? pharynx. Do you feel pain somewhere? breast(R). Do you feel pain somewhere? posterior chest wall(R). Does the pain radiate to another location? nowhere. Do you have a cough that produces colored or more abundant sputum than usual? Do you have a fever (either felt or measured with a thermometer)? Do you have a sore throat? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have nasal congestion or a clear runny nose? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Have you noticed a wheezing sound when you exhale?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bronchitis"
+    ],
+    "icd10": [
+      "J40"
+    ],
+    "stated": "Bronchitis",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['URTI', 0.09488081415129002], ['Acute COPD exacerbation / infection', 0.09139461616777693], ['Bronchitis', 0.08979771667888672], ['Viral pharyngitis', 0.07943072545567578], ['Pneumonia', 0.07421907640887553], ['GERD', 0.06919286839078304], ['Influenza', 0.06341212983152902], ['Bronchospasm / acute asthma exacerbation', 0.06332400234930885], ['Bronchiectasis', 0.059871577554606974], ['Tuberculosi"
+  ]
+}

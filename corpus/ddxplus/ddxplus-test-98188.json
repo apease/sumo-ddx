@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-98188",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 98188",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 16-year-old female patient.",
+    "Have you had diarrhea or an increase in stool frequency? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you constantly feel fatigued or do you have non-restful sleep? Do you have a fever (either felt or measured with a thermometer)? Do you have a sore throat? Do you have diffuse (widespread) muscle pain? Do you have a cough? Have you traveled out of the country in the last 4 weeks? West Africa."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "EbolaVirusDisease"
+    ],
+    "icd10": [
+      "A984"
+    ],
+    "stated": "Ebola",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pneumonia', 0.13901717141519038], ['Bronchitis', 0.1049859448151301], ['Chagas', 0.09674255851867007], ['Bronchospasm / acute asthma exacerbation', 0.09469346527736056], ['Atrial fibrillation', 0.093205782402637], ['Myocarditis', 0.09204719154721637], ['Guillain-Barr\u00e9 syndrome', 0.06871628624469532], ['Acute dystonic reactions', 0.06871628624469532], ['Myasthenia gravis', 0.06871628624469532], "
+  ]
+}

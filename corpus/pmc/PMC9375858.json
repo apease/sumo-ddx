@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9375858",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9375858/",
+    "title": "Acute Blindness in the Elderly With Craniopharyngioma.",
+    "authors": [
+      "Kwang Sheng N",
+      "Wan Hitam WH"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.26880",
+    "pmid": "35978761",
+    "pmcid": "PMC9375858"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Kwang Sheng N, Wan Hitam WH. Acute Blindness in the Elderly With Craniopharyngioma. Cureus. 2022. doi:10.7759/cureus.26880. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A healthy 54-year-old man presented with an acute progressive blurring of vision in both eyes. It started with generalized blurring and he became totally blind within six weeks."
+  ],
+  "reveal": [
+    "He experienced horizontal diplopia before total blindness. Otherwise, there was no eye pain, eye redness, or proptosis. He started to develop headaches only one week after becoming blind. The headache was described as frontal, throbbing in nature, and aggravated on straining. However, there was no nausea or vomiting. He also had lethargy, loss of appetite, and loss of weight. His ocular history was unremarkable. On examination, the visual acuity in both eyes was no perception of light (NPL) in all four quadrants. The anterior segment in both eyes was normal. Bilateral pupils were dilated 5 mm in diameter and not responsive to light. The intraocular pressure (ICP) was normal in both eyes. There was left esotropia on the primary gaze with restriction in abduction. Fundoscopy examination revealed a pale optic disc in both eyes. Computed tomography (CT) scan and magnetic resonance imaging (MRI) revealed a suprasellar mass consistent with craniopharyngioma that compressed the optic chiasma and adjacent brain structures with the presence of hydrocephalus (Figures 1, 2). He underwent uneventful tumor debulking surgery. Postoperatively, the patient was stable. However, his visual acuity of both eyes remained NPL."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Blind"
+    ],
+    "icd10": [
+      "H54"
+    ],
+    "stated": "blindness",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

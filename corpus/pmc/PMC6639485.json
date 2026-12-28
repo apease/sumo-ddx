@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6639485",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6639485/",
+    "title": "Listerial mesenteric lymphadenitis in 3 cats.",
+    "authors": [
+      "Fluen TW",
+      "Hardcastle M",
+      "Kiupel M",
+      "Baral RM"
+    ],
+    "journal": "Journal of veterinary internal medicine",
+    "year": 2019,
+    "doi": "10.1111/jvim.15539",
+    "pmid": "31134693",
+    "pmcid": "PMC6639485"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Fluen TW, Hardcastle M, Kiupel M et al. Listerial mesenteric lymphadenitis in 3 cats. Journal of veterinary internal medicine. 2019. doi:10.1111/jvim.15539. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 6‐year‐old, male neutered, domestic shorthaired cat was examined at a routine annual appointment and an abdominal mass was palpated. The cat was not exhibiting any clinical signs at the time of this consultation. Pet‐grade raw mince was prevalent in the cat's diet, but commercial tinned and dry foods also were consumed. The cat had free access to the outdoors. Retroviral testing found the cat to be negative for both FIV and feline leukemia virus (FeLV) using a point‐of‐care rapid immuno‐migration assay (WITNESS FeLV‐FIV Test kit, Zoetis, NSW, Australia). Serum biochemistry results were normal, and the PCV was within normal limits. On abdominal ultrasound examination, a large (5 cm), lobulated soft tissue mass was identified in the region of the jejunal lymph nodes, and the small intestine was diffusely thickened. Exploratory laparotomy was performed and a large mass was identified, firmly adhered to the omentum. The purulent contents of the mass were submitted along with a liver biopsy specimen for aerobic and anaerobic culture with susceptibility testing (Figure 1). Samples from this lesion, as well as from the liver and intestines, were collected for histopathology. Postoperatively, along with supportive care, the cat received antibiotics that included amoxicillin/clavulanic acid (Norclav 175 mg/mL, Norbrook, VIC, Australia) at 19.3 mg/kg SC q12h and enrofloxacin (Baytril 2.5% solution, Bayer, NSW, Australia) at 5.6 mg/kg SC q24h. Cytology of the purulent material identified colonies of slender Gram‐positive rods, and upon aerobic incubation, the organisms ultimately were identified as Lm by a combination of gas chromatographic analysis of fatty acid methyl esters and 16S ribosomal ribonucleic acid (16S rRNA) gene analysis. The 16S RNA result was a 99% match to the GenBank library entry AL591983 for Lm. No aerobic or anaerobic bacterial growth was reported from the liver sample. The organism was found to be sensitive to penicillin, doxycycline, and vancomycin. Histology results indicated pyogranulomatous inflammation within the lymph nodes, mild cholangitis and hepatic degeneration, and mild neutrophilic enteritis. The cat was treated at home over the next 5 months with amoxicillin (Amoxil 200 mg tablets, Aspen, NSW, Australia) at 32.3 mg/kg PO q8h. The cat remained systemically well with the mass monitored by abdominal palpation during regular visits to the primary care clinic. Approximately 5.5 months after the exploratory laparotomy, the cat had a repeat abdominal ultrasound examination and the previously identified mass was estimated to be getting slightly larger and was intimately associated with the mesenteric vasculature. Approximately 1 month later, the cat underwent a second exploratory laparotomy and the abdominal mass was incised and debrided followed by lavage and capsular omentalization. Over the next few years, the cat was examined regularly at the practice with no reports of a palpable abdominal mass and the owners reported the cat to be clinically well. Fifty‐six months later (63 months after initial diagnosis), the cat was examined for weight loss, poor appetite, and an abdominal mass was once again palpable. Serum biochemistry results included increased alanine aminotransferase activity (66 U/L; reference range, 0‐48), low urea concentration (4.6 mmol/L; reference range, 5.6‐12.9), and increased total T4 concentration (60 nmol/L; reference range, 6‐52). A diagnosis of hyperthyroidism was made and carbimazole (Neomercazole 5 mg tablets, Amdipharm, NSW, Australia) was initiated at 1 mg/kg PO q12h. Response to medical management of the hyperthyroidism was unrewarding, and a month later the cat presented for progressive weight loss and lethargy. Abdominal ultrasound examination identified a large, heterogenous, cranial abdominal mass, in addition to the previously sampled abdominal mass. The next day, exploratory laparotomy identified a large, irregular, highly vascular mass, intimately associated with the liver (the omentalized abscess from the prior surgery appeared quiescent)."
+  ],
+  "reveal": [
+    "Based on the gross appearance of the hepatic lesion, which was consistent with a primary neoplasm, euthanasia was recommended and performed approximately 64 months after initial presentation for listeriosis. Necropsy was not performed to confirm the nature of the hepatic mass."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Lymphadenitis"
+    ],
+    "icd10": [
+      "L04"
+    ],
+    "stated": "listeriosis",
+    "mesh_major": [
+      "Cat Diseases",
+      "Listeriosis",
+      "Mesenteric Lymphadenitis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

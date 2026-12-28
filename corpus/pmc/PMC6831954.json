@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6831954",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6831954/",
+    "title": "The rare case of De Garengeot hernia: femoral hernia containing perforated appendicitis.",
+    "authors": [
+      "Ying L",
+      "Yahng JJ"
+    ],
+    "journal": "Journal of surgical case reports",
+    "year": 2019,
+    "doi": "10.1093/jscr/rjz287",
+    "pmid": "31723399",
+    "pmcid": "PMC6831954"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Ying L, Yahng JJ. The rare case of De Garengeot hernia: femoral hernia containing perforated appendicitis. Journal of surgical case reports. 2019. doi:10.1093/jscr/rjz287. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 87-year-old Caucasian female presented to the emergency department with a 5-day history of worsening right groin pain, with an associated 2-day history of generalized malaise and fatigue. She denied fever, nausea and vomiting or signs of bowel obstruction. Her past medical history included previous right total hip replacement, type 2 diabetes mellitus and chronic renal impairment. Her vitals were normal, and examination revealed a tender right groin lump below the level of the pubic tubercle approximately 4 × 4 cm in size, with overlying erythematous skin changes. Biochemical investigation revealed a normal white cell count of 10.0 × 109/L and neutrophil profile of 7.8 × 109/L but an elevated C-reactive protein (CRP) of 190 mg/L."
+  ],
+  "reveal": [
+    "Contrast-enhanced computed tomography (CT) scan revealed a hypodense rounded lesion measuring 3.8 × 4.3 × 3.1 cm, medial to the right femoral vessels and extending lateral to and below the level of the pubic tubercle in the proximal anterior thigh, most consistent with a incarcerated femoral hernia (Figs. 1–3). The presence of right total hip replacement artifacts precluded accurate assessment for communication of the lesion with the peritoneal cavity.",
+    "The patient was urgently taken to the operating theater for surgery under general anesthesia. An open oblique incision was made over the right groin lump via Lockwood low approach. Dissection in layers revealed a large hernia sac inferior to the inguinal ligament resembling a femoral hernia which was unable to be reduced from below. A second more horizontal skin incision was made superiorly above the level of the inguinal ligament via McEvedy high approach. The hernial sac was then excised to reveal an abundance of pus and necrotic tissue forming the perforated tip of an inflamed and dilated appendix (Fig. 4). An open appendicectomy was performed, the right femoral hernia sac was resected and the femoral defect was closed inferiorly, with the repair allowing passage of a fingertip space. Postoperatively, the patient received 48 hours of intravenous antibiotics. She recovered uneventfully and was discharged on post-operative Day 5. Histopathological examination revealed acute appendicitis with a swollen vermiform appendix measuring 42 × 15 × 19 mm with purulent exudate and haemorrhagic serosal surface with increased fibrosis consistent an inflammatory process of some weeks in duration."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "FemoralHernia"
+    ],
+    "icd10": [
+      "K41"
+    ],
+    "stated": "femoral hernia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

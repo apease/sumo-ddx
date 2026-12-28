@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8747992",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8747992/",
+    "title": "Unilateral Isolated Hypoglossal Nerve Palsy Secondary to Tonsillitis.",
+    "authors": [
+      "Kawaura R",
+      "Ohnishi M"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.20291",
+    "pmid": "35028202",
+    "pmcid": "PMC8747992"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Kawaura R, Ohnishi M. Unilateral Isolated Hypoglossal Nerve Palsy Secondary to Tonsillitis. Cureus. 2021. doi:10.7759/cureus.20291. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 41-year-old man with a history of hypertension visited our hospital complaining of sore throat and left tongue deviation. He was an office worker and a current smoker with 15 cigarettes a day for 20 years. His height was 179 cm and his weight was 85 kg. He had been aware of a sore throat and a deviation of the tongue to the left side two days before he visited our department."
+  ],
+  "reveal": [
+    "He went to see an otolaryngology practitioner, who diagnosed tonsillitis and started treatment with oral antibiotics (cefditoren-pivoxil). The next day (the day before he visited our department), he still had difficulty swallowing and underwent computed tomography (CT) scan of the head at his local physician's office, but there was no abnormality. Therefore, he was referred to the neurology department of our hospital, and on the same day, he also visited the otolaryngology department for a consult.",
+    "On examination by the neurologist, the patient's eye movements were unrestricted, pupils were 3 mm, and light reflexes were prompt bilaterally. There was no difference in facial sensation between the right and left sides, and no facial nerve palsy. Although his tongue was shifted to the left side, there was no difference in tongue sensation between the right and left sides, and no abnormal taste perception. There were also no motor or sensory deficits in his extremities or trunk. On our examination, the left palatine tonsil and left lingual tonsil showed erythema and swelling, as well as mild dysarthria (Figures 1a, 1b). There were no inflammatory findings in the pharyngeal tonsils or larynx. And no cervical lymphadenopathy was noted.",
+    "Blood tests at the initial visit showed mildly elevated liver enzymes and high triglyceride levels, but no other biochemical or electrolyte abnormalities were found. The white blood cell count was increased to 10,240/μL, while the C-reactive protein (CRP) was within the reference range at 0.22 mg/dL. The patient had already been treated with antibiotics for tonsillitis, suggesting that the tonsillitis was in the process of healing or was minor tonsillitis. Furthermore, tumor markers were not abnormal and viral tests showed the previous infection (Table 1). Imaging studies included head magnetic resonance imaging (MRI), magnetic resonance angiography, cervical contrast-enhanced CT, and cervical ultrasonography, all of which showed no abnormalities such as intracranial lesions, cerebrovascular abnormalities, or neck tumors (Figures 2a, 2b).",
+    "The patient's clinical symptom was a single paralysis of the left hypoglossal nerve. In addition, only slight redness and swelling of the left palatine tonsil and lingual tonsil due to tonsillitis were observed; the symptoms of pharyngeal pain tended to improve. At this point, we made a diagnosis of unilateral HNP caused by idiopathic or tonsillitis. We started medical treatment with oral prednisolone tapering for nine days (30 mg for three days, 20 mg for three days, and 10 mg for three days) and methylcobalamin, following the treatment of peripheral facial paralysis. The paralysis showed a tendency to improve after one month of onset and was almost completely healed by two months of onset. Due to the patient’s wishes, our examinations ended at this time."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Tonsillitis"
+    ],
+    "icd10": [
+      "J03"
+    ],
+    "stated": "tonsillitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

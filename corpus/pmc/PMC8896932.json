@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8896932",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8896932/",
+    "title": "Aplastic Anemia Treated with Eltrombopag during Pregnancy.",
+    "authors": [
+      "Suminaga Y",
+      "Chigusa Y",
+      "Kondo T",
+      "Okamoto H",
+      "Kawamura Y",
+      "Taki M",
+      "Mandai M",
+      "Mogami H"
+    ],
+    "journal": "Case reports in obstetrics and gynecology",
+    "year": 2022,
+    "doi": "10.1155/2022/5889427",
+    "pmid": "35251724",
+    "pmcid": "PMC8896932"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Suminaga Y, Chigusa Y, Kondo T et al. Aplastic Anemia Treated with Eltrombopag during Pregnancy. Case reports in obstetrics and gynecology. 2022. doi:10.1155/2022/5889427. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "The patient was a 27-year-old primigravida woman."
+  ],
+  "reveal": [
+    "She was diagnosed with aplastic anemia by bone marrow examination at the age of 20. She had been in remission with the treatment of antithymocyte globulin (ATG) and cyclosporine. At the age of 24, however, pancytopenia progressed (Table 1), and eltrombopag was introduced at 25 mg/day and soon increased to 50 mg/day, in addition to cyclosporine at 50 mg/day. She achieved a trilineage response, and she continued to show hematologic improvement. At the age of 27, she became pregnant, and cyclosporine treatment was ceased at her request. Her hematologist explained that the usage of eltrombopag during pregnancy was limited, but the treatment of ITP with eltrombopag during pregnancy showed no maternal complications or fetal abnormalities, and the benefits of using eltrombopag would overcome the disadvantages. She decided to continue taking eltrombopag, and the dose was reduced to 25 mg/day because her condition was stable. In the first trimester of pregnancy, she could not take eltrombopag for three weeks due to hyperemesis gravidarum, and her platelet count slightly decreased (Table 1). After the improvement of hyperemesis gravidarum, she was able to resume taking eltrombopag, her platelet count recovered, and her pregnancy course was stable thereafter. At 37+2 weeks of gestation, her systolic blood pressure rose to 130 mmHg, and a urinalysis showed proteinuria (+). In addition, a fetal ultrasound showed mild fetal growth restriction: the baby's estimated body weight was less than the 10th percentile. Thus, the patient was admitted to the hospital for enhanced monitoring of the mother and baby. Although there was no increase in her blood pressure after admission, her platelet count at 38+5 weeks of gestation was 57 × 109/L with a downward trend. Due to the indications of mild fetal growth restriction, comparably high blood pressure, and maternal thrombocytopenia, we decided to induce labor. She vaginally delivered a mature female infant weighing 2336 g (5.4th percentile) with an Apgar score of 9 at 1 minute and 5 minutes. The blood loss at delivery was 680 grams, the delivery was uneventful, and no blood transfusion was required. The infant was formula-fed. The results of the newborn's blood tests were all normal (Table 2). Pathological examination of the placenta revealed one small infarction in the villi. Microscopically, perivillous fibrin deposition was prominent. In addition, fibrous thickening and obliteration at stem vessels were observed, which indicated fetal vascular malperfusion. These pathological findings are consistent with fetal growth restriction. The mother's postpartum course was uneventful, and her remission was maintained by 25 mg of eltrombopag alone."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AplasticAnemia"
+    ],
+    "icd10": [
+      "D61"
+    ],
+    "stated": "aplastic anemia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

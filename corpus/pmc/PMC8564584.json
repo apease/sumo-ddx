@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8564584",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8564584/",
+    "title": "Recurrent Nephrolithiasis Due to Parathyroid Adenoma.",
+    "authors": [
+      "Bagale G",
+      "Pradhan SR",
+      "Basnet A"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.18468",
+    "pmid": "34754634",
+    "pmcid": "PMC8564584"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Bagale G, Pradhan SR, Basnet A. Recurrent Nephrolithiasis Due to Parathyroid Adenoma. Cureus. 2021. doi:10.7759/cureus.18468. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 35-year-old female presented to the clinic with a complaint of dull aching pain in the left flank region with occasional sharp episodes and no radiation. She had no history of fever, burning micturition, hematuria, and increased urinary frequency and urgency. She complained of occasional fatigue but denied nausea, weight loss, blurred vision, headache, neck swelling, excessive thirst, constipation, muscle and joints pain, mood changes, amenorrhea, and galactorrhoea."
+  ],
+  "reveal": [
+    "She had a similar history of nephrolithiasis episodes in the past and had undergone left and right percutaneous nephrolithotomy (PCNL) surgery 15 and 10 years back, respectively. In addition, she had no family history of similar illnesses in other family members. She denied tobacco consumption but consumed alcohol occasionally.",
+    "Due to similar previous episodes, further studies were done revealing elevated serum calcium and parathyroid hormone (PTH) with 11.5 mg/dl (normal range: 8.8-10.5mg/dl) and 152.6 (normal range: 7.5-53.5pg/ml), respectively. The level of vitamin D was 22.7 ng/ml and was slightly in the level of the lower range. In addition, she had normal 24 hours urinary calcium level, prolactin, serum albumin, magnesium, phosphorus, lactate dehydrogenase, thyroid function test (TFT), and urine examination.",
+    "As part of the protocol, an ultrasound of the neck was solicited but was unexceptional. Hence, a 4D CT scan of parathyroid was commenced, which showed soft tissue density lesion at the posterior aspect of the lower pole of the right lobe of thyroid with hyperenhancement in arterial phase and washout in venous phase compared to the thyroid, and an inferior thyroid artery as a polar vessel - features suggestive of parathyroid adenoma (Figures 1-2).",
+    "Later, Sestamibi parathyroid scintigraphy confirmed the right parathyroid adenoma. The bone mass density (BMD) was also performed which revealed normal spine and femur density. Hence, she was diagnosed with recurrent nephrolithiasis secondary to hypercalcemia due to primary hyperparathyroidism. As a result, she underwent Right inferior focused parathyroidectomy (Figures 3-4).",
+    "The level of PTH one hour before the surgery was 187.2 pg/ml, and the level of PTH 20 minutes after the surgery was 21.6 pg/ml, which decreased significantly. However, PTH and corrected calcium levels were normal (21.5 pg/ml and 10.6 mg/dl, respectively) on the subsequent second postoperative day. She had recovered well after the surgery, and currently, she is in good health with no complications. She is on regular follow-up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "KidneyStone"
+    ],
+    "icd10": [
+      "N20"
+    ],
+    "stated": "nephrolithiasis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

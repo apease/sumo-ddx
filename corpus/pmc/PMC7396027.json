@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7396027",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7396027/",
+    "title": "Accessory Renal Artery Stenosis and Secondary Hypertension.",
+    "authors": [
+      "Chung AA",
+      "Millner PR"
+    ],
+    "journal": "Case reports in nephrology",
+    "year": 2020,
+    "doi": "10.1155/2020/8879165",
+    "pmid": "32774955",
+    "pmcid": "PMC7396027"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Chung AA, Millner PR. Accessory Renal Artery Stenosis and Secondary Hypertension. Case reports in nephrology. 2020. doi:10.1155/2020/8879165. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 31-year-old female presented for a routine clinic visit with her primary care physician and was found to have an elevated blood pressure of 150/100 that was sustained on repeat measurement. Upon further questioning, the patient reported history of elevated blood pressure readings over the past 7 years and was lost to follow-up. Past medical history was significant for migraine headaches and the patient had no past surgical history. Current medications included rizatriptan and ibuprofen were used as needed for headaches, approximately 2–3 times per year, and levonorgestrel IUD for contraception. Family history was notable for maternal and paternal grandparents with hypertension and mother with hypothyroidism. The patient was a nonsmoker with occasional alcohol use. BMI was 19. Physical exam was unremarkable.",
+    "24-hour ambulatory blood pressure monitoring was performed and confirmed the diagnosis of hypertension."
+  ],
+  "reveal": [
+    "Due to the patient's age, a secondary hypertension workup was initiated. Laboratory evaluation included complete blood count, basic metabolic panel, and thyrotropin that showed no abnormalities; plasma aldosterone and renin were within normal limits at 2.9 and 1.069, respectively; urinalysis showed 1+ protein with protein/creatinine ratio 0.44. Renal ultrasound was performed and showed presence of left accessory renal artery and the appearance of bilateral renal vein congestion. Bilateral main renal arteries showed no signs of stenosis. Renal CT with contrast was recommended for further evaluation of renal vasculature due to appearance of renal vein congestion and showed ostial stenosis of the left accessory renal artery (Figures 1–3). In addition, compression of the left renal vein between aorta and superior mesenteric artery was also noted, consistent with nutcracker syndrome (Figures 2 and 4).",
+    "The cause of hypertension in this 31-year-old female was suspected to be due to stenosis of the left accessory renal artery that was identified on imaging. Interventional radiology was consulted and recommended trial of pharmacologic treatment before pursuing angiography or revascularization. An antihypertensive regimen was initiated with nifedipine extended release 30 mg that was discontinued due to side effects of headaches and lower extremity edema. Nifedipine was replaced with amlodipine 10 mg; however, amlodipine at maximum dose did not achieve desired blood pressure goal. Lisinopril 5 mg was added to the regimen at this time with subsequent improvement of blood pressure; however, the patient experienced several episodes of presyncope likely due to orthostatic hypotension. Amlodipine was discontinued and lisinopril dose was increased to 10 mg and desired blood pressure goal was achieved without significant side effects."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SecondaryHypertension"
+    ],
+    "icd10": [
+      "I15"
+    ],
+    "stated": "secondary hypertension",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

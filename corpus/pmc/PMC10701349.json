@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10701349",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10701349/",
+    "title": "2,8-Dihydroxyadenine nephrolithiasis with chronic kidney disease in children: A case report and review of literature.",
+    "authors": [
+      "Ramdhani R",
+      "Mustafa A",
+      "Siregar S",
+      "Sibarani J",
+      "Tjahjodjati T",
+      "Widiasta A",
+      "Rossanti R"
+    ],
+    "journal": "Urology case reports",
+    "year": 2023,
+    "doi": "10.1016/j.eucr.2023.102623",
+    "pmid": "38074799",
+    "pmcid": "PMC10701349"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Ramdhani R, Mustafa A, Siregar S et al. 2,8-Dihydroxyadenine nephrolithiasis with chronic kidney disease in children: A case report and review of literature. Urology case reports. 2023. doi:10.1016/j.eucr.2023.102623. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 11-year-old boy presented with a chief complaint of decreased consciousness accompanied with a history of general weakness, nausea, and vomiting. He had a history of atypical flank pain. He was apparently healthy before this episode and had no history of fever, passing stones, cloudy urine, or hematuria. There was no history of kidney stone disease in the family.",
+    "Physical examination revealed facial puffiness and tachypnea. He was malnourished, and his blood pressure was 100/60 mm Hg."
+  ],
+  "reveal": [
+    "Laboratory investigations revealed anemia (Hb 8.8 g/dL), urinalysis showed pyuria (many leukocytes, urinary pH 7.5), chronic kidney disease (BUN 446.7 mg/dL, creatinine 7.91 mg/dL), hyperkalemia (K+ 5.9 mEq/L), and severe metabolic acidosis (pH 7.27, pO2 66 mm Hg, pCO2 21 mm Hg, HCO3- 10 mEq/L, BE -15), for which he underwent hemodialysis. Abdominal ultrasonography revealed bilateral nephrolithiasis. A non-contrast CT scan of the abdomen revealed bilateral staghorn nephrolithiasis [Fig. 1]. Kidney function revealed a left GFR of 0.396 ml/min and a right GFR of 0.252 ml/min.",
+    "After improvement in the general condition in accordance with the nephrologist's recommendations, we performed bilateral nephrolithotomy. Post-operation evaluation showed no residual stones. The calculi were found to be soft, friable, and brittle with an irregular surface, and they were removed piecemeal [Fig. 2]. The stone were sent for analysis, which showed that they were composed of 2,8-Dihydroxyadenine (65%), struvite (25%), and matrix (10%). We also performed a kidney biopsy, and the result was \"non-specific chronic glomerulonephritis.\"",
+    "After three months of follow-up, there were no complaints, but kidney function still had not improved. The patient was given allopurinol with incremental hemodialysis and prepared for kidney transplantation."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ChronicKidneyDisease"
+    ],
+    "icd10": [
+      "N18"
+    ],
+    "stated": "chronic kidney disease",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

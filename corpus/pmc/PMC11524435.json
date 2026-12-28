@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11524435",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11524435/",
+    "title": "Pancreatic Tail Cyst Causing Hydronephrosis.",
+    "authors": [
+      "Sodoma AM",
+      "Bulba N",
+      "Pellegrini JR",
+      "Singh J",
+      "Costantino A"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.70534",
+    "pmid": "39479093",
+    "pmcid": "PMC11524435"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Sodoma AM, Bulba N, Pellegrini JR et al. Pancreatic Tail Cyst Causing Hydronephrosis. Cureus. 2024. doi:10.7759/cureus.70534. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 95-year-old woman was transferred to the emergency department of a tertiary care center from a local community hospital for recurrent acute pancreatitis. Initially, the patient was scheduled for an EUS after being discharged from the community hospital for acute pancreatitis a few days ago due to a concern for a malignant pancreatic mass. The CT showed an intraductal papillary mucinous neoplasm (IPMN) with ductal dilatation worrisome for underlying malignancy (Figure 1). The patient could not undergo an MRI due to pacemaker incompatibility with MRI. She had a past medical history of heart failure with preserved ejection fraction (HFpEF), sick sinus syndrome requiring a pacemaker, and chronic atrial fibrillation (AFib).",
+    "On admission to the tertiary care center, the patient had normal vitals and no fever. Her labs on admission were leukocytes of 15.71 K/uL, no signs of anemia, Na of 127 mmol/L, Cl of 91 mmol/L, and lipase of 8 U/L, which never became more elevated, and liver function tests (AST/ALT/ALP) were typical throughout admission. HbA1c was 8.7%. A urinalysis was also performed, which showed numerous bacteria, moderate blood, 110 RBCs, and no leukocytes in urine."
+  ],
+  "reveal": [
+    "A CT scan of the abdomen with contrast revealed a new pancreatic pseudocyst causing left hydronephrosis, which was absent on the prior exam, and no renal stones (Figure 2). Carcinoembryonic antigen (CEA) was taken, which was elevated at 19.5 ng/ml. CA 19-9 was also elevated at 64 U/ml.",
+    "The patient then underwent esophagogastroduodenoscopy (EGD) and EUS with cyst gastrostomy drainage. An extensive peripancreatic fluid collection, measuring approximately 11 cm × 7 cm, was identified. A 15 mm Hot AXIOS (lumen-apposing metal stent (LAMS)) cystogastrostomy tube (Boston Scientific Corporation, Marlborough, MA, USA) was placed. The pancreatic fluid and a fine-needle biopsy were sent for a cytopathology report, which was negative for malignant cells (Figure 3).",
+    "Repeat CT abdomen post-procedure showed the AXIOS drain in place, with near-complete resolution of pseudocyst at the pancreatic tail and stable severe dilatation of the pancreatic duct (Figure 4).",
+    "A repeat EGD was performed, showing the full resolution of the prior pseudocyst. The cystogastrostomy LAMS tube was removed and confirmed to be intact. The patient tolerated a diet shortly after the procedure, with no complaints, abdominal tenderness, afebrile, or leukocytosis. The patient was discharged home with a close follow-up with the gastrointestinal (GI) specialist."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ObstructiveUropathy"
+    ],
+    "icd10": [
+      "N13"
+    ],
+    "stated": "hydronephrosis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

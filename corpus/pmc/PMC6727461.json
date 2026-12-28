@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6727461",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6727461/",
+    "title": "Para-articular Osteochondroma of Patella with Coexisting Osteoarthritis.",
+    "authors": [
+      "Rajkumar N",
+      "Soundarrajan D",
+      "Dhanasekararaja P",
+      "Rajasekaran S"
+    ],
+    "journal": "Journal of orthopaedic case reports",
+    "year": 2019,
+    "doi": "10.13107/jocr.2250-0685.1386",
+    "pmid": "31534944",
+    "pmcid": "PMC6727461"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "attribution": "Rajkumar N, Soundarrajan D, Dhanasekararaja P et al. Para-articular Osteochondroma of Patella with Coexisting Osteoarthritis. Journal of orthopaedic case reports. 2019. doi:10.13107/jocr.2250-0685.1386. Licensed under CC-BY-NC-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 60-year-old female presented with bilateral knee pain, right more than left for 10 years. She complains of pain affecting her daily activities and not able to bend the knee completely. She was aware of the mass which she noticed before 10 years and gradually progressed to attain the present size. There was no previous history of trauma, features suggestive of metabolic or rheumatoid disease. On clinical examination, bony hard mass felt just below the patella and the mass found moving with the patella. Range of motion was 25–90° with Grade II instability and varus deformity. Neurovascular examination was normal. Plain radiographs (Fig. 1a) revealed well-defined bony mass just below the patella just posterior to patellar tendon. Skyline view showed a mass medial to patella displacing the patella laterally."
+  ],
+  "reveal": [
+    "There was also collapse of medial joint space with opening of lateral joint space with marginal osteophytes suggestive of advanced osteoarthritis. Computed tomography scan (Fig. 1b) examination revealed well-circumscribed mass with pedicle attached to inferior pole of patella. Laboratory parameters were normal. Through midline longitudinal incision and medial parapatellar arthrotomy, joint cavity opened. Mass found lying behind the patellar tendon attached to inferior pole of patella. Mass totally resected carefully without damaging the patellar tendon. Mass was about 7 cm × 7 cm in size and covered with cartilage (Fig. 2). Then, total knee replacement done in standard manner(Fig.3). Weight-bearing started from post-operative day 1. Post-operative period was uneventful. The patient regained flexion and asymptomatic. Follow-up review at 2 years showed component in good alignment with no recurrence. Histopathological examination showed mature bony trabeculae surrounded by hyaline cartilage. There was no evidence of malignant features."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Osteoarthritis"
+    ],
+    "icd10": [
+      "M19"
+    ],
+    "stated": "osteoarthritis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

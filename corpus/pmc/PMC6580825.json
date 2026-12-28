@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6580825",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6580825/",
+    "title": "Intraoperative acute hematuria: Sole clue to mismatch transfusion.",
+    "authors": [
+      "Rudingwa P",
+      "Senthilnathan M",
+      "Suganya S",
+      "Panneerselvam S"
+    ],
+    "journal": "Asian journal of transfusion science",
+    "year": 2019,
+    "doi": "10.4103/ajts.AJTS_153_17",
+    "pmid": "31360015",
+    "pmcid": "PMC6580825"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Rudingwa P, Senthilnathan M, Suganya S et al. Intraoperative acute hematuria: Sole clue to mismatch transfusion. Asian journal of transfusion science. 2019. doi:10.4103/ajts.AJTS_153_17. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 65-year-old, diabetic male was scheduled for emergency re-explorative laparotomy in view of suspected anastomotic leak following subtotal gastrectomy. His vital signs were as follows: heart rate – 130/min and noninvasive blood pressure – 100/60 mmHg. He was clinically pale with the hemoglobin (Hb) of 8.5 g/dl. Under GA, anastomotic site leak repair was done. Due to the preexisting anemia and intraoperative blood loss, one unit of PRBC (volume: 300 ml) was transfused after checking the blood compatibility form and the blood bag."
+  ],
+  "reveal": [
+    "Toward the end of surgery, hematuria was noted by the attending anesthesiologist. Accidental bladder injury was ruled out by discussing with the surgeon. The blood compatibility form was rechecked which had documented the patient's blood group and that of blood bag as A1 positive and compatible. As there was acute-onset hematuria without other signs of bleeding, a fresh blood sample was sent to blood bank again to check the blood group and compatibility which was found to be O positive, and direct Coombs test became positive. To mitigate the impact of incompatible blood, 1 l of 0.9% normal saline was administered. A central venous access was secured in the right internal jugular vein, and fluids were administered to maintain central venous pressure between 12 and 14 mmHg. Mannitol 0.5 g/kg and furosemide 20 mg were administered every 8th hourly, and 1 ml/kg/h of urine output was targeted. Sodium bicarbonate (7.5%) 20 meq was given intravenously to alkalinize the urine. Throughout the resuscitation, the patient's airway pressure remained normal, and arterial blood gas (ABG) did not reveal any metabolic acidosis. After the surgery, he was shifted to the intensive care unit (ICU), and elective ventilation was planned. Postoperative investigations showed elevated serum lactate dehydrogenase (LDH), unconjugated bilirubin, and decreased level of haptoglobin [Table 1]. Peripheral smear revealed schistocytes. Serum creatinine was elevated on the next day, and urine was persistently reddish in color for 2 days. Urine microscopic examination was suggestive of hemoglobinuria with very few red blood cells (RBCs); the supernatant fluid was transparent and reddish. Diuretics were continued till urine became clear. The sample which was sent in preoperative period was analyzed again and it was found to be A1 positive. Four patients’ samples were sent for grouping and cross-matching in the preoperative period from the same ward. Mislabeling of the blood sample would have led to HTR. The probable cause for incompatible transfusion could be wrong blood in tube. There was no clinical evidence of bleeding, except hemoglobinuria despite deranged coagulation parameters. Hemoglobinuria persisted for 3 days after which urine became straw colored. The patient was hemodynamically stable throughout the ICU stay. He was extubated on the 3rd postoperative day (POD) and discharged from hospital on the 15th POD."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hematuria"
+    ],
+    "icd10": [
+      "N02"
+    ],
+    "stated": "hematuria",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

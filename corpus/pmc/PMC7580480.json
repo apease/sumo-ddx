@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7580480",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7580480/",
+    "title": "Congenital Adrenal Hyperplasia with Salt Wasting Crisis: A Case Report.",
+    "authors": [
+      "Khanal D",
+      "Mandal D",
+      "Phuyal R",
+      "Adhikari U"
+    ],
+    "journal": "JNMA; journal of the Nepal Medical Association",
+    "year": 2020,
+    "doi": "10.31729/jnma.4811",
+    "pmid": "32335642",
+    "pmcid": "PMC7580480"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Khanal D, Mandal D, Phuyal R et al. Congenital Adrenal Hyperplasia with Salt Wasting Crisis: A Case Report. JNMA; journal of the Nepal Medical Association. 2020. doi:10.31729/jnma.4811. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 35-day old male infant presented to our hospital with a history of 3-day diarrhea and vomiting for multiple episodes which were projectile, non-bilious, non blood stained and associated with decreased urinary output. Neither fever nor irritability was noted. He was born at 41+4 weeks of gestation by elective cesarean section due to postdated pregnancy with a birth weight of 3.1kg. He cried immediately after birth and was exclusively on breastfeeding till date.",
+    "Antenatal scans were normal, maternal serology was non reactive, had no genetic diseases in the family and had no risk factors for sepsis.",
+    "On general examination, he was lethargic with sunken eyes, dry oral mucosa, and depressed anterior fontanelle. Vitals were normal. Examinations of the respiratory system, cardiovascular and abdomen were within normal limits. His blood pressure was recorded as 90/50 mm Hg (above 50th centile). His weight was 3.0 kg (z score -2.78), length 55cm (z score -0.67) and head circumference 37 cm (z score 1.78).",
+    "On physical examination, normal male genitalia but with pigmentation was noted which was darker than the infant's skin tone (Figure 1).",
+    "Investigations showed a negative septic screening with deranged electrolytes. His serum Na+ was 116 meq/l, K+ was 6.1meq/l, urea was 33 mg/dl and creatinine was 0.5 mg/dl. Random blood sugar was 75mg/dl. His initial blood gas analysis showed: pH- 7.42 (7.35-7.45), Pco2 23.5 (35-45), HCO3 15.6 mmol/L (22-28 mmol/L), Base excess -9 mmol/L (-4.0 to +4.0 mmol/L), lactate of 2.8 mmol/L (<2 mmol/L). Liver Function Test was within the normal limit.",
+    "Both ECG and Ultrasonography findings were normal. Hence, pyloric stenosis was excluded.",
+    "A probable diagnosis of CAH with the salt-wasting crisis was made according to examination and investigation and treatment was commenced.",
+    "He was given 20ml/kg of 0.9% saline bolus, continuous nebulized Salbutamol (2.5 mg) and Hydrocortisone intravenously (2mg/kg 6 hourly). Blood was drawn and sent for 17-hydroxyprogesterone (17-OHP) which later came to be positive 405ng/ml (<22.0 ng/ml) and confirmed our diagnosis. His glucose and electrolytes have been monitored daily while in the hospital, and they gradually improved by 7th day."
+  ],
+  "reveal": [
+    "He was discharged home with oral Prednisolone at 15mg/m2/day and Fludrocortisone Acetate at 0.3mg/ day. He was followed-up after 8 days in the outpatient department. His weight was 3.5 kg. Electrolytes were normal and medications had been adjusted accordingly based on his weight."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AdrenogenitalDisorder"
+    ],
+    "icd10": [
+      "E25"
+    ],
+    "stated": "fludrocortisone",
+    "mesh_major": [
+      "Adrenal Hyperplasia, Congenital",
+      "Fludrocortisone",
+      "Prednisolone",
+      "Steroid 21-Hydroxylase"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

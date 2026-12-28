@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7774174",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7774174/",
+    "title": "Bilateral retinal detachment in Goldenhar syndrome.",
+    "authors": [
+      "Dorji P",
+      "Ramappa M",
+      "Takkar B"
+    ],
+    "journal": "Indian journal of ophthalmology",
+    "year": 2020,
+    "doi": "10.4103/ijo.IJO_401_20",
+    "pmid": "33120701",
+    "pmcid": "PMC7774174"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Dorji P, Ramappa M, Takkar B. Bilateral retinal detachment in Goldenhar syndrome. Indian journal of ophthalmology. 2020. doi:10.4103/ijo.IJO_401_20. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 25-year-old male presented with painless loss of vision in right eye (RE) since 2 months. The left eye (LE) had low vision since 3 years. There was no family history of ocular disorders. Visual acuity was perception of light in both eyes (BE), while projection of rays was inaccurate in LE. He had gross malar and mandibular hypoplasia with multiple preauricular skin tags on the left face, along with a dysmorphic right external ear. BE visual axis was involved by limbal dermoids and complicated cataract with low IOP."
+  ],
+  "reveal": [
+    "Ultrasound showed retinal detachment (RD) in BE, with LE having a funnel configuration [Fig. 1]. No choroidal coloboma or staphyloma was detected. Axial length was measured as 19.13 mm in RE, and 17.47 mm in LE. Further systemic work up revealed kypho-scoliosis without any visceral defects. Hence the patient was diagnosed to have Goldenhar syndrome (GS) with BE RD.",
+    "The patient underwent RE dermoid excision, pars plana vitrectomy, pars plana lensectomy and silicone oil injection. During surgery, an old total rhegmatogenous RD (RRD) with severe inferior retinal shortening was noted along with lattice degeneration and retinal hole [Fig. 1]. The vitreous cavity appeared grossly empty, even after staining with triamcinolone. Three months after surgery, the visual acuity was 20/400-N36 with attached retina and normal IOP [Fig. 1]."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RetinalDetachment"
+    ],
+    "icd10": [
+      "H33"
+    ],
+    "stated": "retinal detachment",
+    "mesh_major": [
+      "Coloboma",
+      "Goldenhar Syndrome",
+      "Retinal Detachment"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

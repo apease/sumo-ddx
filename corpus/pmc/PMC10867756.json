@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10867756",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10867756/",
+    "title": "Immunoglobulin-G4 laryngitis with co-existing Peyronie's disease.",
+    "authors": [
+      "Rajmohan S",
+      "Gao C",
+      "Rajmohan K",
+      "Khosla S",
+      "Pitkin L"
+    ],
+    "journal": "Brazilian journal of otorhinolaryngology",
+    "year": 2024,
+    "doi": "10.1016/j.bjorl.2024.101395",
+    "pmid": "38350403",
+    "pmcid": "PMC10867756"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Rajmohan S, Gao C, Rajmohan K et al. Immunoglobulin-G4 laryngitis with co-existing Peyronie's disease. Brazilian journal of otorhinolaryngology. 2024. doi:10.1016/j.bjorl.2024.101395. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 29-year-old male groundsman presented to the haematology outpatient department with 3 months of fluctuating cervical lymphadenopathy and 1–2 pounds of weight loss. Haematologists referred him to Otolaryngology in January 2021 for globus sensation within the throat associated with altered swallowing, 8-months history of a “croaky” voice, and postnasal space congestion. He denied fever, referred otalgia, odynophagia, night sweats and neck pain.",
+    "Past medical history comprised of hypertension controlled with propranolol and anxiety managed with citalopram. There was no history of previous radiotherapy, trauma, or surgeries. He was a non-smoker and did not drink alcohol. Family history was positive for multiple myeloma in his uncle.",
+    "Comprehensive head and neck examination revealed no palpable lymphadenopathy with an unremarkable oral cavity and oropharynx. Flexible nasoendoscopy noted symmetrical oedema of the supraglottic larynx (Fig. 1) not typical of acute supraglottitis or any sinister pathology. Cardiorespiratory and abdominal examinations were normal.",
+    "His blood parameters (Table 1) collectively insinuated an underlying neutrophilic inflammatory process. Radiologically, his chest radiograph was unremarkable and his neck ultrasound demonstrated morphologically normal lymph nodes with the largest being 1.5 × 1.1 cm. Repeat neck ultrasound one month later illustrated normal sized lymph nodes. Abdominal ultrasound was unremarkable with no evidence of organomegaly.",
+    "He was started on 2-weeks of oral co-amoxiclav and a tapering course of oral prednisolone (starting at 30 mg) with omeprazole cover. His symptoms resolved following oral steroids and antibiotics however on terminating the steroids he noticed a relapse of his altered voice and abnormal globus sensation in his throat.",
+    "Repeat nasoendoscopy confirmed diffuse symmetrical supraglottic swelling; hence a general anaesthetic biopsy under Transnasal Humidified Rapid-Insufflation Ventilatory Exchange (THRIVE) was scheduled prior to recommencing a 3-week oral prednisolone tapering course (starting at 30 mg). Right arytenoid biopsy was obtained via suspension microlaryngoscopy in April 2021(Fig. 2).",
+    "Histology of the right arytenoid demonstrated granulomatous inflammation with initial differential diagnoses including sarcoidosis and IgG4 disease. The stroma showed a moderately dense lymphoplasmacytic inflammatory infiltrate including lymphoid follicle formation. Immunohistochemistry exposed innumerable IgG + plasma cells with IgG4 + cell number >50 per hpf and polytypic light chains. A few sarcoid type non-caseating microgranulomata were also visible. He had elevated immunoglobulins and lights chains without monoclonality."
+  ],
+  "reveal": [
+    "A definitive diagnosis of IgG4 autoimmune laryngitis was declared with elevated IgG4 and IgG2 titres.",
+    "The patient was reviewed by the rheumatology team and started on weekly 15 mg methotrexate and 10 mg folic acid in April 2021. Blood tests occurred monthly for the first 3-months followed by 3-monthly blood tests.",
+    "1-month follow-up post-immunosuppression therapy noted reduction in reported symptoms with objective improvement in laryngeal oedema on nasoendoscopy (Fig. 3).",
+    "After 5-months of methotrexate therapy, there was an 80% improvement in overall oedema however marked oedema of the left arytenoid complex persisted. Thus, the methotrexate dose was increased to 20 mg weekly. The provisional plan was to consider subcutaneous methotrexate if no improvement was seen with oral methotrexate.",
+    "Subsequent follow up in June 2022 (14-months post methotrexate initiation) demonstrated a normal larynx resulting in the decision to reduce his methotrexate to 15 mg weekly for a month and then 10 mg weekly thereafter. Further review at 19-months and 24-months post methotrexate initiation confirmed no recurrence.",
+    "Coincidentally, the patient was referred to the urology team in July 2018 for 45 degree acquired penile curvature present on erection with a palpable plaque on the dorsal aspect of his distal penis. Patient was diagnosed with PD and was prescribed vitamin E. At his 3-year follow up in September 2021, the penile dorsal curvature significantly improved measuring at 20–30 degrees with no indication for surgical correction."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Laryngitis"
+    ],
+    "icd10": [
+      "J04"
+    ],
+    "stated": "laryngitis",
+    "mesh_major": [
+      "Penile Induration",
+      "Laryngitis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

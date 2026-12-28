@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4359520",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4359520/",
+    "title": "Pure sensory chronic inflammatory polyneuropathy: rapid deterioration after steroid treatment.",
+    "authors": [
+      "Chroni E",
+      "Veltsista D",
+      "Gavanozi E",
+      "Vlachou T",
+      "Polychronopoulos P",
+      "Papathanasopoulos P"
+    ],
+    "journal": "BMC neurology",
+    "year": 2015,
+    "doi": "10.1186/s12883-015-0291-7",
+    "pmid": "25885891",
+    "pmcid": "PMC4359520"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Chroni E, Veltsista D, Gavanozi E et al. Pure sensory chronic inflammatory polyneuropathy: rapid deterioration after steroid treatment. BMC neurology. 2015. doi:10.1186/s12883-015-0291-7. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 58 year old Caucasian female presented with a 12 month history of progressively worsening numbness in her hands and feet and impaired balance which caused infrequent falls. She was previously healthy, denied alcohol or chemical agents’ consumption and had a family history of bowel cancer. Neurological examination revealed diminished pin-prick and touch sensation in a stocking-glove distribution, severely reduced vibration sense to the knee level and impaired joint position sense at the great toe bilaterally. She had absent all deep tendon reflexes, but normal muscle strength throughout, intact cranial nerves and flexor plantar responses. The patient’s stance and gait was wide-based, tandem gait was impaired, Romberg’s sign positive and her score on the Overall Neuropathy Limitations Scale (ONLS) was 3 (1 on the arm scale).",
+    "A ship captain, 55 year old Caucasian male, presented with an 18 month history of symmetrical and progressive numbness and paresthesia in his feet, which over the last 6 months spread proximally and affected his hands as well. He had a personal and family history of coronary heart disease. He did not smoke, drink alcohol, use drugs or dietary supplements. On neurological examination there was reduced touch and pricking pain sensation distally up to the wrist and ankle level, suppressed vibration sense at the great toe bilaterally and generalized areflexia. Cranial nerves and muscle strength examination showed no deficits. Walk was unsteady, tandem gait was performed with difficulty, Romberg’s sign positive and his ONLS score was 1 (on the leg scale).",
+    "To depicture the extension and severity of the sensory deficit we chose to present the findings by means of an extended version of Neuropathy Impairment Score–more specifically the sensation part- (NISsen) in order to assess four sensory modalities: touch-pressure, pricking pain, vibration and joint position at the index finger, wrist, elbow, great toe, ankle and knee level bilaterally. Normal was marked as 0 score, decreased function as 1 and absent function as 2 score. In particular for vibration sense a Rydel-Seiffer graduated tuning fork was used with a scale imprinted on the weights from 0 minimum to 8 maximum. Quantitative vibration estimations up to 5 on the tuning fork scale were considered mildly decreased sense and were graded as 1, whereas estimations lower than 5 on the 0–8 scale were graded as 2. According to the above scoring system, the lowest limit on the total of all scales was 96. At presentation the first patient had a total score of 30 and the second patient 18.",
+    "The patients underwent the following electrophysiological tests: a. motor conduction and F waves study of the ulnar, median, fibular and tibial nerves bilaterally using bipolar surface recording and stimulation electrodes; the compound muscle action potential (CMAP) was obtained from the abductor digiti minimi (ADM), abductor pollicis brevis (APB), extensor digitorum brevis (EDB) and abductor hallucis muscle respectively; b. magnetic stimulation at Erb’s point and C7 cervical root in order to elicit CMAP from ADM, APB and at the popliteal fossa and L5 lumbar root level to elicit CMAP from EDB muscle bilaterally; c. sensory conduction of the ulnar and median nerves (orthodromic technique, digital ring stimulating electrodes) and the radial and sural nerves bilaterally (antidromic technique, bipolar surface stimulating and recording electrodes); d. needle electromyographic sampling of biceps brachii, 1st dorsal interosseous, vastus lateralis and tibialis anterior muscles unilaterally; e. somatosensory evoked potentials (SSEPs) in the first patient only. Representative neurophysiological measurements are showed in Table 1. All parameters of motor nerve conduction were within normal limits except for the F wave maximum latency which was slightly prolonged in the second patient. Proximal conduction abnormalities i.e. motor conduction block, defined as >50% CMAP amplitude and area drop in proximal compared to distal stimulation, or temporal dispersion, defined as proximal duration increased > 30%, were not detected by magnetic stimulation. Sensory nerve action potentials (SNAPs) had reduced amplitude or were absent in the upper limbs, the sural nerve potentials were comparatively less affected and the sensory velocity normal (Table 1) There were no signs of denervation in neither of the patients. Briefly, the findings, which were similar in both patients, were compatible with sensory component disturbance that can be attributed to sensory neuropathy or neuronopathy. SSEPs to median nerve stimulation showed ill-formed responses with prolonged latency and low amplitude at the cortical level (N20 right/left: 26.5 ms/24.3 ms) and non-reproducible potentials at Erb’s point bilaterally; tibial nerve stimulation showed absent lumbar and cortical responses bilaterally.",
+    "In both cases, the following blood tests were normal or negative: complete blood count, erythrocyte sedimentation rate, blood glucose, electrolytes, renal and liver function tests, thyroid function tests, serum protein electrophoresis and serum immunofixation, serum vitamin B12, vitamin E (70 and 76 μg/ml in the 1st and 2nd patient respectively), C-reactive protein, antinuclear antibodies, anti-SSA & anti-SSB, c-ANCA & p-ANCA, RPR, HIV, HTLV and paraneoplastic antibody screening, which included antibodies against Hu, Yo (1st patient only), amphiphysin, SOX1 and CV2/CRMP5. Testing for anti-ganglioside antibodies was negative for anti-MAG (IgM class), GM1, GM2, GQ1b, GD1b, GD3 and sulfatide in both subjects, strongly-positive but without specific isotype detection for anti-GD1a and GT1b in the first patient and for anti-GT1a in the second patient. Cerebrospinal fluid (CSF) examination showed a protein level of 0.65 g/L (normal <0.45 g/L) with 3 white blood cells in the first case and 1.53 g/L with 11 white blood cells in the second case supporting an albuminocytologic dissociation. In both patients Schirmer-I test and Rose-Bengal score were negative; chest and abdomen computed tomography scans, mammography (1st patient) and colonoscopy showed no signs of malignancy, whereas magnetic resonance imaging scans of the brain, cervical and lumbar spine were negative."
+  ],
+  "reveal": [
+    "The first patient was initially treated with prednisolone (60 mg p.o. daily) but within 10 days she reported increase of unsteadiness and numbness which also involved the trigeminal nerve region. Nevertheless, according to the instructions she completed a two-month period of steroid treatment. At that time her sensory deficits enhanced, she manifested weakness of quadriceps and wrist extensor muscles (expanded MRC score reduced from 70 to 66) and became unable to walk without bilateral support. She scored 6 on the ONLS (2 on the arm scale). Prednisolone was tapered off and intravenous immunoglobulin (IVIg) therapy was started at a dose of 0.4 mg/kg/day. The second day of infusion the patient manifested severe headache, nausea, fever, nuchal rigidity and confusion. A second CSF analysis showed neutrophilic pleocytosis (700 white blood cells/mL, normal glucose and 0.93 g/L protein). Following thorough laboratory investigation a diagnosis of aseptic meningitis was made and IVIg treatment was discontinued. A course of rituximab (i.v. infusions at a dosage of 375 mg/m2 weekly for 4 weeks) was tried as a second-line treatment according to recent literature . Three months following steroid withdrawal the patient’s clinical status returned to pre-steroid level (Figure 1). Two years later, following another two rituximab infusions, the patient was able to walk unaided and reported only minimal distal numbness of her hands and feet.",
+    "The second patient was started on oral prednisolone (60 mg daily) but from day 15 he experienced exacerbation of ataxia and spreading of the numbness. Steroid tapering was scheduled 20 days from treatment onset since the patient developed diplopia, numbness in the face, inability to perform fine hand’s movements, stand or walk 1 meter (expanded MRC score 64; ONLS arm grade 4, leg grade score 5). Within the next month the patient’s condition improved significantly; his cranial nerve deficits and muscle weakness disappeared and he was able to walk again with support for a few meters. Monthly infusions of IVIg at an initial dose of 0.4 g/kg daily for 5 days and maintenance dose of 0.5 g/kg for 2 days) had a beneficial but short-lived effect on this patient, requiring monthly treatment repetitions (Figure 2). Over the next two years the patient’s condition was further improved by IVIg infusions every 4–6 months and he was able to return to his work."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "InflammatoryPolyneuropathy"
+    ],
+    "icd10": [
+      "G61"
+    ],
+    "stated": "prednisolone",
+    "mesh_major": [
+      "Glucocorticoids",
+      "Immunoglobulins, Intravenous",
+      "Immunologic Factors",
+      "Muscle Weakness",
+      "Polyradiculoneuropathy, Chronic Inflammatory Demyelinating",
+      "Prednisolone",
+      "Rituximab"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

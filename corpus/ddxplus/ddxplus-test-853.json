@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-853",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 853",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 34-year-old male patient.",
+    "Have you had diarrhea or an increase in stool frequency? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: tedious. Characterize your pain: sensitive. Characterize your pain: tugging. Characterize your pain: a cramp. Characterize your pain: exhausting. Do you feel pain somewhere? back of head. Do you feel pain somewhere? back of the neck. Do you feel pain somewhere? cervical spine. Do you feel pain somewhere? top of the head. Do you feel pain somewhere? forehead. Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a fever (either felt or measured with a thermometer)? Are you feeling nauseous or do you feel like vomiting? Where is the swelling located? nowhere. Have you traveled out of the country in the last 4 weeks? North America."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ChagasDisease"
+    ],
+    "icd10": [
+      "B57"
+    ],
+    "stated": "Chagas",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Atrial fibrillation', 0.2934281439896588], ['Guillain-Barr\u00e9 syndrome', 0.21633091654700393], ['Acute dystonic reactions', 0.21633091654700393], ['HIV (initial infection)', 0.1887438069851216], ['Panic attack', 0.07921001491713107], ['Chagas', 0.005956201014080746]]"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8515499",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8515499/",
+    "title": "Gonococcal Infective Endocarditis Returns.",
+    "authors": [
+      "Said M",
+      "Tirthani E"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.17955",
+    "pmid": "34660143",
+    "pmcid": "PMC8515499"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Said M, Tirthani E. Gonococcal Infective Endocarditis Returns. Cureus. 2021. doi:10.7759/cureus.17955. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 26-year-old Caucasian female with a past medical history of asthma, hypertension, polycystic ovary syndrome, and obesity presented to the hospital with a two-week history of multiple progressive complaints including intermittent fevers with chills, headaches, dry cough, shortness of breath on exertion, chest discomfort that is exacerbated by coughing, nausea, vomiting, and decreased appetite. She denied any sputum production, hemoptysis, wheezing, leg swelling, change in bowel habits, skin lesions, arthralgia, or genital symptoms. She had a past history of smoking, with occasional alcohol use but no drugs. She was sexually active with males, denied risky sexual behaviors or previous STDs, and used progesterone implants for contraception. Family history was non-significant. Her vital signs showed blood pressure of 151/72 mmHg, tachycardia at 131 bpm, respiratory rate of 36/min, fever of 38.6°C, and oxygen saturation of 99% on room air.",
+    "On physical exam, she had tenderness over the sternum area, the epigastrium, and left upper abdominal quadrant. Heart sounds suggested a faint aortic diastolic murmur. She was noted to become rapidly dyspneic after moving for short distances. There were no skin lesions, joint tenderness, or effusions. Her workup showed white blood cells of 10.4 x 109/L, hemoglobin of 9.0 g/dl, and platelets of 401 x 109/L; urinalysis showed incidental trichomoniasis, unremarkable basic metabolic panel, procalcitonin of 0.93 ng/ml, lactic acid of 0.8 mmol/L, troponin of 0.07 ng/ml, brain natriuretic peptide (BNP) of 59 pg/ml, d-dimer of 1343 ng/ml, sedimentation rate of 72 mm/hr, and C-reactive protein (CRP) of 130 mg/L. Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) and atypical/viral testing were negative. Chest x-ray was normal, and chest CT with contrast showed small non-specific zones of airspace disease but no pulmonary emboli or upper abdominal lesions. She was subsequently admitted for sepsis, with two sets of blood cultures drawn, and started on ceftriaxone and doxycycline for sepsis of possibly respiratory origin as well as metronidazole for trichomoniasis.",
+    "The following day, she remained febrile and developed generalized abdominal pain, emesis, and diarrhea. An abdominal CT was done, which showed a new 4.3-cm splenic infarct compared to the initial chest CT films (Figure 1). Her blood cultures were first falsely reported as growing gram-positive cocci in clusters from the two aerobic bottles; then on day 3, they were identified as Neisseria gonorrhea, which was reported to the local department of health. The patient underwent a transthoracic echocardiogram that showed echogenic vegetation on the aortic valve with a moderate-to-severe aortic regurgitation. Subsequently, a transesophageal echocardiogram was done confirming a 1.5-cm vegetation on the left coronary cusp of the aortic valve with severe aortic regurgitation and no abscess collections."
+  ],
+  "reveal": [
+    "Gonococcal infective endocarditis with splenic embolization was confirmed. Infectious diseases and cardiothoracic teams were consulted.",
+    "On day 4, tests for syphilis antibodies, hepatitis B and C screening, and chlamydia were all negative. She underwent recto-vaginal and pharyngeal swabs for gonococcal nucleic acid amplification testing and cultures, both of which were surprisingly negative. Doxycycline and metronidazole were stopped. On day 5, the susceptibilities of the cultures showed resistance to ciprofloxacin and tetracycline but good sensitivity to ceftriaxone, with negative repeat blood cultures. Ceftriaxone dose was increased to 3 g daily due to her body weight of more than 150 kg. On day 6, she underwent mechanical aortic valve replacement with intraoperative findings of a 3-mm annular abscess. Gentamicin was added for synergy, but follow-up susceptibilities showed resistance to it, and so it was stopped. She remained in the cardiothoracic intensive care unit with gradual improvement of symptoms till the chest tubes were removed. Her CH50 was tested to rule out complement deficiency and was normal. The valve tissue sample, vegetation, and annular abscess material were sent for Gram staining, which showed only rare white blood cells with no organisms, and also for aerobic and anaerobic cultures, which did not grow any bacteria. She was started on warfarin and discharged on day 10 with a plan for six weeks of 3 g IV ceftriaxone monitored with the infectious diseases clinic. Her course was complicated with one episode of chest pain with the cardiac workup, CT chest and a repeat transthoracic echocardiogram were all unremarkable, and the antibiotics course was completed successfully. She remains medically stable at a 90-day follow-up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Endocarditis"
+    ],
+    "icd10": [
+      "I33"
+    ],
+    "stated": "endocarditis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

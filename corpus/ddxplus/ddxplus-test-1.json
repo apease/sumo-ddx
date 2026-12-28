@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-1",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 1",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 2-year-old male patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: burning. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? pharynx. Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have nasal congestion or a clear runny nose? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Have you noticed a wheezing sound when you exhale?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bronchitis"
+    ],
+    "icd10": [
+      "J40"
+    ],
+    "stated": "Bronchitis",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Bronchospasm / acute asthma exacerbation', 0.0802201660064834], ['Influenza', 0.06940463222398906], ['Viral pharyngitis', 0.0655942933919721], ['Allergic sinusitis', 0.06552892428208987], ['Pneumonia', 0.06545017163298406], ['Bronchitis', 0.06364201476444997], ['Spontaneous pneumothorax', 0.059378243534228575], ['Tuberculosis', 0.04690915875550665], ['URTI', 0.046759599824355666], ['Myocarditis"
+  ]
+}

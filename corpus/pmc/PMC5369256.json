@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5369256",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5369256/",
+    "title": "Midline depressed skull fracture presenting with quadriplegia: A rare phenomenon.",
+    "authors": [
+      "Mathew MJ",
+      "Pruthi N",
+      "Savardekar AR",
+      "Tiwari S",
+      "Rao MB"
+    ],
+    "journal": "Surgical neurology international",
+    "year": 2017,
+    "doi": "10.4103/sni.sni_431_16",
+    "pmid": "28458953",
+    "pmcid": "PMC5369256"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Mathew MJ, Pruthi N, Savardekar AR et al. Midline depressed skull fracture presenting with quadriplegia: A rare phenomenon. Surgical neurology international. 2017. doi:10.4103/sni.sni_431_16. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 26-year-old male was allegedly assaulted by multiple unknown assailants with sharp weapons (knives and sickle) on his head. At presentation, patient had a Glasgow Coma Scale (GCS) of E3M6V5. His pupils were equal, bilaterally 3 mm in diameter, and briskly reacting to light. On motor system examination, the patient had quadriplegia, with Medical Research Council (MRC) grade 0/5 power in all four limbs along with decreased tone. On sensory examination, the patient had intact crude touch, pain, and temperature sensations in all four limbs. Loss of motor function in all four limbs in conjunction with intact sensations all over the body pointed towards a cranial cause for the deficit and ruled out any spinal cord or peripheral nerve involvement. Multiple sutured lacerated wounds were observed over the scalp: Large midline vertical wound extending from occipital protuberance to forehead (~20 cm in length), transverse wound on right posterior frontal scalp (~5 cm), vertical wound on the left frontal scalp (~8 cm), and vertical wound on the left parietal scalp (~7 cm)."
+  ],
+  "reveal": [
+    "Computerized tomography (CT) scan of the brain showed midline parietal depressed fracture with bilateral frontoparietal mixed density lesions and surrounding edema suggestive of venous infarction [Figure 1a-d]. A CT venogram showed absence of filling of middle one-third of SSS under the depressed fracture fragment [Figure 1c]. CT and magnetic resonance imaging (MRI) of the cervical spine were normal [Figure 1b], thus ruling out a spinal cause for the quadriplegia.",
+    "The patient was diagnosed to have a compound depressed skull fracture over the midline parietal bones, with the depressed bone fragment causing SSS obstruction. In view of SSS obstruction and presence of progressive venous infarction, patient underwent bilateral parietal parasagittal craniotomy, elevation of depressed fracture, repair of the tear in the SSS with pericranial graft, and repair of adjacent dural tear. Intraoperatively, after elevation of the depressed fracture, a tear was noted on the superior surface of SSS with brisk bleeding. Normal proximal and distal sinus was exposed and the defect was repaired with pericranial graft overlaid with a muscle patch. Bone fragments were discarded and thorough wash was given followed by wound closure in a single layer.",
+    "Postoperatively, patient was managed with anti-edema measures, anti-epileptics, and broad spectrum antibiotics. At discharge, he had MRC grade 2/5 power in left upper limb with MRC grade 0/5 power in all other limbs. At 6-month follow-up, patient had MRC grade 4/5 power in all four limbs. MRV imaging showed a patent SSS [Figure 1e], with areas of residual gliotic changes on both sides of the SSS [Figure 1f]."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Depression"
+    ],
+    "icd10": [
+      "F32"
+    ],
+    "stated": "depressed",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

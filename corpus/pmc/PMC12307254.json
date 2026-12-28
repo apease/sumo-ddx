@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12307254",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12307254/",
+    "title": "Severe influenza A viral pneumonia in a hemodialysis patient: successful treatment with steroid pulse therapy.",
+    "authors": [
+      "Ito H",
+      "Ito S",
+      "Hirose T",
+      "Kimura T",
+      "Mori T",
+      "Ito S"
+    ],
+    "journal": "CEN case reports",
+    "year": 2025,
+    "doi": "10.1007/s13730-024-00951-6",
+    "pmid": "39658702",
+    "pmcid": "PMC12307254"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Ito H, Ito S, Hirose T et al. Severe influenza A viral pneumonia in a hemodialysis patient: successful treatment with steroid pulse therapy. CEN case reports. 2025. doi:10.1007/s13730-024-00951-6. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 71-year-old male patient with kidney failure undergoing hemodialysis was admitted to our hospital with a 2-day history of fever, cough, and arthralgia. The patient initiated hemodialysis at age 61 due to diabetic nephropathy. His medical history included lumbar disc herniation (age 20), hypertension, type 2 diabetes mellitus (age 56), cerebral infarction (age 60), secondary hyperparathyroidism (treated pharmacologically since dialysis initiation), and peripheral arterial disease with left femoral-popliteal artery bypass surgery (age 61). At age 66, he experienced hospitalization for bacterial pneumonia and lower-limb cellulitis. The patient received vonoprazan (10 mg/day), nifedipine (40 mg/day), linagliptin (5 mg/day), clopidogrel (75 mg/day), carvedilol (2.5 mg/day), and calcium carbonate (2000 mg/day). He had received a seasonal influenza vaccine approximately 3 months prior. Notably, his sister, who visited 2 days before symptom onset, was diagnosed with influenza A infection. The patient was subsequently diagnosed with influenza A infection via immunochromatography after exposure to his sister. A single inhalation dose of 40 mg laninamivir octanoate hydrate was prescribed. However, the following day, the patient developed a fever of 39.0 °C, severe malaise, and difficulty moving, necessitating urgent transport to the emergency department.",
+    "On admission, the patient’s vital signs were as follows: temperature 39.0 °C, blood pressure 112/60 mmHg, heart rate 108 bpm, and oxygen saturation 96% on room air. Initial blood and biochemical tests, limited to emergency department capabilities at night, revealed elevated inflammatory markers (white blood cell count 12.7 × 103 /μL, C-reactive protein 23.0 mg/dL), and anemia (red blood cell count 12.7 × 106 /μL, hemoglobin 10.3 g/dL, platelet count 16.1 × 103 /μL). Electrolyte levels were within normal limits except for hyponatremia (sodium 134 mEq/L). Liver function tests, renal function tests, and other biochemical parameters were unremarkable, with the exception of elevated creatinine kinase (374 IU/L, albumin 3.2 g/dL, total protein 5.7 g/dL, γGTP 22 IU/L, aspartate aminotransferase 20 IU/L, alanine transaminase 11 IU/L, glucose 179 mg/dL, total bilirubin 1.4 mg/dL, blood urea nitrogen 36 mg/dL, creatinine 6.7 mg/dL, amylase 51 IU/L). Chest computed tomography (CT) demonstrated subtle interstitial lung changes bilaterally, without pleural effusion (Fig. 1). Echocardiography showed an ejection fraction of approximately 60% with inferior vena cava collapse, indicating no fluid overload. Electrocardiography revealed sinus tachycardia without significant changes from previous recordings. Rapid diagnostic tests for COVID-19, Streptococcus pneumoniae, and Legionella were negative.",
+    "CT findings suggested the possibility of atypical pneumonia in addition to influenza A infection. Consequently, sputum and blood cultures were obtained, and treatment with peramivir (100 mg) and moxifloxacin (400 mg/day) was initiated. The patient’s respiratory condition deteriorated 2 days post-admission, with oxygen saturation dropping to 90% (PaO2 62 Torr) despite high-flow oxygen therapy with a reservoir mask delivering 10 L/min."
+  ],
+  "reveal": [
+    "A repeat CT scan revealed extensive bilateral ground-glass opacities, consistent with acute respiratory distress syndrome (ARDS) secondary to severe influenza viral pneumonia (Fig. 2).",
+    "Steroid pulse therapy with methylprednisolone (500 mg/day) for 3 days, followed by oral prednisolone (40 mg/day), resulted in improved respiratory status, resolution of lung opacities (Fig. 3), and decreased inflammation. Steroid dosage was gradually reduced over 10 days. Throughout the course of the disease, dry weight could not be reduced and thus remained unchanged due to severe hypotension during dialysis, a direct consequence of the patient’s critical condition. Cultures remained negative for bacterial pathogens, supporting the diagnosis of severe influenza A pneumonia without superinfection. The patient had a history of cerebral infarction at age 60, but had no residual deficits and was fully independent in his activities of daily living. He had never experienced aspiration pneumonia since the stroke. In this case, while we considered the possibility of aspiration pneumonia given his history, the rapid onset of symptoms, the confirmed influenza A infection, and the characteristic radiographic findings were more consistent with viral pneumonia. Additionally, the patient had no recent history of dysphagia or aspiration events. Based on these factors, we concluded that viral pneumonia was more likely in this case. Despite the absence of polymerase chain reaction testing for the influenza virus, contemporary surveillance data confirmed the circulation of A/H1N1pdm and H3N2 influenza A subtypes without novel strains. The patient was discharged on the 16th hospital day."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ViralPneumonia"
+    ],
+    "icd10": [
+      "J12"
+    ],
+    "stated": "viral pneumonia",
+    "mesh_major": [
+      "Renal Dialysis",
+      "Influenza, Human",
+      "Pneumonia, Viral",
+      "Steroids",
+      "Methylprednisolone"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

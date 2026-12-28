@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-438",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 438",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 50-year-old female patient.",
+    "Do you have chronic pancreatitis? Have you had diarrhea or an increase in stool frequency? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: a cramp. Do you feel pain somewhere? hypochondrium(L). Do you feel pain somewhere? belly. Does the pain radiate to another location? nowhere. Do you have diabetes? Are you significantly overweight compared to people of the same height as you? Do you constantly feel fatigued or do you have non-restful sleep? Do your lesions peel off? N. Where is the affected region located? nowhere. Is the lesion (or are the lesions) larger than 1cm? N. Are you feeling nauseous or do you feel like vomiting? Do you have pale stools and dark urine? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Are there members of your family who have been diagnosed with pancreatic cancer?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PancreaticCancer"
+    ],
+    "icd10": [
+      "C25"
+    ],
+    "stated": "Pancreatic neoplasm",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pancreatic neoplasm', 0.6283468543179167], ['Bronchitis', 0.37165314568208335]]"
+  ]
+}

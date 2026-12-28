@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7048679",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7048679/",
+    "title": "Mutations in LAMB2 Are Associated With Albuminuria and Optic Nerve Hypoplasia With Hypopituitarism.",
+    "authors": [
+      "Tahoun M",
+      "Chandler JC",
+      "Ashton E",
+      "Haston S",
+      "Hannan A",
+      "Kim JS",
+      "D'Arco F",
+      "Bockenhauer D",
+      "Anderson G",
+      "Lin MH",
+      "Marzouk S",
+      "Saied MH",
+      "Miner JH",
+      "Dattani MT",
+      "Waters AM"
+    ],
+    "journal": "The Journal of clinical endocrinology and metabolism",
+    "year": 2020,
+    "doi": "10.1210/clinem/dgz216",
+    "pmid": "31769495",
+    "pmcid": "PMC7048679"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Tahoun M, Chandler JC, Ashton E et al. Mutations in LAMB2 Are Associated With Albuminuria and Optic Nerve Hypoplasia With Hypopituitarism. The Journal of clinical endocrinology and metabolism. 2020. doi:10.1210/clinem/dgz216. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A male infant presented at age 4 months with roving eye movements and impaired visual function. Born at 35 weeks’ gestation to a healthy mother age 33 years, he weighed 1.93 kg (–1.47 SD score [SDS]) and measured 42 cm (–2.13 SDS). No exposure to recreational drugs, alcohol, or prescription medications was reported, and his parents were nonconsanguineous. By age 31 months, he had global developmental delay with marked hypotonia. Cranial magnetic resonance imaging revealed bilateral hypoplastic intraorbital optic nerves and anterior pituitary hypoplasia with a global reduction of white matter. The bulk of the posterior corpus callosum was reduced (Fig. 1A). The septum pellucidum was present."
+  ],
+  "reveal": [
+    "At age 5 years, he presented with recurrent macroscopic hematuria associated with hypoalbuminemia (25 g/L) and significant albuminuria (urine albumin to creatinine ratio was 1329 mg/mmol) with normal renal function. A renal biopsy showed focal segmental glomerulosclerosis (FSGS) and a thin, lamellated glomerular basement membrane (GBM) with podocyte foot process effacement (Fig. 1B).",
+    "On follow-up, the patient had short stature: His height was 117.7 cm (–1.4 SDS) with a weight of 18.5 kg (–2.54 SDS) at the chronological age of 7.9 years (Fig. 1C). Investigations revealed a low insulin-like growth factor 1 (IGF1) of 29 ng/mL and normal insulin-like growth factor–binding protein 3 (2.48 ng/L), normal thyroxine and thyrotropin, with a low free 3,5,3′-triiodothyronine of 5.3 pmol/L (6.2-9.5 pmol/L). A glucagon stimulation test revealed a peak GH concentration of 4.5 μg/L, suggesting GH insufficiency. At the start of the test, the basal glucose was 2.8 mmol/L with a nadir of 2.3 mmol/L, reflecting significant hypoglycemia. The peak cortisol to glucagon stimulation testing was normal, measuring 819 nmol/L. Measured prolactin concentrations ranged between 80 and 244 mU/L (normal: 44-479 mU/L). At a chronological age of 10.5 years, the patient’s bone age was delayed at 9 years, and therefore the low IGF1 could not be solely accounted for by undernutrition. Given the features of GH insufficiency along with his poor height velocity at 3.7 cm per year with a low IGF1 and neuroradiological findings, daily subcutaneous GH injections at 10 IU/m2/week were commenced (Fig. 1C). Following commencement of GH, his growth rate initially improved to 6.6 cm per year from a growth rate of 3.7 cm per year before commencement of GH. We suspect that adherence to GH treatment may have been an issue initially. Following transfer of the patient’s care to his grandparents, the excellent growth rate observed from age 12 years occurred while he was still prepubertal. At age 12.74 years, his height velocity was 10.6 cm per year, with pubertal ratings of G2 P1 A1 and testicular volumes of 2 mL on the right and 3 mL on the left. His bone age at that stage was 10.4 years.",
+    "Genetic testing for nephrotic syndrome revealed compound heterozygous missense mutations in LAMB2, the gene encoding laminin β2, a structural component of the GBM, previously implicated in Pierson syndrome (OMIM 609049) (Fig. 1D). One mutation in exon 7 (c.737G>A, p.Arg246Gln) was originally reported , and the other, identified in exon 25 (c.3982 G>C, p.Gly1328Arg), was novel. Both variants were predicted to be deleterious to protein function using PolyPhen and SIFT software analyses (Fig. 1E) and affected highly conserved amino acids (Fig. 1F). No mutations were detected in HESX1, and the clinical phenotype did not match that documented for SOX2 or OTX2 mutations. Reduced glomerular expression of laminin β2 was observed in the patient biopsy compared to the control (Fig. 1G).",
+    "H&E staining of pituitary sections of Lamb2–/– mice suggested abnormal morphology of the anterior pituitary parenchyma, exhibited by cellular clusters that were not evident in their wild-type littermates (Fig. 2A). Somatropin signal was absent in Lamb2–/– compared to Lamb2+/+ pituitaries (Fig. 2B). Because the patient had isolated GH deficiency, analysis of other pituitary cell types was not undertaken."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Proteinuria"
+    ],
+    "icd10": [
+      "N06"
+    ],
+    "stated": "albuminuria",
+    "mesh_major": [
+      "Albuminuria",
+      "Hypopituitarism",
+      "Laminin",
+      "Mutation",
+      "Optic Nerve Hypoplasia"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-631",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 631",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 72-year-old female patient.",
+    "Have you been coughing up blood? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: a knife stroke. Do you feel pain somewhere? posterior chest wall(R). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you smoke cigarettes? Do you constantly feel fatigued or do you have non-restful sleep? Have you recently had a loss of appetite or do you get full more quickly then usually? Are you a former smoker? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LungCancer"
+    ],
+    "icd10": [
+      "C34"
+    ],
+    "stated": "Pulmonary neoplasm",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pulmonary neoplasm', 0.12757654736776616], ['Possible NSTEMI / STEMI', 0.10317778654156785], ['Unstable angina', 0.08765130793843558], ['Anemia', 0.08500005891948609], ['Stable angina', 0.08171731844007869], ['Acute pulmonary edema', 0.0809735682722463], ['Guillain-Barr\u00e9 syndrome', 0.07769500506933254], ['Myocarditis', 0.0774294893690861], ['Atrial fibrillation', 0.07421277959681025], ['Pulmona"
+  ]
+}

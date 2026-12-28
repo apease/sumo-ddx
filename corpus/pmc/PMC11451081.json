@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11451081",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11451081/",
+    "title": "Olanzapine-Induced Acute Pulmonary Embolism.",
+    "authors": [
+      "Moussaoui J",
+      "Saadi I",
+      "Barrimi M"
+    ],
+    "journal": "Cureus",
+    "year": 2024,
+    "doi": "10.7759/cureus.68626",
+    "pmid": "39371879",
+    "pmcid": "PMC11451081"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Moussaoui J, Saadi I, Barrimi M. Olanzapine-Induced Acute Pulmonary Embolism. Cureus. 2024. doi:10.7759/cureus.68626. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "We report the case of a 55-year-old male patient without thromboembolic risk factors, and having cardiovascular risk factors as age, male gender, overweight (body mass index at 26.5 kg/m²), and psychiatric history; several cousins followed for chronic psychoses and mood disorders, one of which committed suicide.",
+    "The patient was hospitalized in the psychiatric department for the management of psychomotor agitation. On admission he was conscious, calm on the motor level, and well-oriented, his outfit was clean and adapted, his concentration and attention were normal, and his contact was superficial. He was hypomimic and his mood was sad. The course of thought was continuous, and the content was marked by the presence of a delirium of persecution toward those around him. He also reported auditory hallucinations with disturbed judgment and negative insight.",
+    "Based on clinical and anamnestic data, the diagnosis of an acute psychotic episode was made and the patient was placed on olanzapine 10 mg/day and chlorpromazine 75 mg/day.",
+    "The evolution was marked by the onset of mental confusion on the second day of treatment, dyspnea with palpitations, and disturbance of consciousness. The patient was hypertensive at 160/110 mmHg, tachycardic at 115 beats per minute, and polypneic with a respiratory rate of 25 cycles per minute, had an oxygen saturation at 97% in ambient air and blood sugar at 1.04 g/l without the notion of chest pain or syncope, and he was transferred to the unit of intensive cardiological care.",
+    "He had an ECG that showed sinus tachycardia, a chest X-ray that showed an ascension of the right diaphragmatic dome, a complete biological workup with a normal blood count, a correct renal and hepatic function, a correct ionogram, a normal hemostasis, CRP (C-reactive protein) at 152 mg/l, CPK (creatine phosphokinase) at 453 IU/l, ultrasensitive troponin positive at 82 ug/l, positive D-dimers, proBNP (pro-brain natriuretic peptide) at 4569 pg/ml, and a negative lumbar puncture.",
+    "A cerebral CT scan with an injection of contrast product returned without peculiarities; echocardiography showed an undilated left ventricle, hypertrophied and of good systolic function, 60% ejection fraction, a dilated left atrium, a dilated right ventricle of systolic function borderline with a dry pericardium, and an inferior vena cava dilated and not very compliant."
+  ],
+  "reveal": [
+    "A CT pulmonary angiography revealed a bilateral pulmonary embolism as shown in Figure 1.",
+    "The diagnosis of a pulmonary embolism at high intermediate risk (positive troponin, high proBNP, and a dilated right ventricle of systolic function borderline) was made. The patient received rivaroxaban 30 mg/day and compression stockings were indicated. As part of the etiological assessment, we performed a cerebral-cervico-thoraco-abdomino-pelvic CT scan which returned without abnormalities.",
+    "In addition, we did not objectify a personal antecedent of malignancy, nor any notion of bed rest or physical restraint during hospitalization or a family history of thrombophilia. During his follow-up and after multiple psychiatric interviews with the patient and his family, the diagnosis of a major depressive episode was retained.",
+    "The management was to stop olanzapine and chlorpromazine and the patient was put on paroxetine 20 mg/day with regular follow-up in consultation and good improvement. His anticoagulant treatment was maintained for three months and then stopped after a gradual decline without any recurrence until 12 months of follow-up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PulmonaryEmbolism"
+    ],
+    "icd10": [
+      "I26"
+    ],
+    "stated": "pulmonary embolism",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

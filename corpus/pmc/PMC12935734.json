@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12935734",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12935734/",
+    "title": "Zoledronic acid for chronic kidney disease-associated osteoporosis.",
+    "authors": [
+      "Sakthivel S",
+      "Kjærgaard KD",
+      "Ivarsen P",
+      "Langdahl B",
+      "Jørgensen HS"
+    ],
+    "journal": "Archives of osteoporosis",
+    "year": 2026,
+    "doi": "10.1007/s11657-026-01680-2",
+    "pmid": "41739309",
+    "pmcid": "PMC12935734"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Sakthivel S, Kjærgaard KD, Ivarsen P et al. Zoledronic acid for chronic kidney disease-associated osteoporosis. Archives of osteoporosis. 2026. doi:10.1007/s11657-026-01680-2. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 56-year-old woman with kidney failure due to polycystic kidney disease, who had received in-center hemodialysis for > 10 years, presented with sudden severe back pain. Imaging revealed fractures of L3 and L4. Within the following month, she developed an additional fracture of Th12, and 5 months later a fourth fracture of L2 (Fig. 1)."
+  ],
+  "reveal": [
+    "After initial management with analgesics and physiotherapy, she was referred to a multidisciplinary nephrology–endocrinology team for consideration of anti-osteoporosis therapy.",
+    "Her medical history was notable for multiple comorbidities and complications, including subtotal parathyroidectomy for severe secondary hyperparathyroidism (9 years prior), calciphylaxis (6 years prior), ischemic heart disease (2 years prior), breast cancer treated surgically (< 1 year prior), anti-phospholipid syndrome requiring anticoagulation, and intermittent corticosteroid therapy for arthritis. She had no residual kidney function and had not been eligible for transplantation until recently, when a significant weight loss (> 10 kg with the use of a GLP-analog) had improved her candidacy.",
+    "Bone imaging demonstrated multiple vertebral fractures (Fig. 1), and dual-energy X-ray absorptiometry (DXA) showed osteoporosis at both the spine (T-score −3.2) and hip (T-score −3.5). Laboratory results revealed normal to slightly elevated parathyroid hormone, with calcium, phosphorus, and vitamin D in the target range (Fig. 2A). Serum alkaline phosphatase (ALP; normal range 40 to 120 U/L) gradually increased over time to 130–140 U/L just prior to the first fracture, indicating high bone turnover. Hematological parameters were normal. C-reactive protein was consistently elevated in the range of 10–50 mg/L. Gonadal function was consistent with post-menopausal status. The multidisciplinary team concluded that bone fragility was multifactorial, related to CKD, previous hyperparathyroidism, menopause, weight loss, chronic inflammation, and corticosteroid exposure. Anabolic therapy was discussed but considered contraindicated due to cardiovascular disease and previous malignancy. Denosumab was deemed high-risk due to the potential for severe hypocalcemia. Instead, reduced-dose intravenous ZOL (2.5 mg annually, over 30 min) was recommended. The patient was informed and consented to the off-label use of ZOL.",
+    "Following the first infusion of ZOL, the patient developed a hungry bone response with transient hypocalcemia and hypophosphatemia (Fig. 2B), which was managed with increased dialysate calcium and alfacalcidol, oral calcium supplementation, and dietary advice regarding phosphate intake. The patient did not experience any clinical symptoms of hypocalcemia. Calcium and phosphorus normalized within 4 weeks, and bone and total ALP decreased to normal range over 6 months (Fig. 2C; bone ALP normal range 8.3 to 29.4 μg/L). At 1-year follow-up, ALP was in the normal range, and DXA showed BMD increases of 5.4% at the left and 1.1% at the right total hip, with no change in lumbar spine BMD, which, however, was considered unreliable due to the multiple vertebral fractures. No new episodes of back pain had occurred, and no new vertebral fractures were identified on a CT scan. A mild recurrence of hypocalcemia followed the second infusion of ZOL but was easily managed with oral medication."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ChronicKidneyDisease"
+    ],
+    "icd10": [
+      "N18"
+    ],
+    "stated": "osteoporosis",
+    "mesh_major": [
+      "Bone Density Conservation Agents",
+      "Diphosphonates",
+      "Imidazoles",
+      "Osteoporosis",
+      "Renal Insufficiency, Chronic"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

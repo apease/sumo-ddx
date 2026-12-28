@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6738228",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6738228/",
+    "title": "R-CHOP-Associated Graves' Hyperthyroidism.",
+    "authors": [
+      "Mora N",
+      "Vu KN",
+      "Hoang TD",
+      "Mai VQ",
+      "Shakir MKM"
+    ],
+    "journal": "Case reports in oncology",
+    "year": 2019,
+    "doi": "10.1159/000501714",
+    "pmid": "31543772",
+    "pmcid": "PMC6738228"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Mora N, Vu KN, Hoang TD et al. R-CHOP-Associated Graves' Hyperthyroidism. Case reports in oncology. 2019. doi:10.1159/000501714. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 66-year-old woman with a history of Hashimoto's thyroiditis and thyroid nodules initially presented for fine needle biopsy (FNB)."
+  ],
+  "reveal": [
+    "Patient had no symptoms of hypothyroidism or hyperthyroidism. Her initial TSH was 5.9 IU/L (ref 0.27–4.20) with FT4 1.2 ng/dL (ref 0.89–1.76) (Fig. 1A) and thyroperoxidase (TPO Ab) and thyroglobulin (TG Ab) antibodies were 18,290 IU/mL (ref 0–34) and >2,250.0 IU/mL (ref 0.0–0.9) (Fig. 1B), respectively. Additionally serum thyroid stimulating immunoglobulin (TSI) level was 88% (ref 0–139) and thyrotropin receptor blocking antibody (TBRAb) (Fig. 1B) was also in the normal range (<10%, ref <10). Physical examination revealed normal vital signs and patient had no evidence of thyroid orbitopathy. Examination of the thyroid gland confirmed a 2-cm right lower lobe thyroid nodule and a 6-cm left thyroid nodule almost replacing the left lobe. Thyroid ultrasound showed multiple thyroid nodules bilaterally with a dominant hypervascular left thyroid mass 5.9 × 2.7 × 4.4 cm (Fig. 2A) and a right lower lobe nodule 2.4 × 2.4 × 2.2 cm. Additionally an ultrasound of the neck confirmed bilateral abnormal cervical lymphadenopathy. FNB of the thyroid nodules revealed a population of large lymphocytes with irregular nuclei (Fig. 2B). Fluorescence in situ hybridization (FISH) revealed a translocation t(14;18), fusing the immunoglobulin heavy chain gene at chromosome 14q32 with BCL2 gene at chromosome 18q21.3. Positron emission tomography computerized axial scan (PET-CT) of the chest and abdomen revealed a large retroperitoneal and mesenteric soft tissue mass, measuring 16 × 14 cm in greatest trans-axial dimension. The retroperitoneal mass encased the aorta and inferior vena cava as well as mesenteric vessels and both renal arteries. The mass also displaced the kidneys peripherally (Fig. 3A). She was diagnosed with stage-IVE diffuse large B-cell lymphoma (DLBCL) and underwent six cycles of R-CHOP chemotherapy. Patient also received subdiaphragmatic external radiation directed to the retroperitoneal mass. Following chemotherapy, and radiation therapy, PET-CT scan showed resolution of retroperitoneal mass, resolution of fluorodeoxy-glucose (FDG) avid thyroid nodule (Fig. 3B) as well as no evidence of thyroid nodules on repeat ultrasound. Following chemotherapy her thyroid functions normalized (serum TSH 3.9 IU/L and free T4 1.4 ng/dL). A moderate decrease in thyroid peroxidase Ab (range 8,432 to 11,288 IU/mL) and thyroglobulin Ab (range 1,268 to 1,600 IU/mL) were noted. Additionally TSI 88% and TBRAb <10% (ref <10) (Fig. 1B) continue to remain in the normal range. She remained euthyroid without any symptoms of hypo or hyperthyroid and her serum TSH and free T4 remained normal for the next 2 years (Fig. 1A). Additionally she had no evidence of lymphoma recurrence.",
+    "Two years later, patient reported significant unintentional weight loss and persistent fatigue over the past couple months. Physical examination revealed a heart rate of 120/min, fine tremors of outstretched fingers, and no thyroid orbitopathy. Thyroid was 40 g in size with no palpable nodules and deep tendon reflexes were brisk. Repeat laboratory testing revealed: TSH 0.005 IU/L, FT4 6.73 ng/dL and TSI 535% (Fig. 1A, B). Serum TBRAb was also mildly elevated (28%). TPOAb and TGAb levels were 7,976 and 1,088 IU/mL respectively (Fig. 1B). Additionally, an HLA DQB1*03 was positive. Further evaluation confirmed the diffuse large B-cell lymphoma (DLBCL) lymphoma was in remission. A thyroid uptake and scan showed diffuse uptake with no photopenic areas and the I131 uptake was elevated (4 h: 61.0%, reference 5–15%, at 24 h 70.3%, reference 10–30%).",
+    "Since patient received CAT scan with iodine load she was treated with methimazole for 3 months and following this, the patient was treated with 19.4 millicuries of radioactive iodine for thyroid ablation. Following radioactive iodine treatment patient developed hypothyroidism and this was treated with levothyroxine (Fig. 1A). Patient remained euthyroid for the next 4 years and during these 4 years the lymphoma continues to remain in remission."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hyperthyroidism"
+    ],
+    "icd10": [
+      "E05"
+    ],
+    "stated": "hyperthyroidism",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

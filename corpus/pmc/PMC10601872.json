@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10601872",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10601872/",
+    "title": "First Reported Case of a Pyrophosphate Kidney Stone in a Human.",
+    "authors": [
+      "Gigax MR",
+      "Yang L",
+      "Austin G",
+      "Mandel NS",
+      "Lulich JP",
+      "Asplin JR"
+    ],
+    "journal": "Case reports in nephrology and dialysis",
+    "year": 2023,
+    "doi": "10.1159/000533442",
+    "pmid": "37900931",
+    "pmcid": "PMC10601872"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Gigax MR, Yang L, Austin G et al. First Reported Case of a Pyrophosphate Kidney Stone in a Human. Case reports in nephrology and dialysis. 2023. doi:10.1159/000533442. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "The patient is a 60-year-old man presenting with gross hematuria. The patient provided written informed consent for the publication of the details of his medical case. A computed tomography scan revealed bilateral urolithiasis, multiple stones were present in the right kidney with the largest being 8 mm in diameter, and a few small stones in the left kidney, all less than 3 mm (shown in Fig. 1, left panel). The largest stone had computed tomography attenuation of 636 Hounsfield units, a value lower than usually found with calcium oxalate or calcium phosphate stones, more in the range typically reported for struvite or cystine stones . No stones were noted on standard X-ray of the abdomen. The patient passed his first stone approximately 18 years earlier and had an additional 6–8 stone events in the intervening years, with only one stone requiring surgical intervention. Other pertinent medical history includes hypertension, hyperlipidemia, and a history of osteopenia of uncertain etiology, diagnosed after suffering a femoral fracture with mild trauma at age 36. He has suffered a total of three femoral fractures, as well as multiple fractures of feet, ribs, and fingers. He has no history of dental problems. He has one sibling and one child; there is no family history of bone or dental disease. He had been treated with bisphosphonates over 10 years before this recent presentation. Other therapies that had been used for his bone disease include androgen replacement and calcium supplementation. He is currently being treated with ergocalciferol.",
+    "Retrograde intrarenal surgery was performed to remove the stone burden from the right kidney (shown in Fig. 1, right panel). The stones were submitted to Litholink Corp (Itasca IL) for compositional analysis by infrared (IR) spectroscopy but did not match any compound in the spectral library. Further investigation included dissolution of stone material in 0.1 m HCl. Chemical analysis revealed the cation component to consist of magnesium and potassium. Ion chromatography/mass spectroscopy (IC/MS) was used to determine the anion component of the stone and only PPi with trace amounts of phosphate were found. Stone material was sent to a second laboratory (Herring Laboratory, Orlando FL) for analysis; IR spectroscopy was consistent with potassium magnesium pyrophosphate (KMgPPi) stones. X-ray powder diffraction revealed peaks at 2ϴ = 15.88°, 32.08°, 22.02°, and 18.12°, consistent with KMgPPi, though a second unidentified minor component was also noted. Subsequently, feline KMgPPi stones were obtained from the Minnesota Urolith Center; the IR spectrum is presented in comparison with the patient’s stone IR spectrum (shown in Fig. 2).",
+    "Pertinent laboratory tests showed a serum Ca of 2.45 mmol/L (9.8 mg/dL), 25 OH vitamin D of 107 nmol/L (43 ng/mL), and creatinine of 106 μmol/L (1.2 mg/dL). 24 h urine chemistries are listed in Table 1. Because the formation of a PPi stone would require hyperexcretion of PPi in the urine, and his history of severe metabolic bone disease, a diagnosis of HPP was considered. Review of medical records revealed serum alkaline phosphatase levels measured in the last 3 years to be in the range of 8–11 IU/L, below the reference range for the laboratory (40–130 IU/L). Urinary PPi excretion measured by IC/MS was 357 μmol/day. Prior studies of PPi excretion in patients with HPP had reported a mean urine PPi excretion of 144 ± 90 μmol/day compared to 39 ± 19 μmol/day in healthy subjects . Genetic testing confirmed the diagnosis of HPP; two mutations were discovered in the ALPL gene. Both mutations are considered pathogenic, c.407G>A (p.Arg136His) has been associated with autosomal recessive forms of HPP while c.1240C>A (p.Leu414Met) has been reported in both autosomal dominant and recessive presentations ."
+  ],
+  "reveal": [
+    "In an effort to understand how to treat the patient’s kidney stones, the effect of pH on KMgPPi solubility was studied. Feline KMgPPi stones were pulverized and 15 mg added to each test tube. 4 mL of buffer (Na Acetate/HEPES) at pH 5, 6, or 7 was added. Each pH experiment was performed in duplicate for a total of 6 tubes. The tubes were mixed continuously for 72 h at 37°C. pH was measured daily and adjusted as needed to maintain the solution at the original pH. At the end of the incubation, the tubes were centrifuged, the supernatant was harvested. The concentration of PPi in the supernatant was measured by IC/MS. As shown in Figure 3, solubility, as judged by PPi concentration, showed a pH dependence, being most soluble at pH 5."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "KidneyStone"
+    ],
+    "icd10": [
+      "N20"
+    ],
+    "stated": "kidney stone",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

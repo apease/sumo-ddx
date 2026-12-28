@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8521543",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8521543/",
+    "title": "Oral Pemphigus Vulgaris.",
+    "authors": [
+      "Subadra K",
+      "S S",
+      "Warrier S A"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.18005",
+    "pmid": "34671517",
+    "pmcid": "PMC8521543"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Subadra K, S S, Warrier S A. Oral Pemphigus Vulgaris. Cureus. 2021. doi:10.7759/cureus.18005. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 50-year-old female Asian patient reported to the Department of Oral Medicine and Radiology with a two month history of multiple painful oral ulcers with difficulty in eating and swallowing solid food . Initially she noticed a bullae in her left buccal mucosa which was initially small and later involved the entire oral cavity. The patient had medical consultation and was prescribed topical medication and vitamin supplements with no relief. Her medical and family history was not significant. The patient showed no signs of skin and other mucosal involvement. Intraoral examination revealed a large shallow irregular ulcer, about 4 cm x 4 cm in diameter on the left buccal mucosa. The ulcer was round in shape with irregular margins and an erythematous halo. The base of the ulcer was covered with yellowish white pseudomembrane interspersed with erythematous area. Multiple irregular shallow ulcers were observed in the right buccal mucosa, lower labial mucosa, ventral surface, and the right and left lateral border of the tongue. Multiple pin-point isolated ulcers were evident in the soft palate (Figures 1-3).",
+    "The ulcers were tender, with a yellowish white pseudomembrane on the floor that peeled off leaving an erythematous area that bled on palpation. Correlating the history of bullae and the clinical features of multiple chronic oral ulcers, the fragility of the oral mucosa (Nikolsky’s sign), the provisional diagnosis of oral PV was made."
+  ],
+  "reveal": [
+    "Since chronic oral ulcers are common in conditions of erosive lichen planus, mucous membrane pemphigoid, bullous pemphigoid, and major variants of pemphigus paraneoplastic pemphigus and pemphigus foliaceous were considered in the clinical differential diagnosis. The erosive form of lichen planus (LP) frequently presents with the characteristic feature called Wickham’s striae, along with erosions. Mucous membrane pemphigoid is more common in females with intact vesicles of the gingival or other mucosal surfaces. The erosions spread more slowly than PV. Bullous pemphigoid occurs chiefly in adults over the age of 60, oral lesions are smaller, form more slowly, and are less painful than those seen in PV, and the extensive labial involvement seen in pem­phigus is not present. Paraneoplastic pemphigus is a severe variant of pemphigus that is associated with erosions in the mucous membrane and the skin associated with an underlying neoplasm. Mucosal involvement is uncommon in foliaceus and erythematous forms of the disease . The smear was taken from the right buccal mucosa and subjected for exfoliative cytology and the smear showed acantholytic cells, a few normal squamous epithelial cells along with mixed inflammatory cells chiefly lymphocytes and neutrophils suggestive of pemphigus (Figure 4). Incisional biopsy was performed on the perilesional site of the right buccal mucosa and was subjected for histopathological investigation.",
+    "Histopathology in the present case was characterized by stratified squamous epithelium with intraepithelial bullae containing acantholytic cells and characteristic tombstone appearance, connective tissue with mixed inflammatory cells chiefly plasma cells and lymphocytes and fibro adipose tissue in the deeper section, suggestive of PV with secondary infection (Figure 5).",
+    "Correlating the clinical and the histopathological features, a final diagnosis of oral PV was made. The patient was started on oral prednisolone at an initial dose of 20 mg, in divided doses of 5 mg, four times a day, along with topical application of triamcinolone acetonide oral paste 0.1%, three times a day after meals for about one hour. In addition, the patient was given hexidine mouth rinse for oral prophylaxis and clotrimazole oral paint 1% twice a day after topical application of steroids for an hour to prevent secondary fungal infection for one week. Treatment was continued for another week with the same dosage since there were few lesions present. After two weeks the dosage was tapered to 10 mg, in divided doses of 5 mg, two times daily for another two weeks. At the end of the fourth week, prednisolone was decreased to 5 mg single dose for two weeks. The patient got recovered. She was periodically reviewed once a month, over a period of seven months, with no recurrence of oral lesions (Figures 6-8)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pemphigus"
+    ],
+    "icd10": [
+      "L10"
+    ],
+    "stated": "pemphigus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

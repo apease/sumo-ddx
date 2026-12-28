@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9437661",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9437661/",
+    "title": "A Case of Primary Endometriosis Associated With an Umbilical Hernia.",
+    "authors": [
+      "Odhar ZA",
+      "Muhi MR",
+      "Odhar HA"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.27626",
+    "pmid": "36072205",
+    "pmcid": "PMC9437661"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Odhar ZA, Muhi MR, Odhar HA. A Case of Primary Endometriosis Associated With an Umbilical Hernia. Cureus. 2022. doi:10.7759/cureus.27626. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 40-year-old female patient presented to the hospital with a symptom of cyclical umbilical bleeding for one year (Figure 1). This bleeding would begin with her menses and last throughout her period. The patient denied umbilical pain, dyspareunia, dysmenorrhea, infertility and any past history of endometriosis. The patient had previous two caesarean sections by a lower abdominal (Pfannenstiel) incision. Also, no abnormality was recognized in her blood work.",
+    "A physical examination was carried out to assess the umbilical nodule and associated hernia. Diagnosis was further confirmed by ultrasound imaging that referred to evidence of subcutaneous, sub-umbilical, hypo-echoic and heterogenous mass lesion (28 mm × 22 mm) with vascularity suggesting an endometrioma."
+  ],
+  "reveal": [
+    "Also, the ultrasound image report pointed to evidence of umbilical hernia with a neck of 14 mm; it was reducible and containing bowel. After discussing the possible management options, the patient agreed to undergo a primary hernia repair with excision of the subcutaneous mass and umbilical reconstruction.",
+    "During the operation, a vertical incision was created around the umbilicus and the wound was deepened down to the abdominal wall fascia by using electro-cautery. Then, the hernia sac was divided at the level of the fascia leaving it connected to the subcutaneous nodule. The umbilicus was later reversed and a purple endometrial tissue was observed implanted at its base (Figures 2, 3). After that, an incision was created to encompass the involved skin and the specimen (including skin, hernia sac, endometrioma) was pulled over and sent to the histopathology lab for assessment.",
+    "The hernia was repaired by using nylon 1, double layers. The first layer was continuous while the second was interrupted. Then, the subcutaneous tissue was sutured using 2-0 Vicryl and the umbilical skin was reconstructed using nylon 0 subcuticular. The patient underwent the surgical operation successfully. Later, she was referred to the gynecology department for further evaluation of any other endometriosis sites, through pelvic examination and ultrasound imaging; no abnormality was reported in this regard. Moreover, the histopathological assessment of the collected specimen confirmed the diagnosis of endometriosis. Finally, the patient was discharged well from the hospital. As a follow-up plan, the patient was informed about the risk of recurrence for both endometriosis and hernia. She was advised to maintain a high-fiber diet and to avoid heavy weight lifting and any other strenuous activity for at least four to six weeks after the surgery. Also, the patient was advised to follow up with a gynecologist within two to six weeks post-surgery and commence hormonal therapy."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "UmbilicalHernia"
+    ],
+    "icd10": [
+      "K42"
+    ],
+    "stated": "umbilical hernia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

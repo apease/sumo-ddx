@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6197512",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6197512/",
+    "title": "Anabolic Steroid-induced Mania.",
+    "authors": [
+      "Franey DG",
+      "Espiridion ED"
+    ],
+    "journal": "Cureus",
+    "year": 2018,
+    "doi": "10.7759/cureus.3163",
+    "pmid": "30357054",
+    "pmcid": "PMC6197512"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Franey DG, Espiridion ED. Anabolic Steroid-induced Mania. Cureus. 2018. doi:10.7759/cureus.3163. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "The police brought a 30-year-old man to the emergency department at Frederick Memorial Hospital in Frederick, Maryland, at the request of his mother. She reported that he had been unusually volatile for the past three weeks with multiple violent outbursts. In addition, there were episodes where she witnessed the patient shouting at the sky. She made the decision to call emergency services in response to her son’s homicidal threats toward his ex-girlfriend."
+  ],
+  "reveal": [
+    "According to her, the patient had no history of manic episodes or any family history of mood disorder. She said his current symptoms began when he started attending a new gym three weeks prior to his hospital admission. She suspected that he had begun injecting anabolic steroids.",
+    "In the emergency department, the patient’s complete blood count and basic metabolic panel were within normal limits. His urine toxicology screen tested positive for cannabis. The patient’s past medical history was significant for anxiety, depression, post-traumatic stress disorder (PTSD), opioid addiction with methadone maintenance therapy, and hepatitis C. His time in the emergency department was marked with extreme agitation that culminated in attempts to fight with the staff. He was treated with haloperidol 5 mg IM and lorazepam 2 mg IM. He was admitted to the behavioral health unit.",
+    "The patient was initially started on olanzapine 10 mg PO QD. The patient was unable to give a history for the first week of his hospitalization. On examination, he presented with expansive mood, pressured speech, psychomotor agitation, racing thoughts, inflated self-esteem, and decreased need for sleep. He was often seen pacing the hallways while talking loudly to himself and singing. His actions toward female staff were inappropriate and signaled that he was not cognizant of personal boundaries. He made verbal threats to staff and other patients and was not verbally redirectable. On two occasions where the patient became violent, ziprasidone 20 mg IM and lorazepam 2 mg IM were needed. He showed little improvement in his symptoms going into the second week of his hospitalization. His olanzapine was titrated to 15 mg QD, and chlorpromazine 100 mg PO QID was added.",
+    "At each attempt to ascertain the patient history, a similar pattern was observed. The patient quickly went off on tangents relating to marijuana and bodybuilding, which seemed to be a source of pride for him. He said he has used cannabis for recreation and for the treatment of PTSD from time spent in prison. He is the owner of a medical marijuana card and has used the substance multiple times a day since he was a teen in a variety of methods, including edibles, vaporization, smoking, and ingestible oils. He also grows and sells marijuana and claims he has a reputation for being the best. His agitation level rose greatly when he spoke of people who doubted his abilities. He would then tense up and begin to speak of his training in martial arts and all the time he had spent building muscle in the gym. When asked directly about anabolic steroid use, he would change the subject, deny it altogether, or say he only took supplements. Staff reported, however, that the patient had spoken of “Deca” (a colloquial name for Deca Durabolin, an anabolic-androgenic steroid) multiple times in his pressured, tangential conversations with them. The patient’s mother had since spoken with friends of the patient who said he had been injecting anabolic steroids once weekly at an unknown dose. Although the mother requested a laboratory test for anabolic steroids, it was not available at the hospital. She had contacted poison control about the availability of the test and planned to pursue it further when the patient moved to the outpatient setting.",
+    "The patient’s mania and psychosis improved gradually in the final week. He was discharged on chlorpromazine 100 mg PO TID and olanzapine 15 mg PO QD and scheduled with follow-up appointments with a psychiatrist and a therapist. He was not readmitted to any psychiatric unit since he was discharged."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ManicEpisode"
+    ],
+    "icd10": [
+      "F30"
+    ],
+    "stated": "manic episode",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

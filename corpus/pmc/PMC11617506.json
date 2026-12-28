@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11617506",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11617506/",
+    "title": "Case report: HLA-B35-associated optic neuritis.",
+    "authors": [
+      "Guillot FH",
+      "Carey AR"
+    ],
+    "journal": "Frontiers in ophthalmology",
+    "year": 2024,
+    "doi": "10.3389/fopht.2024.1483937",
+    "pmid": "39640050",
+    "pmcid": "PMC11617506"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Guillot FH, Carey AR. Case report: HLA-B35-associated optic neuritis. Frontiers in ophthalmology. 2024. doi:10.3389/fopht.2024.1483937. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A woman in her third decade of life presented with 1 month of blurred vision and right retro-orbital pain exacerbated by eye movements. She also reported new aphthous ulcers for the last week. Her past ocular history was significant for high myopia and two remote episodes of ocular pain and decreased vision, concerning for sequential ON. The first episode occurred 12 years prior and involved bilateral eye pain with possible vision decline, which was diagnosed as dry eyes and improved after a few months on topical cyclosporine. The second episode was 8 years prior to presentation, with left-sided ocular pain and visual acuity decline to a nadir of 20/50. MRI of the brain and orbits with and without contrast performed 1 month after the onset of the second episode was negative. Symptoms resolved over a few weeks without treatment.",
+    "On examination, visual acuity was 20/25 in the right eye and 20/30 in the left, with a 0.3 log unit relative afferent pupillary defect in the right eye. Tonometry, extraocular movements, and color vision were normal. She had a mild sensory deficit in the maxillary division of the right trigeminal nerve and aphthous ulcers on her inferior inner lip ( Figure 1 ). Anterior ocular examination was unremarkable, but a dilated fundus exam showed diffuse right disc edema and trace left disc pallor."
+  ],
+  "reveal": [
+    "Automated visual field testing showed mild generalized depression on total deviation, but pattern deviation in the affected eye was near normal; the fellow eye showed a mild paracentral depression felt to be related to her high myopia or prior optic neuritis, and both eyes were stable prior to testing. Optical coherence tomography (OCT) was normal in the left eye but showed diffuse retinal nerve fiber layer (RNFL) thickening in the right eye ( Figure 2 ).",
+    "An MRI of the brain and orbits with and without contrast demonstrated right anterior optic nerve enhancement and posterior optic nerve sheath enhancement without white matter lesions ( Figure 3 ). Extensive laboratory workup for infectious and inflammatory etiologies was normal, including serum aquaporin-4 antibodies, myelin oligodendrocyte glycoprotein antibodies, anti-nuclear antibodies, cytoplasmic neutrophil antibodies, Bartonella henselae, Borrelia burgdorferi, and human immunodeficiency virus. Prompted by the presence of mouth ulcers, genetic testing via next-generation sequencing was performed. Results showed the absence of the HLA-B51 allele but the presence of HLA-B7 (B*07:02:01G) and HLA-B35 (B*35:08:01G) alleles.",
+    "The patient elected to undergo treatment with the oral equivalent of pulse-dose corticosteroids (1,250 mg prednisone) for 3 days due to prolonged symptoms and pain. Oral route was chosen for practicality and equivalent efficacy compared to IV methylprednisolone . Five days post-treatment, visual acuity improved to 20/20 in the right eye and 20/30 in the left, with reduced retro-orbital pain and trace nasal edema of the right optic disc. OCT demonstrated improved diffuse RNFL thickening. At 1 month, pain and disc edema resolved. Vision, visual fields, and OCT measurements remained stable after 2 months ( Figure 4 ). The patient later reported morning stiffness in her back and swollen knees and hands, in addition to recurrent aphthous ulcers. She was referred for evaluation by rheumatology and neuro-immunology."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "OpticNeuritis"
+    ],
+    "icd10": [
+      "H46"
+    ],
+    "stated": "optic neuritis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

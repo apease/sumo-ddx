@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10220981",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10220981/",
+    "title": "Melanoma: BRAFi Rechallenge.",
+    "authors": [
+      "Kosmidis CS",
+      "Papadopoulou K",
+      "Mystakidou CM",
+      "Papadopoulou E",
+      "Mantalovas S",
+      "Varsamis N",
+      "Koulouris C",
+      "Theodorou V",
+      "Papadopoulos K",
+      "Sevva C",
+      "Miltiadous P",
+      "Petanidis S",
+      "Georgakoudi E",
+      "Papadopoulou E",
+      "Baka S"
+    ],
+    "journal": "Medicina (Kaunas, Lithuania)",
+    "year": 2023,
+    "doi": "10.3390/medicina59050975",
+    "pmid": "37241207",
+    "pmcid": "PMC10220981"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Kosmidis CS, Papadopoulou K, Mystakidou CM et al. Melanoma: BRAFi Rechallenge. Medicina (Kaunas, Lithuania). 2023. doi:10.3390/medicina59050975. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 41-year-old man presented to our clinical department in February 2014 with a rapidly changing black mole on his left leg. Initially, it was a flat brownish macule, which he had for many years. The patient reported that the lesion had become slightly raised. Physical examination and review of systems showed nothing remarkable, and there was no lymphadenopathy. When asked about past medical history or family history, he did not report any relevant issues.",
+    "The excision biopsy was performed, and the histopathologic examination demonstrated obvious proliferation of atypical melanocytes in all the levels of the epidermis (pagetoid spread). Additionally, the patient demonstrated atypical melanocytes, both individually and in small nests extended into the papillary dermis."
+  ],
+  "reveal": [
+    "The histologic diagnosis was consistent with malignant melanoma of the superficial spreading type, and the margins were clear (0.3 cm). The Breslow thickness was 4.3 mm (Clark level IV). There was no vascular invasion or satellite lesions. Appropriate histochemistry and immunohistochemistry techniques were used to confirm the diagnosis: HMB45(+), S-100 (+). In March 2014, a wider excision was performed, and the sentinel lymph node biopsy was positive for disease. Lymph nodes clearance did not show further lymph nodes to be positive. Finally, referring to the BRAF mutation, the patient was positive for the mutation–V600E.",
+    "With the above data, in April 2014, the patient took part in the COMBI-AD clinical study. This study concerns the evaluation of adjuvant treatment with BRAF and MEK inhibitors–Dabrafenib and Trametinib, and it provided this treatment for high-risk BRAF V600 mutation-positive melanoma after surgical resection. The patient was introduced to the treatment, with no adverse events. The clinical trial has already posted some results, referring to the relapse-free survival and the distance metastasis-free survival .",
+    "After two years, in March 2016, during the re-examination of the patient, pelvic lymphadenopathy was detected (Figure 1 and Figure 2), which, with the subsequent biopsy, was identified as disease progression with Vimentin(+), Melan C(+), S-100 (+), and AE1/AE3.",
+    "Due to disease progression, in May 2016, the patient started receiving an immunotherapy regimen as follows: Nivolumab 1 mg/kg and Ipilimumab 3 mg/kg every three weeks for four cycles, as well as maintenance immunotherapy with Nivolumab 3 mg/kg every two weeks. The patient responded to this new regimen with a significant regression of the lymph node metastasis, visible on imaging (Figure 3). During immunotherapy, the patient experienced adverse reactions. He presented grade I-II lethargy, grade I myalgia, and grade I-II diarrhea during Nivolumab + Ipilimumab combination therapy. Subsequently, with maintenance monotherapy, the patient developed grade I lethargy, grade I-II skin rash, grade I toxic ophthalmopathy, and hypothyroidism. These toxic effects were treated appropriately. Eye drops and topical corticosteroids were given for ophthalmopathy. Concurrently, the patient was treated with Levothyroxine, 50–75 μg/day. The patient remained in good condition with an excellent performance status (Karnofsky PS = 0) and continued to work during treatment.",
+    "One year after starting immunotherapy, in May 2017, the patient experienced progression of the disease. Specifically, the CT scans showed nodular metastatic sites in the lungs, bilaterally, and metastasis in the liver. At the same time, the pelvic lymph nodes showed deterioration.",
+    "At this point, targeted therapy—BRAFi and MEKi—as well as immunotherapy, had already been used. Metastatic melanoma does not respond well to chemotherapy, as patients do not seem to benefit much in terms of overall survival. Therefore, having used the “powerful weapons” in the fight against melanoma, the management of this recurrence has raised concerns. Targeted therapy, which the patient had started years ago, was considered a good choice, as the tumor cell resistance mechanisms that may have formed may have been eliminated by stopping BRAFi and MEKi for a significant period of time .",
+    "The patient, therefore, restarted the regimen of targeted therapy with BRAF and MEK inhibitors (BRAFi and MEKi retreatment), specifically with Vemurafenib and Cobimetinib, from June 2017. The results showed a significant improvement, being that, in October 2017, the CT scan showed complete disappearance of the lung metastases, and the disease remained stable, since then, for several months. Regarding treatment toxicity, the patient developed a grade II skin rash and fever, which were treated with dose modification.",
+    "In April 2018, due to headache and dizziness, the patient underwent a neurological examination and brain imaging. Brain CT and MRI showed new brain metastases in the left occipital lobe (Figure 4). The next step was brain radiotherapy in May 2018, with 3000cGy to the whole brain and 600cGy boost. The patient subsequently continued receiving BRAFi + MEKi and showed clinical improvement. A CT scan of the brain performed after two months showed stability of the disease.",
+    "The patient has since remained in good performance status—PS:0—for five months. In November 2018, due to clinical worsening of the disease, he stopped targeted therapy and continued with symptomatic treatment with corticosteroids. The overall patient survival reached five years from the initial disease onset, with good quality-of-life—Karnofsky PS:0—for a long time. The prospect of administering targeted therapy a second time to the same patient (BRAFi rechallenge/retreatment) is recommended, with optimistic results in the mentioned patient, and also in relevant preclinical and clinical studies that have been taking place in recent years."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Melanoma"
+    ],
+    "icd10": [
+      "C43"
+    ],
+    "stated": "melanoma",
+    "mesh_major": [
+      "Melanoma",
+      "Skin Neoplasms"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

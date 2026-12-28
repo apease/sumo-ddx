@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8494523",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8494523/",
+    "title": "Cutaneous Multiple Myeloma.",
+    "authors": [
+      "Miriyala LKV",
+      "Avasthi D"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.17779",
+    "pmid": "34659990",
+    "pmcid": "PMC8494523"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Miriyala LKV, Avasthi D. Cutaneous Multiple Myeloma. Cureus. 2021. doi:10.7759/cureus.17779. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 61-year-old male who had initially presented to the emergency room in October 2018 with complaints of exertional dyspnea and left-sided anginal chest pain for four to five weeks was eventually admitted for the management of acute-on-chronic systolic congestive heart failure and hypertensive urgency. His medical history was significant for essential hypertension, coronary artery disease status post-percutaneous coronary intervention twice with a total of three stent placements (one in right coronary artery in August 2014, two in left anterior descending artery, and obtuse marginal artery in October 2014). Family history was unremarkable for any cancers. His social history was also insignificant. He was found to have ischemic cardiomyopathy with a left ventricular ejection fraction of 20% with global hypokinesis on echocardiography in October 2018. He underwent a coronary angiogram which demonstrated significant occlusion in the left anterior descending and large diagonal artery requiring three more stent placements.",
+    "During that admission, the patient was also found to have acute kidney injury with a creatinine level of 1.7 mg/dL and a glomerular filtration rate of 40. Complete blood count and basic metabolic panel revealed no significant abnormalities (Table 1). Further workup revealed nephrotic range proteinuria (Table 1). Workup for infectious, autoimmune, and obstructive etiologies was negative (Table 2). Pan hypogammaglobulinemia was identified and beta-2 microglobulin levels were elevated (3.6 mg/dL) (Table 2). Protein electrophoresis identified a paraprotein band and a large amount of free lambda light chains, with a very low kappa/lambda ratio in both serum and urine (Table 3). No anemia or hypercalcemia was noted."
+  ],
+  "reveal": [
+    "The patient subsequently underwent a bone marrow biopsy which demonstrated 30-40% monoclonal lambda (+) plasma cells and negative flow cytometric immunophenotyping, which was compatible with plasma cell myeloma (multiple myeloma). Due to worsening renal function and rising urine light chains, he underwent a left renal biopsy as well which revealed amyloidosis-lambda light chain renal amyloidosis.",
+    "He was started on first-line therapy for multiple myeloma with pomalidomide, lenalidomide, and dexamethasone in June 2019. Over the following year, his paraproteinemia profile transiently improved. Eventually, he developed progressive renal failure requiring initiation of renal replacement therapy with hemodialysis in June 2020. Moreover, his urine free lambda light chains had rapidly increased. Lack of response to chemotherapy prompted the switch from lenalidomide to daratumumab in June 2020, and therapy was continued with daratumumab, pomalidomide, and dexamethasone.",
+    "In August 2020, he complained of new skin growths on his left chest and left mid-back (Figures 1, 2). Shave biopsies were obtained and histopathology demonstrated findings consistent with early nonulcerated melanoma in-situ with pathological stage, pTis of the left anterior chest, and ulcerated invasive nodular malignant melanoma with lymphovascular invasion with pathological stage, pT4b of the left mid-back (Figures 3-5).",
+    "In October 2020, he developed a new posterior scalp lesion (Figure 6). He subsequently underwent excision of all three skin lesions along with sentinel lymph node dissection, revealing squamous cell carcinoma of the scalp (Figure 7) and confirmed invasive malignant melanoma. In November 2020, two new pink-colored raised dome-shaped nodules were identified over the right anterior chest (Figure 8). Shave biopsies were obtained and histopathology demonstrated dense sheet-like growth of plasmacytoid cells with a small Grenz zone. The cell infiltrate showed eccentric nuclei with coarse chromatin and prominent nucleoli. Immunohistochemistry of the infiltrate was strongly positive for CD138 and showed lambda restriction, but negative for kappa, S-100, SOX-10, and melan-A (Figures 9-12). These findings were consistent with cutaneous multiple myeloma. The patient was continued with the ongoing treatment with daratumumab, pomalidomide, and dexamethasone. Despite aggressive ongoing chemotherapy, he progressively worsened and eventually deceased within few months of the diagnosis of cutaneous multiple myeloma."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MultipleMyeloma"
+    ],
+    "icd10": [
+      "C90"
+    ],
+    "stated": "multiple myeloma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

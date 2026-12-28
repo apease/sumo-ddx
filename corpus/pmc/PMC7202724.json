@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7202724",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7202724/",
+    "title": "Pericardial relapse of multiple myeloma.",
+    "authors": [
+      "Jamison LS",
+      "Mo CC",
+      "Kwok M"
+    ],
+    "journal": "BMJ case reports",
+    "year": 2020,
+    "doi": "10.1136/bcr-2019-233340",
+    "pmid": "32332043",
+    "pmcid": "PMC7202724"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Jamison LS, Mo CC, Kwok M. Pericardial relapse of multiple myeloma. BMJ case reports. 2020. doi:10.1136/bcr-2019-233340. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 53-year-old Caucasian man with a distant history of stage IA (T1aN0M0) malignant melanoma treated surgically with wide local excision presented to his primary care provider with several weeks of progressively worsening right knee and thigh pain. Plain films were obtained and notable only for degenerative changes, though an MRI acquired a year earlier demonstrated the presence of multiple meniscal tears. He was referred to orthopaedics for further evaluation, where an MRI of the right knee revealed ‘new extensive soft tissue replacement of the marrow of the distal diaphysis and metaphysis of the right femur’ suspicious for a malignant process. Surgical biopsy of the distal femur was consistent with a plasma cell neoplasm. No evidence of malignant melanoma was detected. A positron-emission tomography (PET) scan was performed the next day and detected the presence of wide-spread hypermetabolic lytic bone lesions (figure 1)."
+  ],
+  "reveal": [
+    "Subsequent evaluation to include serology and bone marrow biopsy resulted in the diagnosis of Revised International Staging System (R-ISS) stage II, IgA kappa multiple myeloma with adverse cytogenetics, to include t(4;14), gain of 1q21, deletion of 13q and trisomy 9. The bone marrow aspirate was comprised of an estimated 60%–70% malignant plasma cells. Serum creatinine and calcium were 0.94 and 9.0 mg/dL, respectively. The patient was initiated on induction therapy with carfilzomib, lenalidomide and dexamethasone for a total of five cycles prior to a planned autologous stem cell transplant. sCR was achieved after the first cycle and no complications were reported during the subsequent four cycles. The patient was admitted for stem cell mobilisation sation with granulocyte colony stimulating factor and plerixafor, resulting in the successful collection of 13.69×106 CD34+ cells/kg over 2 days. However, on the evening following the second day of apheresis, the on-call physician was summoned to the bedside for acute-onset dyspnoea. Physical examination at the time of diagnosis was notable for tachycardia, elevated jugular venous pressure and a grade III/VI systolic ejection murmur at the right upper sternal border. ECG demonstrated sinus tachycardia with electrical alternans. A CT of the chest with contrast was negative for the presence of any pulmonary emboli, though it did demonstrate a large pericardial effusion. An urgent transthoracic echocardiogram was then performed, confirming the presence of moderate tamponade physiology. Shortly thereafter, the patient underwent a pericardiocentesis with removal of approximately 800 cc of fluid. Pathologic review of the pericardial fluid confirmed the presence of malignant plasma cells with cytogenetics identical to the patient’s known myeloma. Evaluation of the peripheral blood, serum protein electrophoresis (SPEP), serum light chains, repeat bone marrow biopsy and PET/CT was all unremarkable, indicating that the extramedullary relapse was isolated to the pericardium (table 1, figure 2)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MultipleMyeloma"
+    ],
+    "icd10": [
+      "C90"
+    ],
+    "stated": "multiple myeloma",
+    "mesh_major": [
+      "Cardiac Tamponade",
+      "Multiple Myeloma",
+      "Neoplasm Recurrence, Local",
+      "Pericardium"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

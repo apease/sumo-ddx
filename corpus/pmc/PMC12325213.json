@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12325213",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12325213/",
+    "title": "Case Report: Tislelizumab-induced insulin-dependent diabetes mellitus: a case report and literature review.",
+    "authors": [
+      "Ji P",
+      "Zhang Y",
+      "Zhang W",
+      "Leng B",
+      "Nie R",
+      "Shen C",
+      "Yu H"
+    ],
+    "journal": "Frontiers in pharmacology",
+    "year": 2025,
+    "doi": "10.3389/fphar.2025.1499796",
+    "pmid": "40771932",
+    "pmcid": "PMC12325213"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Ji P, Zhang Y, Zhang W et al. Case Report: Tislelizumab-induced insulin-dependent diabetes mellitus: a case report and literature review. Frontiers in pharmacology. 2025. doi:10.3389/fphar.2025.1499796. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 54-year-old Chinese man with a body mass index of 24.38 kg/m2, a history of hypertension and coronary heart disease, and no history of diabetes mellitus (DM), medicine, or food allergy had been receiving tislelizumab (200 mg once, once every 3 weeks) as treatment for renal transitional cell carcinoma since July 2023. After 11 cycles, the patient presented with dry mouth, polydipsia, and polyuria, without obvious induction. The patient’s random blood glucose level was 21.37 mmol/L on 19 June 2024 (Day 1). The relative complete biological investigations evidenced the following: urinary glucose: 4 + 2000 mg/dL; urinary ketone body: 1 + 10 mg/dL; serum C-peptide levels: 2.14 ng/mL (normal range, 1.1–4.4 ng/mL); hemoglobin A1c (HbA1c): 7.2% (normal range, 4%–6%); serum β-hydroxybutyrate: 0.578 mmol/L (normal range, 0–0.3 mmol/L); serum urea: 11.4 mmol/L (normal range, 3.1–8.0 mmol/L); serum creatinine: 110.90 μmol/L (normal range, 57–97 μmol/L); and serum Na+: 134.2 mmol/L (normal range, 137–147 mmol/L). The patient tested negative for all islet autoantibodies, including islet cell antibodies (ICA), insulin autoantibodies (IAA), anti-glutamic acid decarboxylase (GAD) antibody, anti-insulinoma-associated antigen-2 (IA-2) antibody, and anti-zinc transporter 8 (ZnT8) antibody. Based on these clinical data, the patient was diagnosed with “diabetes; ketosis” and treated with intravenous fluid resuscitation, continuous subcutaneous insulin infusion (CSII) using an insulin pump, and oral hypoglycemic drugs. The patient’s blood glucose levels improved, and he was discharged on 6 July 2024 (Day 18). He continued treatment with insulin degludec injection 24 iu ih qn, liraglutide injection 0.9 mg ih qd, acarbose tablets 50 mg po tid, and dorzagliatin tablets 75 mg po bid. The clinical course of the patient after this admission is shown in Figure 1.",
+    "Owing to persistent symptoms of dry mouth, polydipsia, polyuria, along with hiccups, nausea, and vomiting for 4 days, the patient revisited our hospital on 10 July 2024 (Day 1). The initial laboratory results were as follows: random blood glucose: 21.39 mmol/L; serum β-hydroxybutyrate: 4.756 mmol/L; serum urea: 14.0 mmol/L; serum urea/creatinine: 125.98 (normal range, 20–100); serum complement C1q: 131.60 mg/L (normal range, 159–233 mg/L); serum Na+: 122.6 mmol/L; serum Cl−: 93.5 mmol/L (normal range, 99–110 mmol/L); serum CO2: 13.8 mmol/L (normal range, 22–29 mmol/L); serum P3+: 0.48 mmol/L (normal range, 0.85–1.51 mmol/L); serum lactate dehydrogenase: 110.0 U/L (normal range, 120–250 U/L); urinary glucose: 4 + 2000 mg/dL; and urinary ketone body: 3 + 80 mg/dL. The patient was readmitted to our hospital with DKA and received fluid resuscitation to eliminate ketones, correct the acid-base balance, electrolyte disturbances, and CSII using an insulin pump. Further testing revealed that his serum insulin levels dropped to below 0.40 μU/mL (normal range, 2.6–24.9 μU/mL) and serum C-peptide was nearly undetectable (<0.02 ng/mL) on 12 July 2024 (Day 3). These laboratory findings suggest a sudden deterioration in β-cell function, indicative of extreme hyperglycemia."
+  ],
+  "reveal": [
+    "Considering the lack of a history of DM and tislelizumab therapy, the patient was diagnosed with immunotherapy-induced IDDM with diabetic ketoacidosis (DKA). After the patient’s blood glucose levels improved, he was discharged on 25 July 2024 (D 16). He continued treatment with multiple daily injections of insulin (insulin degludec injection 20 IU ih qn; insulin aspart injection, 4 IU-3 IU–4 IU ih, before three meals a day) combined with oral hypoglycemic drugs (metformin hydrochloride tablets 0.5 g po tid; acarbose tablets 50 mg po tid; linagliptin tablets 5 mg po qd; dorzagliatin tablets 75 mg po qd) and discontinued tislelizumab. The patient was instructed to initiate a diabetic diet and continuous glucose monitoring. Follow-up results showed that the HbA1c was 7.7% and serum C-peptide was still nearly undetectable (<0.02 ng/mL) on 07 November 2024 (Day 121). Treatment with insulin combined with oral hypoglycemic drugs was continued, and blood glucose levels were generally controlled and fluctuated significantly. Tislelizumab immunotherapy remained discontinued. The clinical course of the patient during the second hospitalization and after discharge is shown in Figure 2.",
+    "Causality between tislelizumab and IDDM was evaluated using the Naranjo’s Causality Assessment Scale , and the results are shown in Table 1. A score of 7 indicated that tislelizumab was probably related with IDDM."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "DiabetesType1"
+    ],
+    "icd10": [
+      "E10"
+    ],
+    "stated": "iddm",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

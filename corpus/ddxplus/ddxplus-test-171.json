@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-171",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 171",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 0-year-old male patient.",
+    "Have you had 2 or more asthma attacks in the past year? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have any family members who have asthma? Have you had a cold in the last 2 weeks? Have you been diagnosed with chronic sinusitis? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Do you live in in a big city? Have you noticed a wheezing sound when you exhale?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Asthma"
+    ],
+    "icd10": [
+      "J45"
+    ],
+    "stated": "Bronchospasm / acute asthma exacerbation",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Bronchospasm / acute asthma exacerbation', 0.12407989098282292], ['Pneumonia', 0.1108196228762338], ['Bronchitis', 0.10756066744968558], ['Pulmonary embolism', 0.07549675115622728], ['Tuberculosis', 0.07255636075358889], ['Anaphylaxis', 0.07071811859333296], ['Guillain-Barr\u00e9 syndrome', 0.06464047969433906], ['Atrial fibrillation', 0.061743347185668505], ['Myocarditis', 0.06097584890832609], ['A"
+  ]
+}

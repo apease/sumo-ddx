@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10108895",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10108895/",
+    "title": "A Rare Case of Methotrexate-Induced Gastric Ulcer.",
+    "authors": [
+      "Tun KM",
+      "Laeeq T",
+      "Mohammed S",
+      "Naik K",
+      "Ohning G"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.36321",
+    "pmid": "37077596",
+    "pmcid": "PMC10108895"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Tun KM, Laeeq T, Mohammed S et al. A Rare Case of Methotrexate-Induced Gastric Ulcer. Cureus. 2023. doi:10.7759/cureus.36321. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 70-year-old female with a past medical history of rheumatoid arthritis, diabetes mellitus, and hypothyroidism presented with generalized fatigue that had been ongoing for approximately a week. She had recently returned from Mexico. The patient’s hemoglobin on admission was 7.8 g/dL with a mean corpuscular volume (MCV) of 68.8 fL. The patient denied a history of anemia, recent trauma, or external wounds; however, laboratory evaluation was significant for iron deficiency. The following day, her hemoglobin level further declined to 5.5 g/dL and required transfusion, which improved the hemoglobin to 7.7 g/dL. There was no evidence of bleeding. Esophagogastroduodenoscopy was performed and demonstrated seven Forrest III ulcers with heaped margins in the midgastric body and across the incisura, without stigmata of active bleeding (Figure 1). All the ulcers were noted to be smaller than 2 cm. The rest of the endoscopy was unremarkable. Biopsies taken from the ulcers revealed fibrinopurulent debris and slight atypia in the glandular epithelium, consistent with intestinal metaplasia."
+  ],
+  "reveal": [
+    "Biopsies of the gastric antral mucosa showed focal surface erosions with reactive changes without evidence of Helicobacter pylori, Epstein-Barr virus (EBV), or cytomegalovirus (CMV) infection.",
+    "According to the patient, she had no recent flare-ups of rheumatoid arthritis. Her symptoms were well-controlled with methotrexate, and she had not required nonsteroidal anti-inflammatory drugs (NSAIDs) or steroids for pain for at least two years. The patient indicated that methotrexate was started two years ago by her rheumatologist. However, she had not been evaluated by a healthcare professional until this admission. The patient denied a history of tobacco dependence, alcohol dependence, or a family history of peptic ulcer disease. Besides methotrexate 25 mg per week, levothyroxine, and metformin, the patient took no other medications, including NSAIDs and folic acid. After a thorough review of the current literature and careful exclusion of other possible causes of gastric ulcers, including stress-related causes, it was determined that methotrexate was associated with the development of the ulcer. Consequently, DMARD was discontinued, and oral pantoprazole and oral iron supplements were initiated thereafter. The patient was advised to follow up with a rheumatologist and was discharged. Two months after hospitalization, the patient remained off methotrexate without exacerbation of rheumatoid arthritis symptoms. The patient continued taking oral pantoprazole daily and oral iron supplementation. She had been started on hydroxychloroquine during that time and had not experienced flare-ups. The patient’s generalized fatigue had resolved; she denied symptoms such as abdominal pain, melena, coffee-ground emesis, hematemesis, and hematochezia. The patient was also no longer anemic, with hemoglobin and MCV 12 g/dL and 85.7 fL, respectively."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "GastricUlcer"
+    ],
+    "icd10": [
+      "K25"
+    ],
+    "stated": "helicobacter pylori",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

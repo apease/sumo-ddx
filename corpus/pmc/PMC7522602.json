@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7522602",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7522602/",
+    "title": "Subacute Thyroiditis Associated with COVID-19.",
+    "authors": [
+      "Campos-Barrera E",
+      "Alvarez-Cisneros T",
+      "Davalos-Fuentes M"
+    ],
+    "journal": "Case reports in endocrinology",
+    "year": 2020,
+    "doi": "10.1155/2020/8891539",
+    "pmid": "33005461",
+    "pmcid": "PMC7522602"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Campos-Barrera E, Alvarez-Cisneros T, Davalos-Fuentes M. Subacute Thyroiditis Associated with COVID-19. Case reports in endocrinology. 2020. doi:10.1155/2020/8891539. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "On April 10, a previously healthy 37-year-old female experienced odynophagia and anosmia with no other respiratory symptoms. Her laboratory exams confirmed COVID-19 (RT-PCR for SARS-Cov-2) and was prescribed symptomatic treatment for her mild disease improving completely in the following days.",
+    "A month after her initial presentation, she presented to the ENT doctor with severe neck pain (8/10) irradiating to the right jaw and ear as well as fatigue. She did not mention any clinical signs of hyperthyroidism (tremor, anxiety, or diaphoresis) but was referred to the endocrinologist with the suspicion of SAT. At this time, her physical exam was significant only for a moderately enlarged tender thyroid gland and neck adenopathies. Her lab test results showed elevated ESR (72 mm/hr) and CRP (66 mg/L), anemia (Hb10.4 g/dL), and normal platelet and leukocyte counts. Her thyroid tests were positive for hyperthyroidism with an undetectable TSH, T4 total 13.5 mcg/dL, T4 free 1.6 ng/dL, and T3 total 211 ng/dL. Anti-Tg and anti-TPO were negative. Thyroid iodine scan showed no radioactive iodine uptake (Figures 1(a) and 1(b))."
+  ],
+  "reveal": [
+    "The diagnosis of subacute thyroiditis (SAT) was confirmed."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Thyroiditis"
+    ],
+    "icd10": [
+      "E06"
+    ],
+    "stated": "thyroiditis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

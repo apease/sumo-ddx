@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7073507",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7073507/",
+    "title": "Mania as Debut of Cushing's Syndrome.",
+    "authors": [
+      "Martínez RÁ",
+      "Rodríguez RMT",
+      "Ariza MÁ",
+      "Spuch C",
+      "Olivares JM"
+    ],
+    "journal": "Case reports in psychiatry",
+    "year": 2020,
+    "doi": "10.1155/2020/9127632",
+    "pmid": "32190397",
+    "pmcid": "PMC7073507"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Martínez RÁ, Rodríguez RMT, Ariza MÁ et al. Mania as Debut of Cushing's Syndrome. Case reports in psychiatry. 2020. doi:10.1155/2020/9127632. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 37-year-old male was admitted to the Acute Psychiatry Unit for a manic condition in which sleep disorders (insomnia of conciliation and maintenance), dysphoria, inadequate attitude, and altered cognitions predominated. In the three months prior to admission, symptoms compatible with hypomania were described and treatment with lithium (800 mg) and olanzapine (10 mg) was initiated. For three years, the patient had also been in regular contact with the Department of Endocrinology, due to a mild hypertension and hypokalemia that received no treatment.",
+    "With progressive adjustments of the psychopharmacological treatment, a partial remission of the psychiatric symptomatology was achieved; olanzapine dose was maintained and risperidone (6 mg) and Rivotril (4 mg) were gradually introduced, reducing lithium treatment to 600 mg/day. High blood pressure levels persisted. An endocrinological study was then performed with specific tests for Cushing, and an elevated urinary cortisol (1719.94 micrograms/day) elevation of ACTH concentration (115 pg/ml) and altered dexamethasone suppression test (weak suppression of 20.66 μg/100 ml and strong suppression of 4.19 μg/ml) were detected, so the patient was transferred to the Endocrinology Department. NMR to check the pituitary did not show significant alterations, and the rest of the hormonal tests did not show pathological data including levels of metanephrine, normetanephrine, and 3-methoxytyramine with 257, 348, and 365 mg/day, respectively."
+  ],
+  "reveal": [
+    "He was, then, diagnosed of endogenous ACTH-dependent hypercortisolism of probable pituitary origin, and the psychiatric treatment was unchanged.",
+    "After being discharged, the patient gradually presented symptoms of anxiety and depression (apathy and clinophilia), partly modulated by his evident and progressive physical deterioration. The dose of risperidone was reduced to 3 mg in an attempt to achieve affective improvement without success. At the same time, follow-up was maintained at the Endocrinology Outpatient's Clinic; a catheterization of lower petrosal sinuses was performed without abnormal results, suggesting an ectopic secretion of ACTH. A thoracoabdominal CT was then performed, showing a segmental bilateral pulmonary thromboembolism without clinical repercussion and a 1.5 cm hypervascularity lesion that protruded in the posterior edge of the hepatic segment VI. This pointed to the differential diagnosis between haemangioma or possible hypervascularity tumour, not being able to make an anatomopathological diagnosis. After an urgent pneumology study, a diagnosis of venous thromboembolic disease was made; hepatic MRI was performed, suggesting the possibility of metastasis of a neuroendocrine tumour, because scintigraphy (administration of SPECT-CT with 99mTc-Tektrotyd, dose: 20 mCi) also showed a focal uptake at the height of the right adrenal gland, at the crossroads between liver tissue, vena cava, and apex of the gland. In the following weeks, the patient developed an important myopathy, a cushingoid phenotype with rounded face, and multiple falls and traumatisms (particularly on his left knee). One month and a half after hospital discharge, he is admitted again to the hospital.",
+    "During the second admission, prostration, extreme weakness, and severe protein malnutrition were the most relevant features. The patient was also suffering from pain in the left limb, so he was referred to a traumatologist who diagnosed a femoral head fracture. PET scans were performed which, except for hypermetabolism at the left hip level, did not show any focal lesions suggesting tumoural pathology. The hypothesis of a neuroendocrine tumour was maintained, and the hip fracture was surgically intervened. The endocrinologist started treatment for associated comorbidities: amlodipine for blood pressure correction, osteoporosis treatment, somatostatin analogues, and protein and protein supplements due to protein shortage. Again, the patient is evaluated by the psychiatry service to alleviate anxiety and sleep disorders, progressively decreasing the dose of neuroleptics (withdrawal of risperidone) and introducing antidepressant treatment with mirtazapine (15 mg/day).",
+    "During the evolution, a decrease in the concentration of ACTH (13.70 pg/ml) and in the concentration of cortisol (265.31 mg/day) can be observed, and there is no modification of the mass found at the liver, whose study is pending completion. Follow-up by imaging tests (liver MRIs with and without contrast) to date supports that the liver lesion is a benign lesion in relation to focal nodular hyperplasia (lesion of 18 mm). The pulmonary nodule continues to be studied with high-definition chest CT controls without having modified its characteristics."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "CushingSyndrome"
+    ],
+    "icd10": [
+      "E24"
+    ],
+    "stated": "hypercortisolism",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

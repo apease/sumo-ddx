@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-1654",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 1654",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 59-year-old male patient.",
+    "Have you ever had a pericarditis? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Do you feel pain somewhere? ankle(R). Do you feel pain somewhere? ankle(L). Do you feel pain somewhere? dorsal aspect of the wrist(R). Do you feel pain somewhere? dorsal aspect of the wrist(L). Do you feel pain somewhere? shoulder(R). Does the pain radiate to another location? nowhere. Are you consulting because you have high blood pressure? Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? red. Do your lesions peel off? N. Where is the affected region located? cheek(R). Where is the affected region located? nose. Is the lesion (or are the lesions) larger than 1cm? Y. Have you traveled out of the country in the last 4 weeks? N. Do you have painful mouth ulcers or sores?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SystemicLupusErythematosus"
+    ],
+    "icd10": [
+      "M32"
+    ],
+    "stated": "SLE",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Possible NSTEMI / STEMI', 0.21397483184277996], ['SLE', 0.17814065443557378], ['Unstable angina', 0.17669866513522156], ['Scombroid food poisoning', 0.1671574176477931], ['Stable angina', 0.15278324831296602], ['Pancreatic neoplasm', 0.11124518262566542]]"
+  ]
+}

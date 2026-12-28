@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC4386108",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4386108/",
+    "title": "Amyloid spells and high blood pressure: imminent danger?",
+    "authors": [
+      "Caetano A",
+      "Pinto M",
+      "Calado S",
+      "Viana-Baptista M"
+    ],
+    "journal": "Case reports in neurology",
+    "year": 2015,
+    "doi": "10.1159/000369922",
+    "pmid": "25892987",
+    "pmcid": "PMC4386108"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "attribution": "Caetano A, Pinto M, Calado S et al. Amyloid spells and high blood pressure: imminent danger?. Case reports in neurology. 2015. doi:10.1159/000369922. Licensed under CC-BY-NC-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 71-year-old male with a recent history of recurrent episodes of left arm and face paresthesias was admitted to our department after a first generalized convulsive seizure."
+  ],
+  "reveal": [
+    "His past medical history disclosed hypertension, hypercholesterolemia and peripheral arterial disease, but no known epilepsy, cerebrovascular events or cognitive impairment. His usual medication included bisoprolol, sinvastatin and clopidogrel. On admission, his blood pressure was 180/100 mm Hg. A general examination was unremarkable, and a neurological examination revealed mild left facial palsy and left visual and tactile extinction. A CT of his brain showed right parietal and left frontal sulcal cortical subarachnoid hemorrhages (fig. 1a, b). An electroencephalogram showed no evidence of paroxysmal activity. His antithrombotic medication was stopped, and the patient was started on phenytoin (100 mg t.d.s.) and perindopril (5 mg o.d.). Despite his treatment, the patient remained confused and agitated and his blood pressure values ranged from 160–200 (systolic) and 70–97 mm Hg (diastolic). On day 2 of his hospitalization, the patient suffered a cardiac arrest and was resuscitated. Afterwards, global aphasia and right hemiplegia were noted. A brain CT revealed a large left frontoparietal and a circumscribed right parietal parenchymal hemorrhage (PH) (fig. 1c, d). His cervical and intracranial CT angiograms were normal. The patient's blood pressure was controlled with a low dose of bisoprolol and furosemide, and then, there were no further events. A brain MRI at 3 months revealed disseminated superficial siderosis without any microbleeds on T2* (fig. 1e, f). The patient was discharged at 3 months with a modified Rankin Scale score of 4 but died 1 month later of unknown causes and without any autopsy being performed on him. CAA was the assumed cause of death."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "HighBloodPressure"
+    ],
+    "icd10": [
+      "I10"
+    ],
+    "stated": "hypertension",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

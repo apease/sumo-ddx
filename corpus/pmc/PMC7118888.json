@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7118888",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7118888/",
+    "title": "Case report: adult onset diabetes with partial pancreatic agenesis and congenital heart disease due to a de novo GATA6 mutation.",
+    "authors": [
+      "Sanchez-Lechuga B",
+      "Saqlain M",
+      "Ng N",
+      "Colclough K",
+      "Woods C",
+      "Byrne M"
+    ],
+    "journal": "BMC medical genetics",
+    "year": 2020,
+    "doi": "10.1186/s12881-020-01012-2",
+    "pmid": "32245430",
+    "pmcid": "PMC7118888"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Sanchez-Lechuga B, Saqlain M, Ng N et al. Case report: adult onset diabetes with partial pancreatic agenesis and congenital heart disease due to a de novo GATA6 mutation. BMC medical genetics. 2020. doi:10.1186/s12881-020-01012-2. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "She was born at 40 weeks gestation after an uncomplicated pregnancy and delivery in a non-consanguineous family. Her birth weight was 3.59 kg (70th percentile). She was diagnosed with a severe cardiac malformation (subaortic ventricular septal defect, small atrial septal defect and moderate patent ductus arteriosus) at two and a half months old. At 5 months old, coartation repair, PDA ligation and pulmonary artery banding were performed. Some months later she had the VSD repaired and pulmonary artery deep banding. She had mild residual coarctation, bicuspid aortic valve with mild aortic stenosis and mild aortic incompetence. She had normal growth with adult height of 165 cm. She also had scoliosis and hypertension (on losartan 100 mg). She completed secondary school and works as a health care assistant. No hyperglycaemic episodes were recorded in the neonatal period. At 21 years old, incidental glycosuria was detected and diagnosis of diabetes was confirmed. Baseline fasting bloods showed glucose 9 mmol/l, Insulin 19.7 mUI/l (2–25) and C-peptide 2.8 μgr/l (1.1–4.1). HbA1c was 61 mmol/mol, and anti-GAD and Islet cell antibodies were negative. Pituitary and thyroid function were normal. On examination, BP was 102/72 mmHg, HR 74 bpm and BMI was 24.3 kg/m2. She has no features of insulin resistance: no striae, acanthosis nigricans or skin tags. She had a 2/6 aortic ejection systolic murmur with a 2/4 early diastolic murmur. Significant scoliosis was noted. She was started on metformin, but this was discontinued due to gastrointestinal side effects, and gliclazide MR 30 mg once daily was started. There was a positive family history of diabetes shown in Fig. 1. There was no family history of cardiac defects or pancreatic agenesis. Her mother reported a still birth at 7 months before the index case was born (unknown cause of death).",
+    "She was referred with atypical diabetes to the maturity onset diabetes of the young (MODY) clinic in 2017 with a HbA1c of 59 mmol/l on gliclazide which was increased to 60 mg daily. An oral glucose test was performed (14 months after diagnosis) off treatment for 2 days. Fasting glucose was 10.3 mmol/l and her 2-h post load glucose was 18.4 mmol/l; fasting C-peptide was 484 pmol/l and 2 h post load was 512 pmol/l. Subsequently, gliclazide MR was titrated to 120 mg daily. Three months later blood glucose level was 32 mmol/l (HbA1c 95 mmol/mol) and gliclazide was discontinued. Multiple dose injection therapy was started. Her current HbA1c is 45 mmol/l on 25 units of insulin daily."
+  ],
+  "reveal": [
+    "Incidentally, during investigations for other disorders, an abdominal magnetic resonance imaging revealed the absence of most of the neck, body and tail of pancreas (Fig. 2). Pancreas elastase was > 500 μg/g (normal > 200 μg/g). She had no evidence of background retinopathy and her microalbuminuria to creatinine ratio was normal.",
+    "Patient did not meet criteria for either type 1 or type 2 diabetes and was categorized as “Other diabetes”. A mutation in hepatocyte nuclear factor 1B was suspected initially given her diabetes profile and pancreatic agenesis. A renal and pelvic ultrasound scan was performed and no abnormality was detected. Targeted NGS analysis of 34 known monogenic diabetes genes identified a novel heterozygous pathogenic GATA6 nonsense variant, (p.Tyr235Ter) (NM_005257.5:c.705C > G) in exon 2. This variant is classified as pathogenic class 5 according to the AMCG guidelines . The variant generates a premature termination codon in exon 2 and the mRNA transcripts are predicted to undergo nonsense mediated decay, resulting in haploinsufficiency for GATA6 (Fig. 3).",
+    "The GATA6 variant was not detected in peripheral blood samples from her non diabetic parents (mother HbA1c 28 mmol/mol, FPG 3.9 mmol/l and father HbA1c 37 mmol/mol, FPG 5.5 mmol/l) and maternal grandmother (Fig. 1), implying that the mutation had arisen de novo in the proband. Low level somatic mosaicism in both parents was excluded to a level of ≥5%. The possibility of germline mosaicism could not be excluded."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "DiabetesType2"
+    ],
+    "icd10": [
+      "E11"
+    ],
+    "stated": "pancreas",
+    "mesh_major": [
+      "Abnormalities, Multiple",
+      "Diabetes Mellitus, Type 2",
+      "GATA6 Transcription Factor",
+      "Heart Defects, Congenital",
+      "Mutation",
+      "Pancreas"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

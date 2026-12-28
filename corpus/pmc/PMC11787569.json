@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC11787569",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11787569/",
+    "title": "Triple M Overlap Syndrome: Myocarditis, Myositis and Myasthenia Gravis After a Single Administration of Pembrolizumab.",
+    "authors": [
+      "Baptista C",
+      "Margarido I",
+      "Bizarro R",
+      "Branco FP",
+      "Faria A"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.76834",
+    "pmid": "39897316",
+    "pmcid": "PMC11787569"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Baptista C, Margarido I, Bizarro R et al. Triple M Overlap Syndrome: Myocarditis, Myositis and Myasthenia Gravis After a Single Administration of Pembrolizumab. Cureus. 2025. doi:10.7759/cureus.76834. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "We present the case of a woman in her 70s with stage IV microsatellite instability-high (MSI-H) colon cancer who was admitted to the Emergency Department two weeks after the first administration of pembrolizumab 200 mg, with complaints of generalized myalgias and muscle weakness over the past two days.",
+    "Past medical history includes mucinous adenocarcinoma of the ascending colon with lung metastases, which had recurred after primary treatment with surgery and adjuvant chemotherapy one year ago. She had no prior history of autoimmune or cardiac disease. Relevant surgical history includes cholecystectomy and hysterectomy. She did not take any chronic medications and had an Eastern Cooperative Oncology Group (ECOG) performance status of zero.",
+    "Physical examination at this time was unremarkable. The patient was afebrile, hemodynamically stable and had a peripheral oxygen saturation of 97% on room air. Exams at admission showed elevated transaminases, but were otherwise within normal range (Table 1); viral antigens were negative, and chest X-ray was unremarkable.",
+    "The patient was discharged with analgesic medication as needed. She returned to the Emergency Department 48 hours later due to worsening myalgias, fatigue and muscle weakness, as well as new-onset diplopia. Notably, she had no cardiac symptoms. Physical examination revealed bilateral ptosis, external ophthalmoparesis with diplopia on lateroversion and proximal muscle weakness of the four limbs.",
+    "Blood tests at this time revealed elevated creatine kinase, aminotransferases, C-reactive protein and troponin (Table 2).",
+    "The head computed tomography (CT) scan was unremarkable. Myositis and myocarditis secondary to ICI therapy was assumed, and the patient was started on intravenous methylprednisolone 500 mg daily. Electrocardiogram and telemetry monitoring showed no arrhythmias. Cardiac magnetic resonance imaging (MRI) showed increased native T1 mapping (Figure 1) and diffuse late gadolinium enhancement (Figure 2), suggestive of myocarditis.",
+    "Three days later, weakness and myalgia improved, troponin levels decreased and the patient was started on daily maintenance prednisolone (1 mg/kg)."
+  ],
+  "reveal": [
+    "Due to persistence of ptosis and diplopia, a working diagnosis of myasthenia gravis was also considered, despite negative anti-acetylcholine receptor (AChR) antibodies and the patient was started on pyridostigmine.",
+    "Despite the initial improvement, three days later, the patient worsened, with new-onset dysphagia, dysarthria, dysphonia and dyspnea. She was transferred to the Intensive Care Unit (ICU), started on intravenous immunoglobulin (IVIG) and ventilated due to respiratory exhaustion. Plasmapheresis was started one week later due to the absence of improvement. The initial electromyography (EMG) at the time of ICU admission showed no abnormalities. However, a follow-up EMG two weeks later revealed findings consistent with diffuse muscle fiber injury, including fibrillation and slow denervation potentials at rest, as well as low-amplitude, short-duration, polyphasic motor units during contraction, suggesting the presence of active muscle necrosis.",
+    "She started to improve clinically, albeit slowly, requiring temporary tracheostomy and percutaneous endoscopic gastrostomy for ventilation and feeding, respectively. The patient was weaned off the ventilator 10 days after the last session of plasmapheresis. Continuous improvement was achieved through speech therapy, motor and pulmonary rehabilitation. The patient was transferred to a rehabilitation unit after being decannulated and able to feed by mouth, after a total of 93 days hospitalized. Pembrolizumab was permanently discontinued."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MyastheniaGravis"
+    ],
+    "icd10": [
+      "G70"
+    ],
+    "stated": "myasthenia gravis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

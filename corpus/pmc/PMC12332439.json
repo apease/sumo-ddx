@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12332439",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12332439/",
+    "title": "Durvalumab-Induced Hypoparathyroidism.",
+    "authors": [
+      "Chan C",
+      "Manoharan V",
+      "Manoharan M"
+    ],
+    "journal": "AACE endocrinology and diabetes",
+    "year": 2025,
+    "doi": "10.1016/j.aed.2025.04.005",
+    "pmid": "40786989",
+    "pmcid": "PMC12332439"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Chan C, Manoharan V, Manoharan M. Durvalumab-Induced Hypoparathyroidism. AACE endocrinology and diabetes. 2025. doi:10.1016/j.aed.2025.04.005. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 64-year-old man with stage IIIB (T3N3M0) non–small cell lung cancer (NSCLC) presented to the emergency department (ED) in September 2021 with a 5-day history of diarrhea and worsening abdominal cramping, paresthesias, and carpopedal spasm. His NSCLC involved a right upper lobe mass and contralateral para-aortic lymph nodes and had been previously treated with combination cisplatin and etoposide chemotherapy with radiotherapy to the right lung and mediastinum (66 Gy, 33#), followed by 12 months of durvalumab chemotherapy (completed August 2019).",
+    "There were no other medications causing hypocalcemia being taken, including proton-pump inhibitors, antiresorptive agents or diuretics. There was no personal history of surgery or radiotherapy to the head and neck regions, nor was there a personal or family history of autoimmune conditions. Physical examination showed a positive Trousseau sign and negative Chvostek sign, and bedside electrocardiography showed QT interval prolongation.",
+    "Laboratory investigations in the ED showed marked hypocalcemia (corrected calcium level of 1.63 mmol/L [2.10-2.60 mmol/L]), hyperphosphatemia (phosphate level of 1.94 mmol/L [0.75-1.50 mmol/L]), normomagnesemia (magnesium level of 0.74 mmol/L [0.70-1.10 mmol/L]), mild vitamin D deficiency (vitamin D level of 38 nmol/L [≥50 nmol/L]), and a suppressed parathyroid hormone (PTH) level (PTH of 1.1 pmol/L [1.3-7.6 pmol/L]) (Table). Furthermore, his blood tests showed acute renal impairment with a serum creatinine level of 219 μmol/L and an estimated glomerular filtration rate of 26 mL/min/1.73 m2. He was biochemically euthyroid with a serum thyroid-stimulating hormone level of 1.23 mIU/L. Notably, mild hypocalcemia of 2.03 mmol/L with a PTH at the lower limit of normal at 2.2 pmol/L coincided with the completion of durvalumab therapy 2 years prior to his presentation to ED, compared with a serum calcium level of 2.46 mmol/L at baseline prior to treatment (Fig.). This was asymptomatic and consequently went unnoticed during initial evaluations. Due to the absence of clinical symptoms or significant abnormalities, further investigations were not conducted at the time.",
+    "Repeat chest computed tomography imaging during admission had shown a stable right lung mass with no change from previous imaging after therapy."
+  ],
+  "reveal": [
+    "He was admitted for treatment of acute decompensated symptomatic hypocalcemia secondary to diarrhea on a background of more long-standing hypocalcemia to a milder degree and was diagnosed with durvalumab-induced hypoparathyroidism and hypocalcemia. He was promptly managed with intravenous and oral calcium, cholecalciferol, and calcitriol. Prior to discharge, his symptoms had resolved with concomitant biochemical improvement. He was normocalcemic to 2.31 mmol/L and normophosphatemic to 1.35 mmol/L but had a persistently low PTH level at 0.8 pmol/L. He was discharged to continue oral calcium supplementation, cholecalciferol, and calcitriol, with monitoring of his serum calcium, vitamin D, and PTH levels with his general practitioner and referral to an endocrinologist for long-term management of his hypoparathyroidism and surveillance of other endocrinopathies. On serial monitoring with an endocrinologist a year after diagnosis, he remained normocalcemic to 2.50 mmol/L and normophosphatemic to 1.30 mmol/L with a lower PTH level at 0.3 pmol/L. All PTH levels were measured using the Roche assay."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hypoparathyroidism"
+    ],
+    "icd10": [
+      "E20"
+    ],
+    "stated": "hypoparathyroidism",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

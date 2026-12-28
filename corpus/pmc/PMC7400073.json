@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7400073",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7400073/",
+    "title": "Rheumatoid Arthritis and CLOVES Syndrome: A Tricky Diagnosis.",
+    "authors": [
+      "Damian L",
+      "Lebovici A",
+      "Pamfil C",
+      "Belizna C",
+      "Vulturar R"
+    ],
+    "journal": "Diagnostics (Basel, Switzerland)",
+    "year": 2020,
+    "doi": "10.3390/diagnostics10070467",
+    "pmid": "32660056",
+    "pmcid": "PMC7400073"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Damian L, Lebovici A, Pamfil C et al. Rheumatoid Arthritis and CLOVES Syndrome: A Tricky Diagnosis. Diagnostics (Basel, Switzerland). 2020. doi:10.3390/diagnostics10070467. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A young female patient, non-smoker, presented for small joint pain mainly of the hands. She had been diagnosed two years prior with anti-citrullinated peptide antibodies (ACPA)-positive RA and treated with sulfasalazine with partial improvement. Methotrexate was refused by the patient, wishing to plan a pregnancy. Her history included surgery for a left anterior thoracic lipoma, and three years prior a left calf varicose vein stripping, which revealed a venous malformation (small saphenous vein much larger than the great saphenous vein). She had no history of sacroiliitis and no personal or familial history of psoriasis, inflammatory bowel disease or uveitis."
+  ],
+  "reveal": [
+    "No rheumatoid arthritis, spondylarthritis or diseases evolving with dysmorphic features were present in the family. Her first pregnancy was uneventful.",
+    "Physical examination revealed discrete enlargement of the 2nd and 3rd right fingers (Figure 1c) with limited mobility, reported by the patient as being larger ever since she remembered it, and tender interphalangeal joints. In addition, she presented scoliosis and a longer and enlarged left calf (one centimeter in length and 4 cm in circumference compared to the right calf), larger triangular feet with a “sandal gap” between the 3rd and the 4th right toes, venous ectasias mainly on the left lower limb, and a left shoulder nevus (Figure 1).",
+    "The laboratory findings were notable for mild inflammation [erythrocyte sedimentation rate (ESR) of 28 mm/h (normal <12 mm/h), and C-reactive protein (CRP) of 1.2 mg/dL (normal <0.6 mg/dL)], elevated ACPA (88 IU/mL, normal <20 IU/mL) and high rheumatoid factor (128 IU/mL, normal <8 IU/mL). Radiographies showed juxta-articular osteoporosis, enlargement of the 2nd and 3rd first finger phalanges of the right hand and a larger distance between the 3rd and 4th right toes (Figure 2). Right hand MRI revealed discrete bone enlargement in the involved fingers (Figure 2), as well as joint effusions (Supplementary Figures S1 and S2). Abdominal ultrasonography was normal. An enhanced computed tomography of the thorax, abdomen and pelvis did not find any vascular or lymphatic malformation.",
+    "This clinical picture with congenital onset was diagnostic for a mild CLOVES (Congenital Lipomatous Overgrowth, Vascular malformation, Epidermal nevi, Skeletal abnormalities/Scoliosis) syndrome belonging to PROS, associated with RA. Genetic testing was considered, but not performed, as blood or saliva DNA testing is non-contributive in PROS for tissue-specific, localized effects ; the biopsies of the removed lipoma and vascular tissue were not available.",
+    "Given the patient’s wish for a second pregnancy, sulfasalazine was increased to 3 g/day, and hydroxychloroquine (400 mg/day) was added, along with orthotic correction of the leg length discrepancy and kinetotherapy. After 3 months, the disease activity was low (DAS28 score 3.01, ESR 13 mm/h, CRP 0.6 mg/dL)."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RheumatoidArthritis"
+    ],
+    "icd10": [
+      "M05"
+    ],
+    "stated": "rheumatoid arthritis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

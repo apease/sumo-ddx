@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10542600",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10542600/",
+    "title": "Insights from neuroradiology in acute disseminated encephalomyelitis.",
+    "authors": [
+      "Khatri S",
+      "Xerras M",
+      "Chamay S",
+      "Sharma S"
+    ],
+    "journal": "Radiology case reports",
+    "year": 2023,
+    "doi": "10.1016/j.radcr.2023.09.020",
+    "pmid": "37789924",
+    "pmcid": "PMC10542600"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Khatri S, Xerras M, Chamay S et al. Insights from neuroradiology in acute disseminated encephalomyelitis. Radiology case reports. 2023. doi:10.1016/j.radcr.2023.09.020. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 18-year-old male with a history of polysubstance abuse, specifically oxycodone, presented to the emergency room (ER) with complaints of left-sided weakness persisting for 1 week. The onset of weakness followed an incident where he attempted to jump over a gate but fell instead. Despite being able to stand and walk after the fall, he experienced weakness throughout the left side of his body. On the same day, he engaged in marijuana use and consumed oxycodone 15 mg. Upon waking up the following day, he noticed a worsening of the left-sided weakness. He reported a tendency to walk predominantly relying on his right side, experiencing slurred speech, and observing reduced sensation to touch on the left side of his body. He came to the ER 3 days prior to this, but he left against medical advice (AMA) because he did not want to wait for an MRI. He had no recent history of viral illness, sick contacts, or vaccinations.",
+    "Upon admission to the ER, the patient's vital signs were recorded as follows: body mass index of 18.4, temperature of 98.0°F, blood pressure of 138/93 mm Hg, mean blood pressure of 108, heart rate of 80 beats per minute, and respiratory rate of 19 breaths per minute. Physical examination was notable for facial asymmetry on the left side with an asymmetrical nasolabial fold. Motor strength of the left lower extremity was 3/5 and his gait was ataxic with a tendency to ambulate towards his right side. In comparison, right upper and lower extremity strength was 5/5. The cranial nerve examination yielded unremarkable results with the exception of facial asymmetry, and no sensory deficits were identified. Cardiovascular, pulmonary, and abdominal examinations did not reveal any significant findings. Imaging studies conducted in the emergency room included noncontrast magnetic resonance imaging (MRI) and magnetic resonance angiography (MRA) of the brain, as well as noncontrast computed tomography (CT) scans of the brain and cervical spine.",
+    "The MRI brain revealed the presence of multiple areas with prolonged T2 signal intensity affecting both the supratentorial and infratentorial regions of the brain. The involvement was primarily observed in the deep white matter, with a few scattered foci affecting the subcortical gray matter and the right thalamus (Fig. 1)."
+  ],
+  "reveal": [
+    "Based on the assessment of the radiologist, these findings were consistent with acute demyelinating encephalomyelitis (ADEM).",
+    "The MRA brain showed a hypoplastic right A1 segment (Fig. 2).",
+    "The CT Brain without contrast (Fig. 3) and CT cervical spine without contrast showed no acute intracranial abnormalities and no vertebral abnormalities.",
+    "In the ER, the patient underwent several laboratory studies, including a complete blood count, basic metabolic panel, lipid profile, hemoglobin A1C, antinuclear antibodies, erythrocyte sedimentation rate, and hepatitis C testing on polymerase chain reaction. The results of these tests indicated that all parameters were within the reference range.",
+    "The patient was admitted to the hospital floor and evaluated by the neurology team. During the neurological examination, the patient exhibited dysarthria, a slight pronator drift in the left upper extremity, and weaker grip strength on the left side. After consulting with neuroradiology, the neurology team suspected ADEM and recommended further investigations. They suggested conducting a contrast-enhanced MRI of the brain, HIV testing, serologic testing, and a lumbar puncture. They also mentioned that treatment with high-dose steroids would be considered once the serum test results were available.",
+    "On day 1 of admission, MRI brain and MRA brain without and then with contrast showed similar findings to those performed in the ER. A lumbar puncture demonstrated a clear, colorless appearance with elevated white blood cells at 26 mm3, elevated lymphocytes at 92%, and a low monocyte count at 8%. Cerebrospinal fluid cultures were negative. Testing for oligoclonal banding, antinuclear antibodies, antidouble stranded DNA antibodies, Hepatitis C antibodies, VDRL, Sjogren's antibodies, antismith antibodies, and anti-RNP (ribonucleoprotein) antibodies were negative. Per recommendations of neurology, the patient was started on IV methylprednisolone 1000 mg every day for 3-5 days. On day 2 of admission, ophthalmology was consulted to rule out prior optic neuritis, and examination indicated no signs of optic disc pathology. On day 3 of admission, the patient reported feeling better since beginning the steroid course. By day 4, the patient continued to report improvement of symptoms, including left-sided weakness. No deficits in motor strength were present at this point and the patient was discharged on day 5 with instructions to switch to oral prednisone for 6 weeks in a tapering dose regimen. Follow-up appointments were scheduled with an outpatient primary care provider and neurologist, and the patient was seen at follow-up appointments. Strength remained intact. He came back to the emergency room 30 days later (⅘) complaining of 5-6 episodes of muscle spasms per day. Each episode lasted for a few minutes at a time, and he complained of intermittent episodes of rigidity in his muscles. He was seen by a neurologist, who recommended admission for an MRI brain and further workup to make sure the disease process was not worsening. However, he left AMA and was lost to follow up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Encephalomyelitis"
+    ],
+    "icd10": [
+      "G04"
+    ],
+    "stated": "encephalomyelitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

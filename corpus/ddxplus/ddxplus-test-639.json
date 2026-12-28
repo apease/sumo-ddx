@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-639",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 639",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 93-year-old female patient.",
+    "Have you been coughing up blood? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: a knife stroke. Characterize your pain: exhausting. Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you smoke cigarettes? Have you recently had a loss of appetite or do you get full more quickly then usually? Have you had an involuntary weight loss over the last 3 months? Are you a former smoker? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LungCancer"
+    ],
+    "icd10": [
+      "C34"
+    ],
+    "stated": "Pulmonary neoplasm",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pulmonary neoplasm', 0.10352760967861299], ['Tuberculosis', 0.08466507305585222], ['Bronchitis', 0.07895734723419998], ['Pneumonia', 0.07887873286573253], ['Possible NSTEMI / STEMI', 0.07690375640807215], ['Pulmonary embolism', 0.07267879528196503], ['Unstable angina', 0.06131254916146152], ['Acute pulmonary edema', 0.05740978127039062], ['Bronchiectasis', 0.056526121008650246], ['Guillain-Barr"
+  ]
+}

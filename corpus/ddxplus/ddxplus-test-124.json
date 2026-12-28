@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-124",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 124",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 22-year-old female patient.",
+    "Do you have metastatic cancer? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: haunting. Characterize your pain: a knife stroke. Characterize your pain: violent. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? upper chest. Do you feel pain somewhere? breast(L). Do you feel pain somewhere? posterior chest wall(R). Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? posterior chest wall(L). Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you have intense coughing fits? Have you traveled out of the country in the last 4 weeks? N. Do you have pain that is increased with movement? Do you have pain that is increased when you breathe in deeply?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "BoneFracture"
+    ],
+    "icd10": [
+      "S229"
+    ],
+    "stated": "Spontaneous rib fracture",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Spontaneous pneumothorax', 0.06995853988764346], ['Pulmonary embolism', 0.06922647389731058], ['Bronchitis', 0.06875405193383853], ['Spontaneous rib fracture', 0.0665114967153095], ['Possible NSTEMI / STEMI', 0.05924971225969317], ['Pneumonia', 0.05604407570368353], ['Tuberculosis', 0.04915905411846441], ['Unstable angina', 0.04912777549146829], ['Panic attack', 0.0490023219197765], ['Stable an"
+  ]
+}

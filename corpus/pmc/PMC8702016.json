@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8702016",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8702016/",
+    "title": "Choroidal metastasis with retinal detachment: A case report.",
+    "authors": [
+      "Lin SH",
+      "Xu YG",
+      "Zhao JH",
+      "Cui H",
+      "Jin H",
+      "Jia YJ",
+      "Zhao J",
+      "Li YJ"
+    ],
+    "journal": "Medicine",
+    "year": 2021,
+    "doi": "10.1097/MD.0000000000028009",
+    "pmid": "34941041",
+    "pmcid": "PMC8702016"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Lin SH, Xu YG, Zhao JH et al. Choroidal metastasis with retinal detachment: A case report. Medicine. 2021. doi:10.1097/MD.0000000000028009. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 62-year-old man was admitted to our department complaining of a sudden decrease in visual acuity consisting of a small shadow in front of his left eye with the sensation of covered vision after 1 cycle of systemic chemotherapy (cisplatin [CDDP] 75 mg/m2d1 + paclitaxel [PTX] 135 mg/m2d1, q 21 d) on November 27, 2019. In his medical history, the patient reported that he had undergone curative resection of oesophageal cancer 2 years ago. The tumour was a squamous carcinoma of T1bN0M0. Brain magnetic resonance imaging (MRI) performed in May 2019 indicated space-occupying lesions in the left parietal lobe (Fig. 1), and whole-brain radiotherapy was performed at a dose of 3 Gy/fraction per day (total dose, 30 Gy).",
+    "Distance-corrected visual acuity was 0.1 in the left eye and 1.0 in the right eye, respectively. Anterior segment depth, intraocular pressure, motility, vitreous cavity, and pupillary reflex were normal in both eyes. Ocular fundoscopy was normal in the right eye."
+  ],
+  "reveal": [
+    "In the left eye, fundus examination showed a limited greyish-white eminence of the retina on the temporal side of the macula that was accompanied by exudative retinal detachment, curved retinal vessels on the surface, no clear tears were seen, and there appeared to be a limited choroid eminence under the retina. B-scan ultrasound showed a 10 × 4 mm thin strong echo with tapering edges and retinal detachment. Fundus fluorescein angiography (FFA) showed a large area of retinal capillaries without perfusion area and multiple progressive pinpoint foci of hyperfluorescence during the subsequent phase. Optical coherence tomography revealed that the temporal neuroepithelial layer of the macula was slightly detached from the effusion (Fig. 2). MRI showed irregular T1-weighted and T1-weighted low-signal shadows protruding into the left eyeball from the posterior and lateral walls (Fig. 3).",
+    "Choroidal metastasis (CM) with exudative retinal detachment was diagnosed on the basis of characteristic examination and MRI findings, as well as the background of the cancer patient with systemic metastasis. Surgical treatment was not considered, and left eye photodynamic therapy was recommended. The patient refused further treatment and was discharged on the second day. After the second cycle of systemic chemotherapy (CDDP 75 mg/m2d1 + PTX 135 mg/m2d1, q 21 d), the patient visited the ophthalmology department for a follow-up visit on December 21, 2019. The patient's visual acuity improved significantly. The distance-corrected visual acuity of the left eye was 0.2, and the intraocular pressure was 15 mm Hg. Fundus examination showed that the subretinal fluid was absorbed, and that the retina was restored. FFA showed loss of the retinal pigment epithelium with small vessel leakage. Optical coherence tomography revealed that the structure of each layer of the temporal retinal neuroepithelium of the macula was complete and clear (Fig. 4). From January 2020 to March 2020, the third cycle of systemic chemotherapy was completed (CDDP 75 mg/m2d1 + PTX 135 mg/m2d1, q 21 d) and 2 gamma knife treatments (average marginal tumour doses ranged from 16 Gy to 59 Gy, with an aggregated median tumour dose of 30 Gy [25–36]) were performed for the brain metastasis, and no obvious changes were found in the retina.",
+    "On March 30, 2020 the patient underwent craniotomy for the left parietal lobe tumour. The tumour was diagnosed as a metastatic poorly differentiated squamous cell carcinoma (Fig. 5). On May 7, 2020 the patient's visual acuity decreased again. Three choroidal masses at the posterior pole of the left ocular fundus, macular involvement with subretinal fluid, and no retinal tears, which appeared to represent retinal detachment. B-scan ultrasonography revealed 3 solid homogenous masses that were rich in internal blood flow, which were associated with exudative retinal detachment. MRI indicated space-occupying lesions in the posterior pole of the left eyeball. Ocular hemodynamics and pattern visual evoked potential analyses showed that there was no effective waveform at the peak of P100 in the left eye (Fig. 6). The patient was diagnosed with a CM. The patient was advised to undergo enucleation of the left eye, and the patient refused. Two months later, the patient died of systemic metastases. Informed consent was obtained from the patients’ families for the purpose of publication."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RetinalDetachment"
+    ],
+    "icd10": [
+      "H33"
+    ],
+    "stated": "retinal detachment",
+    "mesh_major": [
+      "Brain Neoplasms",
+      "Choroid Neoplasms",
+      "Esophageal Neoplasms",
+      "Retinal Detachment",
+      "Retinal Perforations"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

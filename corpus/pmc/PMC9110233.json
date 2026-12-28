@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9110233",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9110233/",
+    "title": "Rapidly Progressive Bladder Cancer Diagnosed because of Spontaneous Bladder Rupture.",
+    "authors": [
+      "Hagimoto H",
+      "Sano T",
+      "Kashima S",
+      "Yoshino T",
+      "Goto T",
+      "Sawada A",
+      "Akamatsu S",
+      "Yamasaki T",
+      "Fujimoto M",
+      "Kajita Y",
+      "Kobayashi T",
+      "Ogawa O"
+    ],
+    "journal": "Case reports in urology",
+    "year": 2022,
+    "doi": "10.1155/2022/4586199",
+    "pmid": "35585958",
+    "pmcid": "PMC9110233"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Hagimoto H, Sano T, Kashima S et al. Rapidly Progressive Bladder Cancer Diagnosed because of Spontaneous Bladder Rupture. Case reports in urology. 2022. doi:10.1155/2022/4586199. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 86-year-old man was hospitalized in December 2019 with a chief complaint of sudden-onset severe lower abdominal pain. He had a medical history of appendicitis and no family history of notable medical conditions. Abdominal computed tomography (CT) revealed a thickening with calcification on the posterior wall of the bladder adjacent to the ileum along with ascites in the rectovesical pouch, suggesting a spontaneous bladder perforation into the peritoneal cavity potentially associated with a bladder tumor (Figures 1(a) and 1(b)). Contrast-enhanced CT (CECT) confirmed bladder perforation in the patient (Figure 1(c)). Laboratory test results, including routine blood chemistry and complete blood count, and tumor markers (AFP, CEA, CA19-9, and PSA) were not remarkable other than slight increases in SCC (2.0 ng/mL) and NSE (13.47 ng/mL). A urine test indicated slight microscopic hematuria and pyuria. Urine cytology was positive, suggesting high-grade urothelial carcinoma (UC). Microscopic hematuria was not observed during regular check-ups of benign prostatic hyperplasia before the onset of SBR.",
+    "Transurethral resection of the bladder tumor was performed on the 2nd day of hospitalization, and an elevated lesion with a whitish surface and calcification was observed at the posterior wall of the bladder. Removal of the calcification revealed a cavity with fat droplets at the bottom of the lesion, which was likely the perforation site (Figure 2). The pathological diagnosis of the elevated lesion was high-grade UC with squamous differentiation. Intravenous administration of fluid and antibiotics was performed for the treatment of intraperitoneal infection and impaired general condition. CT on the 11th day of hospitalization with the intent of staging showed bilateral iliac regional lymph node enlargement and scattered small nodules in the peritoneum (Figures 3(a) and 3(b)). However, it was unclear whether this was peritoneal dissemination or a secondary finding from peritonitis. Magnetic resonance imaging (MRI) performed for preoperative local evaluation on the 24th day of hospitalization showed a slight enlargement of the bilateral iliac regional lymph nodes, small peritoneal nodules suspicious for peritoneal dissemination, and a new soft-tissue mass on the bladder wall extending to the small intestine suspicious for invasion (Figure 3(c))."
+  ],
+  "reveal": [
+    "Under the clinical diagnosis of cT4bN1M1b bladder cancer, open cystectomy, partial resection of the ileum, sampling of the peritoneal nodules, and bilateral cutaneous ureterostomy were performed on the 26th day of hospitalization, mainly for palliative purposes. A lower abdominal midline incision was made, and an enlarged obturator lymph node and two nodules in the greater omentum were removed for intraoperative definitive pathological diagnosis, which indicated metastatic UC. The posterior wall of the bladder strongly adhered to the ileum, suggesting infiltration of the bladder tumor, and en bloc resection of the bladder and a segment of the infiltrated ileum was performed. The specimen was a raised lesion on the posterior wall of the bladder with an irregular surface with necrotic tissue and hemorrhage (Figure 4(a)). The lesion appeared to extend to the serosa and had invaded the terminal ileum (Figure 4(b)). The pathologic diagnosis was high-grade infiltrating UC with squamous differentiation, and the pathological stage was T4bN1M1b (Figures 4(c) and 4(d)).",
+    "A CT scan on the 30th day of hospitalization showed enlargement of the left obturator lymph node and rapid growth of multiple peritoneal nodules, some of which had invaded the small intestine (Figure 5). The patient was discharged on the 58th day of hospitalization. Although systemic chemotherapy was planned, his general condition rapidly deteriorated, and he died 74 days after the initial diagnosis."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "BladderCancer"
+    ],
+    "icd10": [
+      "C67"
+    ],
+    "stated": "bladder cancer",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

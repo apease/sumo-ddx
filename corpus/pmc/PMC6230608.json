@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6230608",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6230608/",
+    "title": "Unexpected discovery of hemoglobinopathy C/β° thalassemia.",
+    "authors": [
+      "Bouyarmane W",
+      "Uwingabiye J",
+      "Biaz A",
+      "Rachid A",
+      "Mechal Y",
+      "Dami A",
+      "Bouhsain S",
+      "Ouzzif Z",
+      "El Machtani Idrissi S"
+    ],
+    "journal": "Clinical case reports",
+    "year": 2018,
+    "doi": "10.1002/ccr3.1815",
+    "pmid": "30455903",
+    "pmcid": "PMC6230608"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Bouyarmane W, Uwingabiye J, Biaz A et al. Unexpected discovery of hemoglobinopathy C/β° thalassemia. Clinical case reports. 2018. doi:10.1002/ccr3.1815. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 53‐year‐old male Moroccan patient who was followed for diabetes outside of health facility, consulted for a hot thyroid nodule of recent appearance. In the context of an extensive assessment, HbA1c assay was requested, it was performed in a private laboratory and objected to the absence of HbA1 with the presence of a hemoglobin C variant. The diagnosis of a homozygous hemoglobin C disease was retained, and the determination of HbA1c was impossible. The patient is then sent to our laboratory to explore his hemoglobinopathy.",
+    "Capillary electrophoresis in alkaline buffer (pH 9.4) with the SEBIA CAPILLARYS 2 showed a peak migrating at zone 250 with a rate equal to 88.6%, the rate of HbF and HbA2 were 9.9% and 1.5%, respectively (Figure 1). Hemoglobin electrophoresis showed a variant located in zone 3 corresponding to the migration zone of HbC; an acidic pH electrophoresis stained with amidoschwartz on Sebia Hydrasys was necessary and showed an abnormal band migrating upstream of the area of the deposit corresponding to variant C of Hb (Figure 2). Confirmation by high performance liquid chromatography (HPLC) on D‐10 automaton (Bio‐Rad® Biorad Diamat; Biorad, Ivry Sur Seine, France) in Varian © mode was performed to quantify the fractions F and A2 of hemoglobin (HbF: 5.8% and HbA2: 5%)."
+  ],
+  "reveal": [
+    "With the HbF value ranging between 2% and 10% and the HbA2 > 3.4%, we suspected a combination of beta‐thalassemia. The patient's blood samples were then sent for genotypic study. Betag lobin sequencing on Applied 3130XL showed the presence of two mutations in the heterozygous state: HbC‐HBB: c.19G>A and Cd6 (‐A)‐HBB: c.20delA.",
+    "The hemogram revealed a discrete anemia (Hemoglobin = 11.5 g/dL), microcytosis (Mean corpuscular volume at 65 fL), hypochromia (Mean corpuscular hemoglobin at 20 pg), pseudoglobulia (red blood cells at 5.68 × 106/μL), the hematocrit was slightly low (37%), and thrombocytopenia was noted (83 000/mm3). The blood smear showed erythrocyte anisopoikilocytosis with microcytes and Target cells.",
+    "A biochemical test was carried out: The blood ionogram, the hepatic and lipid assessment were normal, however an increase of the total bilirubin and the indirect bilirubin, the ferritin and the iron are slightly above the normal, the TSHus as well as haptoglobin were decreased (Table 1). The biological assessment confirmed the hemolytic anemia. This patient has no surgical or medical history apart from jaundice and skin lesions due to psoriasis. Clinical examination revealed moderate and isolated splenomegaly. No particular family history, no notion of hemoglobinopathy in the siblings. No parental consanguinity. The family survey could not be carried out because of death of both parents."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Thalassemia"
+    ],
+    "icd10": [
+      "D56"
+    ],
+    "stated": "thalassemia",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12664774",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12664774/",
+    "title": "A Case of Infectious Mononucleosis With Peritonsillar Abscess in a Middle-Aged Patient.",
+    "authors": [
+      "Tatsuki S",
+      "Kato K",
+      "Tsuruta Y",
+      "Hayama M"
+    ],
+    "journal": "Cureus",
+    "year": 2025,
+    "doi": "10.7759/cureus.95772",
+    "pmid": "41328128",
+    "pmcid": "PMC12664774"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Tatsuki S, Kato K, Tsuruta Y et al. A Case of Infectious Mononucleosis With Peritonsillar Abscess in a Middle-Aged Patient. Cureus. 2025. doi:10.7759/cureus.95772. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 41-year-old woman developed a sore throat and presented to a local otolaryngology clinic the following day. She was diagnosed with acute tonsillitis and prescribed oral amoxicillin (750 mg/day) and prednisolone (20 mg/day). Despite treatment, her throat pain worsened, and on day 5 after symptom onset, she was referred to our department for further evaluation.",
+    "She had no significant past medical history, no known allergies, and reported no alcohol consumption or smoking. At presentation, physical examination revealed bilateral tonsillar enlargement with tenderness in the upper neck, and endoscopy demonstrated white tonsillar exudates involving the palatine and lingual tonsils, as well as mild edema of the epiglottis (Figure 1A, B). Blood tests indicated a white blood cell count of 16,600/µL, neutrophils 49.5%, atypical lymphocytes 10.5%, C-reactive protein (CRP) 7.25 mg/dL, aspartate aminotransferase 107 U/L, alanine aminotransferase 149 U/L, γ-glutamyl transpeptidase 98 U/L, and lactate dehydrogenase 519 U/L (Table 1). Because of progressive difficulty with oral intake and laryngeal edema observed on flexible laryngoscopy, she was admitted for close monitoring and supportive care.",
+    "Based on the admission findings, viral tonsillitis such as IM was suspected, and antibiotics were withheld. Laryngeal edema was treated with intravenous prednisolone (50 mg on hospital day 1 and 20 mg on hospital day 2). Laboratory tests confirmed elevated liver enzymes (Table 1), and abdominal ultrasound revealed mild splenomegaly (Figure 2). On hospital day 3, although the laryngeal edema had improved, the patient developed worsening throat pain with mild trismus and peritonsillar swelling. Blood tests revealed leukocytosis, with a white blood cell (WBC) count of 12,000/μL and neutrophil comprising 45.5%. CRP further increased to 14 mg/dL, raising concern for secondary bacterial infection (Table 1). Contrast-enhanced computed tomography (CT) revealed enlargement of the right tonsil with a 13-mm hypodense lesion along its lateral aspect (Figure 3). Aspiration of the lateral tonsil yielded 0.5 mL of pus. The culture results of the aspirated pus are shown in Table 2. Antibiotic therapy with ceftriaxone (2 g/d) and metronidazole (1500 mg/d) was initiated as the patient had previously tolerated oral amoxicillin without adverse reactions."
+  ],
+  "reveal": [
+    "More than a week had elapsed since the onset of IM, and intensified treatment was required for the concomitant peritonsillar abscess (PTA). The patient was informed of the potential risks before initiating therapy. Viral antibody titers (Table 3) confirmed a diagnosis of IM due to primary EBV infection. Symptoms and laboratory values improved (WBC: 6800 /μL, neutrophils: 26.5%, CRP: 2.49 mg/dL), and antibiotics were discontinued on hospital day 8 (Table 1). She was discharged on day 10 without recurrence. At outpatient follow-up, the patient’s symptoms had fully resolved, with no evidence of recurrent abscess or ongoing hepatic dysfunction."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PeritonsillarAbscess"
+    ],
+    "icd10": [
+      "J36"
+    ],
+    "stated": "peritonsillar abscess",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

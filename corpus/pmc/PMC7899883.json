@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7899883",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7899883/",
+    "title": "Metachronous primary cancer of the tongue and malignant lymphoma of the small intestine: A case report.",
+    "authors": [
+      "Sugimoto K",
+      "Uejima S",
+      "Uchiyama Y",
+      "Yasue R",
+      "Nambu K",
+      "Ishikawa J",
+      "Koma Y",
+      "Akita T",
+      "Toh T",
+      "Fujimoto T"
+    ],
+    "journal": "Medicine",
+    "year": 2021,
+    "doi": "10.1097/MD.0000000000024806",
+    "pmid": "33607843",
+    "pmcid": "PMC7899883"
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Sugimoto K, Uejima S, Uchiyama Y et al. Metachronous primary cancer of the tongue and malignant lymphoma of the small intestine: A case report. Medicine. 2021. doi:10.1097/MD.0000000000024806. Licensed under CC-BY-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 52-year-old man with spontaneous pain and swelling in the right tongue region consulted his regular dentist, who referred the patient to our hospital in July 2015. A lesion with an induration of 7 × 10 mm was found on the right tongue (Fig. 1A). There was an irregular surface and ulceration in the lesion."
+  ],
+  "reveal": [
+    "He was diagnosed with squamous cell carcinoma of the right tongue via pathological examination in August 2015 (Fig. 1B). Contrast-enhanced computed tomography (CT) showed a contrast region with a width of 18 mm and a depth of 11 mm in the longitudinal direction of the tongue (Fig. 1C). Magnetic resonance imaging (MRI) and contrast-enhanced CT showed no evidence of cervical lymph node metastasis. From the examination results, he was diagnosed with tongue cancer of the right side (cT2N0M0, at stage II). The patient underwent a partial tongue resection and supraomohyoid neck dissection in September 2015. For the resection, a safety margin of 10 mm was set from the tumor, and the depth of resection was 10 mm from the tumor throughout the circumference. The postoperative pathological diagnosis was squamous cell carcinoma, and the surgical margin was negative at all sites. After the operation, he was observed in our outpatient department. In November 2016, he had abdominal pain and bloody stool symptoms and consulted a family clinic. Since he was diagnosed with intussusception, he was referred to our gastroenterology department. Contrast-enhanced CT was performed and showed a contrast region in the terminal ileum (Fig. 2A). A lower gastrointestinal endoscopy was performed, and a tumor was found near the terminal ileum. Malignant lymphoma was suspected based on the histological examination results. Positron emission tomography (PET) showed accumulation in the terminal ileum (Fig. 2B). Terminal ileum resection was performed in department of gastroenterological surgery in March 2017 (Fig. 3A). Pathological examination of the surgical specimen revealed that the polymorphonuclear atypical cells were distributed in a sheet form (Fig. 3B). The results of immunohistochemical staining were CD3, CD20(+), BCL-6(+), NUM-1(+), and IgM(+) (Fig. 4A–E, respectively). The MIB-1 labeling index was 90% (Fig. 4F). Diffuse large B-cell lymphoma (DLBCL) was diagnosed via histological examination. Postoperatively, the patient received 6 courses of rituximab, cyclophosphamide, doxorubicin hydrochloride, vincristine, and prednisone (R-CHOP therapy) at department of hematology from April to August 2017. A complete hematological remission was obtained after 6 courses of R-CHOP therapy. Five years after surgery for tongue cancer, there was no evidence of recurrence in the head and neck region. In addition, no recurrent findings of the malignant lymphoma were observed as he was under regular follow-up in the hematology department."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "TongueCancer"
+    ],
+    "icd10": [
+      "C01"
+    ],
+    "stated": "squamous cell carcinoma",
+    "mesh_major": [
+      "Carcinoma, Squamous Cell",
+      "Intestine, Small",
+      "Lymphoma, Large B-Cell, Diffuse",
+      "Tongue Neoplasms"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

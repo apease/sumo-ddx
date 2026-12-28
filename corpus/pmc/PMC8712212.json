@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8712212",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8712212/",
+    "title": "Schizoaffective Disorder and Concurrent Rhabdomyolysis.",
+    "authors": [
+      "Varkey T",
+      "Demetriades C",
+      "Malluru N",
+      "Merhavy ZI",
+      "Simtion K",
+      "Garmer C",
+      "Zeitler C",
+      "Pyada R",
+      "Nguyen AM",
+      "Ding JB"
+    ],
+    "journal": "Cureus",
+    "year": 2021,
+    "doi": "10.7759/cureus.19896",
+    "pmid": "34976507",
+    "pmcid": "PMC8712212"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Varkey T, Demetriades C, Malluru N et al. Schizoaffective Disorder and Concurrent Rhabdomyolysis. Cureus. 2021. doi:10.7759/cureus.19896. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 35-year-old male presented with chief complaints of severe back pain and dehydration. Hours earlier, his family found him floating in a hot tub outside his parent’s suburban home, exposed to the midday summer heat of central Texas."
+  ],
+  "reveal": [
+    "His past medical history was pertinent for bipolar type schizoaffective disorder and substance use disorder (methamphetamines, marijuana, and cocaine). In the past, he had been admitted for his schizoaffective disorder and recently had been released from a correctional facility where he had been incarcerated for drug-related offenses. Collateral history from the patient’s family revealed the patient was recently released from a correctional facility and missed an appointment to receive a long-acting injectable antipsychotic (risperidone), but he was otherwise unmedicated and had no psychiatry follow-up. He was brought to the emergency department under a police order of emergency detention (POED) with chief complaints of extreme back pain and the sense that his house was “full of snakes.” The patient requested the medical team to perform a “full-body transplant” to alleviate his back pain and so he would be able to move on to “a new life.” The patient disclosed that he had been in the hot tub for several hours because it would, “protect [him] from the mind-controlling electric machine which creates these snakes that attack [him].” The patient denied any recent recreational or illicit substance use. The remainder of the history was deferred due to the patient’s psychosis. Initially, the patient was infused with two liters of Ringer's lactate solution in the emergency room and given a sitter to prevent him from leaving the patient care room.",
+    "Physical examination",
+    "On general inspection, the patient had a first-degree burn covering his bilateral upper torso, arms, and calves. He smelled of salt and appeared very dehydrated with dry mucus membranes of the mouth. Capillary refill was delayed to roughly four seconds and his forehead was covered in a fine coat of salt. Vital signs were pertinent for sinus tachycardia to the 120s and systolic blood pressure in the 110s/60s (mmHg). However, the patient was hemodynamically stable and did not require intensive stabilization or surgical intervention.",
+    "Laboratory results",
+    "A complete blood count (CBC), complete metabolic panel (CMP), urinalysis, toxicology screen, and HIV test were obtained. The patient’s urine sample was a dark brown color, like that of a dark tea, which led the team to order a creatine kinase (CK) level. The patient’s CK serum level was elevated at approximately 90,000 mg/dL (22 to 198 mg/dL). The patient’s urinary toxicology screen was positive for both benzodiazepines and methamphetamines. The CMP revealed a creatinine of approximately 5 mg/dL, significantly elevated blood urea nitrogen (BUN), and mild transaminitis, while other laboratory values were within normal limits (Table 1). While awaiting laboratory findings, the primary care team ordered an abdominal ultrasound (US), which demonstrated no acute changes or morphologic alterations to the kidney parenchyma, ureters, or other urinary structures. Furthermore, the abdominal US did not demonstrate findings on the liver, gall bladder, or other gastrointestinal structures. These laboratory values and the imaging study led the primary medicine team to consult the nephrology team for potential hemodialysis for acute renal failure (ARF) secondary to rhabdomyolysis.",
+    "Consultant team’s recommendations for management",
+    "Based on the patient’s clinical condition, the nephrology team recommended aggressive IV fluid resuscitation at 200 mL/hr to facilitate the renal clearance of myoglobin. The nephrology team acknowledged that if the patient’s creatinine kinase levels continued to increase, they may need to begin hemodialysis. However, they were hopeful that conservative management would permit physiological recovery. As the patient faced a life-threatening condition and clearly lacked the capacity to refuse treatment, the psychiatry team acknowledged that they would likely need to file for an order of protective custody (OPC) to ensure that he would not be able to leave in his altered state, they also stated that they would start 1 mg of oral risperidone given once daily to treat his psychosis and baseline schizoaffective disorder and adjust the medications as needed from there.",
+    "Psychiatric complications",
+    "Shortly after starting treatment for the ARF, the patient complained that he had no issues with his kidneys and that he wanted a transfer to another location to obtain a new body, exclaiming that “if you don’t even have a muscle regeneration machine, how can you call this a hospital?”. He stated that he did not want the IV catheter placed, the fluids given, or an X-ray taken as he “doesn’t want his plasma taken out.” After his mother arrived, the patient successfully removed his IV catheter and attempted to leave against medical advice (AMA), which he was unable to do secondary to his POED. The patient became increasingly agitated and required 5 mg of haloperidol, 2 mg of lorazepam, and 50 mg of diphenhydramine by intramuscular injection. Despite this, he continued to be agitated and aggressive, which necessitated another intramuscular injection of 5 mg of haloperidol and 2 mg of lorazepam. Reestablishing IV access proved to be very difficult leading to a six-hour delay in resuming fluid infusion.",
+    "Over the following days, the patient was amenable to taking oral risperidone. However, he also called the police a total of four times stating that he was being held against his will and that the hospital was working to harm him. These accusations necessitated the medical team to collaborate with the police. With the support of the head of security, the team summoned a police officer from another floor to “answer the call” from the patient. The officer kindly explained that they had received his call, but that he had a legal order to remain in the hospital, and that it was important to listen to the doctors and take his medications. The patient agreed to take an oral dose of risperidone and expressed his willingness to restart the IV fluids. This helped resolve some of the patient’s guardedness, allowing for continued IV restoration of fluid status without the patient removing his catheter. Over the next several days, the patient’s urine output normalized, and laboratory tests returned reassuring serum creatinine levels. The primary care team transitioned the patient from IV fluid replacement to aggressive oral fluid replacement and the IV catheter was removed, which surprisingly alleviated nearly all of the patient’s paranoid ideations and distrust toward the medical team. After a total of 11 days of hospitalization, during which pharmacy, physical therapy, occupational therapy, and case management all worked to ensure his proper physical and social care, the nephrology team and internal medicine team cleared him for discharge to inpatient psychiatry for treatment of his schizoaffective disorder. He was discharged on a 0.1 mg clonidine extended-release patch to be replaced weekly, 1 mg of risperidone taken orally twice daily, and 800 mg of sevelamer to be taken three times a day with meals. He and his parents were given education regarding his adherence to his medications, major signs and symptoms associated with medication use, and finally his rehabilitation plan for after the psychiatric hospitalization was discussed with the patient and his case manager."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SchizoaffectiveDisorder"
+    ],
+    "icd10": [
+      "F25"
+    ],
+    "stated": "schizoaffective disorder",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-257",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 257",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 15-year-old female patient.",
+    "Have you recently had a viral infection? Do you feel weakness in both arms and/or both legs? Do you have numbness, loss of sensation or tingling in the feet? Have you had weakness or paralysis on one side of the face, which may still be present or completely resolved? Have you recently had numbness, loss of sensation or tingling, in both arms and legs and around your mouth? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "InflammatoryPolyneuropathy"
+    ],
+    "icd10": [
+      "G610"
+    ],
+    "stated": "Guillain-Barr\u00e9 syndrome",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Guillain-Barr\u00e9 syndrome', 0.6672410451467542], ['Myasthenia gravis', 0.3327589548532458]]"
+  ]
+}

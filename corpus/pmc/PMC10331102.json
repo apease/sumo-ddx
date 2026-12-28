@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10331102",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10331102/",
+    "title": "Irritant contact dermatitis due to povidone-iodine following a surgical intervention: An unusual case report.",
+    "authors": [
+      "Khan MAO",
+      "Ramadugu R",
+      "Suvvari TK",
+      "M V",
+      "Thomas V"
+    ],
+    "journal": "SAGE open medical case reports",
+    "year": 2023,
+    "doi": "10.1177/2050313X231185620",
+    "pmid": "37434898",
+    "pmcid": "PMC10331102"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Khan MAO, Ramadugu R, Suvvari TK et al. Irritant contact dermatitis due to povidone-iodine following a surgical intervention: An unusual case report. SAGE open medical case reports. 2023. doi:10.1177/2050313X231185620. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 18-year-old female presented with pain and a mass in the axilla for 10 days. The mass started as a 1 cm × 1.2 cm and then progressed to 4.7 cm × 3.5 cm. Three days later, incision and drainage were done, during which betadine/povidone-iodine was used as the antiseptic. The patient complained of burning sensation, which was mistaken as pain. The dressing was done, and the patient still complained the same. In 2 h, upon the patient’s complaints, when the dressing was being changed, the skin was found to be discolored, and chemical burns were noticed.",
+    "The patient had a history of urticaria, allergic sinusitis, allergic rhinitis, allergic dermatitis, allergic bronchitis, and asthma. The allergens reported were dust, pollen, and some dairy products. The patient gave a history of exposure to povidone-iodine as a child. Familial history of allergic dermatitis to harsh soaps, laundry detergent, and cosmetics was also reported. Familial history of Dercum’s disease was present. The patient had no previous history of burns. On systemic examination, all the vitals were within normal range, and there were no clinical signs or symptoms of any systemic diseases. On physical examination, a 16 cm × 7 cm, tender erythematous brown discolored, well-demarcated, irregularly shaped lesions were noted on the woman’s right arm and axilla (Figure 1). These cutaneous findings looked similar to a second-degree burn. Unexposed areas were completely normal."
+  ],
+  "reveal": [
+    "The patient was clinically diagnosed with irritant contact dermatitis after detailed history and examination.",
+    "The complete blood picture revealed an absolute eosinophil count of 800 cells/cumm (8%) and a decreased differential lymphocyte count of 11%. The other blood parameters are normal. The lipid profile revealed increased LDL and decreased HDL. The rest of the lipid profile was within the normal range. Thyroid profile, liver and kidney function tests, HBA1C levels, fasting blood glucose level, and urine tests were all normal.",
+    "The dressing was done with soframycin ointment, and the patient was asked to avoid betadine, Dettol and savlon to prevent any further complications. A course of paracetamol and montelukast was prescribed in addition to the antibiotics (cefixime) to prevent any further infection. Steroids were avoided because they could cause necrosis and increase susceptibility to infections. The patient did not require any surgical measures or intensive treatment. The healing process was uneventful, and it healed with minimal scarring."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "IrritantContactDermatitis"
+    ],
+    "icd10": [
+      "L24"
+    ],
+    "stated": "irritant contact dermatitis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

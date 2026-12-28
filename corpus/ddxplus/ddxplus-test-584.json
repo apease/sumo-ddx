@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-584",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 584",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 46-year-old female patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: heavy. Do you feel pain somewhere? iliac fossa(R). Do you feel pain somewhere? iliac fossa(L). Do you feel pain somewhere? hip(L). Does the pain radiate to another location? nowhere. Are you significantly overweight compared to people of the same height as you? Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? pale. Do your lesions peel off? N. Where is the affected region located? iliac fossa(R). Where is the affected region located? iliac fossa(L). Is the lesion (or are the lesions) larger than 1cm? Y. Have you been able to pass stools or gas since your symptoms increased? Were you born prematurely or did you suffer any complication at birth? Do you have intense coughing fits? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "InguinalHernia"
+    ],
+    "icd10": [
+      "K40"
+    ],
+    "stated": "Inguinal hernia",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Inguinal hernia', 0.2713114998711725], ['Bronchitis', 0.27082278339802984], ['Whooping cough', 0.18480605397742939], ['Scombroid food poisoning', 0.15467466697531268], ['Anaphylaxis', 0.10863032443371957], ['Pancreatic neoplasm', 0.009754671344335915]]"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10445045",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10445045/",
+    "title": "Acid Reflux: A Rare Adverse Effect of Duloxetine.",
+    "authors": [
+      "Vaghela N",
+      "Jadav N",
+      "Kollampare S",
+      "Patel P",
+      "Oza M"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.42327",
+    "pmid": "37621822",
+    "pmcid": "PMC10445045"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Vaghela N, Jadav N, Kollampare S et al. Acid Reflux: A Rare Adverse Effect of Duloxetine. Cureus. 2023. doi:10.7759/cureus.42327. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 59-year-old elderly female with a known history of seronegative inflammatory polyarthropathy had a documented allergy to sulfur, prompting the initiation of hydroxychloroquine 400 mg once daily. Hydroxychloroquine was subsequently discontinued due to headaches. The patient's medical history includes hyperthyroidism, osteoporosis, and peptic ulcer disease for which she used to be on proton pump inhibitors (PPIs). She has never smoked and does not consume alcohol. Her mother has a family history of severe arthritis. Duloxetine 30 mg daily was added for fibromyalgia in 2019, resulting in an improvement in her symptoms. In addition to the medications, she was receiving denosumab 60 mg subcutaneously every six months for osteoporosis, along with daily calcium supplements of 1200 mg and vitamin D3 1000 IU."
+  ],
+  "reveal": [
+    "After five years of initiating duloxetine, the patient reported worsening GERD with complaints of heartburn. Gastroenterology consultation led to a diagnostic endoscopy of the upper and lower gastrointestinal tracts, which revealed gastritis. A test for Helicobacter pylori was conducted, and the results came back negative. PPIs were initiated and continued for a period of six weeks but did not alleviate her symptoms. The patient was subsequently referred to cardiology to evaluate for cardiac etiology masquerading as GERD-like symptoms. The diagnostic cardiac workup, including electrocardiogram and echocardiogram, yielded negative results. The patient was then advised to taper off duloxetine and followed up for eight weeks, subsequently improving her heartburn symptoms. Ultimately, she discontinued duloxetine and experienced complete relief from acid reflux, also noted on repeat endoscopy."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "GastroesophagealRefluxDisease"
+    ],
+    "icd10": [
+      "K21"
+    ],
+    "stated": "gerd",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

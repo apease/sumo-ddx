@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC12320014",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12320014/",
+    "title": "Eosinophilic Esophagitis with Angina Pectoris.",
+    "authors": [
+      "Son MY",
+      "Kim SE",
+      "Park SJ",
+      "Park MI",
+      "Moon W",
+      "Kim JH",
+      "Jung K",
+      "Choi GS",
+      "Im SI"
+    ],
+    "journal": "The Korean journal of gastroenterology = Taehan Sohwagi Hakhoe chi",
+    "year": 2020,
+    "doi": "10.4166/kjg.2020.76.2.78",
+    "pmid": "32839370",
+    "pmcid": "PMC12320014"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Son MY, Kim SE, Park SJ et al. Eosinophilic Esophagitis with Angina Pectoris. The Korean journal of gastroenterology = Taehan Sohwagi Hakhoe chi. 2020. doi:10.4166/kjg.2020.76.2.78. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 45-year-old male visited the emergency room with chest pain for one day. The chest pain was dull and accompanied by stuffiness that appeared to fill his neck. He had postprandial epigastric discomfort and a belching sensation for one month, but he was under observation without treatment. At the time of admission, his vital signs were as follows: blood pressure 170/90 mmHg, pulse 86 beats per minute, respiratory rate 20 times per minute, and temperature 36.5℃. He had no history of chest trauma. The physical examination and chest X-ray were unremarkable. No specific abnormal findings were found on the electrocardiogram. On laboratory testing, the white blood cell count of 9,560/μL (segmental neutrophil 68.8% and eosinophil 0.2%) and CRP count of 0.684 mg/dL (0-0.075) were high, but the other results were normal. In terms of the cardiac marker, the creatine kinase-MB (CK-MB) was normal at 2.1 U/L (0.6-6.3), but Troponin-I was elevated slightly to 48 mg/dL (0-40)."
+  ],
+  "reveal": [
+    "His symptoms were regarded as the atypical chest pain of angina. Therefore, he was initially notified to the department of cardiology. A transthoracic echocardiogram was performed, and no abnormal findings were found. Coronary angiography was performed, which confirmed a 40-45% stenosis in the proximal to the middle part of the left anterior descending artery and mild discrete concentric stenosis (30%) in the obtuse marginal branch of the left circumflex artery (Fig. 1). The patient was diagnosed with mixed angina pectoris, and antianginal medication therapy was started.",
+    "Despite the antianginal medication, the symptoms persisted without improvement. Thus, a chest CT scan was performed, which revealed diffuse wall thickening on the middle to lower esophagus (Fig. 2). An esophagogastroduodenoscopy (EGD) was then performed to eliminate esophageal diseases, such as esophageal malignancy. EGD revealed edematous mucosa and linear furrows on the middle to lower esophagus without an esophageal malignancy or reflux esophagitis (Fig. 3A, B). Esophageal biopsies were conducted on two specimens in the lower and middle esophagus under the suspicion of EoE. The histological examination revealed chronic active esophagitis with many eosinophil infiltrations of more than 90 eosinophils per high-power field (HPF) (Fig. 3C). The patient was diagnosed with EoE based on the examination results. Initially, the patient was treated with 30 mg lansoprazole, a proton pump inhibitor (PPI), twice daily. After two weeks of PPI treatment, he showed a 50% treatment response. Double dose lansoprazole was used continuously, and further examinations were performed to identify the other combined diseases.",
+    "In the diagnosis process, high-resolution esophageal manometry was performed to identify the esophageal motility disorders. The result of high-resolution esophageal manometry was normal lower sphincter relaxation, with 50% of failed peristalsis. Therefore, he was diagnosed with ineffective esophageal motility according to the Chicago Classification version 3.0.",
+    "Allergic evaluations were also conducted to determine if the patient had allergic diseases. A 20% drop in forced expiratory volume 1 (FEV1) was high at 4.595 mg/mL in the methacholine bronchial challenge test. The total immunoglobulin E (IgE) was very high at 3.0, and the peach and Dermatophagoides pteronyssinus tick were high at 2.1 and 2.4 in the Multiple Thread Allergosorbent Test (MAST), respectively. The patient was diagnosed with asthma through the results, and the patient was given inhaled corticosteroid (fluticasone), leukotriene receptor antagonist (montelukast 10 mg), and antihistamine (loratadine 10 mg). After eight weeks, his chest pain symptoms had resolved completely. Low dose PPI (15 mg lansoprazole) was used for one month more after symptom improvement. Three months later, follow-up EGD revealed the disappearance of the linear furrows and mucosal edema (Fig. 4A). A histopathologic examination showed a marked decrease in eosinophil counts of less than five eosinophils per HPF (Fig. 4B). The patient was stable without recurrence at the one-year follow-up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AnginaPectoris"
+    ],
+    "icd10": [
+      "I20"
+    ],
+    "stated": "angina",
+    "mesh_major": [
+      "Angina Pectoris",
+      "Eosinophilic Esophagitis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

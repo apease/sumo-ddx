@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10418019",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10418019/",
+    "title": "Refractive error changes and associated asthenopia observed after COVID-19 infection: Case reports from two continents.",
+    "authors": [
+      "Thakur M",
+      "Panicker T",
+      "Satgunam P"
+    ],
+    "journal": "Indian journal of ophthalmology",
+    "year": 2023,
+    "doi": "10.4103/IJO.IJO_2581_22",
+    "pmid": "37322686",
+    "pmcid": "PMC10418019"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Thakur M, Panicker T, Satgunam P. Refractive error changes and associated asthenopia observed after COVID-19 infection: Case reports from two continents. Indian journal of ophthalmology. 2023. doi:10.4103/IJO.IJO_2581_22. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 25-year-old male patient and an optometry trainee, of Asian–Indian ethnicity, reported in July 2021 complaints of blurred vision for near in both eyes over the past week."
+  ],
+  "reveal": [
+    "He also complained of generalized headaches after recovering from a COVID-19 infection 2 months ago. On examination, his VA was 0.0 logMAR for distance in each eye and N6 for near. The non-cycloplegic and cycloplegic refractions indicated hyperopic refractive error [Table 1]. There was a lag of +1.75 DS in the right eye and +1.50 DS in the left eye. His near point of convergence (NPC) was receded. The accommodation findings were also on the borderline toward having a lower near point of accommodation (NPA) when compared to an age-appropriate level. The accommodative facility also revealed difficulty with the minus lens to clear the target and with a lower facility. Taken together, there was an indication of accommodative dysfunction. Spectacles were advised for this patient for constant use. The patient reported a reduction in symptoms and was comfortable with his spectacles in the 6-month follow-up."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RefractiveError"
+    ],
+    "icd10": [
+      "H52"
+    ],
+    "stated": "covid-19",
+    "mesh_major": [
+      "Asthenopia",
+      "COVID-19",
+      "Refractive Errors",
+      "Hyperopia"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

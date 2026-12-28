@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC7035900",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7035900/",
+    "title": "Simultaneous Occurrence of Sydenham Chorea with Erythema Marginatum: A Case of Rheumatic Fever.",
+    "authors": [
+      "Tsega Desta T",
+      "Naizgi M"
+    ],
+    "journal": "Pediatric health, medicine and therapeutics",
+    "year": 2020,
+    "doi": "10.2147/PHMT.S229254",
+    "pmid": "32110138",
+    "pmcid": "PMC7035900"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "attribution": "Tsega Desta T, Naizgi M. Simultaneous Occurrence of Sydenham Chorea with Erythema Marginatum: A Case of Rheumatic Fever. Pediatric health, medicine and therapeutics. 2020. doi:10.2147/PHMT.S229254. Licensed under CC-BY-NC-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A nine-year-old female referred to our hospital from the nearby primary hospital after she presented with two weeks of complaint of abnormal purposeless, non-rhythmic movement involving upper extremities and the face that improve during sleep. Associated with this she had an inability to speak since the onset of the complaint, but she can comprehend during communication. A day prior to presentation she started to have non-pruritic skin lesions which are circular, red in color and painless involving the abdomen, and lower chest anteriorly, that extend to all extremities and the back. Two months back she had a history of sore throat and treatment with unspecified medication (syrup – likely to be antibiotics). Recently she is not taking any medication and has no self or family history of known allergy. Her family and she denied any history of cardiac symptoms in the past which could suggest preexisting rheumatic heart disease.",
+    "Her physical examination revealed a choric movement in general appearance involving the upper extremities. There was no derangement in her vital signs except for low-grade fever. All of her anthropometric measurements were in the normal range. On cardiovascular precordial examination, the point of maximum impulse was at 6th intercostal space at the left midclavicular line, systolic thrill at the apex, grade 3/6 holosystolic murmur (HSM) at the apex and grade 3/6 HSM at the Erb's point. In the musculoskeletal system, milk maid’s grip, pronator drift, and darting sign were positive. During integumentary system examination by a consultant dermatologist on the day of admission there were circular skin lesions over the anterior trunk extending centrifugally, peripherally raised while clearing at the center and having a serpiginous pattern (Figure 1A–C). On the next day, similar lesions appeared in the proximal part of her extremities while the initial lesions on torso faded and subsequently disappeared.",
+    "Her sensory and motor systems were normal on central nervous system examination. She was investigated with complete blood count (CBC) having a result of white blood cell count (WBC) of 7100 (neutrophils 58.2%, lymphocytes 26.4%), hematocrit was 37.5%, platelet count of 326,000, the antistreptolysin O (ASO) antibody was 430 Todds units. Erythrocyte sedimentation rate was 58 mm/h, chest X-ray was normal while echocardiography study revealed carditis with moderate to severe MR, mild TR, no pulmonary hypertension, and good biventricular function with no pericardial effusion. The patient's electrocardiographic study revealed a normal finding."
+  ],
+  "reveal": [
+    "The final assessment was carditis (moderate to severe MR, mild TR), Sydenham chorea, and erythema marginatum.",
+    "After admission, she was given stat dose of benzathine penicillin intramuscularly and advised to continue thereafter on a monthly basis. Phenobarbitone 30 mg orally to be taken three times a day and aspirin with a dose of 250 mg oral four times in a day (QID) was initiated. With this management her condition improved with the skin lesion disappearing in three days and the choric movement decreasing after 5 days and she started to communicate without difficulty.",
+    "Later she got discharged after 10 days of stay in the hospital with complete resolution of the choric movement. She is appointed to return to the pediatric cardiac clinic after 14 days and advised to continue the above medications till then. During subsequent follow-ups, she continued with monthly benzathine penicillin and there was no complaint."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "RheumaticChorea"
+    ],
+    "icd10": [
+      "I02"
+    ],
+    "stated": "sydenham chorea",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

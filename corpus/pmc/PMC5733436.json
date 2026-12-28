@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5733436",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5733436/",
+    "title": "Olanzapine-induced Psoriasis.",
+    "authors": [
+      "Chepure AH",
+      "Ungratwar AK"
+    ],
+    "journal": "Indian journal of psychological medicine",
+    "year": 2017,
+    "doi": "10.4103/IJPSYM.IJPSYM_21_17",
+    "pmid": "29284819",
+    "pmcid": "PMC5733436"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+    "attribution": "Chepure AH, Ungratwar AK. Olanzapine-induced Psoriasis. Indian journal of psychological medicine. 2017. doi:10.4103/IJPSYM.IJPSYM_21_17. Licensed under CC-BY-NC-SA-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 42-year-old female, divorced, uneducated, unskilled worker belonging to a nuclear family of low socioeconomic status, accompanied by her mother, presented to the psychiatry outpatient department (OPD) of our hospital with suspiciousness, hearing of voices, and decreased self-care for 2–3 months; after careful history taking and mental status examination, a diagnosis of schizophrenia according to the Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition was established. The patient was treated on OPD basis, started on tablet olanzapine 5 mg which was subsequently increased to 10 mg on the next follow-up after 10 days. The clinical symptoms were improving. After a month, the patient presented with scaly patches and pustules on the skin which spread over the elbows and back [Figure 1] which had previously gone unnoticed by the patient due to less severity. Other areas affected included shin of tibia and scalp. The patient reported that the scaly patches were first seen on the elbow, and later on the back, scalp, and legs, the patches were spreading and pustules appeared over a period of 15 days. The patient was not taking any medication other than olanzapine. She did not have a past history of a dermatological condition or any drug or food allergy. There was no family history of the same. A provisional diagnosis of drug-induced rash was considered, and the patient was referred to the dermatology department of our hospital. Blood investigations were not suggestive of eosinophilia, and liver function tests were within normal limits."
+  ],
+  "reveal": [
+    "The dermatology department gave clinical impression of acute pustular psoriasis precipitated secondary to drug, along with a differential of acute generalized exanthematous pustulosis, the diagnosis of psoriasis could not be confirmed as skin biopsy could not be done as the patient did not give consent. A joint decision of tapering the dose of olanzapine was taken. The patient's olanzapine dose was tapered and later shifted to other atypical antipsychotics (risperidone), the scaly patches resolved over the next few 6–8 weeks, and hence a clinical diagnosis of drug-induced psoriasis was confirmed. The patient's relative was psycho-educated and asked to continue anti-psychotics regularly. On follow-up after weeks, the patient remained to be symptomatically better, tablet risperidone was continued, and the rash had completely subsided."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Psoriasis"
+    ],
+    "icd10": [
+      "L40"
+    ],
+    "stated": "psoriasis",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

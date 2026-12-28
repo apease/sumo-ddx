@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-18",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 18",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 4-year-old female patient.",
+    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: burning. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? breast(L). Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a cough that produces colored or more abundant sputum than usual? Do you have a fever (either felt or measured with a thermometer)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Have you noticed a wheezing sound when you exhale?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Bronchitis"
+    ],
+    "icd10": [
+      "J40"
+    ],
+    "stated": "Bronchitis",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pneumonia', 0.15147929312766123], ['Bronchospasm / acute asthma exacerbation', 0.14869560069048168], ['Bronchitis', 0.1459892005719499], ['Tuberculosis', 0.10380721936831652], ['Atrial fibrillation', 0.07399236109648834], ['Myocarditis', 0.07199293038439587], ['Guillain-Barr\u00e9 syndrome', 0.05455112476887807], ['Acute dystonic reactions', 0.05455112476887807], ['Myasthenia gravis', 0.054551124768"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC8767221",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8767221/",
+    "title": "Cell-based Therapy Approach for Drug-resistant Epilepsy.",
+    "authors": [
+      "Mahajan PV",
+      "Subramanian S",
+      "Parab SC",
+      "Mahajan S"
+    ],
+    "journal": "Journal of epilepsy research",
+    "year": 2021,
+    "doi": "10.14581/jer.21021",
+    "pmid": "35087723",
+    "pmcid": "PMC8767221"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-3.0",
+    "url": "https://creativecommons.org/licenses/by-nc/3.0/",
+    "attribution": "Mahajan PV, Subramanian S, Parab SC et al. Cell-based Therapy Approach for Drug-resistant Epilepsy. Journal of epilepsy research. 2021. doi:10.14581/jer.21021. Licensed under CC-BY-NC-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 15-year-old male patient was brought to our hospital with complaints of intermittent seizures. He is a known case of cerebellar ataxia (diagnosed at 6 years of age) and experienced his first episode of convulsions at the age of 8 years. Subsequently, he was advised anti-epileptic medications as the intensity and frequency of seizures increased. At diagnosis, the patient was prescribed levetiracetam 500 mg; however, the seizures were controlled for a brief period and subsequently started increasing in frequency. A combination of sodium valproate and valproic acid was added after a year to control the frequency."
+  ],
+  "reveal": [
+    "At the age of 13 years, his electroencephalogram revealed worsening of seizure activity and he was considered a case of progressive myoclonic epilepsy. The patient was then prescribed phenytoin 100 mg along with the previous medications. Subsequently, he was also diagnosed to have complex partial seizures; however, the treatment approach was not modified. The seizures persisted despite continuation of the medications for over 6–7 years. Occasionally, the patient would experience multiple seizures over 3–4 consecutive days. However, the family was informed that the patient was not responding to medications and was advised to continue the existing drugs. Thus, the family began to look for advanced treatments and heard about regenerative medicine.",
+    "At our center, a regenerative medicine approach along with allied therapies is considered for the management of various conditions. The rationale behind a regenerative medicine approach is that the inherent healing potential of the body is capitalized based on the various properties of cells and growth factors, namely self-renewal, multidifferentiation and immunomodulatory potential, and other paracrine effects. The possible outcomes following a regenerative medicine approach for DRE was explained to the family, followed by thorough investigations, and informed consent was obtained from the father for autologous cell- and growth factor-based therapy and publication of this report. Table 1 shows pre-treatment EEG findings of the patient. Two sessions of cell-based therapy were performed over a period of one month. 100 mL bone marrow was aspirated from the left posterior superior iliac crest, 50 mL adipose tissue from the left gluteal region (using a lipoaspirate cannula), and 20 mL peripheral blood was aspirated from the right cubital vein following a standard protocol adopted at our institution.",
+    "The summary of the standard protocol followed at our center for isolation of mesenchymal stem cells (MSCs) and platelet-rich plasma (PRP) from the bone marrow, adipose tissue, and peripheral blood samples is as follows. The sample obtained from the bone marrow is subjected to sedimentation followed by Ficoll density-gradient centrifugation. After a series of supernatant aspiration and saline washing to eliminate the co-existent/undesirable cells, the final pellet is obtained containing the isolated MSCs. Likewise, the adipose tissue sample is centrifuged and the fatty layer is discarded. Similar to the bone marrow procedure, saline washing and centrifugation is performed to obtain the final pellet containing the isolated MSCs. The peripheral blood sample is centrifuged at 800 rpm for 10 minutes, followed by aspiration of the superficial layer and repeat centrifugation and isolation of the platelet concentrate.",
+    "Characterization of the confluent/isolated MSCs is done by flow cytometry of representative bone marrow and adipose tissue samples at regular intervals at our center. The samples obtained from the representative bone marrow and adipose tissue were positive for cluster of differentiation (CD)90, CD73, and CD105 (all ≥95%), which are markers of MSCs. Likewise, the various growth factors in PRP are also characterized periodically on representative samples. Following isolation of the desired population of cells from each source, transplantation was done via intrathecal and intravenous (for PRP) routes under general anesthesia. A therapeutically effective dose was calculated based on the severity of the condition and body mass index of the patient. 500–2,000×106 bone marrow-derived MSCs, 400–1,000×106 adipose-derived MSCs, and 1.5×106 platelet concentrate were transplanted. The patient was prescribed prophylactic antibiotics and pain medication for 3 days. The second procedure was performed 2 weeks after the first, following the same protocol as described above; however, bone marrow was not harvested for this session and adipose tissue was harvested from the contralateral side. The patient was advised passive physiotherapy exercises for the first 3 days after each session followed by gradual introduction of active physiotherapy and neurorehabilitative stimulation procedures under a trained physiotherapist. A total of 10 sessions of hyperbaric oxygen therapy was also advised, split as 5 days following each session of cell-based therapy.",
+    "No post-treatment early or delayed adverse events were noted. Pain at the aspiration and transplantation sites reduced by the third post-operative day. Initial improvement in the intensity of seizures was noted 2–3 months after the two sessions. Gradually, the frequency of seizures decreased and the dosage of anti-epileptic medication was reduced. Both levetiracetam and the combination of sodium valproate and valproic acid were reduced to a once daily dose, and phenytoin was discontinued. EEG taken one year after the therapy revealed improvement in seizure activity, the description of which is presented in Table 2. Presently, the patient infrequently experiences convulsions (1–3 per month of short duration), as opposed to 7–8 episodes before treatment."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Epilepsy"
+    ],
+    "icd10": [
+      "G40"
+    ],
+    "stated": "epilepsy",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

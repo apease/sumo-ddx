@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-604",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 604",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 76-year-old female patient.",
+    "Have you had 2 or more asthma attacks in the past year? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have any family members who have asthma? Have you been hospitalized for an asthma attack in the past year? Have you had a cold in the last 2 weeks? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Are you more likely to develop common allergies than the general population?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Asthma"
+    ],
+    "icd10": [
+      "J45"
+    ],
+    "stated": "Bronchospasm / acute asthma exacerbation",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Bronchitis', 0.12384021145226938], ['Pulmonary embolism', 0.08952057385281495], ['Acute pulmonary edema', 0.08385429122858892], ['Guillain-Barr\u00e9 syndrome', 0.07664770665937667], ['Bronchospasm / acute asthma exacerbation', 0.07438098360656421], ['Atrial fibrillation', 0.07321242023006863], ['Myocarditis', 0.07230235608602933], ['Bronchiectasis', 0.05784447457726954], ['Acute dystonic reactions'"
+  ]
+}

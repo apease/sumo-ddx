@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6639573",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6639573/",
+    "title": "Melanocytic Nevus of the Colon.",
+    "authors": [
+      "Uesugi N",
+      "Tateno H",
+      "Yokoyama H",
+      "Abe S",
+      "Sugimoto R",
+      "Sugai T"
+    ],
+    "journal": "Case reports in gastroenterology",
+    "year": 2019,
+    "doi": "10.1159/000501196",
+    "pmid": "31341458",
+    "pmcid": "PMC6639573"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Uesugi N, Tateno H, Yokoyama H et al. Melanocytic Nevus of the Colon. Case reports in gastroenterology. 2019. doi:10.1159/000501196. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 54-year-old woman with an unremarkable medical history visited our hospital for screening colonoscopy, which showed a pigmented flat area occupying a quarter of the colonic wall in the ascending colon (Fig. 1a, b). Biopsy of the pigmented lesion was performed. No other abnormalities were found extending into the upper alimentary tract to the duodenum by endoscopy.",
+    "Histopathological examination of the biopsy specimen revealed focal proliferation of pigmented cells in small nests in the lamina propria of the colonic mucosa. These pigmented cells showed scant nuclear atypia, and no mitotic figures were observed (Fig. 1c, d). Immunohistochemistry was performed using an auto-immunostaining system (Dako EnVision System, Denmark) for S-100 protein (polyclonal, Dako, Denmark), Melan-A (M2-7C10+M2-9E3, DBS, CA, USA), and Ki-67 (MIB-1, Dako, Denmark). Immunohistochemical staining revealed that many of the pigmented cells were positive for S-100 and Melan-A expression (Fig. 1e). The Ki-67 labeling index was very low, and hematoxylin-eosin staining confirmed that the cells were melanocytes (Fig. 1f)."
+  ],
+  "reveal": [
+    "Therefore, the final diagnosis was melanocytic nevus of the colon, with no malignant cells."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MelanocyticNevus"
+    ],
+    "icd10": [
+      "D22"
+    ],
+    "stated": "melanocytic nevus",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-354",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 354",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 54-year-old male patient.",
+    "Do you have severe Chronic Obstructive Pulmonary Disease (COPD)? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you smoke cigarettes? Do you have a chronic obstructive pulmonary disease (COPD)? Do you work in construction? Do you work in the mining sector? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Have you noticed a wheezing sound when you exhale?"
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "ChronicObstructivePulmonaryDisease"
+    ],
+    "icd10": [
+      "J441"
+    ],
+    "stated": "Acute COPD exacerbation / infection",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Acute COPD exacerbation / infection', 0.10255289743765629], ['Bronchitis', 0.09253000294252357], ['Pulmonary neoplasm', 0.08619677344440968], ['Pneumonia', 0.06809403450033454], ['Tuberculosis', 0.062417242596313094], ['Acute pulmonary edema', 0.06083587873412698], ['Anaphylaxis', 0.06083587873412698], ['Guillain-Barr\u00e9 syndrome', 0.05560753682679768], ['Atrial fibrillation', 0.05311525330059545"
+  ]
+}

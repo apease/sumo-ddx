@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC9498934",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9498934/",
+    "title": "Secondary Hypertension Due to Underlying Takayasu Arteritis.",
+    "authors": [
+      "Raja A",
+      "Afridi SM",
+      "Wang W",
+      "Kumar R",
+      "Sumbul-Yuksel B",
+      "Kumar A"
+    ],
+    "journal": "Cureus",
+    "year": 2022,
+    "doi": "10.7759/cureus.28263",
+    "pmid": "36158424",
+    "pmcid": "PMC9498934"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Raja A, Afridi SM, Wang W et al. Secondary Hypertension Due to Underlying Takayasu Arteritis. Cureus. 2022. doi:10.7759/cureus.28263. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A young female patient in her early 20s of Hispanic descent with a past medical history of migraine presented with new-onset chest pain. The patient’s chest pain was central, sharp, and non-radiating with no aggravating or relieving factors. She denied any history of smoking, alcohol, or drug use. She was recently admitted with similar complaints and was discharged home on amlodipine after a workup for acute coronary syndrome was normal. On further questioning, she did endorse around 20 pounds of unintentional weight loss in the past year. She denied claudication or any neurological symptoms. On physical examination, she was found to have elevated blood pressure around 200s/100s, equal in both arms, and sinus tachycardia up to 110, and she did not show typical signs of diminished pulses or carotid or aortic bruit.",
+    "The initial laboratory work revealed mild leukocytosis with a WBC count of 11.47 × 103/uL and microcytic anemia with hemoglobin of 11.1 g/dL. Her C-reactive protein (CRP) was elevated at 51.1 mg/L, and her erythrocyte sedimentation rate (ESR) was >130 mm/hour. Electrocardiogram revealed sinus tachycardia. Her troponin level was normal. Her serum-free metanephrines and normetanephrines were normal. TSH and serum total calcium were within normal limits. She initially underwent renal ultrasound, which showed normal-sized kidneys and no signs of urinary tract obstruction. Due to high clinical suspicion of renal artery stenosis (RAS), computed tomography angiography (CTA) of the abdomen was done to rule out fibromuscular dysplasia, which showed abnormal findings consistent with thickening of lower thoracic and abdominal aorta extending into both renal arteries causing stenosis (Figure 1 and Figure 2). Magnetic resonance angiography (MRA) of the head, neck, chest, abdomen, and pelvis was ordered later, which showed periaortitis of the lower thoracic and abdominal aorta extending into both renal arteries (Figure 3 and Figure 4)."
+  ],
+  "reveal": [
+    "Given her young age and uncontrolled hypertension, the patient underwent an initial workup to rule out the causes of secondary hypertension. The differentials included pheochromocytoma, Cushing’s disease, secondary hyperaldosteronism, and fibromuscular dysplasia. She did not have any features or laboratory findings concerning for Cushing’s disease, and her workup for pheochromocytoma was negative. She underwent further imaging, which did show renal artery stenosis, but the cause identified was inflammatory, not fibromuscular dysplasia. Given her young age, history of weight loss, radiographic findings, and elevated inflammatory markers, the diagnosis of Takayasu arteritis was made.",
+    "The patient was transferred to the intensive care unit for close monitoring and was started on high-dose intravenous glucocorticoids. Her blood pressure was initially managed with nicardipine infusion and was later transitioned to an oral regimen of carvedilol, lisinopril, and hydrochlorothiazide. Rheumatology and vascular surgery services were consulted, and endovascular treatment was withheld due to the increased risk of complications given significant inflammation around the aorta. After the improvement in her symptoms and blood pressure, intravenous methylprednisolone was changed to oral prednisone taper.",
+    "The patient’s symptoms significantly improved after she was started on glucocorticoids. She was later discharged on oral prednisone and methotrexate. She was advised to follow up with rheumatology as an outpatient."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "SecondaryHypertension"
+    ],
+    "icd10": [
+      "I15"
+    ],
+    "stated": "secondary hypertension",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC10336269",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10336269/",
+    "title": "Primary Pancreatic Mature T-Cell Lymphoma as a Cause of Obstructive Jaundice: A Case Report and Review of the Literature.",
+    "authors": [
+      "Garza-Morales R",
+      "Ganguly A",
+      "Hernandez D",
+      "Cantazaro B"
+    ],
+    "journal": "Cureus",
+    "year": 2023,
+    "doi": "10.7759/cureus.40272",
+    "pmid": "37448428",
+    "pmcid": "PMC10336269"
+  },
+  "license": {
+    "spdx": "CC-BY-3.0",
+    "url": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "Garza-Morales R, Ganguly A, Hernandez D et al. Primary Pancreatic Mature T-Cell Lymphoma as a Cause of Obstructive Jaundice: A Case Report and Review of the Literature. Cureus. 2023. doi:10.7759/cureus.40272. Licensed under CC-BY-3.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 78-year-old Hispanic man with a past medical history of hypertension, type 2 diabetes mellitus, and hypothyroidism presented with complaints of three weeks of pain localized to the epigastrium and right upper quadrant, fatigue, jaundice, anorexia, and pruritus. He also endorsed a 20-pound weight loss during the same time period. The laboratory tests on admission revealed total bilirubin of 32.8 mg/dL, alkaline phosphatase (ALP) of 525 IU/L, aspartate aminotransferase (AST) of 124 IU/L, alanine aminotransferase (ALT) of 105 IU/L, as well as lipase of 118 IU/L, carcinoembryonic antigen of (CEA) 3.5 ng/ml, and low CA 19-9 (0.8 IU/ml). Abdominal CT revealed a large mass located in the head of the pancreas measuring 8.5 x 7.8 cm and resulting in extrahepatic/intrahepatic biliary tree dilatation and obstruction, with periaortic and peripancreatic lymphadenopathy (Figure 1).",
+    "The patient underwent endoscopic ultrasound with fine needle aspiration (EUS-FNA) of the mass and endoscopic retrograde cholangiopancreatography (ERCP) with the placement of a 10 F x 7 cm straight plastic stent. Endoscopic ultrasound revealed several periaortic lymph nodes, which were not amenable to sampling, the largest measuring 16 x 15 mm, multiple small peripancreatic hypoechoic and round lymph nodes measuring 6 mm in diameter, and a dilated common bile duct measuring up to 13.5 mm in diameter, which was proximally obstructed by a 68.5 x 42 mm hypoechoic, lobulated mass, which was then sampled via FNA. Due to persistent cholestasis, the plastic stent was replaced with a fully-covered 10 x 80 mm metallic self-expandable biliary stent. Following the stent exchange, the patient continued to have persistent cholestasis, and MRCP was performed to evaluate the location of the stent, which revealed the stent to be in the correction position and significant improvement in biliary dilation. Total bilirubin levels began to downtrend and the patient showed symptomatic improvement. Laboratory parameters on admission and at the time of discharge are shown in Table 1.",
+    "Microscopic evaluation of the pancreatic mass showed diffuse sheet-like aggregates of lymphoid cells with coarse nuclear chromatin, moderate pleomorphism, and brisk mitotic activity, which were positive for CD3, CD5, MUM1, and BCL2 and negative for B-cell markers CD20 and PAX5. The cells were also negative for EMA, TdT, CD10, CD30, CD34, chromogranin A, synaptophysin, ALK, BCL6, and cyclin D1. Furthermore, these cells showed a very high Ki-67 proliferation index of >99%."
+  ],
+  "reveal": [
+    "In summary, these findings were most consistent with mature T-cell lymphoma not otherwise specified (NOS) (Figure 2). The patient was discharged home with the plan to start chemotherapy with rituximab, doxorubicin, cyclophosphamide, vincristine, and prednisolone (R-CHOP). The result of the treatment was unknown as there was no record of the patient's follow-up appointment."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MatureTCellLymphoma"
+    ],
+    "icd10": [
+      "C84"
+    ],
+    "stated": "mature t-cell lymphoma",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

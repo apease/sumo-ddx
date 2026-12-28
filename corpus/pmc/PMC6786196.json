@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6786196",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6786196/",
+    "title": "Reversible blindness in a patient with closantel toxicity.",
+    "authors": [
+      "Kumar K",
+      "Mishra C",
+      "Anjanamurthy R",
+      "Kannan NB",
+      "Ramasamy K"
+    ],
+    "journal": "Indian journal of ophthalmology",
+    "year": 2019,
+    "doi": "10.4103/ijo.IJO_2070_18",
+    "pmid": "31546560",
+    "pmcid": "PMC6786196"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "attribution": "Kumar K, Mishra C, Anjanamurthy R et al. Reversible blindness in a patient with closantel toxicity. Indian journal of ophthalmology. 2019. doi:10.4103/ijo.IJO_2070_18. Licensed under CC-BY-NC-SA-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 25-year-old farmer presented with sudden painless defective vision in BE for 3 days. He did not give any other systemic illness and his systemic examination including central nervous system and per-abdominal examination was normal. He had ingested closantel oral solution (Clositel, manufactured by Ratnamani Healthcare PVT., Ltd., Gujarat, India, meant for treatment of parasitic infestation of cattle and sheep), mistaking it for cough syrup. The ingested dose of closantel was 2250 mg (15 ml, each ml containing 150 mg)."
+  ],
+  "reveal": [
+    "His visual acuity (VA) was counting fingers at 5 m in BE. There was no relative afferent pupillary defect, ocular movements were full, and rest anterior segments were normal. Visual fields were not recordable in BE. Intraocular pressure of both the eyes was 16 mm Hg. Fundus examination showed mild temporal optic disc pallor [Fig. 1a and b] and FFA showed stippled hyperfluorescence [Fig. 1c and d] in BE. Fundus autofluorescence of BE showed normal macula in both the eyes [Fig. 1e and f]. OCT of macula of BE revealed gross disruption of outer retinal layers, namely external limiting membrane, myoid zone, ellipsoid zone, outer segment of photoreceptors, interdigitation zone, and retinal pigment epithelium [Fig. 2a and b]. Electrophysiological tests were done according to standard protocols recommended by the International Society for Clinical Electrophysiology of Vision. ERG of BE showed severe decrease in both rod and cone responses [Fig. 3 Panel a]. Flash VEP was not recordable. Pattern VEP showed decreased amplitude in BE and delayed P100 latency in the right eye (RE), suggestive of optic nerve dysfunction in RE [Fig. 4 Panel a]. The patient was treated with intravenous injection of methyl prednisolone 1 g (once) daily for 3 days followed by oral prednisolone 40 mg (once daily and tapered. At one month follow-up, his VA improved to 6/9 in BE. OCT revealed preservation of central outer retinal layers with parafoveal loss of IS-OS junction [Fig. 2c and d]. Visual fields of BE were normal. ERG showed improved responses of mixed rod cone, cone responses, oscillatory potentials, and increased amplitude and decreased latency in 30-Hz flicker waves, suggestive of improved rod and cone responses in BE [Fig. 3 Panel c]. Flash VEP showed improved responses, and there was no change in pattern VEP [Fig. 4 Panel c]. Normal ERG [Fig. 3 Panel b] and Normal VEP [Fig. 4 Panel b] are given for reference."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Blind"
+    ],
+    "icd10": [
+      "H54"
+    ],
+    "stated": "visual acuity",
+    "mesh_major": [
+      "Blindness",
+      "Retina",
+      "Salicylanilides",
+      "Visual Acuity"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

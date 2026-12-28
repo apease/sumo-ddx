@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:ddxplus-test-248",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374",
+    "title": "DDXPlus test patient 248",
+    "authors": [
+      "Fansi Tchango A",
+      "Goel R",
+      "Wen Z",
+      "Martel J",
+      "Ghosn J"
+    ],
+    "year": 2022
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 46-year-old male patient.",
+    "Do you have chronic pancreatitis? Have you had diarrhea or an increase in stool frequency? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Do you feel pain somewhere? flank(L). Do you feel pain somewhere? hypochondrium(L). Do you feel pain somewhere? belly. Do you feel pain somewhere? epigastric. Does the pain radiate to another location? nowhere. Do you have diabetes? Are you significantly overweight compared to people of the same height as you? Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? yellow. Do your lesions peel off? N. Where is the affected region located? epigastric. Is the lesion (or are the lesions) larger than 1cm? Y. Do you have pale stools and dark urine? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PancreaticCancer"
+    ],
+    "icd10": [
+      "C25"
+    ],
+    "stated": "Pancreatic neoplasm",
+    "basis": "ddxplus",
+    "reviewed": false
+  },
+  "notes": [
+    "DDXPlus differential: [['Pancreatic neoplasm', 0.294956663539591], ['Unstable angina', 0.19328175041235732], ['Anaphylaxis', 0.18912794070161792], ['Bronchitis', 0.16303049794794017], ['Stable angina', 0.15192179970869352], ['Possible NSTEMI / STEMI', 0.007681347689800115]]"
+  ]
+}

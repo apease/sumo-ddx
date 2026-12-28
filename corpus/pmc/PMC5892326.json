@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC5892326",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5892326/",
+    "title": "A Rare Form of Corneal Opacity Associated with Spondyloepiphyseal Dysplasia Congenita.",
+    "authors": [
+      "Ishida Y",
+      "Koh S",
+      "Kaito T",
+      "Nishida K"
+    ],
+    "journal": "Case reports in ophthalmology",
+    "year": 2018,
+    "doi": "10.1159/000486847",
+    "pmid": "29643796",
+    "pmcid": "PMC5892326"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Ishida Y, Koh S, Kaito T et al. A Rare Form of Corneal Opacity Associated with Spondyloepiphyseal Dysplasia Congenita. Case reports in ophthalmology. 2018. doi:10.1159/000486847. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 13-year-old Japanese girl diagnosed with SEDC was referred to the Ophthalmology Department, Osaka University Hospital, for decreased vision. Her general appearance was notable in that she exhibited a relatively short trunk and limbs (Fig. 1). Her best-corrected visual acuity was 20/100 in the right eye and 20/60 in the left eye."
+  ],
+  "reveal": [
+    "Slit-lamp examination revealed a diffuse corneal opacity in the central cornea of both eyes, localised in the depth of the posterior corneal stroma (Fig. 2a). No peripheral corneal involvement was observed in either eye. Corneal topographic measurements showed vertical bowtie pattern with mild inferior-superior dioptric asymmetry for both eyes (Fig. 3). There were no other abnormal findings in the anterior or posterior segment. Fourier-domain OCT (RTVue-100; Optovue, Inc., Fremont, CA, USA) revealed that the opacity was localised in the central cornea and deep stroma (Fig. 2b). Thickness mapping of the total cornea and corneal epithelium demonstrated a central corneal thickness of 448 and 449 µm and a corneal epithelial thickness of 51 and 52 μm for the right and left eyes, respectively. While the total cornea appeared to be thinner, the corneal epithelium appeared normal, suggesting decreased thickness of the corneal stroma.",
+    "Corneal findings associated with SEDC have been reported in 2 other cases (a 67-year-old man and 58-year-old woman) . In the previous cases, both diffuse and nodular patterns of corneal opacity were observed across the periphery, while the opacity was centrally localised in the present case. This difference may be partially attributed to the large difference in patient age, although longer follow-up of this patient is necessary for further clarification. OCT clearly differentiated the corneal epithelium and stroma and quantitatively demonstrated decreased thickness of the corneal stroma in our patient. Although both studies utilised ultrasound pachymetry, Wells et al. reported a case of SEDC in a patient with normal corneal thickness, while Hirata et al. reported the case of a Japanese patient with SEDC who exhibited decreased central corneal thicknesses (473 and 478 µm). The total corneal thickness values in our young Japanese patient were relatively closer to those reported by Hirata et al. .",
+    "The corneal stroma reportedly contains types I, III, V, and VI collagen. However, to our knowledge, no reports have described the existence of type II collagen in the human corneal stroma. Previous studies regarding the morphogenesis of the chick corneal stroma have revealed that type II collagen is contained in the primary corneal stroma . We may speculate that abnormal clinical findings in the corneal stroma of patients with SEDC might be associated with alterations in type II collagen that occur during the developmental stages of the primary corneal stroma, although there is no evidence to support this. Future studies should aim to clarify the pathology of SEDC and potential involvement of type II collagen in the human corneal stroma."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "CornealOpacity"
+    ],
+    "icd10": [
+      "H17"
+    ],
+    "stated": "corneal opacity",
+    "mesh_major": [],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}

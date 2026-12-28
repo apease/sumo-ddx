@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "pmc:PMC6301448",
+  "source": {
+    "kind": "pmc",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6301448/",
+    "title": "Influenza-induced rhabdomyolysis.",
+    "authors": [
+      "Runnstrom M",
+      "Ebied AM",
+      "Khoury AP",
+      "Reddy R"
+    ],
+    "journal": "BMJ case reports",
+    "year": 2018,
+    "doi": "10.1136/bcr-2018-226610",
+    "pmid": "30567189",
+    "pmcid": "PMC6301448"
+  },
+  "license": {
+    "spdx": "CC-BY-NC-4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "attribution": "Runnstrom M, Ebied AM, Khoury AP et al. Influenza-induced rhabdomyolysis. BMJ case reports. 2018. doi:10.1136/bcr-2018-226610. Licensed under CC-BY-NC-4.0. Text extracted from the case section; citations and figures removed."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A man aged 29 years with a past medical history of cerebral palsy, seizures and chronic constipation that presented in late winter with 3 days of fevers, nausea, vomiting and anorexia. On physical examination, he had a temperature of 38.8°C, heart rate of 167 beats per minute, blood pressure of 75/62 mm Hg, respiratory rate of 30 breaths per minute and an oxygen saturation of 90% on 3 L/min of supplemental oxygen. The remainder of his exam was significant for bibasilar crackles. Labs were significant for lactic acid of 8.6 mmol/L (normal range 0.3–1.5 mmol/L), creatinine of 8.48 mg/dL (normal range 0.38–1.02 mg/dL) and total CK of 3043 U/L (normal range 0–200 U/L). Urinalysis revealed haemoglobinuria but only 3 red blood cells per high power field (normal range 0–5). Myoglobin in the urine was not assessed. CT of the chest showed patchy airspace opacities in bilateral upper lung fields."
+  ],
+  "reveal": [
+    "He was given intravenous fluids (IVF) and started on ceftriaxone, azithromycin and oseltamivir for suspected influenza and superimposed bacterial pneumonia. The patient defervesced the following day. PCR of a nasopharyngeal specimen was negative for viral pathogens, including influenza. Oseltamivir was stopped. Blood cultures were negative. Creatinine decreased to <1.5 mg/dL and lactic acid normalised. However, CK increased to 16 000 U/L over the next 2 days despite aggressive hydration (figure 1) while serum creatinine normalised.",
+    "On hospital day 4, the patient had recurrence of fever to 38.8°C and was tachycardic with intractable vomiting. Antibiotics were broadened to piperacillin-tazobactam and vancomycin. Nasopharyngeal swab for viral pathogens was repeated and was positive for influenza A, subtype H3. Oseltamivir 150 mg twice daily was initiated. Aspartate aminotransferase (AST) increased from 39 IU/L (normal range 0–37 IU/L) on admission to 119 IU/L. Alanine aminotransferase (ALT) decreased from 57 IU/L (normal range 0–50 IU/L) on admission to 43 IU/L. CK increased further to 23 867 U/L. Therefore, maintenance IVF was increased from 100 mL/hour to 250 mL/hour. CK peaked at 34 176 U/L the following day. Over the next few days, the patient finally defervesced and CK gradually decreased to 10 000 U/L. Blood cultures remained negative and all antibiotics were discontinued. Other causes for rhabdomyolysis were investigated and excluded. This patient was not on any medications that would precipitate rhabdomyolysis prior to admission. He had no seizures, trauma, prolonged immobility or heat exposure. There was no evidence of connective tissue disease. With supportive care and antiviral therapy, his CK levels declined further. The patient was discharged on hospital day 11. He completed a 10-day course of oseltamivir."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Influenza"
+    ],
+    "icd10": [
+      "J10",
+      "J11"
+    ],
+    "stated": "influenza",
+    "mesh_major": [
+      "Influenza, Human",
+      "Rhabdomyolysis"
+    ],
+    "basis": "title+mesh",
+    "reviewed": false
+  },
+  "findings": [],
+  "notes": []
+}
