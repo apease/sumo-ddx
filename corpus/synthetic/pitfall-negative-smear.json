@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:pitfall-negative-smear",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://github.com/ontologyportal/sumo-ddx",
+    "title": "Reasoning pitfall: anchoring on the first hypothesis",
+    "authors": [
+      "sumo-ddx"
+    ],
+    "year": 2026
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Written for sumo-ddx as a synthetic reasoning-pitfall case. Licensed under CC-BY-4.0. Not a real patient."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 27-year-old man developed a high fever five days after returning from two weeks in Southeast Asia. A blood smear for malaria parasites was negative, and a second smear the next day was also negative, but he was kept on the malaria pathway.",
+    "He had a severe headache, pain behind the eyes and aching in his joints and muscles. On the fourth day he had nosebleeds and abdominal pain, and his liver was enlarged on examination."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "DengueFever"
+    ],
+    "icd10": [
+      "A90"
+    ],
+    "stated": "dengue fever",
+    "basis": "synthetic",
+    "reviewed": true
+  },
+  "notes": [
+    "Pitfall: anchoring on the first hypothesis.",
+    "Travel and fever anchor on malaria, and two negative smears do not dislodge it. Joint and muscle pain, nosebleeds and an enlarged liver point to another mosquito-borne infection."
+  ]
+}

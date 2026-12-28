@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:pitfall-treated-as-depression",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://github.com/ontologyportal/sumo-ddx",
+    "title": "Reasoning pitfall: psychiatric labelling",
+    "authors": [
+      "sumo-ddx"
+    ],
+    "year": 2026
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Written for sumo-ddx as a synthetic reasoning-pitfall case. Licensed under CC-BY-4.0. Not a real patient."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 52-year-old woman had been treated for depression for a year with little improvement. At her review she said she felt worse.",
+    "She described constant fatigue, weight gain despite eating less, constipation, and hair falling out. Her voice had become hoarse. Her pulse was slow. She said she was irritable and slept badly."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Hypothyroidism"
+    ],
+    "icd10": [
+      "E03"
+    ],
+    "stated": "hypothyroidism",
+    "basis": "synthetic",
+    "reviewed": true
+  },
+  "notes": [
+    "Pitfall: psychiatric labelling.",
+    "Fatigue and low mood under a depression label are not re-examined. Weight gain, constipation, hair loss, a hoarse voice and a slow pulse are physical findings the label does not explain."
+  ]
+}

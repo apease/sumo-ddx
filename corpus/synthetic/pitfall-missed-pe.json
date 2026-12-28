@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:pitfall-missed-pe",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://github.com/ontologyportal/sumo-ddx",
+    "title": "Reasoning pitfall: anchoring on a psychiatric explanation",
+    "authors": [
+      "sumo-ddx"
+    ],
+    "year": 2026
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Written for sumo-ddx as a synthetic reasoning-pitfall case. Licensed under CC-BY-4.0. Not a real patient."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 34-year-old woman came to the emergency department with sudden shortness of breath and a racing heart that began that morning. She had been seen two years earlier for a panic attack, and the triage note recorded the same impression.",
+    "She had returned the day before from a fourteen-hour flight. She described sharp chest pain that was worse when she breathed in, and she had fainted briefly at home. Her left calf was swollen and tender. She had a dry cough and had coughed up a small streak of blood. She had no fever."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "PulmonaryEmbolism"
+    ],
+    "icd10": [
+      "I26"
+    ],
+    "stated": "pulmonary embolism",
+    "basis": "synthetic",
+    "reviewed": true
+  },
+  "notes": [
+    "Pitfall: anchoring on a psychiatric explanation.",
+    "A previous panic attack frames breathlessness and palpitations as anxiety. The long flight, the swollen calf, the pleuritic pain, the faint and the blood-streaked cough are the findings that do not fit it."
+  ]
+}

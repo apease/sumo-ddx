@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:pitfall-blamed-on-dementia",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://github.com/ontologyportal/sumo-ddx",
+    "title": "Reasoning pitfall: framing by an existing diagnosis",
+    "authors": [
+      "sumo-ddx"
+    ],
+    "year": 2026
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Written for sumo-ddx as a synthetic reasoning-pitfall case. Licensed under CC-BY-4.0. Not a real patient."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "An 84-year-old woman with a diagnosis of dementia was brought from her care home because she had become more confused over two days. Staff attributed the change to progression of her dementia.",
+    "On examination she had a fever and vomited twice. She winced when the right side of her back was pressed. Staff reported that she had been passing urine frequently, with pain, and had lost her appetite."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Pyelonephritis"
+    ],
+    "icd10": [
+      "N10"
+    ],
+    "stated": "pyelonephritis",
+    "basis": "synthetic",
+    "reviewed": true
+  },
+  "notes": [
+    "Pitfall: framing by an existing diagnosis.",
+    "An existing dementia frames new confusion as its progression. Fever, vomiting, flank tenderness and painful frequent urination are an acute illness that the frame hides."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:pitfall-after-the-flood",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://github.com/ontologyportal/sumo-ddx",
+    "title": "Reasoning pitfall: diagnostic momentum",
+    "authors": [
+      "sumo-ddx"
+    ],
+    "year": 2026
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Written for sumo-ddx as a synthetic reasoning-pitfall case. Licensed under CC-BY-4.0. Not a real patient."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 45-year-old farmer was seen at a clinic with fever, headache and muscle aches and was told he had a viral illness. The clinic note was carried forward when he returned three days later.",
+    "Two weeks earlier he had cleared flood water from his barn without boots. On his return he was jaundiced, had abdominal pain and diarrhea, and had coughed up blood. His joints ached."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Leptospirosis"
+    ],
+    "icd10": [
+      "A27"
+    ],
+    "stated": "leptospirosis",
+    "basis": "synthetic",
+    "reviewed": true
+  },
+  "notes": [
+    "Pitfall: diagnostic momentum.",
+    "A first label of viral illness carries forward. The flood-water exposure, jaundice and hemoptysis on the return visit are new findings that should have reopened the question."
+  ]
+}

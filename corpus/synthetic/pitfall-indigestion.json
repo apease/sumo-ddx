@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:pitfall-indigestion",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://github.com/ontologyportal/sumo-ddx",
+    "title": "Reasoning pitfall: premature closure",
+    "authors": [
+      "sumo-ddx"
+    ],
+    "year": 2026
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Written for sumo-ddx as a synthetic reasoning-pitfall case. Licensed under CC-BY-4.0. Not a real patient."
+  },
+  "retrieved": "2026-12-27",
+  "presentation": [
+    "A 61-year-old woman with diabetes called her doctor about an upset stomach that had started after dinner. She was advised to take an antacid for indigestion.",
+    "Three hours later she was nauseous, had vomited once and was sweating heavily. She felt dizzy and unusually tired, and described a pressure in the upper abdomen spreading into the chest. She was not short of breath at rest."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "MyocardialInfarction"
+    ],
+    "icd10": [
+      "I21"
+    ],
+    "stated": "myocardial infarction",
+    "basis": "synthetic",
+    "reviewed": true
+  },
+  "notes": [
+    "Pitfall: premature closure.",
+    "Epigastric discomfort after a meal is closed as indigestion. Sweating, dizziness, fatigue and chest pressure, in a diabetic woman whose presentation of cardiac ischemia is often atypical, keep a cardiac cause open."
+  ]
+}
