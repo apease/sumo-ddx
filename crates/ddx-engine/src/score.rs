@@ -302,6 +302,8 @@ mod tests {
                 .collect(),
             rows,
             labels: BTreeMap::new(),
+            drug_facts: vec![],
+            drug_classes: BTreeMap::new(),
         }
     }
 

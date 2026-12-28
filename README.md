@@ -21,6 +21,7 @@ corpus), 1 (the findings matrix) and 2 (ranking and evaluation) are done.
 | `crates/ddx-eval` | Ranks every corpus case against the matrix and reports top-k accuracy |
 | `schema/case.schema.json` | The case file format, for tools outside Rust |
 | `tools/collect_pmc.py` | Collects open-access case reports from PubMed Central |
+| `tools/ddxplus.py` | Writes DDXPlus test patients as case files under `corpus/ddxplus/`; `tools/ddxplus-sumo.tsv` is its reviewed table of DDXPlus to SUMO conditions |
 | `tools/import_hpo.py` | Writes SUMO's `HPOFindings.kif` from HPO's Orphanet annotations, mapped through MONDO; `tools/hpo-sumo.tsv` is its reviewed table of HPO to SUMO terms |
 | `corpus/` | Published cases, one JSON file each; see `corpus/README.md` |
 

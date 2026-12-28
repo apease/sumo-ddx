@@ -13,3 +13,10 @@ HP:0001892	Hemorrhage	abnormal bleeding
 HP:0002017	Nausea	nausea and vomiting; Vomiting is annotated on its own where it matters
 HP:0002039	LossOfAppetite	HPO anorexia is loss of appetite
 HP:0001254	Fatigue	HPO lethargy is a state of fatigue, lacking energy
+HP:0000568	-	a small eye is not an absent one (Anophthalmia)
+HP:0000722	-	compulsive behaviour is not ObsessiveCompulsiveDisorder
+HP:0003118	-	raised cortisol is a lab finding; CushingSyndrome is the clinical syndrome
+HP:0002232	-	patchy hair loss is wider than AlopeciaAreata
+HP:0011986	-	ectopic ossification is wider than MyositisOssificans
+HP:0033050	-	a sore throat is not Pharyngitis
+HP:0003765	-	psoriasiform dermatitis is not Psoriasis

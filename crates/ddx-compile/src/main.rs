@@ -225,7 +225,9 @@ fn run(args: Args) -> Result<(), String> {
 
     let labels = rows
         .iter()
-        .filter_map(|r| Some((r.value.clone(), facts.names.get(&r.value)?.clone())))
+        .map(|r| &r.value)
+        .chain(facts.drug_classes.keys())
+        .filter_map(|t| Some((t.clone(), facts.names.get(t)?.clone())))
         .collect();
     let matrix = Matrix {
         matrix_version: MATRIX_VERSION,
@@ -234,6 +236,8 @@ fn run(args: Args) -> Result<(), String> {
         conditions: facts.conditions,
         rows,
         labels,
+        drug_facts: facts.drug_facts,
+        drug_classes: facts.drug_classes,
     };
     if let Some(parent) = args.out.parent() {
         std::fs::create_dir_all(parent).map_err(|e| format!("{}: {e}", parent.display()))?;

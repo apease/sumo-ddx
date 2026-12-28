@@ -1,0 +1,13 @@
+# Reviewed DDXPlus condition -> SUMO condition, by DDXPlus English name.
+# Applied before matching by code or name; "-" rejects a match.
+# english	sumo_term	note
+Guillain-Barre syndrome	InflammatoryPolyneuropathy	ICD-10 G61.0 in SUMO
+PSVT	ParoxysmalTachycardia	paroxysmal supraventricular tachycardia
+Stable angina	AnginaPectoris	SUMO does not split stable from unstable
+Unstable angina	AnginaPectoris	SUMO does not split stable from unstable
+Acute pulmonary edema	PulmonaryEdema	
+Acute COPD exacerbation / infection	ChronicObstructivePulmonaryDisease	an exacerbation of the condition
+Acute dystonic reactions	Dystonia	
+Spontaneous rib fracture	BoneFracture	SUMO has no rib fracture term
+HIV (initial infection)	-	primary HIV infection is not AcquiredImmunoDeficiencySyndrome
+Panic attack	-	an attack is not AnxietyDisorder, a class of disorders

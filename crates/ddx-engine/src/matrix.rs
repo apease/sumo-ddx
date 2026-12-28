@@ -9,7 +9,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use serde::{Deserialize, Serialize};
 
 /// The only matrix version this crate reads.
-pub const MATRIX_VERSION: u32 = 3;
+pub const MATRIX_VERSION: u32 = 4;
 
 /// What a row says about its condition.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
@@ -51,6 +51,28 @@ pub const RELATIONS: &[(&str, Kind)] = &[
 /// The ternary relation that states a finding with its HPO frequency band;
 /// its rows are [`Kind::Finding`] rows with [`Row::band`] set.
 pub const FREQUENCY_RELATION: &str = "diseaseSymptomFrequency";
+
+/// SUMO's binary pharmacology relations a drug check reads; argument 1 is the
+/// drug class. `sideEffectState`, which is ternary, is read as well, with its
+/// third argument as the value.
+pub const DRUG_RELATIONS: &[&str] = &[
+    "adverseEffect",
+    "contraindicatedWith",
+    "metabolizedBy",
+    "enzymeInhibitor",
+];
+
+/// The ternary relation whose third argument is a drug's side effect.
+pub const SIDE_EFFECT_RELATION: &str = "sideEffectState";
+
+/// One pharmacology fact about a drug class.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct DrugFact {
+    pub drug: String,
+    pub relation: String,
+    pub value: String,
+    pub file: String,
+}
 
 /// The kind a relation gives, if it is one of [`RELATIONS`].
 pub fn kind_of(relation: &str) -> Option<Kind> {
@@ -130,9 +152,15 @@ pub struct Matrix {
     pub files: Vec<String>,
     pub conditions: Vec<Condition>,
     pub rows: Vec<Row>,
-    /// English `termFormat` names of every row value.
+    /// English `termFormat` names of every row value and every drug.
     #[serde(default)]
     pub labels: BTreeMap<String, Vec<String>>,
+    #[serde(default)]
+    pub drug_facts: Vec<DrugFact>,
+    /// Each drug term, and the drug classes with facts that it is a
+    /// `subclass` of, itself included when it has facts of its own.
+    #[serde(default)]
+    pub drug_classes: BTreeMap<String, Vec<String>>,
 }
 
 impl Matrix {
@@ -426,6 +454,8 @@ mod tests {
             conditions: vec![cond("A", &[]), cond("B", &[])],
             rows: vec![row("A", Kind::Finding, "Fever")],
             labels: BTreeMap::new(),
+            drug_facts: vec![],
+            drug_classes: BTreeMap::new(),
         };
         let c = counts(&m);
         assert_eq!(c["A"][&Kind::Finding], 1);

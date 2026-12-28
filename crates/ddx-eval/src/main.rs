@@ -7,8 +7,9 @@ use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 
 use ddx_engine::case::{Case, FindingStatus};
+use ddx_engine::drugs::{check, DrugNote};
 use ddx_engine::exclude::{case_query, exclusion_query, verdict, Verdict};
-use ddx_engine::extract::{extract, Lexicon};
+use ddx_engine::extract::{extract, named_terms, Lexicon};
 use ddx_engine::facts::Observation;
 use ddx_engine::matrix::{ancestors, control_query, Basis, Matrix, MATRIX_VERSION};
 use ddx_engine::prover::{load, opts, prove};
@@ -74,6 +75,8 @@ fn parse_args() -> Result<Args, String> {
 struct CaseResult {
     id: String,
     diagnosis: Vec<String>,
+    /// The ICD-10 chapter letter of the diagnosis, from the case's codes.
+    chapter: Option<char>,
     /// `encoded` when the case file lists findings, else `lexical`.
     method: &'static str,
     present: usize,
@@ -88,6 +91,47 @@ struct CaseResult {
     exclusions: Vec<(String, Verdict)>,
     /// Rank in the `all` ranking once excluded candidates are removed.
     rank_after_exclusion: Option<usize>,
+    /// The drugs the presentation names, and what the medication check
+    /// found that explains a finding or warns of an interaction.
+    drugs: Vec<String>,
+    drug_notes: Vec<DrugNote>,
+}
+
+/// The ICD-10 chapter letter of a set of codes: the first letter of the
+/// lowest code, as a case's diagnosis may carry several.
+fn chapter_of(codes: &[String]) -> Option<char> {
+    codes
+        .iter()
+        .filter_map(|c| c.chars().next())
+        .filter(char::is_ascii_uppercase)
+        .min()
+}
+
+/// Rank measures for the `all` row set over each ICD-10 chapter.
+fn chapter_table(w: &mut String, results: &[CaseResult]) {
+    let mut by: BTreeMap<String, Vec<&CaseResult>> = BTreeMap::new();
+    for r in results {
+        let key = r.chapter.map_or("?".to_string(), |c| c.to_string());
+        by.entry(key).or_default().push(r);
+    }
+    let _ = writeln!(
+        w,
+        "\n## By ICD-10 chapter (all rows)\n\n| Chapter | Cases | Top-1 | Top-5 | Top-10 | MRR | Never ranked |\n|---|---|---|---|---|---|---|"
+    );
+    for (chapter, rs) in &by {
+        let n = rs.len();
+        let ranks: Vec<Option<usize>> = rs.iter().map(|r| r.ranks["all"]).collect();
+        let (top, mrr) = summary(&ranks);
+        let never = ranks.iter().filter(|r| r.is_none()).count();
+        let _ = writeln!(
+            w,
+            "| {chapter} | {n} | {} | {} | {} | {mrr:.3} | {} |",
+            pct(top[0], n),
+            pct(top[1], n),
+            pct(top[2], n),
+            pct(never, n)
+        );
+    }
 }
 
 /// The diagnosis terms, their `subAttribute` ancestors and descendants.
@@ -160,6 +204,36 @@ fn case_report(
         let _ = writeln!(w, "- {status}: `{}`", o.fact.kif());
         if let Some(s) = sentences.get(&o.fact.kif()) {
             let _ = writeln!(w, "  - \"{s}\"");
+        }
+    }
+    if !result.drugs.is_empty() {
+        let _ = writeln!(w, "\n## Medication check\n");
+        let _ = writeln!(w, "Drugs named: {}.\n", result.drugs.join(", "));
+        if result.drug_notes.is_empty() {
+            let _ = writeln!(
+                w,
+                "No adverse effect matches a finding, and no interaction is known."
+            );
+        }
+        for n in &result.drug_notes {
+            let line = match n {
+                DrugNote::AdverseEffect {
+                    drug, via, effect, ..
+                } => {
+                    format!("{effect} is an adverse effect of {drug} (stated of `{via}`): a drug-induced alternative")
+                }
+                DrugNote::Contraindicated { drug, other } => {
+                    format!("{drug} and {other} are contraindicated together")
+                }
+                DrugNote::SharedEnzyme {
+                    inhibitor,
+                    drug,
+                    enzyme,
+                } => {
+                    format!("{inhibitor} inhibits {enzyme}, which metabolizes {drug}")
+                }
+            };
+            let _ = writeln!(w, "- {line}");
         }
     }
     let _ = writeln!(w, "\n## Top candidates (all rows)\n");
@@ -306,6 +380,49 @@ fn metrics_report(results: &[CaseResult], matrix: &Matrix, lexicon: &Lexicon) ->
         );
     }
 
+    chapter_table(&mut w, results);
+
+    let with_drugs = results.iter().filter(|r| !r.drugs.is_empty()).count();
+    let explained = results
+        .iter()
+        .filter(|r| {
+            r.drug_notes
+                .iter()
+                .any(|d| matches!(d, DrugNote::AdverseEffect { .. }))
+        })
+        .count();
+    let interacting = results
+        .iter()
+        .filter(|r| {
+            r.drug_notes
+                .iter()
+                .any(|d| !matches!(d, DrugNote::AdverseEffect { .. }))
+        })
+        .count();
+    let _ = writeln!(w, "\n## Medication check\n");
+    let _ = writeln!(w, "| Measure | Cases |\n|---|---|");
+    let _ = writeln!(
+        w,
+        "| A drug SUMO has facts about is named | {} |",
+        pct(with_drugs, n)
+    );
+    let _ = writeln!(
+        w,
+        "| ... with a drug-induced alternative for a finding | {} |",
+        pct(explained, n)
+    );
+    let _ = writeln!(
+        w,
+        "| ... with an interaction between named drugs | {} |",
+        pct(interacting, n)
+    );
+    let _ = writeln!(
+        w,
+        "\nThe matrix holds {} drug facts over {} drug terms.",
+        matrix.drug_facts.len(),
+        matrix.drug_classes.len()
+    );
+
     let checked: Vec<&(String, Verdict)> = results.iter().flat_map(|r| &r.exclusions).collect();
     if !checked.is_empty() {
         let mut by: BTreeMap<String, usize> = BTreeMap::new();
@@ -376,6 +493,11 @@ fn run(args: Args) -> Result<(), String> {
         .map(|c| (c.term.clone(), c.parents.clone()))
         .collect();
     let known: BTreeSet<&str> = matrix.conditions.iter().map(|c| c.term.as_str()).collect();
+    let drug_names: BTreeMap<String, Vec<String>> = matrix
+        .drug_classes
+        .keys()
+        .filter_map(|t| Some((t.clone(), matrix.labels.get(t)?.clone())))
+        .collect();
     let cases = Case::load_corpus(&args.corpus).map_err(|e| e.to_string())?;
 
     let mut session = match &args.sumo {
@@ -407,6 +529,7 @@ fn run(args: Args) -> Result<(), String> {
         let mut result = CaseResult {
             id: case.id.clone(),
             diagnosis: targets.clone(),
+            chapter: chapter_of(&case.final_diagnosis.icd10),
             method,
             present: observations
                 .iter()
@@ -422,7 +545,15 @@ fn run(args: Args) -> Result<(), String> {
             candidates: BTreeMap::new(),
             exclusions: vec![],
             rank_after_exclusion: None,
+            drugs: vec![],
+            drug_notes: vec![],
         };
+        let drugs = named_terms(&case.presentation, &drug_names);
+        result.drug_notes = check(&matrix, &drugs, &observations)
+            .into_iter()
+            .filter(DrugNote::is_pertinent)
+            .collect();
+        result.drugs = drugs.into_iter().collect();
         let mut all = Vec::new();
         for model in &models {
             let ranked = rank(model, &observations);
@@ -528,6 +659,15 @@ mod tests {
         let r = related(&["Bronchitis".to_string()], &parents);
         assert_eq!(r, ["AcuteBronchitis", "Bronchitis", "LungDisease"]);
         assert_eq!(related(&[], &parents), Vec::<String>::new());
+    }
+
+    #[test]
+    fn chapters_come_from_the_lowest_code() {
+        let codes = |c: &[&str]| c.iter().map(|s| s.to_string()).collect::<Vec<_>>();
+        assert_eq!(chapter_of(&codes(&["B20", "A15"])), Some('A'));
+        assert_eq!(chapter_of(&codes(&["K35"])), Some('K'));
+        assert_eq!(chapter_of(&codes(&[])), None);
+        assert_eq!(chapter_of(&codes(&["", "9x"])), None);
     }
 
     #[test]

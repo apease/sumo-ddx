@@ -83,7 +83,12 @@ def read_sumo(sumo_dir, chapters):
         names = {n.lower() for p in pathogens.get(term, []) for n in formats.get(p, []) if len(n) >= 4}
         genera = {n.split()[0] for n in names if " " in n and len(n.split()[0]) >= 6}
         entry["pathogens"] = sorted(names | genera)
-    return {t: e for t, e in terms.items() if e["names"]}
+    # A codeMapping may name a class (an inflammation, a bacterium), which no
+    # patient can have as a diagnosis.
+    sys.path.insert(0, os.path.dirname(__file__))
+    from import_hpo import Sumo
+    sumo = Sumo(sumo_dir)
+    return {t: e for t, e in terms.items() if e["names"] and sumo.kind(t) == "condition"}
 
 
 def mesh_variants(heading):

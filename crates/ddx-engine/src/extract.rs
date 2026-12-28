@@ -241,6 +241,42 @@ pub fn extract(presentation: &[String], lexicon: &Lexicon) -> Vec<Finding> {
     out
 }
 
+/// The terms of `names` (term -> English names) that `presentation` names
+/// outside a negated clause.
+pub fn named_terms(
+    presentation: &[String],
+    names: &BTreeMap<String, Vec<String>>,
+) -> std::collections::BTreeSet<String> {
+    let mut entries: Vec<(String, &String)> = names
+        .iter()
+        .flat_map(|(t, ns)| {
+            ns.iter()
+                .map(move |n| (without_article(&n.to_lowercase()), t))
+        })
+        .filter(|(n, _)| n.len() >= MIN_NAME)
+        .collect();
+    entries.sort_by(|a, b| b.0.len().cmp(&a.0.len()).then(a.0.cmp(&b.0)));
+    let mut out = std::collections::BTreeSet::new();
+    for paragraph in presentation {
+        for sentence in sentences(paragraph) {
+            let text = sentence.to_lowercase();
+            let mut taken: Vec<(usize, usize)> = Vec::new();
+            for (name, term) in &entries {
+                for (s, e) in word_hits(&text, name) {
+                    if taken.iter().any(|&(ts, te)| s < te && ts < e) {
+                        continue;
+                    }
+                    taken.push((s, e));
+                    if !negated(&text, s) {
+                        out.insert((*term).clone());
+                    }
+                }
+            }
+        }
+    }
+    out
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -270,6 +306,8 @@ mod tests {
             conditions: vec![],
             rows,
             labels,
+            drug_facts: vec![],
+            drug_classes: BTreeMap::new(),
         })
     }
 
@@ -368,6 +406,24 @@ mod tests {
         assert_eq!(without_article("the plague"), "plague");
         assert_eq!(without_article("anemia"), "anemia");
         assert_eq!(without_article("an"), "an");
+    }
+
+    #[test]
+    fn named_terms_skip_negated_mentions() {
+        let names = BTreeMap::from([
+            ("Warfarin".to_string(), vec!["warfarin".to_string()]),
+            ("Simvastatin".to_string(), vec!["simvastatin".to_string()]),
+            ("Aspirin".to_string(), vec!["aspirin".to_string()]),
+        ]);
+        let got = named_terms(
+            &["She took warfarin and simvastatin. She denied aspirin use.".to_string()],
+            &names,
+        );
+        assert_eq!(
+            got.into_iter().collect::<Vec<_>>(),
+            ["Simvastatin", "Warfarin"]
+        );
+        assert!(named_terms(&[], &names).is_empty());
     }
 
     #[test]
