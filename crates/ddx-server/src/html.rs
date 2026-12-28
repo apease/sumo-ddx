@@ -237,13 +237,17 @@ pub fn results(
                     let _ = write!(what, "<br><code class=\"muted\">{}</code>", escape(k));
                 }
                 if let Some(status) = &r.proof_status {
+                    let verdict = match r.proof_verdict {
+                        Some(v) => format!("{} ({})", escape(v), escape(status)),
+                        None => escape(status),
+                    };
                     if r.proof_steps.is_empty() {
-                        let _ = write!(what, "<br>patient-level proof: {}", escape(status));
+                        let _ = write!(what, "<br>patient-level proof: {verdict}");
                     } else {
                         let _ = write!(
                             what,
                             "<details><summary>patient-level proof: {} ({} steps)</summary><pre>{}</pre></details>",
-                            escape(status),
+                            verdict,
                             r.proof_steps.len(),
                             escape(&r.proof_steps.join("\n"))
                         );
@@ -308,5 +312,39 @@ mod tests {
         let r = results("<script>", None, &[], &a);
         assert!(r.contains("Research use only"));
         assert!(!r.contains("<script>"));
+    }
+
+    #[test]
+    fn shows_the_proof_verdict_beside_the_raw_status() {
+        use crate::analyze::{CandidateOut, RowOut, TermOut};
+        let a = Analysis {
+            facts: vec![],
+            candidates: 1,
+            ranked: vec![CandidateOut {
+                condition: "ChronicGout".into(),
+                name: "chronic gout".into(),
+                icd10: vec![],
+                score: 0.0,
+                terms: vec![TermOut {
+                    weight: 0.0,
+                    name: "joint".into(),
+                    why: "not mentioned",
+                    row: Some(RowOut {
+                        relation: "diseaseSite".into(),
+                        band: None,
+                        basis: "inherited from Gout".into(),
+                        kif: None,
+                        proof_status: Some("Timeout".into()),
+                        proof_verdict: Some("not entailed through inheritance"),
+                        proof_steps: vec![],
+                    }),
+                }],
+            }],
+            questions: vec![],
+            drugs: vec![],
+            drug_notes: vec![],
+        };
+        let r = results("", None, &[], &a);
+        assert!(r.contains("patient-level proof: not entailed through inheritance (Timeout)"));
     }
 }

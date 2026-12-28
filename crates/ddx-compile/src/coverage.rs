@@ -6,7 +6,7 @@ use std::fmt::Write;
 use std::path::Path;
 
 use ddx_engine::case::Case;
-use ddx_engine::matrix::{Basis, Kind, Matrix, Row};
+use ddx_engine::matrix::{Basis, Kind, Matrix, ProofVerdict, Row};
 
 fn basis_label(row: &Row) -> &'static str {
     match row.basis {
@@ -66,15 +66,12 @@ pub fn report(
 
     let mut proofs: BTreeMap<(&str, Kind, String), usize> = BTreeMap::new();
     for r in &matrix.rows {
-        if let Some(p) = &r.proof {
-            let mut status = p.status.split(':').next().unwrap_or("").to_string();
-            if status == "Proved" {
-                status = if p.baseline.as_deref() == Some("Proved") {
-                    "Proved, but also for any human (trivial)".into()
-                } else {
-                    "Proved, depends on the condition".into()
-                };
-            }
+        if let (Some(p), Some(v)) = (&r.proof, r.proof_verdict()) {
+            let raw = p.status.split(':').next().unwrap_or("");
+            let status = match v {
+                ProofVerdict::Proved | ProofVerdict::Trivial => v.label().to_string(),
+                _ => format!("{} ({raw})", v.label()),
+            };
             *proofs.entry((basis_label(r), r.kind, status)).or_default() += 1;
         }
     }

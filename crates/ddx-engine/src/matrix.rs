@@ -130,6 +130,54 @@ pub struct ProofSummary {
     pub steps: Vec<String>,
 }
 
+/// What a row's stored prover result means, read together with its basis.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
+#[serde(rename_all = "snake_case")]
+pub enum ProofVerdict {
+    /// Proved from the condition, and not from an arbitrary human.
+    Proved,
+    /// Proved, but also from an arbitrary human, so not by the condition.
+    Trivial,
+    /// An inherited row the prover did not prove. In SUMO `subAttribute`
+    /// inheritance is stated over `property`, and `attribute` is only a
+    /// subrelation of it, so a patient's attribute does not carry over to the
+    /// parent condition: such a row is outside what the KB entails, however
+    /// long the prover runs.
+    NotEntailedThroughInheritance,
+    /// Not proved within the time limit.
+    Unproved,
+}
+
+impl ProofVerdict {
+    /// A short English label.
+    pub fn label(self) -> &'static str {
+        match self {
+            ProofVerdict::Proved => "proved",
+            ProofVerdict::Trivial => "proved for any human (trivial)",
+            ProofVerdict::NotEntailedThroughInheritance => "not entailed through inheritance",
+            ProofVerdict::Unproved => "not proved in the time limit",
+        }
+    }
+}
+
+impl Row {
+    /// The verdict on this row's proof, if one was asked.
+    pub fn proof_verdict(&self) -> Option<ProofVerdict> {
+        let p = self.proof.as_ref()?;
+        Some(if p.status == "Proved" {
+            if p.baseline.as_deref() == Some("Proved") {
+                ProofVerdict::Trivial
+            } else {
+                ProofVerdict::Proved
+            }
+        } else if matches!(self.basis, Basis::Inherited { .. }) {
+            ProofVerdict::NotEntailedThroughInheritance
+        } else {
+            ProofVerdict::Unproved
+        })
+    }
+}
+
 /// A condition and what identifies it.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct Condition {
@@ -380,6 +428,46 @@ mod tests {
             band: None,
             proof: None,
         }
+    }
+
+    fn proved(status: &str, baseline: Option<&str>) -> Option<ProofSummary> {
+        Some(ProofSummary {
+            hypothesis: String::new(),
+            conjecture: String::new(),
+            status: status.into(),
+            baseline: baseline.map(str::to_string),
+            millis: 0,
+            steps: vec![],
+        })
+    }
+
+    #[test]
+    fn proof_verdicts_read_the_basis() {
+        let mut direct = row("Gout", Kind::Site, "BodyJoint");
+        assert_eq!(direct.proof_verdict(), None);
+        direct.proof = proved("Proved", Some("Timeout"));
+        assert_eq!(direct.proof_verdict(), Some(ProofVerdict::Proved));
+        direct.proof = proved("Proved", Some("Proved"));
+        assert_eq!(direct.proof_verdict(), Some(ProofVerdict::Trivial));
+        direct.proof = proved("Timeout", None);
+        assert_eq!(direct.proof_verdict(), Some(ProofVerdict::Unproved));
+
+        let mut inherited = row("ChronicGout", Kind::Site, "BodyJoint");
+        inherited.basis = Basis::Inherited {
+            from: "Gout".into(),
+        };
+        inherited.proof = proved("Timeout", None);
+        assert_eq!(
+            inherited.proof_verdict(),
+            Some(ProofVerdict::NotEntailedThroughInheritance)
+        );
+        inherited.proof = proved("GaveUp", None);
+        assert_eq!(
+            inherited.proof_verdict(),
+            Some(ProofVerdict::NotEntailedThroughInheritance)
+        );
+        inherited.proof = proved("Proved", Some("Timeout"));
+        assert_eq!(inherited.proof_verdict(), Some(ProofVerdict::Proved));
     }
 
     #[test]

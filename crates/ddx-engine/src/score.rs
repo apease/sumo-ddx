@@ -18,7 +18,7 @@ use serde::Serialize;
 
 use crate::case::FindingStatus;
 use crate::facts::{Fact, Observation};
-use crate::matrix::{Basis, Matrix, Row};
+use crate::matrix::{Basis, Matrix, ProofVerdict, Row};
 
 /// `P(f | C)` for a fact the matrix states of `C` with no frequency band.
 /// Such a fact says the condition has the finding and nothing about how
@@ -85,10 +85,7 @@ impl RowSet {
         match (self, &row.basis) {
             (RowSet::All, _) | (_, Basis::Direct { .. }) => true,
             (RowSet::Direct, _) => false,
-            (RowSet::Proved, _) => row
-                .proof
-                .as_ref()
-                .is_some_and(|p| p.status == "Proved" && p.baseline.as_deref() != Some("Proved")),
+            (RowSet::Proved, _) => row.proof_verdict() == Some(ProofVerdict::Proved),
         }
     }
 

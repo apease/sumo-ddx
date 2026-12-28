@@ -63,6 +63,8 @@ pub struct RowOut {
     pub basis: String,
     pub kif: Option<String>,
     pub proof_status: Option<String>,
+    /// What the proof result means for this row (see `ProofVerdict`).
+    pub proof_verdict: Option<&'static str>,
     pub proof_steps: Vec<String>,
 }
 
@@ -115,6 +117,7 @@ fn row_out(matrix: &Matrix, i: usize) -> RowOut {
         basis,
         kif,
         proof_status: r.proof.as_ref().map(|p| p.status.clone()),
+        proof_verdict: r.proof_verdict().map(|v| v.label()),
         proof_steps: r
             .proof
             .as_ref()

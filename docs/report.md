@@ -115,8 +115,12 @@ each condition, without inheritance or rules. On PMC:
 
 So far inheritance moves the ranking by a case or two. The prover's main
 contribution has been finding defects in SUMO (below). Of the 1,065 site
-and pathogen rows asked, 939 proved for the condition, 7 proved for any
-human as well and so trivially, and 119 timed out.
+and pathogen rows asked, 939 proved for the condition and 7 proved for any
+human as well, and so trivially. Of the 1,023 rows SUMO states, 83 were not
+proved in the time limit. Of the 42 inherited rows, 6 proved, each from the
+child condition's own axioms rather than through its parent, and the other
+36 are not entailed through inheritance at all (below): no time limit would
+prove them. The research page and the evaluation report label them so.
 
 ### Progress on PMC top-5
 
@@ -194,6 +198,13 @@ SUMO holds 69 drug facts, so this measures the content, not the check.
   inconsistent and that five "disease-free" axioms held of everyone; both
   are fixed (PR 801). Validation also forbids an existential in an
   antecedent, so the fix states each as a disjunction.
+- **Inheritance between conditions entails nothing.** SUMO states
+  `subAttribute` inheritance over `property`, and `attribute` is only a
+  subrelation of it, so a patient with a condition is never proved to have
+  its parent condition. None of the 42 inherited rows is proved through
+  the parent link. `MedicalConditions.kif` has 168 `subAttribute` facts and
+  states the matching `attribute` rule for one; the Medicine ontology work
+  recorded this, and the fix in `Merge.kif` is the maintainer's call.
 - **Class-shaped conditions.** Many conditions are SUMO classes rather than
   instances (influenza, myocarditis, otitis media, anaphylaxis, the
   inflammations), so no patient can have them and the engine cannot name

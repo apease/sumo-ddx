@@ -159,8 +159,8 @@ fn row_basis(matrix: &Matrix, row: usize) -> String {
         Some(band) => format!("{} {band}", r.relation),
         None => r.relation.clone(),
     };
-    match &r.proof {
-        Some(p) => format!("{relation} {basis}; proof {}", p.status),
+    match r.proof_verdict() {
+        Some(v) => format!("{relation} {basis}; proof: {}", v.label()),
         None => format!("{relation} {basis}"),
     }
 }
