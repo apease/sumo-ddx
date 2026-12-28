@@ -69,7 +69,7 @@ def read_sumo(sumo_dir, chapters):
                 texts.append(f.read())
     kif = "\n".join(texts)
     terms = {}
-    for code, term in re.findall(r'^\(codeMapping ICD10CM "([A-Z][0-9A-Z]*)" (\w+)\)', kif, re.M):
+    for code, term in re.findall(r'^\(codeMapping ICD10CM "([A-Z][0-9A-Z.]*)" (\w+)\)', kif, re.M):
         if code[0] in chapters:
             terms.setdefault(term, {"icd10": [], "names": [], "pathogens": []})["icd10"].append(code)
     formats = {}

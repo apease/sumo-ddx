@@ -109,8 +109,10 @@ class Sumo:
             for f in sorted(glob.glob(os.path.join(sumo_dir, "*.kif")))
         )
         self.codes = collections.defaultdict(set)
-        for m in re.finditer(r'\(codeMapping ICD10CM "([A-Z0-9]+)" (\w+)\)', text):
-            self.codes[m.group(1)].add(m.group(2))
+        # Codes are written with or without the dot (K29.0, K290); compare
+        # them without it, as MONDO's are.
+        for m in re.finditer(r'\(codeMapping ICD10CM "([A-Z][0-9A-Z.]*)" (\w+)\)', text):
+            self.codes[m.group(1).replace(".", "")].add(m.group(2))
         self.names = collections.defaultdict(set)
         for m in re.finditer(
             r'\(termFormat English(?:Written)?Language (\w+) "([^"]+)"\)', text
