@@ -14,8 +14,9 @@
 > disregard or delay seeking professional care because of something you have
 > read here.
 
-Status as of 2026-12-27, phases 0 to 5 of the project plan. SUMO PR 803 is
-merged.
+Status as of 2026-12-28, phases 0 to 5 of the project plan. SUMO PR 803 is
+merged. All figures are from the findings matrix built from SUMO master
+`fb71001a` (2026-12-28): 936 conditions and 3,577 rows.
 
 ## Summary
 
@@ -96,7 +97,7 @@ diagnosis counts as ahead of it.
 
 | Corpus | Top-1 | Top-5 | Top-10 | MRR |
 |---|---|---|---|---|
-| PMC, 498 cases | 6% | 14% | 21% | 0.103 |
+| PMC, 498 cases | 6% | 14% | 21% | 0.102 |
 | DDXPlus, 279 cases | 17% | 35% | 51% | 0.277 |
 
 The PMC figures are the ones to read. DDXPlus patients are generated from a
@@ -109,18 +110,21 @@ each condition, without inheritance or rules. On PMC:
 
 | Rows used | Top-1 | Top-5 | Top-10 | MRR |
 |---|---|---|---|---|
-| Stated facts only | 6% | 14% | 20% | 0.104 |
-| Stated, plus inherited rows the prover confirmed | 6% | 15% | 20% | 0.103 |
-| Every row, inherited and by rule | 6% | 14% | 21% | 0.103 |
+| Stated facts only | 6% | 14% | 20% | 0.105 |
+| Stated, plus inherited rows the prover confirmed | 6% | 14% | 20% | 0.104 |
+| Every row, inherited and by rule | 6% | 14% | 21% | 0.102 |
 
-So far inheritance moves the ranking by a case or two. The prover's main
-contribution has been finding defects in SUMO (below). Of the 1,065 site
-and pathogen rows asked, 939 proved for the condition and 7 proved for any
-human as well, and so trivially. Of the 1,023 rows SUMO states, 83 were not
-proved in the time limit. Of the 42 inherited rows, 6 proved, each from the
-child condition's own axioms rather than through its parent, and the other
-36 are not entailed through inheritance at all (below): no time limit would
-prove them. The research page and the evaluation report label them so.
+So far inheritance moves the PMC ranking by a case or two. On DDXPlus it
+costs more: with stated facts only, the diagnosis is first in 19% of cases,
+in the top five in 42% and in the top ten in 56% (MRR 0.304), against 17%,
+35% and 51% with every row. The prover's main
+contribution has been finding defects in SUMO (below). Of the 1,086 site
+and pathogen rows asked, 975 proved for the condition. Of the
+1,043 rows SUMO states, 75 were not proved in the time limit. Of the 43
+inherited rows, 7 proved: 6 from the child condition's own axioms, and
+`EndStageRenalDisease` through an inheritance rule written out by hand. The
+other 36 are not entailed through inheritance at all (below): no time limit
+would prove them. The research page and the evaluation report label them so.
 
 ### Progress on PMC top-5
 
@@ -139,9 +143,9 @@ prove them. The research page and the evaluation report label them so.
 | B | 21 | 10% | 0.034 | 43% |
 | C | 25 | 16% | 0.135 | 60% |
 | D | 25 | 12% | 0.054 | 64% |
-| E | 25 | 20% | 0.187 | 32% |
+| E | 25 | 20% | 0.180 | 32% |
 | F | 24 | 8% | 0.120 | 54% |
-| G | 25 | 20% | 0.142 | 40% |
+| G | 25 | 20% | 0.141 | 40% |
 | H | 25 | 20% | 0.175 | 72% |
 | I | 25 | 8% | 0.089 | 64% |
 | J | 25 | 12% | 0.116 | 64% |
@@ -178,7 +182,7 @@ label points elsewhere:
 | Leptospirosis after a flood | diagnostic momentum | 10 |
 | Myocardial infarction called indigestion | premature closure | 13 |
 | Pulmonary embolism after a panic attack | anchoring | 34 |
-| Pyelonephritis blamed on dementia | framing | 71 |
+| Pyelonephritis blamed on dementia | framing | 73 |
 
 The engine has no prior label to anchor on, so where it fails here it fails
 for a different reason: the extractor read four or five facts from each of
@@ -201,8 +205,8 @@ SUMO holds 69 drug facts, so this measures the content, not the check.
 - **Inheritance between conditions entails nothing.** SUMO states
   `subAttribute` inheritance over `property`, and `attribute` is only a
   subrelation of it, so a patient with a condition is never proved to have
-  its parent condition. None of the 42 inherited rows is proved through
-  the parent link. `MedicalConditions.kif` has 168 `subAttribute` facts and
+  its parent condition. None of the 42 earlier inherited rows is proved
+  through the parent link. `MedicalConditions.kif` has 168 `subAttribute` facts and
   states the matching `attribute` rule for one; the Medicine ontology work
   recorded this, and the fix in `Merge.kif` is the maintainer's call.
 - **Class-shaped conditions.** Many conditions are SUMO classes rather than
