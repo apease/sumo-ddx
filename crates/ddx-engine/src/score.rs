@@ -159,6 +159,23 @@ impl Model {
         let n = *self.prevalence.get(fact)?;
         Some((n as f64 + 1.0) / (self.conditions as f64 + 2.0))
     }
+
+    /// The facts the model holds for `condition`.
+    pub fn facts_of<'a>(&'a self, condition: &str) -> impl Iterator<Item = &'a Fact> + 'a {
+        self.facts.get(condition).into_iter().flat_map(|m| m.keys())
+    }
+
+    /// `P(f | C)` as [`rank`] uses it: from the row's band, as obligate for a
+    /// mechanism, [`STATED`] (or `q(f)` if higher) for an unbanded row, and
+    /// `q(f)` when `C` has no row for `f`. `None` for a fact no condition has.
+    pub fn likelihood(&self, condition: &str, fact: &Fact) -> Option<f64> {
+        let q = self.background(fact)?;
+        let p = match self.facts.get(condition).and_then(|m| m.get(fact)) {
+            Some(stated) => stated.p.unwrap_or(STATED.max(q)),
+            None => q,
+        };
+        Some(p.clamp(P_BOUNDS.0, P_BOUNDS.1))
+    }
 }
 
 /// Why a term is in a score.

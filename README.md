@@ -11,14 +11,17 @@ medical and pharmacology ontologies, using
 
 ## Status
 
-Phase 3: findings content and frequencies. Phases 0 (the case model and
-corpus), 1 (the findings matrix) and 2 (ranking and evaluation) are done.
+Phase 5: the research UI and write-up. Phases 0 to 4 are done, apart from
+the HPO facts for chapters C-N, which wait on SUMO PR 803; see
+`docs/report.md` for the method and results.
 
 | Path | Content |
 |---|---|
 | `crates/ddx-engine` | Case model, findings matrix, patient-level facts, lexical extraction, scoring and exclusion |
 | `crates/ddx-compile` | Builds the matrix from SUMO, proves its patient-level rows with Vampire, and reports coverage |
 | `crates/ddx-eval` | Ranks every corpus case against the matrix and reports top-k accuracy |
+| `crates/ddx-server` | Research UI: a local web page and JSON API showing the ranking, the SUMO facts and proofs behind it, the next findings to check and the medication check |
+| `docs/report.md` | Method, results and limits |
 | `schema/case.schema.json` | The case file format, for tools outside Rust |
 | `tools/collect_pmc.py` | Collects open-access case reports from PubMed Central |
 | `tools/ddxplus.py` | Writes DDXPlus test patients as case files under `corpus/ddxplus/`; `tools/ddxplus-sumo.tsv` is its reviewed table of DDXPlus to SUMO conditions |
@@ -56,6 +59,14 @@ not need the condition is marked trivial. Before proving, it checks that
 ```bash
 cargo run --release -p ddx-eval -- --matrix build/matrix.json --corpus corpus --out build/eval
 ```
+
+```bash
+cargo run --release -p ddx-server -- --matrix build/matrix.json
+```
+
+`ddx-server` serves the research UI on `http://127.0.0.1:8080` (`--bind`
+to change), with one published case per chapter to load as an example
+(`--corpus`). It stores nothing it is sent.
 
 `ddx-eval` writes `build/eval/metrics.md`, `results.json`, and one report per
 case under `cases/` with every term of every top candidate's score. A case

@@ -1,12 +1,15 @@
 //! Patient-level facts: the KIF a matrix row or a case finding means for
 //! one patient, [`PATIENT`].
 
+use serde::Serialize;
+
 use crate::case::{Finding, FindingStatus};
 use crate::matrix::{Kind, Row, FREQUENCY_RELATION, PATIENT};
 
 /// The shape of a fact's KIF, which follows from the relation of the row it
 /// matches.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash)]
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize)]
+#[serde(rename_all = "snake_case")]
 pub enum Shape {
     /// `(attribute P T)`: `diseaseSymptom` values, sex and other attributes.
     Attribute,
@@ -20,7 +23,7 @@ pub enum Shape {
 }
 
 /// One fact about the patient.
-#[derive(Debug, Clone, PartialEq, Eq, PartialOrd, Ord, Hash)]
+#[derive(Debug, Clone, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize)]
 pub struct Fact {
     pub shape: Shape,
     pub term: String,

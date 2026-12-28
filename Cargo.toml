@@ -1,5 +1,5 @@
 [workspace]
-members  = ["crates/ddx-engine", "crates/ddx-compile", "crates/ddx-eval"]
+members  = ["crates/ddx-engine", "crates/ddx-compile", "crates/ddx-eval", "crates/ddx-server"]
 resolver = "2"
 
 [workspace.package]

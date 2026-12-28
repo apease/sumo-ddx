@@ -148,15 +148,6 @@ fn related(targets: &[String], parents: &BTreeMap<String, Vec<String>>) -> Vec<S
     out.into_iter().collect()
 }
 
-fn label<'a>(matrix: &'a Matrix, term: &'a str) -> &'a str {
-    matrix
-        .labels
-        .get(term)
-        .and_then(|n| n.first())
-        .map(String::as_str)
-        .unwrap_or(term)
-}
-
 fn row_basis(matrix: &Matrix, row: usize) -> String {
     let r = &matrix.rows[row];
     let basis = match &r.basis {
@@ -254,7 +245,7 @@ fn case_report(
         let _ = writeln!(
             w,
             "### {pos}. {} `{}`{mark}: {:.2}\n",
-            label(matrix, &r.condition),
+            matrix.label(&r.condition),
             r.condition,
             r.score
         );

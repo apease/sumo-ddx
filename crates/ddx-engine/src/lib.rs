@@ -8,6 +8,7 @@ pub mod exclude;
 pub mod extract;
 pub mod facts;
 pub mod matrix;
+pub mod next;
 #[cfg(feature = "prover")]
 pub mod prover;
 pub mod score;

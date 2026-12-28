@@ -1,0 +1,14 @@
+[package]
+name        = "ddx-server"
+description = "Research UI for the sumo-ddx differential diagnosis engine (research use only)"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+ddx-engine = { path = "../ddx-engine" }
+serde      = { workspace = true }
+serde_json = { workspace = true }
+axum       = { version = "0.8", default-features = false, features = ["http1", "tokio", "form", "json", "query"] }
+tokio      = { version = "1", features = ["rt-multi-thread", "macros", "net"] }

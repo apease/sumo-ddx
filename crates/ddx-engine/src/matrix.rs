@@ -164,6 +164,26 @@ pub struct Matrix {
 }
 
 impl Matrix {
+    /// The first English name of `term`, or the term itself.
+    pub fn label<'a>(&'a self, term: &'a str) -> &'a str {
+        self.labels
+            .get(term)
+            .and_then(|n| n.first())
+            .or_else(|| {
+                self.conditions
+                    .iter()
+                    .find(|c| c.term == term)
+                    .and_then(|c| c.names.first())
+            })
+            .map(|n| {
+                ["a ", "an ", "the "]
+                    .iter()
+                    .find_map(|a| n.strip_prefix(a))
+                    .unwrap_or(n)
+            })
+            .unwrap_or(term)
+    }
+
     /// Rows about one condition.
     pub fn rows_for<'a>(&'a self, condition: &'a str) -> impl Iterator<Item = &'a Row> + 'a {
         self.rows.iter().filter(move |r| r.condition == condition)
