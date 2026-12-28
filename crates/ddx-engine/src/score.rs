@@ -20,8 +20,11 @@ use crate::case::FindingStatus;
 use crate::facts::{Fact, Observation};
 use crate::matrix::{Basis, Matrix, Row};
 
-/// `P(f | C)` for a fact the matrix states of `C`, until SUMO gives
-/// frequencies.
+/// `P(f | C)` for a fact the matrix states of `C` with no frequency band.
+/// Such a fact says the condition has the finding and nothing about how
+/// often: the frequency is unknown, and 0.5 is its expected value under a
+/// uniform prior. Scoring a seen finding by `q(f)` alone would instead
+/// assume `P(f | C) = 1`.
 pub const STATED: f64 = 0.5;
 /// The chance that a case report mentions a finding the patient has.
 pub const MENTIONED: f64 = 0.5;

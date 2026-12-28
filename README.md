@@ -78,6 +78,8 @@ The matrix reads every relation SUMO declares a `subrelation` of one it
 knows, so `diseaseProcess` facts are findings. A finding with an HPO band
 weighs as the band's midpoint; a `diseaseProcess` finding weighs as
 obligate, but a case that does not mention one is no evidence against it.
+A finding with no band has an unknown frequency, and weighs at 0.5, the
+expected value of an unknown frequency under a uniform prior.
 
 English names are read from a separate KB: the proving files plus
 `domainEnglishFormat.kif` (`--name-files`), which slows every proof.
