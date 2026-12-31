@@ -9,6 +9,7 @@ pub mod extract;
 pub mod facts;
 pub mod matrix;
 pub mod next;
+pub mod nl2kif;
 #[cfg(feature = "prover")]
 pub mod prover;
 pub mod score;

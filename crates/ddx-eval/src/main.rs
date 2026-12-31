@@ -12,12 +12,14 @@ use ddx_engine::exclude::{case_query, exclusion_query, verdict, Verdict};
 use ddx_engine::extract::{extract, named_terms, Lexicon};
 use ddx_engine::facts::Observation;
 use ddx_engine::matrix::{ancestors, control_query, Basis, Matrix, MATRIX_VERSION};
+use ddx_engine::nl2kif::{self, CaseText};
 use ddx_engine::prover::{load, opts, prove};
 use ddx_engine::score::{rank, rank_of, Model, Ranked, Reason, RowSet};
 use serde::Serialize;
 
 const USAGE: &str = "usage: ddx-eval [--matrix build/matrix.json] [--corpus corpus]
        [--out build/eval] [--limit N]
+       [--write-nl2kif-input FILE] [--nl2kif KIF --reader lexical|nl2kif|fallback|union]
        [--exclude-top N --sumo DIR [--vampire PATH] [--timeout SECS]]";
 
 /// Ranks reported as top-k accuracy.
@@ -26,6 +28,12 @@ const TOP_K: [usize; 3] = [1, 5, 10];
 const SHOWN: usize = 5;
 
 struct Args {
+    /// Write the nl2kif-rs input for the cases read from text, and stop.
+    write_nl2kif_input: Option<PathBuf>,
+    /// nl2kif-rs's `--kif-out` file for that input.
+    nl2kif: Option<PathBuf>,
+    /// How a case without encoded findings is read.
+    reader: Reader,
     matrix: PathBuf,
     corpus: PathBuf,
     out: PathBuf,
@@ -38,6 +46,9 @@ struct Args {
 
 fn parse_args() -> Result<Args, String> {
     let mut args = Args {
+        write_nl2kif_input: None,
+        nl2kif: None,
+        reader: Reader::Lexical,
         matrix: "build/matrix.json".into(),
         corpus: "corpus".into(),
         out: "build/eval".into(),
@@ -60,6 +71,14 @@ fn parse_args() -> Result<Args, String> {
             "--sumo" => args.sumo = Some(value()?.into()),
             "--vampire" => args.vampire = value()?.into(),
             "--timeout" => args.timeout = number(value()?)?,
+            "--write-nl2kif-input" => args.write_nl2kif_input = Some(value()?.into()),
+            "--nl2kif" => args.nl2kif = Some(value()?.into()),
+            "--reader" => {
+                let name = value()?;
+                args.reader = Reader::of(&name).ok_or_else(|| {
+                    format!("--reader {name}: use lexical, nl2kif, fallback or union\n{USAGE}")
+                })?;
+            }
             "-h" | "--help" => return Err(USAGE.to_string()),
             other => return Err(format!("unknown argument {other:?}\n{USAGE}")),
         }
@@ -67,7 +86,69 @@ fn parse_args() -> Result<Args, String> {
     if args.exclude_top > 0 && args.sumo.is_none() {
         return Err(format!("--exclude-top needs --sumo\n{USAGE}"));
     }
+    if args.reader != Reader::Lexical && args.nl2kif.is_none() {
+        return Err(format!(
+            "--reader {} needs --nl2kif\n{USAGE}",
+            args.reader.name()
+        ));
+    }
     Ok(args)
+}
+
+/// How the findings of a case without encoded findings are read.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum Reader {
+    /// The lexical extractor alone.
+    Lexical,
+    /// nl2kif-rs's translations alone.
+    Nl2kif,
+    /// nl2kif-rs's translations, and the lexical extractor on the sentences
+    /// nl2kif-rs did not translate.
+    Fallback,
+    /// Both, on every sentence; a fact either finds present is present.
+    Union,
+}
+
+impl Reader {
+    fn of(name: &str) -> Option<Self> {
+        Some(match name {
+            "lexical" => Reader::Lexical,
+            "nl2kif" => Reader::Nl2kif,
+            "fallback" => Reader::Fallback,
+            "union" => Reader::Union,
+            _ => return None,
+        })
+    }
+
+    fn name(self) -> &'static str {
+        match self {
+            Reader::Lexical => "lexical",
+            Reader::Nl2kif => "nl2kif",
+            Reader::Fallback => "fallback",
+            Reader::Union => "union",
+        }
+    }
+}
+
+/// Merge two sets of findings, one per fact: present if either finds it
+/// present, with the first set's sentence.
+fn merge(
+    first: Vec<ddx_engine::case::Finding>,
+    second: Vec<ddx_engine::case::Finding>,
+) -> Vec<ddx_engine::case::Finding> {
+    let mut out: Vec<ddx_engine::case::Finding> = first;
+    for finding in second {
+        match out.iter_mut().find(|f| f.kif == finding.kif) {
+            Some(have) => {
+                if finding.status == FindingStatus::Present && have.status == FindingStatus::Absent
+                {
+                    *have = finding;
+                }
+            }
+            None => out.push(finding),
+        }
+    }
+    out
 }
 
 /// The result for one case.
@@ -306,7 +387,7 @@ fn metrics_report(results: &[CaseResult], matrix: &Matrix, lexicon: &Lexicon) ->
         lexicon.len()
     );
     let in_matrix = results.iter().filter(|r| r.in_matrix).count();
-    let lexical = results.iter().filter(|r| r.method == "lexical").count();
+    let lexical = results.iter().filter(|r| r.method != "encoded").count();
     let no_facts = results.iter().filter(|r| r.present == 0).count();
     let present: usize = results.iter().map(|r| r.present).sum();
     let absent: usize = results.iter().map(|r| r.absent).sum();
@@ -316,7 +397,15 @@ fn metrics_report(results: &[CaseResult], matrix: &Matrix, lexicon: &Lexicon) ->
         "| Diagnosis is a matrix condition | {} |",
         pct(in_matrix, n)
     );
-    let _ = writeln!(w, "| Facts extracted lexically | {} |", pct(lexical, n));
+    let _ = writeln!(
+        w,
+        "| Facts read from text ({}) | {} |",
+        results
+            .iter()
+            .find(|r| r.method != "encoded")
+            .map_or("lexical", |r| r.method),
+        pct(lexical, n)
+    );
     let _ = writeln!(w, "| Cases with no present fact | {} |", pct(no_facts, n));
     let _ = writeln!(
         w,
@@ -491,6 +580,38 @@ fn run(args: Args) -> Result<(), String> {
         .collect();
     let cases = Case::load_corpus(&args.corpus).map_err(|e| e.to_string())?;
 
+    // the cases read from text, in corpus order, as nl2kif-rs reads them
+    let texts: Vec<CaseText> = cases
+        .iter()
+        .take(args.limit)
+        .filter(|c| c.findings.is_empty())
+        .map(|c| CaseText {
+            id: &c.id,
+            presentation: &c.presentation,
+        })
+        .collect();
+    let (nl2kif_text, order) = nl2kif::input(&texts);
+    if let Some(path) = &args.write_nl2kif_input {
+        std::fs::write(path, &nl2kif_text).map_err(|e| format!("{}: {e}", path.display()))?;
+        eprintln!("wrote {} ({} cases, {} sentences); translate it with\n  nl2kif translate GRAMMAR --discourse --tense ignore --process-types none --no-frontier --no-transcript --no-ask --kif-out KIF < {}", path.display(), texts.len(), order.len(), path.display());
+        return Ok(());
+    }
+    let readings = match &args.nl2kif {
+        Some(path) => {
+            let text =
+                std::fs::read_to_string(path).map_err(|e| format!("{}: {e}", path.display()))?;
+            let numbered = text
+                .lines()
+                .filter(|l| l.starts_with("; sentence "))
+                .count();
+            if numbered != order.len() {
+                return Err(format!("{} has {numbered} sentences, the corpus's cases read from text have {}; translate the input --write-nl2kif-input writes for this corpus", path.display(), order.len()));
+            }
+            nl2kif::read(&text, &order)
+        }
+        None => BTreeMap::new(),
+    };
+
     let mut session = match &args.sumo {
         Some(sumo) if args.exclude_top > 0 => {
             Some(load("ddx-eval", sumo, &matrix.files, &args.vampire))
@@ -502,10 +623,22 @@ fn run(args: Args) -> Result<(), String> {
 
     let mut results = Vec::new();
     for (n, case) in cases.iter().take(args.limit).enumerate() {
-        let (method, findings) = if case.findings.is_empty() {
-            ("lexical", extract(&case.presentation, &lexicon))
-        } else {
+        let (method, findings) = if !case.findings.is_empty() {
             ("encoded", case.findings.clone())
+        } else {
+            let reading = readings.get(&case.id).cloned().unwrap_or_default();
+            match args.reader {
+                Reader::Lexical => ("lexical", extract(&case.presentation, &lexicon)),
+                Reader::Nl2kif => ("nl2kif", reading.findings),
+                Reader::Fallback => (
+                    "fallback",
+                    merge(reading.findings, extract(&reading.untranslated, &lexicon)),
+                ),
+                Reader::Union => (
+                    "union",
+                    merge(reading.findings, extract(&case.presentation, &lexicon)),
+                ),
+            }
         };
         let observations: Vec<Observation> = findings
             .iter()

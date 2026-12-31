@@ -75,6 +75,15 @@ values in its presentation, with negation and "normal" cues. Add
 `--exclude-top N --sumo ../sumo` to check the top N candidates of each case
 for consistency with the case, with Vampire.
 
+Such a case can instead be read by [nl2kif-rs](https://github.com/apease/nl2kif-rs):
+`--write-nl2kif-input FILE` writes the cases as nl2kif-rs input, one case per
+`--- ID` line, which `nl2kif translate GRAMMAR --discourse --tense ignore
+--process-types none --no-frontier --no-transcript --no-ask --kif-out KIF`
+translates; `--nl2kif KIF --reader nl2kif|fallback|union` then reads the
+facts its translations state about each case's patient (`fallback` adds the
+lexical reading of the sentences nl2kif-rs did not translate, `union` that of
+every sentence). The default `--reader lexical` is the lexical reading alone.
+
 ```bash
 python3 tools/import_hpo.py --sumo ../sumo --sources build/sources --out build/hpo
 ```

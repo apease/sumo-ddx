@@ -196,6 +196,43 @@ heart", "vomited", "confused", "passing urine frequently, with pain" and
 drug-induced alternative for a finding; none names two interacting drugs.
 SUMO holds 69 drug facts, so this measures the content, not the check.
 
+### Reading the text with nl2kif-rs
+
+The cases read from text (PMC, the pitfall cases and DDXPlus, 783 cases and
+11,238 sentences) were translated by nl2kif-rs after phase 9 of its plan
+(`docs/plan-nl2kif-fixes.md`), with a grammar built from SUMO master
+`8d921b5e`, which includes the English names of SUMO PR 809. Each case's
+person is one constant in every formula about them, and the facts the
+formulas state about that constant are the case's findings:
+
+| Reader | PMC top-5 | PMC MRR | DDXPlus top-5 | Pitfall ranks |
+|---|---|---|---|---|
+| lexical | 14% (69) | 0.102 | 35% | 2, 3, 10, 13, 34, 73 |
+| nl2kif-rs alone | 0% | 0.000 | 0% | none ranked |
+| nl2kif-rs, lexical on the sentences it does not translate | 14% (69) | 0.102 | 35% | 2, 3, 10, 13, 34, 73 |
+| both on every sentence | 14% (69) | 0.102 | 35% | 2, 3, 10, 13, 34, 73 |
+| with `--drop-modifiers`: nl2kif-rs, lexical fallback | 13% (67) | 0.097 | 35% | 2, 3, 10, 13, 34, 73 |
+| with `--drop-modifiers`: both on every sentence | 14% (69) | 0.102 | 35% | 2, 3, 10, 13, 34, 73 |
+
+nl2kif-rs translates 80 of the 11,238 sentences (279 with
+`--drop-modifiers`, which drops a phrase it cannot read); 376 more are
+DDXPlus questions ("Do you have ...?"), which it reads as questions and not
+as findings. Only 13 cases get any fact from it, 9 present and 27 ruled
+out, mostly lists of denied findings ("He denied epistaxis, diarrhea, or
+melena."). Of the 32 pitfall sentences it translates 3: "His joints
+ached.", "She had no fever." and "Her pulse was slow.". The rest are, as in
+most case text, long sentences of several clauses with prepositional
+phrases ("came to the emergency department with sudden shortness of breath
+and a racing heart"), which none of its constructions covers. With
+`--drop-modifiers` the fallback loses two cases, because a sentence it now
+translates without a fact about the patient is no longer read lexically.
+
+So the nl2kif-rs path does not yet change the ranking. It reads the short
+finding sentences correctly, and keeps a relative's findings apart from the
+patient's, but case text needs the long sentences read first: clauses joined
+with "and", "with" and "after", prepositional phrases, numbers with units,
+and DDXPlus's questions rewritten as statements (plan item D9).
+
 ## Findings about SUMO and sigma-rs
 
 - **SUMO axioms.** The prover found the bronchitis axiom made the KB
@@ -225,8 +262,9 @@ SUMO holds 69 drug facts, so this measures the content, not the check.
 ## Limits and next steps
 
 1. **Reading the text.** Lexical matching misses inflected and lay wording.
-   The plan's nl2kif-rs path (section 3.3) is the next step, and the
-   pitfall and PMC cases are the measure for it.
+   The nl2kif-rs path is connected (above), but nl2kif-rs translates under
+   3% of the case sentences, too few to change the ranking; its long
+   sentences are the next step there.
 2. **Content.** 215 PMC cases are never ranked; 17 eligible chapter C-N
    conditions have no usable findings in their Wikipedia articles, and the
    class-shaped conditions cannot carry findings at all.
@@ -252,6 +290,12 @@ cargo run --release -p ddx-compile -- --sumo ../sumo --prove all --corpus corpus
 
 ```bash
 cargo run --release -p ddx-eval -- --matrix build/matrix.json --corpus corpus --out build/eval
+```
+
+```bash
+cargo run --release -p ddx-eval -- --corpus corpus --write-nl2kif-input build/nl2kif/input.txt
+nl2kif translate GRAMMAR --discourse --tense ignore --process-types none --no-frontier --no-transcript --no-ask --kif-out build/nl2kif/corpus.kif < build/nl2kif/input.txt
+cargo run --release -p ddx-eval -- --matrix build/matrix.json --corpus corpus --nl2kif build/nl2kif/corpus.kif --reader fallback --out build/eval-fallback
 ```
 
 ```bash
