@@ -45,6 +45,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "The patient is a 60-year-old man presenting with gross hematuria."
+    },
+    {
+      "kif": "(attribute DdxPatient Hematuria)",
+      "status": "present",
+      "sentence": "The patient is a 60-year-old man presenting with gross hematuria."
+    },
+    {
+      "kif": "(attribute DdxPatient KidneyStone)",
+      "status": "present",
+      "sentence": "A computed tomography scan revealed bilateral urolithiasis, multiple stones were present in the right kidney with the largest being 8 mm in diameter, and a few small stones in the left kidney, all less than 3 mm (shown in Fig."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Kidney) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A computed tomography scan revealed bilateral urolithiasis, multiple stones were present in the right kidney with the largest being 8 mm in diameter, and a few small stones in the left kidney, all less than 3 mm (shown in Fig."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "Other pertinent medical history includes hypertension, hyperlipidemia, and a history of osteopenia of uncertain etiology, diagnosed after suffering a femoral fracture with mild trauma at age 36."
+    }
+  ],
   "notes": []
 }

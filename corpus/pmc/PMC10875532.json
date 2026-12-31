@@ -50,6 +50,17 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "3 years ago, a male patient presented to our department with debilitating symptoms of CB."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "These were characterised by increased phlegm production (typically more than one tablespoon per day) and worsening of cough, restricting his daily activities and sleep."
+    }
+  ],
   "notes": []
 }

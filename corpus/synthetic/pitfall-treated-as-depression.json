@@ -34,5 +34,57 @@
   "notes": [
     "Pitfall: psychiatric labelling.",
     "Fatigue and low mood under a depression label are not re-examined. Weight gain, constipation, hair loss, a hoarse voice and a slow pulse are physical findings the label does not explain."
+  ],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 52-year-old woman had been treated for depression for a year with little improvement."
+    },
+    {
+      "kif": "(attribute DdxPatient Depression)",
+      "status": "present",
+      "sentence": "A 52-year-old woman had been treated for depression for a year with little improvement."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "She described constant fatigue, weight gain despite eating less, constipation, and hair falling out."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightGain)",
+      "status": "present",
+      "sentence": "She described constant fatigue, weight gain despite eating less, constipation, and hair falling out."
+    },
+    {
+      "kif": "(attribute DdxPatient Constipation)",
+      "status": "present",
+      "sentence": "She described constant fatigue, weight gain despite eating less, constipation, and hair falling out."
+    },
+    {
+      "kif": "(attribute DdxPatient Alopecia)",
+      "status": "present",
+      "sentence": "She described constant fatigue, weight gain despite eating less, constipation, and hair falling out."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysphonia)",
+      "status": "present",
+      "sentence": "Her voice had become hoarse."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bradycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Her pulse was slow."
+    },
+    {
+      "kif": "(attribute DdxPatient Irritability)",
+      "status": "present",
+      "sentence": "She said she was irritable and slept badly."
+    },
+    {
+      "kif": "(attribute DdxPatient Insomnia)",
+      "status": "present",
+      "sentence": "She said she was irritable and slept badly."
+    }
   ]
 }

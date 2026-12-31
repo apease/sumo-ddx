@@ -27,7 +27,7 @@ has been changed.
 |---|---|
 | `pmc/` | PubMed Central open-access case reports, collected by `tools/collect_pmc.py`. `index.tsv` lists the cases kept; `rejected.tsv` lists the articles examined and why each was left out |
 | `ddxplus/` | Synthetic patients from the test split of DDXPlus (Fansi Tchango et al., 2022, CC BY 4.0), ten per condition that maps to SUMO, written by `tools/ddxplus.py`. The presentation is the English text of each evidence the patient has. `conditions.tsv` is the mapping of the 49 DDXPlus conditions to SUMO; a patient whose evidence text names the diagnosis is left out |
-| `synthetic/` | Our own reasoning-pitfall cases (anchoring, premature closure, framing, diagnostic momentum, psychiatric labelling, a missed pulmonary embolism), CC BY 4.0. Each `notes` field names the pitfall and the findings that do not fit the first label |
+| `synthetic/` | Our own reasoning-pitfall cases (anchoring, premature closure, framing, diagnostic momentum, psychiatric labelling, availability, search satisficing, representativeness, confirmation bias, triage cueing, a missed exposure history, a missed pulmonary embolism), CC BY 4.0. Each `notes` field names the pitfall and the findings that do not fit the first label |
 
 ## Case fields that matter for evaluation
 
@@ -35,5 +35,9 @@ has been changed.
   diagnosis, its MeSH major topic or its pathogen. This is all the encoder
   sees.
 - `reveal`: the rest of the case section.
+- `findings`: the presentation's findings encoded by hand in SUO-KIF, each
+  with its source sentence; empty until the case is encoded. Every synthetic
+  case and 26 PMC cases are encoded. The evaluator uses an encoding instead
+  of reading the text whenever a case has one.
 - `final_diagnosis.reviewed`: `false` until a person has checked the
   diagnosis and the split. Unreviewed cases are reported separately.

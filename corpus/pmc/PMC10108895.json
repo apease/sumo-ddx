@@ -43,6 +43,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 70-year-old female with a past medical history of rheumatoid arthritis, diabetes mellitus, and hypothyroidism presented with generalized fatigue that had been ongoing for approximately a week."
+    },
+    {
+      "kif": "(attribute DdxPatient Arthritis)",
+      "status": "present",
+      "sentence": "A 70-year-old female with a past medical history of rheumatoid arthritis, diabetes mellitus, and hypothyroidism presented with generalized fatigue that had been ongoing for approximately a week."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 70-year-old female with a past medical history of rheumatoid arthritis, diabetes mellitus, and hypothyroidism presented with generalized fatigue that had been ongoing for approximately a week."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "A 70-year-old female with a past medical history of rheumatoid arthritis, diabetes mellitus, and hypothyroidism presented with generalized fatigue that had been ongoing for approximately a week."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "The patient’s hemoglobin on admission was 7.8 g/dL with a mean corpuscular volume (MCV) of 68.8 fL."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bleeding) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "There was no evidence of bleeding."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Esophagogastroduodenoscopy was performed and demonstrated seven Forrest III ulcers with heaped margins in the midgastric body and across the incisura, without stigmata of active bleeding (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Stomach) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Esophagogastroduodenoscopy was performed and demonstrated seven Forrest III ulcers with heaped margins in the midgastric body and across the incisura, without stigmata of active bleeding (Figure 1)."
+    }
+  ],
   "notes": []
 }

@@ -64,6 +64,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 41-year-old man presented to our clinical department in February 2014 with a rapidly changing black mole on his left leg."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Skin) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 41-year-old man presented to our clinical department in February 2014 with a rapidly changing black mole on his left leg."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Epidermis) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The excision biopsy was performed, and the histopathologic examination demonstrated obvious proliferation of atypical melanocytes in all the levels of the epidermis (pagetoid spread)."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "absent",
+      "sentence": "Physical examination and review of systems showed nothing remarkable, and there was no lymphadenopathy."
+    }
+  ],
   "notes": []
 }

@@ -52,6 +52,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 50-year-old woman presented at our hospital with complaints of ongoing fatigue for 2 months, a 7 kg weight loss, and trunk muscle cramps."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "A 50-year-old woman presented at our hospital with complaints of ongoing fatigue for 2 months, a 7 kg weight loss, and trunk muscle cramps."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "A 50-year-old woman presented at our hospital with complaints of ongoing fatigue for 2 months, a 7 kg weight loss, and trunk muscle cramps."
+    },
+    {
+      "kif": "(attribute DdxPatient MuscleSpasm)",
+      "status": "present",
+      "sentence": "A 50-year-old woman presented at our hospital with complaints of ongoing fatigue for 2 months, a 7 kg weight loss, and trunk muscle cramps."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Physical examination showed myxedema of the face and legs, and biochemical examination revealed elevated blood TSH and low blood triiodothyronine (T3) and thyroxine (T4) levels (Table 2)."
+    }
+  ],
   "notes": []
 }

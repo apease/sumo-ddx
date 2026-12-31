@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:pitfall-never-smoked",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://github.com/ontologyportal/sumo-ddx",
+    "title": "Reasoning pitfall: representativeness",
+    "authors": [
+      "sumo-ddx"
+    ],
+    "year": 2026
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Written for sumo-ddx as a synthetic reasoning-pitfall case. Licensed under CC-BY-4.0. Not a real patient."
+  },
+  "retrieved": "2026-12-31",
+  "presentation": [
+    "A 38-year-old woman who had never smoked had been treated twice for bronchitis over four months. Because she did not fit the usual picture of a patient with a serious lung disease, her cough was put down to a lingering infection.",
+    "At this visit she had coughed up blood twice in a week. She had lost eight kilograms without trying and had little appetite. Her voice had become hoarse, she was short of breath on stairs, and she woke at night drenched in sweat. Her fingertips were clubbed."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LungCancer"
+    ],
+    "icd10": [
+      "C34"
+    ],
+    "stated": "lung cancer",
+    "basis": "synthetic",
+    "reviewed": true
+  },
+  "notes": [
+    "Pitfall: representativeness.",
+    "A patient who does not look typical is judged unlikely to have a serious disease. Months of cough, hemoptysis, weight loss, hoarseness, night sweats and clubbing call for imaging whatever the patient's age or smoking history."
+  ],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 38-year-old woman who had never smoked had been treated twice for bronchitis over four months."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Because she did not fit the usual picture of a patient with a serious lung disease, her cough was put down to a lingering infection."
+    },
+    {
+      "kif": "(attribute DdxPatient Hemoptysis)",
+      "status": "present",
+      "sentence": "At this visit she had coughed up blood twice in a week."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "She had lost eight kilograms without trying and had little appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "She had lost eight kilograms without trying and had little appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysphonia)",
+      "status": "present",
+      "sentence": "Her voice had become hoarse, she was short of breath on stairs, and she woke at night drenched in sweat."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "Her voice had become hoarse, she was short of breath on stairs, and she woke at night drenched in sweat."
+    },
+    {
+      "kif": "(attribute DdxPatient Sweating)",
+      "status": "present",
+      "sentence": "Her voice had become hoarse, she was short of breath on stairs, and she woke at night drenched in sweat."
+    },
+    {
+      "kif": "(attribute DdxPatient DigitalClubbing)",
+      "status": "present",
+      "sentence": "Her fingertips were clubbed."
+    }
+  ]
+}

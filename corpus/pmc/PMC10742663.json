@@ -48,6 +48,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 34-year-old man, identified as a member of the MSM (men having sex with men) community, with a history of syphilis and circuit party involvement, visited an outpatient clinic on 15 June 2022 after a short visit to Berlin."
+    },
+    {
+      "kif": "(attribute DdxPatient Malaise)",
+      "status": "present",
+      "sentence": "He reported malaise, cold symptoms, and a productive cough (lasting about a week), in addition to a fever exceeding 39 degrees Celsius, hemoptysis (pink-colored sputum), chest pain, and dyspnea."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He reported malaise, cold symptoms, and a productive cough (lasting about a week), in addition to a fever exceeding 39 degrees Celsius, hemoptysis (pink-colored sputum), chest pain, and dyspnea."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "He reported malaise, cold symptoms, and a productive cough (lasting about a week), in addition to a fever exceeding 39 degrees Celsius, hemoptysis (pink-colored sputum), chest pain, and dyspnea."
+    },
+    {
+      "kif": "(attribute DdxPatient Hemoptysis)",
+      "status": "present",
+      "sentence": "He reported malaise, cold symptoms, and a productive cough (lasting about a week), in addition to a fever exceeding 39 degrees Celsius, hemoptysis (pink-colored sputum), chest pain, and dyspnea."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He reported malaise, cold symptoms, and a productive cough (lasting about a week), in addition to a fever exceeding 39 degrees Celsius, hemoptysis (pink-colored sputum), chest pain, and dyspnea."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "He reported malaise, cold symptoms, and a productive cough (lasting about a week), in addition to a fever exceeding 39 degrees Celsius, hemoptysis (pink-colored sputum), chest pain, and dyspnea."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Lung) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Physical examination revealed moist skin, tachypnea (about 35 breaths/min), and muted alveolar murmur over the base of the left lung and crackles over the right lung."
+    }
+  ],
   "notes": []
 }

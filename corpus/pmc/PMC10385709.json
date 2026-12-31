@@ -50,6 +50,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 1.5-year-old male infant, known case of craniosynostosis, diagnosed at birth, with history of incomplete closure of eyes, more so in the right eye and outward deviation of eyes since birth, associated with off and on watering and discharge, recurrent eversion of right lower lid and whitish discolouration in central clear part of both eyes in the last 2 months, was brought to the Eye OPD by his mother."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Cornea) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Torch light examination revealed downward slanting palpebral fissures, ectropion with lower lid laxity on both sides, fornix prolapse with chemosis and exposure keratopathy in both eyes."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Eyelid) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Torch light examination revealed downward slanting palpebral fissures, ectropion with lower lid laxity on both sides, fornix prolapse with chemosis and exposure keratopathy in both eyes."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Conjunctiva) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Torch light examination revealed downward slanting palpebral fissures, ectropion with lower lid laxity on both sides, fornix prolapse with chemosis and exposure keratopathy in both eyes."
+    }
+  ],
   "notes": []
 }

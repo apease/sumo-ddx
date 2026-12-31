@@ -49,6 +49,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A woman in her 60s was transferred to the coronary care unit (CCU) from the local accident and emergency department with a three-day history of pleuritic central chest pain, which was positional in nature with associated intermittent palpitations."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A woman in her 60s was transferred to the coronary care unit (CCU) from the local accident and emergency department with a three-day history of pleuritic central chest pain, which was positional in nature with associated intermittent palpitations."
+    },
+    {
+      "kif": "(attribute DdxPatient Palpitation)",
+      "status": "present",
+      "sentence": "A woman in her 60s was transferred to the coronary care unit (CCU) from the local accident and emergency department with a three-day history of pleuritic central chest pain, which was positional in nature with associated intermittent palpitations."
+    },
+    {
+      "kif": "(attribute DdxPatient Syncope)",
+      "status": "absent",
+      "sentence": "She denies previous similar episodes and reports no syncope, pre-syncope, recent illness, or shortness of breath."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "Following this, 15 days after the initial discharge, the patient represented to the hospital with pre-syncope and shortness of breath."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Arrhythmia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Her ECG on presentation in Figure 1 showed an irregularly irregular rhythm with a lack of P waves, widespread ST-segment elevation with concave morphology, no reciprocal changes, subtle PR elevation in lead aVR, and PR depression in leads aVF and 2."
+    },
+    {
+      "kif": "(attribute DdxPatient LowBloodPressure)",
+      "status": "present",
+      "sentence": "During the evening of admission, the patient complained of chest pain radiating to the back during an episode of hypotension (BP 80/45)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Artery) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Aneurysmal coronary arteries, diffusely aneurysmal right hepatic artery, axillary aneurysms, bi-apical pulmonary fibrosis, and shallow pericardial effusion were also noted."
+    },
+    {
+      "kif": "(attribute DdxPatient InterstitialLungDisease)",
+      "status": "present",
+      "sentence": "Aneurysmal coronary arteries, diffusely aneurysmal right hepatic artery, axillary aneurysms, bi-apical pulmonary fibrosis, and shallow pericardial effusion were also noted."
+    }
+  ],
   "notes": []
 }

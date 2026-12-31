@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:pitfall-positive-dipstick",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://github.com/ontologyportal/sumo-ddx",
+    "title": "Reasoning pitfall: search satisficing",
+    "authors": [
+      "sumo-ddx"
+    ],
+    "year": 2026
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Written for sumo-ddx as a synthetic reasoning-pitfall case. Licensed under CC-BY-4.0. Not a real patient."
+  },
+  "retrieved": "2026-12-31",
+  "presentation": [
+    "A 31-year-old man was seen ten days after returning from visiting family in South Asia, with a fever that had risen a little higher each day for a week. A urine dipstick showed a trace of white cells, and he was given an antibiotic for a urinary infection.",
+    "Four days later the fever was unchanged. He had a dull headache, abdominal pain, and had been constipated before developing diarrhea. His pulse was slow for the height of his fever. A few faint pink spots were seen on his abdomen, and his liver was enlarged. He had no pain on passing urine."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "TyphoidFever"
+    ],
+    "icd10": [
+      "A01"
+    ],
+    "stated": "typhoid fever",
+    "basis": "synthetic",
+    "reviewed": true
+  },
+  "notes": [
+    "Pitfall: search satisficing.",
+    "Finding one abnormal result ends the search. A stepwise fever, a slow pulse, abdominal pain, a change in bowel habit, faint spots and an enlarged liver after travel need an explanation that the dipstick does not give."
+  ],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 31-year-old man was seen ten days after returning from visiting family in South Asia, with a fever that had risen a little higher each day for a week."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 31-year-old man was seen ten days after returning from visiting family in South Asia, with a fever that had risen a little higher each day for a week."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He had a dull headache, abdominal pain, and had been constipated before developing diarrhea."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "He had a dull headache, abdominal pain, and had been constipated before developing diarrhea."
+    },
+    {
+      "kif": "(attribute DdxPatient Constipation)",
+      "status": "present",
+      "sentence": "He had a dull headache, abdominal pain, and had been constipated before developing diarrhea."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "He had a dull headache, abdominal pain, and had been constipated before developing diarrhea."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bradycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "His pulse was slow for the height of his fever."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "A few faint pink spots were seen on his abdomen, and his liver was enlarged."
+    },
+    {
+      "kif": "(attribute DdxPatient Hepatomegaly)",
+      "status": "present",
+      "sentence": "A few faint pink spots were seen on his abdomen, and his liver was enlarged."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysuria)",
+      "status": "absent",
+      "sentence": "He had no pain on passing urine."
+    }
+  ]
+}

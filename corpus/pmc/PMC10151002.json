@@ -47,6 +47,97 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 13-year-old girl presented with complaints of dyspnea, subcutaneous nodules, and joint pain for the last three months."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "A 13-year-old girl presented with complaints of dyspnea, subcutaneous nodules, and joint pain for the last three months."
+    },
+    {
+      "kif": "(attribute DdxPatient SubcutaneousMass)",
+      "status": "present",
+      "sentence": "A 13-year-old girl presented with complaints of dyspnea, subcutaneous nodules, and joint pain for the last three months."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "A 13-year-old girl presented with complaints of dyspnea, subcutaneous nodules, and joint pain for the last three months."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The pain was associated with swelling and erythema around the joints."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "The pain was associated with swelling and erythema around the joints."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Over time she started complaining of chest pain and exertional dyspnea that increased with lying down."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "The patient had a history of upper respiratory tract infection and high-grade fever (39-40ºC) about two weeks preceding the joint pain, which lasted for a week and improved with antipyretic medications."
+    },
+    {
+      "kif": "(attribute DdxPatient Palpitation)",
+      "status": "absent",
+      "sentence": "However, there was no recent history of palpitations, rash, hemoptysis, lability, or abnormal movement."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "absent",
+      "sentence": "However, there was no recent history of palpitations, rash, hemoptysis, lability, or abnormal movement."
+    },
+    {
+      "kif": "(attribute DdxPatient Hemoptysis)",
+      "status": "absent",
+      "sentence": "However, there was no recent history of palpitations, rash, hemoptysis, lability, or abnormal movement."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Respiratory rate, heart rate, and blood pressure were 28/min, 129/min, and 126/70 mmHg, respectively."
+    },
+    {
+      "kif": "(attribute DdxPatient Obesity)",
+      "status": "present",
+      "sentence": "Her height was 153 cm, weight was 81 kg, and her BMI was 35."
+    },
+    {
+      "kif": "(attribute DdxPatient Arthritis)",
+      "status": "absent",
+      "sentence": "She had an antalgic gait, subcutaneous nodules at the extensor surface of the right elbow, and interphalangeal joints with no sign of arthritis (Figure 1, 2)."
+    },
+    {
+      "kif": "(attribute DdxPatient ElevatedSedimentationRate)",
+      "status": "present",
+      "sentence": "Upon investigation, a complete blood count revealed hemoglobin = 11.0 g/dL, white cell count = 13,4*1000 uL, platelets = 483*1000 uL, a blood culture showed no growth, COVID-19 was negative, rheumatoid factors were negative, erythrocyte sedimentation rate (ESR) = 120 mm/hr, C reactive protein (CRP) was 2.3 mg/dl, and throat culture was negative for group A Streptococcus, but she had elevated titers of anti-streptolysin O titer (ASO) (832 IU/ml)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ValveRegurgitation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Echocardiography revealed severe mitral regurgitation (MR), mild aortic regurgitation (AR), and diffuse mild pericardial effusion."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X MitralValve) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Echocardiography revealed severe mitral regurgitation (MR), mild aortic regurgitation (AR), and diffuse mild pericardial effusion."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X AorticValve) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Echocardiography revealed severe mitral regurgitation (MR), mild aortic regurgitation (AR), and diffuse mild pericardial effusion."
+    }
+  ],
   "notes": []
 }

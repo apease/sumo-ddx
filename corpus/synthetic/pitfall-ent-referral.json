@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:pitfall-ent-referral",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://github.com/ontologyportal/sumo-ddx",
+    "title": "Reasoning pitfall: triage cueing",
+    "authors": [
+      "sumo-ddx"
+    ],
+    "year": 2026
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Written for sumo-ddx as a synthetic reasoning-pitfall case. Licensed under CC-BY-4.0. Not a real patient."
+  },
+  "retrieved": "2026-12-31",
+  "presentation": [
+    "A 23-year-old man was referred to an ear, nose and throat clinic for repeated nosebleeds over three weeks. The referral framed the problem as a nasal one, and the clinic planned cautery of a vessel in the nose.",
+    "He also said he was tired all the time and became dizzy and short of breath on exertion. He noticed his heart pounding when he climbed stairs. He was pale, his heart rate was fast, and there was a rash of tiny red spots on his shins."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "AplasticAnemia"
+    ],
+    "icd10": [
+      "D61"
+    ],
+    "stated": "aplastic anemia",
+    "basis": "synthetic",
+    "reviewed": true
+  },
+  "notes": [
+    "Pitfall: triage cueing.",
+    "Where a patient is sent decides what is looked for. Fatigue, pallor, a fast heart, breathlessness and a spotted rash beside the nosebleeds point beyond the nose to the blood."
+  ],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 23-year-old man was referred to an ear, nose and throat clinic for repeated nosebleeds over three weeks."
+    },
+    {
+      "kif": "(attribute DdxPatient Epistaxis)",
+      "status": "present",
+      "sentence": "A 23-year-old man was referred to an ear, nose and throat clinic for repeated nosebleeds over three weeks."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "He also said he was tired all the time and became dizzy and short of breath on exertion."
+    },
+    {
+      "kif": "(attribute DdxPatient Dizziness)",
+      "status": "present",
+      "sentence": "He also said he was tired all the time and became dizzy and short of breath on exertion."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "He also said he was tired all the time and became dizzy and short of breath on exertion."
+    },
+    {
+      "kif": "(attribute DdxPatient Palpitation)",
+      "status": "present",
+      "sentence": "He noticed his heart pounding when he climbed stairs."
+    },
+    {
+      "kif": "(attribute DdxPatient Pallor)",
+      "status": "present",
+      "sentence": "He was pale, his heart rate was fast, and there was a rash of tiny red spots on his shins."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He was pale, his heart rate was fast, and there was a rash of tiny red spots on his shins."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "He was pale, his heart rate was fast, and there was a rash of tiny red spots on his shins."
+    }
+  ]
+}

@@ -43,6 +43,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 2-year-old boy was brought by his mother with complaints of intolerance to light."
+    },
+    {
+      "kif": "(attribute DdxPatient Photophobia)",
+      "status": "present",
+      "sentence": "A 2-year-old boy was brought by his mother with complaints of intolerance to light."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Cornea) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Ocular examination showed diffuse corneal punctate epithelial erosions, immediate break up of tear film, corneal haze, and severe intolerance to light."
+    },
+    {
+      "kif": "(attribute DdxPatient Pallor)",
+      "status": "present",
+      "sentence": "1c] suggestive of hemolytic facies, pallor, cutaneous xerosis [Fig."
+    },
+    {
+      "kif": "(attribute DdxPatient Hepatomegaly)",
+      "status": "present",
+      "sentence": "1d], hepatosplenomegaly, developmental delay, and microcephaly."
+    },
+    {
+      "kif": "(attribute DdxPatient Splenomegaly)",
+      "status": "present",
+      "sentence": "1d], hepatosplenomegaly, developmental delay, and microcephaly."
+    },
+    {
+      "kif": "(attribute DdxPatient Microcephaly)",
+      "status": "present",
+      "sentence": "1d], hepatosplenomegaly, developmental delay, and microcephaly."
+    }
+  ],
   "notes": []
 }

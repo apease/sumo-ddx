@@ -34,5 +34,52 @@
   "notes": [
     "Pitfall: anchoring on the first hypothesis.",
     "Travel and fever anchor on malaria, and two negative smears do not dislodge it. Joint and muscle pain, nosebleeds and an enlarged liver point to another mosquito-borne infection."
+  ],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 27-year-old man developed a high fever five days after returning from two weeks in Southeast Asia."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 27-year-old man developed a high fever five days after returning from two weeks in Southeast Asia."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He had a severe headache, pain behind the eyes and aching in his joints and muscles."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He had a severe headache, pain behind the eyes and aching in his joints and muscles."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "He had a severe headache, pain behind the eyes and aching in his joints and muscles."
+    },
+    {
+      "kif": "(attribute DdxPatient Myalgia)",
+      "status": "present",
+      "sentence": "He had a severe headache, pain behind the eyes and aching in his joints and muscles."
+    },
+    {
+      "kif": "(attribute DdxPatient Epistaxis)",
+      "status": "present",
+      "sentence": "On the fourth day he had nosebleeds and abdominal pain, and his liver was enlarged on examination."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "On the fourth day he had nosebleeds and abdominal pain, and his liver was enlarged on examination."
+    },
+    {
+      "kif": "(attribute DdxPatient Hepatomegaly)",
+      "status": "present",
+      "sentence": "On the fourth day he had nosebleeds and abdominal pain, and his liver was enlarged on examination."
+    }
   ]
 }

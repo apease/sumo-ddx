@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:pitfall-flu-season",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://github.com/ontologyportal/sumo-ddx",
+    "title": "Reasoning pitfall: availability",
+    "authors": [
+      "sumo-ddx"
+    ],
+    "year": 2026
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Written for sumo-ddx as a synthetic reasoning-pitfall case. Licensed under CC-BY-4.0. Not a real patient."
+  },
+  "retrieved": "2026-12-31",
+  "presentation": [
+    "A 19-year-old university student was brought to a walk-in clinic during a week when many students in her residence hall had influenza. She had a fever and a headache that had started the evening before, and she was sent home with advice for flu.",
+    "Her roommate brought her to the emergency department the next morning. She had vomited several times, the light hurt her eyes, and she could not bend her neck forward. She was drowsy and irritable, and she did not know what day it was."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "BacterialMeningitis"
+    ],
+    "icd10": [
+      "G00"
+    ],
+    "stated": "bacterial meningitis",
+    "basis": "synthetic",
+    "reviewed": true
+  },
+  "notes": [
+    "Pitfall: availability.",
+    "A flu outbreak makes influenza the diagnosis that comes to mind first. A stiff neck, sensitivity to light, drowsiness and confusion are findings that influenza does not explain."
+  ],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 19-year-old university student was brought to a walk-in clinic during a week when many students in her residence hall had influenza."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "She had a fever and a headache that had started the evening before, and she was sent home with advice for flu."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She had a fever and a headache that had started the evening before, and she was sent home with advice for flu."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She had vomited several times, the light hurt her eyes, and she could not bend her neck forward."
+    },
+    {
+      "kif": "(attribute DdxPatient Photophobia)",
+      "status": "present",
+      "sentence": "She had vomited several times, the light hurt her eyes, and she could not bend her neck forward."
+    },
+    {
+      "kif": "(attribute DdxPatient NeckStiffness)",
+      "status": "present",
+      "sentence": "She had vomited several times, the light hurt her eyes, and she could not bend her neck forward."
+    },
+    {
+      "kif": "(attribute DdxPatient Somnolence)",
+      "status": "present",
+      "sentence": "She was drowsy and irritable, and she did not know what day it was."
+    },
+    {
+      "kif": "(attribute DdxPatient Irritability)",
+      "status": "present",
+      "sentence": "She was drowsy and irritable, and she did not know what day it was."
+    },
+    {
+      "kif": "(attribute DdxPatient Disorientation)",
+      "status": "present",
+      "sentence": "She was drowsy and irritable, and she did not know what day it was."
+    }
+  ]
+}

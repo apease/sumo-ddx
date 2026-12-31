@@ -44,6 +44,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 68-year-old man with a history of type II diabetes, hypertension, overweight, dyslipidemia, gastroparesis, and past smoking (70 pack years) was being evaluated in an outpatient appointment after an episode of community-acquired pneumonia in November 2020, for which he received a seven-day course of amoxicillin and clavulanate."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 68-year-old man with a history of type II diabetes, hypertension, overweight, dyslipidemia, gastroparesis, and past smoking (70 pack years) was being evaluated in an outpatient appointment after an episode of community-acquired pneumonia in November 2020, for which he received a seven-day course of amoxicillin and clavulanate."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 68-year-old man with a history of type II diabetes, hypertension, overweight, dyslipidemia, gastroparesis, and past smoking (70 pack years) was being evaluated in an outpatient appointment after an episode of community-acquired pneumonia in November 2020, for which he received a seven-day course of amoxicillin and clavulanate."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "In April 2021, anorexia and weight loss were reported."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "In April 2021, anorexia and weight loss were reported."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Lung) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A control chest CT revealed a parenchymal consolidation in the anterior segment of the upper right lobe of the lung with numerous centrilobular micronodules in a tree-in-bud morphology (Figure 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypoxemia)",
+      "status": "absent",
+      "sentence": "At this stage, there were no significant findings on physical examination or respiratory insufficiency/hypoxemia."
+    },
+    {
+      "kif": "(attribute DdxPatient ElevatedSedimentationRate)",
+      "status": "present",
+      "sentence": "Laboratory tests showed a white blood cell count of 13 840/uL, hemoglobin levels of 14,4g/dL, C-reactive protein of 130mg/L (0-5mg/L), and an erythrocyte sedimentation rate of 58mm/h."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bronchus) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Flexible bronchoscopy revealed stenosis on the anterior segment of the right upper lobe bronchus."
+    }
+  ],
   "notes": []
 }

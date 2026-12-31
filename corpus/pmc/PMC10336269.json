@@ -43,6 +43,67 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 78-year-old Hispanic man with a past medical history of hypertension, type 2 diabetes mellitus, and hypothyroidism presented with complaints of three weeks of pain localized to the epigastrium and right upper quadrant, fatigue, jaundice, anorexia, and pruritus."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 78-year-old Hispanic man with a past medical history of hypertension, type 2 diabetes mellitus, and hypothyroidism presented with complaints of three weeks of pain localized to the epigastrium and right upper quadrant, fatigue, jaundice, anorexia, and pruritus."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 78-year-old Hispanic man with a past medical history of hypertension, type 2 diabetes mellitus, and hypothyroidism presented with complaints of three weeks of pain localized to the epigastrium and right upper quadrant, fatigue, jaundice, anorexia, and pruritus."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "A 78-year-old Hispanic man with a past medical history of hypertension, type 2 diabetes mellitus, and hypothyroidism presented with complaints of three weeks of pain localized to the epigastrium and right upper quadrant, fatigue, jaundice, anorexia, and pruritus."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "A 78-year-old Hispanic man with a past medical history of hypertension, type 2 diabetes mellitus, and hypothyroidism presented with complaints of three weeks of pain localized to the epigastrium and right upper quadrant, fatigue, jaundice, anorexia, and pruritus."
+    },
+    {
+      "kif": "(attribute DdxPatient Jaundice)",
+      "status": "present",
+      "sentence": "A 78-year-old Hispanic man with a past medical history of hypertension, type 2 diabetes mellitus, and hypothyroidism presented with complaints of three weeks of pain localized to the epigastrium and right upper quadrant, fatigue, jaundice, anorexia, and pruritus."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "A 78-year-old Hispanic man with a past medical history of hypertension, type 2 diabetes mellitus, and hypothyroidism presented with complaints of three weeks of pain localized to the epigastrium and right upper quadrant, fatigue, jaundice, anorexia, and pruritus."
+    },
+    {
+      "kif": "(attribute DdxPatient Pruritus)",
+      "status": "present",
+      "sentence": "A 78-year-old Hispanic man with a past medical history of hypertension, type 2 diabetes mellitus, and hypothyroidism presented with complaints of three weeks of pain localized to the epigastrium and right upper quadrant, fatigue, jaundice, anorexia, and pruritus."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "He also endorsed a 20-pound weight loss during the same time period."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pancreas) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Abdominal CT revealed a large mass located in the head of the pancreas measuring 8.5 x 7.8 cm and resulting in extrahepatic/intrahepatic biliary tree dilatation and obstruction, with periaortic and peripancreatic lymphadenopathy (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X BileDuct) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Abdominal CT revealed a large mass located in the head of the pancreas measuring 8.5 x 7.8 cm and resulting in extrahepatic/intrahepatic biliary tree dilatation and obstruction, with periaortic and peripancreatic lymphadenopathy (Figure 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "present",
+      "sentence": "Abdominal CT revealed a large mass located in the head of the pancreas measuring 8.5 x 7.8 cm and resulting in extrahepatic/intrahepatic biliary tree dilatation and obstruction, with periaortic and peripancreatic lymphadenopathy (Figure 1)."
+    }
+  ],
   "notes": []
 }

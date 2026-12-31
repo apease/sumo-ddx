@@ -44,6 +44,72 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 46-year-old female patient with no significant past medical history presented for evaluation of a left-sided headache which began four days before ED admission."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 46-year-old female patient with no significant past medical history presented for evaluation of a left-sided headache which began four days before ED admission."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "The patient denied fevers, chest pain, extremity weakness, abnormal gait, recent travel or insect bites."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient denied fevers, chest pain, extremity weakness, abnormal gait, recent travel or insect bites."
+    },
+    {
+      "kif": "(attribute DdxPatient Weakness)",
+      "status": "present",
+      "sentence": "Ten days later, the patient presented with a left-sided occipital headache and increasing weakness and numbness in her left upper and lower extremities, which had been ongoing for the last five days."
+    },
+    {
+      "kif": "(attribute DdxPatient Numbness)",
+      "status": "present",
+      "sentence": "Ten days later, the patient presented with a left-sided occipital headache and increasing weakness and numbness in her left upper and lower extremities, which had been ongoing for the last five days."
+    },
+    {
+      "kif": "(attribute DdxPatient Paresthesia)",
+      "status": "present",
+      "sentence": "She also reported left-sided facial pain, nausea, dysphagia, paresthesia and blurry vision in her left eye."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She also reported left-sided facial pain, nausea, dysphagia, paresthesia and blurry vision in her left eye."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysphagia)",
+      "status": "present",
+      "sentence": "She also reported left-sided facial pain, nausea, dysphagia, paresthesia and blurry vision in her left eye."
+    },
+    {
+      "kif": "(attribute DdxPatient BlurredVision)",
+      "status": "present",
+      "sentence": "She also reported left-sided facial pain, nausea, dysphagia, paresthesia and blurry vision in her left eye."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bradycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On physical examination, the patient was afebrile, blood pressure was 122/75 mmHg, pulse was 59 beats per minute and respirations were 20 breaths per minute."
+    },
+    {
+      "kif": "(attribute DdxPatient Hydrocephalus)",
+      "status": "absent",
+      "sentence": "A CT of the head without contrast revealed no significant intracranial findings with ventricles that were midline without evidence of hydrocephalus or shift."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Infarction) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "An MRI of the brain without contrast indicated no acute intracranial hemorrhage, acute infarction, extra-axial collections or mass effect, and no acute pathology of the brain was seen."
+    }
+  ],
   "notes": []
 }

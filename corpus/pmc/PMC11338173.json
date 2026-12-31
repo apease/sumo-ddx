@@ -51,6 +51,67 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A full-term 35-day-old male infant was referred to us complaining of convulsions, fever, and bilateral congenital cataracts (Table 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Seizure) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A full-term 35-day-old male infant was referred to us complaining of convulsions, fever, and bilateral congenital cataracts (Table 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A full-term 35-day-old male infant was referred to us complaining of convulsions, fever, and bilateral congenital cataracts (Table 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Cataract)",
+      "status": "present",
+      "sentence": "A full-term 35-day-old male infant was referred to us complaining of convulsions, fever, and bilateral congenital cataracts (Table 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X CrystallineLens) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient exhibited a pink conjunctiva, an anterior fontanel of 1.5×1.5 cm, bilateral cataractous lenses (Figure 1), and involuntary rolling of the eyes."
+    },
+    {
+      "kif": "(attribute DdxPatient RespiratoryDistress)",
+      "status": "present",
+      "sentence": "Upon examination, the baby appeared ill with generalized hypotonia, respiratory distress, and no signs of cyanosis."
+    },
+    {
+      "kif": "(attribute DdxPatient Cyanosis)",
+      "status": "absent",
+      "sentence": "Upon examination, the baby appeared ill with generalized hypotonia, respiratory distress, and no signs of cyanosis."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalDistension)",
+      "status": "absent",
+      "sentence": "Abdomen: no abdominal distension and hepato-splenomegaly."
+    },
+    {
+      "kif": "(attribute DdxPatient Hepatomegaly)",
+      "status": "absent",
+      "sentence": "Abdomen: no abdominal distension and hepato-splenomegaly."
+    },
+    {
+      "kif": "(attribute DdxPatient Splenomegaly)",
+      "status": "absent",
+      "sentence": "Abdomen: no abdominal distension and hepato-splenomegaly."
+    },
+    {
+      "kif": "(attribute DdxPatient Thrombocytopenia)",
+      "status": "absent",
+      "sentence": "According to the Investigations his full blood count (FBC) of the patient showed WBCs 9×1000/mm3, HB 16.6 g/dl and platelet count 181×1000/mm3, no thrombocytopenia was seen in all tests."
+    },
+    {
+      "kif": "(attribute DdxPatient PretermBirth)",
+      "status": "absent",
+      "sentence": "A full-term 35-day-old male infant was referred to us complaining of convulsions, fever, and bilateral congenital cataracts (Table 1)."
+    }
+  ],
   "notes": []
 }

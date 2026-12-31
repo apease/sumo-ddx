@@ -40,6 +40,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 27-year-old young adult Ethiopian female patient who is known to have chronic rheumatic valvular heart disease for the past 8 years started to experience repetitive uncontrollable movements of her extremities and trunk since 3 years ago and which were occurring once to three times per month."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Chorea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Choreiform movements were apparent on all limbs and trunk."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ValveRegurgitation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Rheumatic heart involvement was confirmed by echocardiography which showed thickening of mitral valve leaflets with severe mitral regurgitation (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X MitralValve) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Rheumatic heart involvement was confirmed by echocardiography which showed thickening of mitral valve leaflets with severe mitral regurgitation (Figure 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Leukopenia)",
+      "status": "present",
+      "sentence": "Laboratory investigations revealed moderate leukopenia (but with a normal repeat complete blood count after 3 days), normal liver enzymes, normal renal function tests, erythrocyte sedimentation rate of 37 mm/hour, negative qualitative C-reactive protein, weakly positive anti-streptolysin O antibody, negative qualitative antinuclear antibody, negative urine human chorionic gonadotrophin and normal level of thyroid stimulating hormone."
+    },
+    {
+      "kif": "(attribute DdxPatient ElevatedSedimentationRate)",
+      "status": "present",
+      "sentence": "Laboratory investigations revealed moderate leukopenia (but with a normal repeat complete blood count after 3 days), normal liver enzymes, normal renal function tests, erythrocyte sedimentation rate of 37 mm/hour, negative qualitative C-reactive protein, weakly positive anti-streptolysin O antibody, negative qualitative antinuclear antibody, negative urine human chorionic gonadotrophin and normal level of thyroid stimulating hormone."
+    }
+  ],
   "notes": []
 }

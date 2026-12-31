@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:pitfall-forestry-work",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://github.com/ontologyportal/sumo-ddx",
+    "title": "Reasoning pitfall: failure to elicit an exposure",
+    "authors": [
+      "sumo-ddx"
+    ],
+    "year": 2026
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Written for sumo-ddx as a synthetic reasoning-pitfall case. Licensed under CC-BY-4.0. Not a real patient."
+  },
+  "retrieved": "2026-12-31",
+  "presentation": [
+    "A 42-year-old forestry worker saw his doctor in late summer with fatigue, aching muscles and painful knees. They were attributed to the physical demands of his job, and he was advised to rest.",
+    "Two weeks later he returned because the left side of his face had drooped. He had had fevers, and he said he had noticed a spreading red rash on his thigh a month earlier that had since faded. He had been working in woodland all summer. His knee was swollen."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "LymeDisease"
+    ],
+    "icd10": [
+      "A69"
+    ],
+    "stated": "Lyme disease",
+    "basis": "synthetic",
+    "reviewed": true
+  },
+  "notes": [
+    "Pitfall: failure to elicit an exposure.",
+    "Symptoms are explained by the patient's work without asking what the work exposes him to. A spreading rash, fever, a facial palsy and a swollen knee after a summer in woodland call for an exposure history."
+  ],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 42-year-old forestry worker saw his doctor in late summer with fatigue, aching muscles and painful knees."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "A 42-year-old forestry worker saw his doctor in late summer with fatigue, aching muscles and painful knees."
+    },
+    {
+      "kif": "(attribute DdxPatient Myalgia)",
+      "status": "present",
+      "sentence": "A 42-year-old forestry worker saw his doctor in late summer with fatigue, aching muscles and painful knees."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "A 42-year-old forestry worker saw his doctor in late summer with fatigue, aching muscles and painful knees."
+    },
+    {
+      "kif": "(attribute DdxPatient FacialNerveDisorder)",
+      "status": "present",
+      "sentence": "Two weeks later he returned because the left side of his face had drooped."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "He had had fevers, and he said he had noticed a spreading red rash on his thigh a month earlier that had since faded."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "He had had fevers, and he said he had noticed a spreading red rash on his thigh a month earlier that had since faded."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "His knee was swollen."
+    }
+  ]
+}

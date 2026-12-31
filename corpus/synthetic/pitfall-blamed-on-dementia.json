@@ -34,5 +34,52 @@
   "notes": [
     "Pitfall: framing by an existing diagnosis.",
     "An existing dementia frames new confusion as its progression. Fever, vomiting, flank tenderness and painful frequent urination are an acute illness that the frame hides."
+  ],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "An 84-year-old woman with a diagnosis of dementia was brought from her care home because she had become more confused over two days."
+    },
+    {
+      "kif": "(attribute DdxPatient Dementia)",
+      "status": "present",
+      "sentence": "An 84-year-old woman with a diagnosis of dementia was brought from her care home because she had become more confused over two days."
+    },
+    {
+      "kif": "(attribute DdxPatient Disorientation)",
+      "status": "present",
+      "sentence": "An 84-year-old woman with a diagnosis of dementia was brought from her care home because she had become more confused over two days."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "On examination she had a fever and vomited twice."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On examination she had a fever and vomited twice."
+    },
+    {
+      "kif": "(attribute DdxPatient Dorsalgia)",
+      "status": "present",
+      "sentence": "She winced when the right side of her back was pressed."
+    },
+    {
+      "kif": "(attribute DdxPatient UrinaryFrequency)",
+      "status": "present",
+      "sentence": "Staff reported that she had been passing urine frequently, with pain, and had lost her appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysuria)",
+      "status": "present",
+      "sentence": "Staff reported that she had been passing urine frequently, with pain, and had lost her appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "Staff reported that she had been passing urine frequently, with pain, and had lost her appetite."
+    }
   ]
 }

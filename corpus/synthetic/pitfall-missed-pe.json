@@ -34,5 +34,52 @@
   "notes": [
     "Pitfall: anchoring on a psychiatric explanation.",
     "A previous panic attack frames breathlessness and palpitations as anxiety. The long flight, the swollen calf, the pleuritic pain, the faint and the blood-streaked cough are the findings that do not fit it."
+  ],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 34-year-old woman came to the emergency department with sudden shortness of breath and a racing heart that began that morning."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "A 34-year-old woman came to the emergency department with sudden shortness of breath and a racing heart that began that morning."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 34-year-old woman came to the emergency department with sudden shortness of breath and a racing heart that began that morning."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She described sharp chest pain that was worse when she breathed in, and she had fainted briefly at home."
+    },
+    {
+      "kif": "(attribute DdxPatient Syncope)",
+      "status": "present",
+      "sentence": "She described sharp chest pain that was worse when she breathed in, and she had fainted briefly at home."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Her left calf was swollen and tender."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She had a dry cough and had coughed up a small streak of blood."
+    },
+    {
+      "kif": "(attribute DdxPatient Hemoptysis)",
+      "status": "present",
+      "sentence": "She had a dry cough and had coughed up a small streak of blood."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "She had no fever."
+    }
   ]
 }

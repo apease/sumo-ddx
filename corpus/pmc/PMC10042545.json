@@ -45,6 +45,117 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 56-year-old African American female with a history of end-stage renal disease (ESRD) on hemodialysis for several years, hypertension, and diabetes presented with a three-day history of odynophagia, dysphagia, fever (101.3°F/38.5°C), and blood-tinged sputum."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 56-year-old African American female with a history of end-stage renal disease (ESRD) on hemodialysis for several years, hypertension, and diabetes presented with a three-day history of odynophagia, dysphagia, fever (101.3°F/38.5°C), and blood-tinged sputum."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 56-year-old African American female with a history of end-stage renal disease (ESRD) on hemodialysis for several years, hypertension, and diabetes presented with a three-day history of odynophagia, dysphagia, fever (101.3°F/38.5°C), and blood-tinged sputum."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysphagia)",
+      "status": "present",
+      "sentence": "A 56-year-old African American female with a history of end-stage renal disease (ESRD) on hemodialysis for several years, hypertension, and diabetes presented with a three-day history of odynophagia, dysphagia, fever (101.3°F/38.5°C), and blood-tinged sputum."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 56-year-old African American female with a history of end-stage renal disease (ESRD) on hemodialysis for several years, hypertension, and diabetes presented with a three-day history of odynophagia, dysphagia, fever (101.3°F/38.5°C), and blood-tinged sputum."
+    },
+    {
+      "kif": "(attribute DdxPatient Hemoptysis)",
+      "status": "present",
+      "sentence": "A 56-year-old African American female with a history of end-stage renal disease (ESRD) on hemodialysis for several years, hypertension, and diabetes presented with a three-day history of odynophagia, dysphagia, fever (101.3°F/38.5°C), and blood-tinged sputum."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On physical examination, she was found to have severe mucositis, characterized by significant edema and bleeding ulcers affecting her oral mucosa, tongue, tonsils, and oropharynx."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On physical examination, she was found to have severe mucositis, characterized by significant edema and bleeding ulcers affecting her oral mucosa, tongue, tonsils, and oropharynx."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bleeding) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On physical examination, she was found to have severe mucositis, characterized by significant edema and bleeding ulcers affecting her oral mucosa, tongue, tonsils, and oropharynx."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Mouth) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On physical examination, she was found to have severe mucositis, characterized by significant edema and bleeding ulcers affecting her oral mucosa, tongue, tonsils, and oropharynx."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tongue) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On physical examination, she was found to have severe mucositis, characterized by significant edema and bleeding ulcers affecting her oral mucosa, tongue, tonsils, and oropharynx."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tonsil) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On physical examination, she was found to have severe mucositis, characterized by significant edema and bleeding ulcers affecting her oral mucosa, tongue, tonsils, and oropharynx."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Oropharynx) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On physical examination, she was found to have severe mucositis, characterized by significant edema and bleeding ulcers affecting her oral mucosa, tongue, tonsils, and oropharynx."
+    },
+    {
+      "kif": "(attribute DdxPatient Desquamation)",
+      "status": "present",
+      "sentence": "An oropharyngeal endoscopy revealed extensive desquamation and erythema of the buccal and soft palate mucosa, petechiae, and multiple, bilateral, diffuse, gray plaques of necrotic appearance in the hard palate (Figure 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "An oropharyngeal endoscopy revealed extensive desquamation and erythema of the buccal and soft palate mucosa, petechiae, and multiple, bilateral, diffuse, gray plaques of necrotic appearance in the hard palate (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Palate) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "An oropharyngeal endoscopy revealed extensive desquamation and erythema of the buccal and soft palate mucosa, petechiae, and multiple, bilateral, diffuse, gray plaques of necrotic appearance in the hard palate (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Necrosis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "An oropharyngeal endoscopy revealed extensive desquamation and erythema of the buccal and soft palate mucosa, petechiae, and multiple, bilateral, diffuse, gray plaques of necrotic appearance in the hard palate (Figure 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Leukopenia)",
+      "status": "present",
+      "sentence": "The initial workup revealed pancytopenia: hemoglobin (Hgb), 8.9 g/dL; white blood cell (WBC), 1.1 K/uL, with an absolute neutrophil count (ANC) of 0.53 K/uL; and platelets, 84 K/uL."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "A peripheral smear revealed marked anemia, neutropenia, and thrombocytopenia, without remarkable changes in morphology."
+    },
+    {
+      "kif": "(attribute DdxPatient Neutropenia)",
+      "status": "present",
+      "sentence": "A peripheral smear revealed marked anemia, neutropenia, and thrombocytopenia, without remarkable changes in morphology."
+    },
+    {
+      "kif": "(attribute DdxPatient Thrombocytopenia)",
+      "status": "present",
+      "sentence": "A peripheral smear revealed marked anemia, neutropenia, and thrombocytopenia, without remarkable changes in morphology."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X BoneMarrow) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Due to the suggestion of hypoproliferation based on the RTI and the peripheral smear findings, a bone marrow biopsy was obtained, which revealed a hypocellular bone marrow (<5% cellularity) without dysplastic or lymphoproliferative features, as well as a normal XX karyotype and no chromosomal or immunophenotypic abnormalities, suggestive of lymphoproliferation."
+    }
+  ],
   "notes": []
 }

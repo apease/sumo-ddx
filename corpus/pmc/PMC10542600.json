@@ -48,6 +48,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "An 18-year-old male with a history of polysubstance abuse, specifically oxycodone, presented to the emergency room (ER) with complaints of left-sided weakness persisting for 1 week."
+    },
+    {
+      "kif": "(attribute DdxPatient Weakness)",
+      "status": "present",
+      "sentence": "An 18-year-old male with a history of polysubstance abuse, specifically oxycodone, presented to the emergency room (ER) with complaints of left-sided weakness persisting for 1 week."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysarthria)",
+      "status": "present",
+      "sentence": "He reported a tendency to walk predominantly relying on his right side, experiencing slurred speech, and observing reduced sensation to touch on the left side of his body."
+    },
+    {
+      "kif": "(attribute DdxPatient Numbness)",
+      "status": "present",
+      "sentence": "He reported a tendency to walk predominantly relying on his right side, experiencing slurred speech, and observing reduced sensation to touch on the left side of his body."
+    },
+    {
+      "kif": "(attribute DdxPatient Ataxia)",
+      "status": "present",
+      "sentence": "Motor strength of the left lower extremity was 3/5 and his gait was ataxic with a tendency to ambulate towards his right side."
+    },
+    {
+      "kif": "(attribute DdxPatient GaitAbnormality)",
+      "status": "present",
+      "sentence": "Motor strength of the left lower extremity was 3/5 and his gait was ataxic with a tendency to ambulate towards his right side."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "Upon admission to the ER, the patient's vital signs were recorded as follows: body mass index of 18.4, temperature of 98.0°F, blood pressure of 138/93 mm Hg, mean blood pressure of 108, heart rate of 80 beats per minute, and respiratory rate of 19 breaths per minute."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Brain) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The MRI brain revealed the presence of multiple areas with prolonged T2 signal intensity affecting both the supratentorial and infratentorial regions of the brain."
+    }
+  ],
   "notes": []
 }

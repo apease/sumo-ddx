@@ -42,6 +42,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 44‐year‐old male with poorly controlled diabetes mellitus type 2 on metformin presented to the Emergency Department with a two‐day history of right‐sided chest pain and shortness of breath."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 44‐year‐old male with poorly controlled diabetes mellitus type 2 on metformin presented to the Emergency Department with a two‐day history of right‐sided chest pain and shortness of breath."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 44‐year‐old male with poorly controlled diabetes mellitus type 2 on metformin presented to the Emergency Department with a two‐day history of right‐sided chest pain and shortness of breath."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "A 44‐year‐old male with poorly controlled diabetes mellitus type 2 on metformin presented to the Emergency Department with a two‐day history of right‐sided chest pain and shortness of breath."
+    }
+  ],
   "notes": []
 }

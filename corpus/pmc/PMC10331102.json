@@ -45,6 +45,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "An 18-year-old female presented with pain and a mass in the axilla for 10 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Dermatitis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient had a history of urticaria, allergic sinusitis, allergic rhinitis, allergic dermatitis, allergic bronchitis, and asthma."
+    },
+    {
+      "kif": "(attribute DdxPatient Bronchitis)",
+      "status": "present",
+      "sentence": "The patient had a history of urticaria, allergic sinusitis, allergic rhinitis, allergic dermatitis, allergic bronchitis, and asthma."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "An 18-year-old female presented with pain and a mass in the axilla for 10 days."
+    },
+    {
+      "kif": "(attribute DdxPatient SubcutaneousMass)",
+      "status": "present",
+      "sentence": "An 18-year-old female presented with pain and a mass in the axilla for 10 days."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "On physical examination, a 16 cm × 7 cm, tender erythematous brown discolored, well-demarcated, irregularly shaped lesions were noted on the woman’s right arm and axilla (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Skin) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "In 2 h, upon the patient’s complaints, when the dressing was being changed, the skin was found to be discolored, and chemical burns were noticed."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Arm) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On physical examination, a 16 cm × 7 cm, tender erythematous brown discolored, well-demarcated, irregularly shaped lesions were noted on the woman’s right arm and axilla (Figure 1)."
+    }
+  ],
   "notes": []
 }

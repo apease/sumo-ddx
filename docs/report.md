@@ -86,7 +86,7 @@ plan gives to nl2kif-rs.
 | PubMed Central open-access case reports, chapters A-B | 200 | CC BY, CC BY-SA, CC BY-NC, CC BY-NC-SA (per article) |
 | PubMed Central open-access case reports, chapters C-N, 25 per chapter | 298 | as above |
 | DDXPlus test patients, 10 per mapped condition | 279 | CC BY 4.0 |
-| Synthetic reasoning-pitfall cases | 6 | CC BY 4.0, written for sumo-ddx |
+| Synthetic reasoning-pitfall cases | 12 | CC BY 4.0, written for sumo-ddx |
 
 A case report's presentation is the text before the first sentence that
 names the diagnosis; a case whose presentation names it is left out.
@@ -173,23 +173,63 @@ sexually transmitted infections, and dermatitides against rash illnesses.
 
 ### Reasoning-pitfall cases
 
-Rank of the final diagnosis in six synthetic cases built so that an early
-label points elsewhere:
+Rank of the final diagnosis in twelve synthetic cases built so that an early
+label points elsewhere. "Read" is the lexical extractor on the text; "encoded"
+is the hand encoding of the same presentation (below).
 
-| Case | Pitfall | Rank |
-|---|---|---|
-| Dengue after a negative malaria smear | anchoring | 2 |
-| Hypothyroidism treated as depression | psychiatric labelling | 3 |
-| Leptospirosis after a flood | diagnostic momentum | 10 |
-| Myocardial infarction called indigestion | premature closure | 13 |
-| Pulmonary embolism after a panic attack | anchoring | 34 |
-| Pyelonephritis blamed on dementia | framing | 73 |
+| Case | Pitfall | Read | Encoded |
+|---|---|---|---|
+| Dengue after a negative malaria smear | anchoring | 2 | 2 |
+| Hypothyroidism treated as depression | psychiatric labelling | 3 | 2 |
+| Leptospirosis after a flood | diagnostic momentum | 10 | 2 |
+| Myocardial infarction called indigestion | premature closure | 13 | 1 |
+| Pulmonary embolism after a panic attack | anchoring | 34 | 1 |
+| Pyelonephritis blamed on dementia | framing | 73 | 1 |
+| Bacterial meningitis in a flu outbreak | availability | 23 | 1 |
+| Typhoid fever after a positive dipstick | search satisficing | 19 | 3 |
+| Lung cancer in a woman who never smoked | representativeness | not ranked | 1 |
+| Brucellosis and a weak rheumatoid factor | confirmation bias | 44 | 1 |
+| Aplastic anemia referred for nosebleeds | triage cueing | 4 | 1 |
+| Lyme disease put down to forestry work | missed exposure | 146 | 7 |
 
 The engine has no prior label to anchor on, so where it fails here it fails
-for a different reason: the extractor read four or five facts from each of
-the last three, missing "fainted", "swollen", "coughed up blood", "racing
-heart", "vomited", "confused", "passing urine frequently, with pain" and
-"lost her appetite", all of which SUMO names in another form.
+for a different reason: the extractor reads two to eight facts from each
+case and misses wording such as "fainted", "swollen", "coughed up blood",
+"racing heart", "could not bend her neck forward" and "fingertips were
+clubbed", all of which SUMO names in another form. Encoded, eleven of the
+twelve rank in the top five. That figure is an upper bound and should be
+read as one: the same person wrote the case, chose its diagnosis and encoded
+it, and the six cases added last were written with the matrix in view. What
+it shows is that the scoring separates these conditions once the findings
+are read; the Lyme case stays at 7 because facial palsy and a migrating rash
+are findings SUMO does not give it.
+
+### Hand-encoded cases
+
+26 PMC cases, two per ICD-10 chapter (the first two by PMC id whose
+diagnosis is in the matrix), have their presentation findings written by
+hand in each case file's `findings` field: 211 facts, each with the
+sentence it came from, using only the terms the matrix scores. The
+encoding was done from the presentation alone, without the diagnosis or the
+reveal; one case whose presentation is a bare heading was left out, and
+`ddx-eval` uses an encoding instead of reading the text whenever a case has
+one. Against the lexical extractor on the same 26:
+
+| | Top-1 | Top-5 | Top-10 |
+|---|---|---|---|
+| Lexical | 1 | 4 | 6 |
+| Encoded | 2 | 7 | 8 |
+
+So a perfect reader moves this sample from 15% to 27% in the top five, and
+the rest of the gap is content. The cases that rank worse when encoded are
+as telling as the ones that rank better. The lexical reader puts a mother's
+rash and headache during pregnancy on a congenital rubella patient (rank 5),
+which the encoding rightly does not (rank 82): SUMO has no way to state a
+maternal history, which is the finding that case turns on. Accurate
+encodings of patients with many findings (aplastic anemia with 22, rheumatic
+fever with 18) rank low because every finding also brings in conditions
+that share it. The headline PMC figures above were measured before the
+encodings; a rerun scores these 26 from their encodings.
 
 ### Medication check
 
@@ -261,6 +301,15 @@ and DDXPlus's questions rewritten as statements (plan item D9).
   `Session` in a process finds no `termFormat` facts. Using the SDK from
   another crate needs the `lexicon` and `native-prover` features and a copy
   of sigma-rs's build settings.
+- **SUMO can strike almost nothing off a differential.** Exclusion by
+  consistency refuted no candidate in 160 checks because it needs a fact
+  that a patient with the condition must, or must not, have. SUMO states one
+  `ObligateFinding` fact (hyperglycemia in the hyperosmolar hyperglycemic
+  state) and no `ExcludedFinding` facts, inheritance between conditions does
+  not reach `attribute` (above), and the `Prostate` and `Testis` axioms do
+  not make the patient male. SUMO tests MDC1348-MDC1354 formalize this: the
+  one exclusion that closes, consistency controls for three pitfall cases,
+  and the two gaps as negative tests to invert when they are closed.
 
 ## Limits and next steps
 

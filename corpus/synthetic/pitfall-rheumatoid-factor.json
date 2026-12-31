@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "synthetic:pitfall-rheumatoid-factor",
+  "source": {
+    "kind": "synthetic",
+    "url": "https://github.com/ontologyportal/sumo-ddx",
+    "title": "Reasoning pitfall: confirmation bias",
+    "authors": [
+      "sumo-ddx"
+    ],
+    "year": 2026
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "Written for sumo-ddx as a synthetic reasoning-pitfall case. Licensed under CC-BY-4.0. Not a real patient."
+  },
+  "retrieved": "2026-12-31",
+  "presentation": [
+    "A 47-year-old cheesemaker had pain in his right hip and lower back for six weeks. His physician suspected an inflammatory arthritis, ordered a rheumatoid factor that came back weakly positive, and took it as confirming the diagnosis.",
+    "He had fevers most evenings with heavy sweating, felt exhausted, and had lost interest in his work. He made cheese from unpasteurized milk. His liver was enlarged, and his erythrocyte sedimentation rate was raised."
+  ],
+  "final_diagnosis": {
+    "sumo": [
+      "Brucellosis"
+    ],
+    "icd10": [
+      "A23"
+    ],
+    "stated": "brucellosis",
+    "basis": "synthetic",
+    "reviewed": true
+  },
+  "notes": [
+    "Pitfall: confirmation bias.",
+    "A test is ordered to confirm the leading hypothesis, and a weak result is read as confirmation. Evening fevers with sweats, an enlarged liver and work with unpasteurized milk are findings the hypothesis cannot account for."
+  ],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 47-year-old cheesemaker had pain in his right hip and lower back for six weeks."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 47-year-old cheesemaker had pain in his right hip and lower back for six weeks."
+    },
+    {
+      "kif": "(attribute DdxPatient Dorsalgia)",
+      "status": "present",
+      "sentence": "A 47-year-old cheesemaker had pain in his right hip and lower back for six weeks."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "He had fevers most evenings with heavy sweating, felt exhausted, and had lost interest in his work."
+    },
+    {
+      "kif": "(attribute DdxPatient Hyperhidrosis)",
+      "status": "present",
+      "sentence": "He had fevers most evenings with heavy sweating, felt exhausted, and had lost interest in his work."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "He had fevers most evenings with heavy sweating, felt exhausted, and had lost interest in his work."
+    },
+    {
+      "kif": "(attribute DdxPatient Depression)",
+      "status": "present",
+      "sentence": "He had fevers most evenings with heavy sweating, felt exhausted, and had lost interest in his work."
+    },
+    {
+      "kif": "(attribute DdxPatient Hepatomegaly)",
+      "status": "present",
+      "sentence": "His liver was enlarged, and his erythrocyte sedimentation rate was raised."
+    },
+    {
+      "kif": "(attribute DdxPatient ElevatedSedimentationRate)",
+      "status": "present",
+      "sentence": "His liver was enlarged, and his erythrocyte sedimentation rate was raised."
+    }
+  ]
+}

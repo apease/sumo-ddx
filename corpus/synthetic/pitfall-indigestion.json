@@ -34,5 +34,57 @@
   "notes": [
     "Pitfall: premature closure.",
     "Epigastric discomfort after a meal is closed as indigestion. Sweating, dizziness, fatigue and chest pressure, in a diabetic woman whose presentation of cardiac ischemia is often atypical, keep a cardiac cause open."
+  ],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 61-year-old woman with diabetes called her doctor about an upset stomach that had started after dinner."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 61-year-old woman with diabetes called her doctor about an upset stomach that had started after dinner."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Three hours later she was nauseous, had vomited once and was sweating heavily."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Three hours later she was nauseous, had vomited once and was sweating heavily."
+    },
+    {
+      "kif": "(attribute DdxPatient Sweating)",
+      "status": "present",
+      "sentence": "Three hours later she was nauseous, had vomited once and was sweating heavily."
+    },
+    {
+      "kif": "(attribute DdxPatient Dizziness)",
+      "status": "present",
+      "sentence": "She felt dizzy and unusually tired, and described a pressure in the upper abdomen spreading into the chest."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "She felt dizzy and unusually tired, and described a pressure in the upper abdomen spreading into the chest."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "She felt dizzy and unusually tired, and described a pressure in the upper abdomen spreading into the chest."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She felt dizzy and unusually tired, and described a pressure in the upper abdomen spreading into the chest."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "absent",
+      "sentence": "She was not short of breath at rest."
+    }
   ]
 }
