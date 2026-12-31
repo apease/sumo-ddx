@@ -203,7 +203,9 @@ The cases read from text (PMC, the pitfall cases and DDXPlus, 783 cases and
 (`docs/plan-nl2kif-fixes.md`), with a grammar built from SUMO master
 `8d921b5e`, which includes the English names of SUMO PR 809. Each case's
 person is one constant in every formula about them, and the facts the
-formulas state about that constant are the case's findings:
+formulas state about that constant are the case's findings. A grammar built
+later from SUMO master `d46bc76b` (after SUMO PR 812) gives the same
+translations of these sentences, so the same scores:
 
 | Reader | PMC top-5 | PMC MRR | DDXPlus top-5 | Pitfall ranks |
 |---|---|---|---|---|
