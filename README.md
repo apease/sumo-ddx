@@ -34,6 +34,41 @@ Only content that can be published is used: the case text, our encoding of
 it, and anything added to SUMO from it. Every case file records its source,
 licence and attribution.
 
+## Installing
+
+On macOS (Apple Silicon or Intel) or Linux (x86_64), paste this into
+Terminal:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/apease/sumo-ddx/main/install.sh | bash
+```
+
+It downloads the latest release (about 2 MB: the server, the example cases
+and the findings matrix), checks its SHA-256 sums, and installs it in one
+folder with no administrator password: `~/Library/Application Support/sumo-ddx`
+on macOS, `~/.local/share/sumo-ddx` on Linux. On macOS it then makes two
+apps in the Applications folder of your home folder: **sumo-ddx**, which
+starts the server and opens the page at `http://127.0.0.1:8765/`, and **Stop
+sumo-ddx**. On Linux the command is `sumo-ddx` (`start`, `stop`, `status`).
+Running the installer again updates it, and
+
+```bash
+"$HOME/Library/Application Support/sumo-ddx/sumo-ddx" uninstall
+```
+
+removes it (on Linux, `sumo-ddx uninstall`).
+
+The macOS server is not signed with an Apple Developer ID: the installer
+downloads with `curl`, which macOS does not mark as downloaded, so Gatekeeper
+does not check it, and it signs the server ad hoc on the Mac, which Apple
+Silicon needs.
+
+To publish a release, build the matrix (below), then run
+`tools/release.sh vX.Y.Z` on `main`: it attaches the matrix to a new GitHub
+release, and `.github/workflows/release.yml` then builds the server for each
+platform, installs it with `install.sh` to check it, and attaches the
+archives.
+
 ## Building
 
 ```bash
