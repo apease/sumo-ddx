@@ -66,7 +66,8 @@ plan gives to nl2kif-rs.
 7. **Research UI** (`ddx-server`). A local web page with the case form, the
    facts read, the ranked candidates with every term and the stored proofs,
    the next findings to check and the medication check, and a JSON API. It
-   stores nothing it is sent.
+   stores nothing it is sent, and installs with one command (see
+   "Installing the research UI").
 
 ## Content added to SUMO
 
@@ -283,6 +284,41 @@ and DDXPlus's questions rewritten as statements (plan item D9).
    follow as their own PRs. `MedicalConditions.kif` now formalizes all 1,921
    three-character ICD-10 categories; COVID-19 is the single term `Covid19`,
    which carries both its code and its findings.
+
+## Installing the research UI
+
+The research UI installs on macOS (Apple Silicon or Intel) or Linux
+(x86_64) with one command pasted into Terminal:
+
+```bash
+curl -fsSL \
+  https://raw.githubusercontent.com/apease/sumo-ddx/main/install.sh | bash
+```
+
+It downloads the latest release (v0.1.0: about 2 MB, the server, the example
+cases and the findings matrix built from SUMO `fb71001a`), checks its
+SHA-256 sums, and installs it in one folder with no administrator password:
+`~/Library/Application Support/sumo-ddx` on macOS, `~/.local/share/sumo-ddx`
+on Linux. The installer picks the build for the computer's chip itself.
+
+- **macOS:** open **sumo-ddx** from the Applications folder in your home
+  folder (Finder > Go > Home > Applications). It starts the server and opens
+  the page at `http://127.0.0.1:8765/`; **Stop sumo-ddx** stops it.
+- **Linux:** run `sumo-ddx`, or open it from the applications menu;
+  `sumo-ddx stop` stops it.
+- **Updating:** run the same command again.
+- **Removing:** `sumo-ddx uninstall` on Linux; on macOS,
+
+  ```bash
+  "$HOME/Library/Application Support/sumo-ddx/sumo-ddx" uninstall
+  ```
+
+The macOS server is signed ad hoc on the Mac (Apple Silicon needs a
+signature to run it) and not with an Apple Developer ID; Gatekeeper does not
+check it, because files downloaded with `curl` are not marked as downloaded.
+Like the rest of sumo-ddx, it is for research only: it is not a medical
+device, gives no medical advice, and must not be used with real patient
+data. Releases are published with `tools/release.sh` (see README.md).
 
 ## Reproducing
 
