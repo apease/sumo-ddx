@@ -307,7 +307,7 @@ and DDXPlus's questions rewritten as statements (plan item D9).
   `ObligateFinding` fact (hyperglycemia in the hyperosmolar hyperglycemic
   state) and no `ExcludedFinding` facts, inheritance between conditions does
   not reach `attribute` (above), and the `Prostate` and `Testis` axioms do
-  not make the patient male. SUMO tests MDC1348-MDC1354 formalize this: the
+  not make the patient male. SUMO tests MDC1409-MDC1415 formalize this: the
   one exclusion that closes, consistency controls for three pitfall cases,
   and the two gaps as negative tests to invert when they are closed.
 
