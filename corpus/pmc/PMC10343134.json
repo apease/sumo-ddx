@@ -40,6 +40,62 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 36-year-old promiscuous married man, separated from his wife, had an exposure with a sex worker 10 days back and came with complaints of pain and swelling of genitals for the past 4 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 36-year-old promiscuous married man, separated from his wife, had an exposure with a sex worker 10 days back and came with complaints of pain and swelling of genitals for the past 4 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 36-year-old promiscuous married man, separated from his wife, had an exposure with a sex worker 10 days back and came with complaints of pain and swelling of genitals for the past 4 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Penis) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 36-year-old promiscuous married man, separated from his wife, had an exposure with a sex worker 10 days back and came with complaints of pain and swelling of genitals for the past 4 days."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysuria)",
+      "status": "present",
+      "sentence": "He accepted that he was having a burning sensation during micturition and discharge per urethra on interrogation."
+    },
+    {
+      "kif": "(attribute DdxPatient UrethralDischarge)",
+      "status": "present",
+      "sentence": "He accepted that he was having a burning sensation during micturition and discharge per urethra on interrogation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Urethra) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He accepted that he was having a burning sensation during micturition and discharge per urethra on interrogation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Foreskin) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He was an uncircumcised individual who was having marked swelling and edema of the prepuce on the ventral aspect from 3 to 9 'O' clock position."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X AbscessFormation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Apart from this, he was also having two reddish and tender swellings, which emitted pus and situated on either side of the frenum of the prepuce [Figure 1]."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X TreponemaPallidum) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "His serological test for Syphilis and HIV were nonreactive."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HIVVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "His serological test for Syphilis and HIV were nonreactive."
+    }
+  ],
   "notes": []
 }

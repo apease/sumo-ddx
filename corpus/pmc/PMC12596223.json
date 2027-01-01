@@ -48,6 +48,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A man in his 70s presented with worsening shortness of breath even on minimal exertion, limiting his ability to walk 100 yards, with New York Heart Association (NYHA) class III/IV."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "A man in his 70s presented with worsening shortness of breath even on minimal exertion, limiting his ability to walk 100 yards, with New York Heart Association (NYHA) class III/IV."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Examination revealed pedal oedema and lung congestion."
+    },
+    {
+      "kif": "(attribute DdxPatient PulmonaryEdema)",
+      "status": "present",
+      "sentence": "Chest X-ray (Figure 1) confirmed cardiomegaly and pulmonary congestion."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ValveRegurgitation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Two decades earlier, he had undergone mitral valve repair for degenerative mitral regurgitation, which involved decalcification, para-commissural edge-to-edge suture repair, central edge-to-edge double-orifice technique with a 38 mm Physio annuloplasty ring and radiofrequency ablation for atrial fibrillation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X MitralValve) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Two decades earlier, he had undergone mitral valve repair for degenerative mitral regurgitation, which involved decalcification, para-commissural edge-to-edge suture repair, central edge-to-edge double-orifice technique with a 38 mm Physio annuloplasty ring and radiofrequency ablation for atrial fibrillation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Arrhythmia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Two decades earlier, he had undergone mitral valve repair for degenerative mitral regurgitation, which involved decalcification, para-commissural edge-to-edge suture repair, central edge-to-edge double-orifice technique with a 38 mm Physio annuloplasty ring and radiofrequency ablation for atrial fibrillation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Kidney) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "His medical history was also notable for stable stage 3b chronic kidney disease."
+    }
+  ],
   "notes": []
 }

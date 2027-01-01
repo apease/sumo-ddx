@@ -45,6 +45,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 44-year-old man presented with a six-month history of persistent facial erythema accompanied by pruritus, lichenification, and scaling (Figure 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "A 44-year-old man presented with a six-month history of persistent facial erythema accompanied by pruritus, lichenification, and scaling (Figure 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Pruritus)",
+      "status": "present",
+      "sentence": "A 44-year-old man presented with a six-month history of persistent facial erythema accompanied by pruritus, lichenification, and scaling (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Skin) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 44-year-old man presented with a six-month history of persistent facial erythema accompanied by pruritus, lichenification, and scaling (Figure 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Desquamation)",
+      "status": "present",
+      "sentence": "A 44-year-old man presented with a six-month history of persistent facial erythema accompanied by pruritus, lichenification, and scaling (Figure 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "absent",
+      "sentence": "He had no notable history of diabetes or other immune-related disorders, was not on any immunosuppressive medications, and had no prior episodes of photosensitivity."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Dermis) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "In the dermis, dilated capillaries and perivascular inflammatory infiltrates were observed (Figure 2)."
+    }
+  ],
   "notes": []
 }

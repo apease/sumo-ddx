@@ -43,6 +43,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 36-year-old right-handed female was first seen in our movement disorders clinic at 32 years of age."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Seizure) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She had a single well-documented generalized seizure at 6 years of age."
+    },
+    {
+      "kif": "(attribute DdxPatient IntellectualDisability)",
+      "status": "present",
+      "sentence": "She was enrolled in special education classes throughout school and received an Alternate Diploma for students with Significant Cognitive Disability."
+    },
+    {
+      "kif": "(attribute DdxPatient Dystonia)",
+      "status": "present",
+      "sentence": "At 7 years of age, she began to manifest a paroxysmal movement disorder, mainly dystonic, initially occurring several times per week but occasionally several times per day."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Arm) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The involuntary movements mainly affect the arms and face."
+    }
+  ],
   "notes": []
 }

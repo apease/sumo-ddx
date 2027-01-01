@@ -45,6 +45,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 74-year-old female with no significant past medical history presented with a 6-month history of dyspnea on exertion when walking three to four blocks and an acute episode of dizziness during ambulation."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "A 74-year-old female with no significant past medical history presented with a 6-month history of dyspnea on exertion when walking three to four blocks and an acute episode of dizziness during ambulation."
+    },
+    {
+      "kif": "(attribute DdxPatient Dizziness)",
+      "status": "present",
+      "sentence": "A 74-year-old female with no significant past medical history presented with a 6-month history of dyspnea on exertion when walking three to four blocks and an acute episode of dizziness during ambulation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Heart) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A transthoracic echocardiogram revealed a 5×5 cm mass in the right atrium (Fig."
+    }
+  ],
   "notes": []
 }

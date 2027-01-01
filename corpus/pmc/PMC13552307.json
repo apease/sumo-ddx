@@ -59,6 +59,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "The first case involved a 21-year-old man."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Walking) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "He could not walk and had difficulty completing movements, such as lifting, stretching and holding of both upper limbs."
+    },
+    {
+      "kif": "(attribute DdxPatient MuscleWeakness)",
+      "status": "present",
+      "sentence": "As the disease progressed, limb weakness gradually worsened."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysphagia)",
+      "status": "present",
+      "sentence": "At the age of 20, he experienced difficulty chewing, occasional choking, dysphagia, and weight loss in 2023."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "At the age of 20, he experienced difficulty chewing, occasional choking, dysphagia, and weight loss in 2023."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Atrophy) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "In addition, his tongue muscles, bilateral trapezius muscles, masseter muscles, upper limb muscles, and lower limb muscles were atrophied."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Muscle) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "In addition, his tongue muscles, bilateral trapezius muscles, masseter muscles, upper limb muscles, and lower limb muscles were atrophied."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tongue) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "In addition, his tongue muscles, bilateral trapezius muscles, masseter muscles, upper limb muscles, and lower limb muscles were atrophied."
+    }
+  ],
   "notes": []
 }

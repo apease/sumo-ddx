@@ -47,6 +47,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "He did not give any other systemic illness and his systemic examination including central nervous system and per-abdominal examination was normal."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "present",
+      "sentence": "A 25-year-old farmer presented with sudden painless defective vision in BE for 3 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "A 25-year-old farmer presented with sudden painless defective vision in BE for 3 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Eye) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 25-year-old farmer presented with sudden painless defective vision in BE for 3 days."
+    }
+  ],
   "notes": []
 }

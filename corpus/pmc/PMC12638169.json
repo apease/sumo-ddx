@@ -45,6 +45,57 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "An 84-year-old man presented with the chief complaint of bilateral shoulder pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "An 84-year-old man presented with the chief complaint of bilateral shoulder pain."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "An 84-year-old man presented with the chief complaint of bilateral shoulder pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Shoulder) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "An 84-year-old man presented with the chief complaint of bilateral shoulder pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "His medical history included prostate cancer, diabetes mellitus, hypertension, chronic kidney disease, osteoarthritis of the hip, and left ureteral calculus."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "His medical history included prostate cancer, diabetes mellitus, hypertension, chronic kidney disease, osteoarthritis of the hip, and left ureteral calculus."
+    },
+    {
+      "kif": "(attribute DdxPatient HipOsteoarthritis)",
+      "status": "present",
+      "sentence": "His medical history included prostate cancer, diabetes mellitus, hypertension, chronic kidney disease, osteoarthritis of the hip, and left ureteral calculus."
+    },
+    {
+      "kif": "(attribute DdxPatient KidneyStone)",
+      "status": "present",
+      "sentence": "His medical history included prostate cancer, diabetes mellitus, hypertension, chronic kidney disease, osteoarthritis of the hip, and left ureteral calculus."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ureter) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "His medical history included prostate cancer, diabetes mellitus, hypertension, chronic kidney disease, osteoarthritis of the hip, and left ureteral calculus."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Enteritis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Additionally, the patient had been hospitalized 4 months prior to the current admission for terminal ileitis."
+    }
+  ],
   "notes": []
 }

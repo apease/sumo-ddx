@@ -45,6 +45,82 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 31-year-old man with no past medical history presented to the emergency department with a one-week history of purulent urethral exudate associated with several small painful genital ulcers."
+    },
+    {
+      "kif": "(attribute DdxPatient UrethralDischarge)",
+      "status": "present",
+      "sentence": "A 31-year-old man with no past medical history presented to the emergency department with a one-week history of purulent urethral exudate associated with several small painful genital ulcers."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Urethra) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 31-year-old man with no past medical history presented to the emergency department with a one-week history of purulent urethral exudate associated with several small painful genital ulcers."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 31-year-old man with no past medical history presented to the emergency department with a one-week history of purulent urethral exudate associated with several small painful genital ulcers."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 31-year-old man with no past medical history presented to the emergency department with a one-week history of purulent urethral exudate associated with several small painful genital ulcers."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "On physical examination, he was afebrile with normal vital signs."
+    },
+    {
+      "kif": "(attribute DdxPatient Carbuncle)",
+      "status": "present",
+      "sentence": "There were two white-bottomed small painful carbuncles (3 mm) on the base of the glans of his penis and one on the internal leaflet of the foreskin."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Penis) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "There were two white-bottomed small painful carbuncles (3 mm) on the base of the glans of his penis and one on the internal leaflet of the foreskin."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Foreskin) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "There were two white-bottomed small painful carbuncles (3 mm) on the base of the glans of his penis and one on the internal leaflet of the foreskin."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HIVVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "At the emergency department, initial blood tests showed a normal full blood count with a mildly raised C-reactive protein (3.5 mg/dL, normal < 0.5 mg/dL), urinary microscopy with 34 leucocytes/field, negative antigen/antibody HIV test, and negative syphilis screening (electrochemiluminescence immunoassay analyzer)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X TreponemaPallidum) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "At the emergency department, initial blood tests showed a normal full blood count with a mildly raised C-reactive protein (3.5 mg/dL, normal < 0.5 mg/dL), urinary microscopy with 34 leucocytes/field, negative antigen/antibody HIV test, and negative syphilis screening (electrochemiluminescence immunoassay analyzer)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChlamydiaTrachomatis) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "These results were available the week after presentation and showed a negative urine NAAT for C. trachomatis and N. gonorrhoeae."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X NeisseriaGonorrhoeae) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "These results were available the week after presentation and showed a negative urine NAAT for C. trachomatis and N. gonorrhoeae."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X StreptococcusA) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Both isolates were subjected to automated mass spectrometry microbial identification using the VITEK® MS (bioMérieux, Inc., Durham, NC) and were identified as Streptococcus pyogenes."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HerpesSimplexVirus) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "PCR testing of the basis of the ulcer was positive for HSV-2."
+    }
+  ],
   "notes": []
 }

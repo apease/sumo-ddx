@@ -46,6 +46,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 72-year-old female, fully independent in daily activities, has a history of hypertension and dyslipidemia but takes no regular medication."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 72-year-old female, fully independent in daily activities, has a history of hypertension and dyslipidemia but takes no regular medication."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X VertebraBone) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She presented to the hospital after a fall at home that resulted in limited mobility and was diagnosed with a fifth lumbar vertebra compression fracture."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "On the 20th day of hospitalization, she suddenly experienced epigastric pain around 4 am."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Gallbladder) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Ultrasound examination showed mild thickening of the gallbladder wall without the dilation of the bile ducts."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Duodenum) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The contrast-enhanced CT revealed a partial mucosal erosion on the first portion of the anterior duodenum, accompanied by wall thickening and increased density of the surrounding adipose tissue, primarily around the adjacent gallbladder wall."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The contrast-enhanced CT revealed a partial mucosal erosion on the first portion of the anterior duodenum, accompanied by wall thickening and increased density of the surrounding adipose tissue, primarily around the adjacent gallbladder wall."
+    }
+  ],
   "notes": []
 }

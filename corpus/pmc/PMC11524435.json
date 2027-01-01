@@ -46,6 +46,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 95-year-old woman was transferred to the emergency department of a tertiary care center from a local community hospital for recurrent acute pancreatitis."
+    },
+    {
+      "kif": "(attribute DdxPatient AcutePancreatitis)",
+      "status": "present",
+      "sentence": "A 95-year-old woman was transferred to the emergency department of a tertiary care center from a local community hospital for recurrent acute pancreatitis."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pancreas) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Initially, the patient was scheduled for an EUS after being discharged from the community hospital for acute pancreatitis a few days ago due to a concern for a malignant pancreatic mass."
+    },
+    {
+      "kif": "(attribute DdxPatient HeartFailure)",
+      "status": "present",
+      "sentence": "She had a past medical history of heart failure with preserved ejection fraction (HFpEF), sick sinus syndrome requiring a pacemaker, and chronic atrial fibrillation (AFib)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Arrhythmia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She had a past medical history of heart failure with preserved ejection fraction (HFpEF), sick sinus syndrome requiring a pacemaker, and chronic atrial fibrillation (AFib)."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "On admission to the tertiary care center, the patient had normal vitals and no fever."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "absent",
+      "sentence": "Her labs on admission were leukocytes of 15.71 K/uL, no signs of anemia, Na of 127 mmol/L, Cl of 91 mmol/L, and lipase of 8 U/L, which never became more elevated, and liver function tests (AST/ALT/ALP) were typical throughout admission."
+    },
+    {
+      "kif": "(attribute DdxPatient Hematuria)",
+      "status": "present",
+      "sentence": "A urinalysis was also performed, which showed numerous bacteria, moderate blood, 110 RBCs, and no leukocytes in urine."
+    }
+  ],
   "notes": []
 }

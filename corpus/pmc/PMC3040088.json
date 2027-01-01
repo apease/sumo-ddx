@@ -41,6 +41,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A female patient of age 50 years presented with hemiplegia to the medical ward along with visual disturbances."
+    },
+    {
+      "kif": "(attribute DdxPatient Hemiplegia)",
+      "status": "present",
+      "sentence": "A female patient of age 50 years presented with hemiplegia to the medical ward along with visual disturbances."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "present",
+      "sentence": "A female patient of age 50 years presented with hemiplegia to the medical ward along with visual disturbances."
+    },
+    {
+      "kif": "(attribute DdxPatient Weakness)",
+      "status": "present",
+      "sentence": "The patient had a history of generalized weakness since two years."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "absent",
+      "sentence": "There was no history of smoking or alcohol intake and the patient was not hypertensive."
+    },
+    {
+      "kif": "(attribute DdxPatient Splenomegaly)",
+      "status": "present",
+      "sentence": "On examination, the patient had mild splenomegaly confirmed on sonography; laboratory investigation revealed Hb% 19.6 gm%, hematocrit 0.62, TLC 9,200 cells/cumm, and a platelet count of 3.29 lakhs/cmm."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Infarction) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "CT and MRI of the brain revealed multiple white matter infarcts."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Brain) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "CT and MRI of the brain revealed multiple white matter infarcts."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X BoneMarrow) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Coagulation assays were normal, kidney and liver function tests were normal, arterial blood gas analysis was normal, and bone marrow showed a normoblastic appearance, with slight erythroid dominance."
+    }
+  ],
   "notes": []
 }

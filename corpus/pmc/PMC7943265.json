@@ -43,6 +43,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 3-year-old boy was brought to the emergency department due to cough, hoarseness, and evident stridor."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 3-year-old boy was brought to the emergency department due to cough, hoarseness, and evident stridor."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysphonia)",
+      "status": "present",
+      "sentence": "A 3-year-old boy was brought to the emergency department due to cough, hoarseness, and evident stridor."
+    },
+    {
+      "kif": "(attribute DdxPatient Stridor)",
+      "status": "present",
+      "sentence": "A 3-year-old boy was brought to the emergency department due to cough, hoarseness, and evident stridor."
+    }
+  ],
   "notes": []
 }

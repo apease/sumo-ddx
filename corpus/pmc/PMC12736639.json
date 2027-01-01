@@ -48,6 +48,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 65-year-old male patient presented with a seven-year history of progressive, non-traumatic left foot pain and progressive deformity (midfoot collapse and forefoot abduction)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 65-year-old male patient presented with a seven-year history of progressive, non-traumatic left foot pain and progressive deformity (midfoot collapse and forefoot abduction)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Foot) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 65-year-old male patient presented with a seven-year history of progressive, non-traumatic left foot pain and progressive deformity (midfoot collapse and forefoot abduction)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X BodyJoint) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Clinical examination upon presentation revealed tenderness at the talonavicular joint and tautness of the skin over the medial aspect of the talar head."
+    }
+  ],
   "notes": []
 }

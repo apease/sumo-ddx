@@ -50,6 +50,87 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "The following is a presentation of a case involving a 53-year-old male patient with controlled asthma who presented with abdominal pain, nausea, vomiting, and diarrhea for one day after consuming pizza."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "The following is a presentation of a case involving a 53-year-old male patient with controlled asthma who presented with abdominal pain, nausea, vomiting, and diarrhea for one day after consuming pizza."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The following is a presentation of a case involving a 53-year-old male patient with controlled asthma who presented with abdominal pain, nausea, vomiting, and diarrhea for one day after consuming pizza."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The following is a presentation of a case involving a 53-year-old male patient with controlled asthma who presented with abdominal pain, nausea, vomiting, and diarrhea for one day after consuming pizza."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "The following is a presentation of a case involving a 53-year-old male patient with controlled asthma who presented with abdominal pain, nausea, vomiting, and diarrhea for one day after consuming pizza."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "In the emergency department, the patient developed a spike in a fever of 100.5 F degrees and diarrhea."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "absent",
+      "sentence": "There were no signs of rash or nuchal rigidity without focal deficits at the neurological exam."
+    },
+    {
+      "kif": "(attribute DdxPatient NeckStiffness)",
+      "status": "absent",
+      "sentence": "There were no signs of rash or nuchal rigidity without focal deficits at the neurological exam."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "No edema in the legs or jugular vein distention."
+    },
+    {
+      "kif": "(attribute DdxPatient Wheezing)",
+      "status": "present",
+      "sentence": "At chest auscultations, there was wheezing in both lungs and no intercostal retractions or secondary respiratory muscle usage at the beginning."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "The patient complains of mild shortness of breath on the general medical floor with 92%-93% oxygen saturation levels."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SARSCoV2) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The results of the COVID-19 test were positive."
+    },
+    {
+      "kif": "(attribute DdxPatient PleuralEffusion)",
+      "status": "absent",
+      "sentence": "Chest radiography showed no infiltrates, mild fibrosis, or signs of effusion or pneumothorax (Figure 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Pneumothorax)",
+      "status": "absent",
+      "sentence": "Chest radiography showed no infiltrates, mild fibrosis, or signs of effusion or pneumothorax (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Lung) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Their oxygen requirements increased over the following hours, and chest radiographs revealed left lower lobe consolidation and bilateral patchy infiltrates (Figure 2)."
+    },
+    {
+      "kif": "(attribute DdxPatient LowBloodPressure)",
+      "status": "present",
+      "sentence": "The patient also had decreased blood pressure, which required vasopressors like norepinephrine at a maximum rate of 32 mcg/mL."
+    }
+  ],
   "notes": []
 }

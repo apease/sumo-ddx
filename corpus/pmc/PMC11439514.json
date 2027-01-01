@@ -48,6 +48,17 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 38-year-old female visited Kyunghee Yeonkyoung Korean Medicine Clinic on June 16, 2022."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "One week into this new routine, she began to experience heat and stinging sensation on her face."
+    }
+  ],
   "notes": []
 }

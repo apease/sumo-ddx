@@ -51,6 +51,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 54-year-old married man with a longstanding history of alcohol consumption dating back to adolescence."
+    },
+    {
+      "kif": "(attribute DdxPatient AnxietyDisorder)",
+      "status": "present",
+      "sentence": "The individual had a business failure approximately 30 years prior that resulted in severe anxiety and depression, after which he developed AUD, which was diagnosed independently by two experienced psychiatrists based on the Diagnostic and Statistical Manual of Mental Disorders-Fifth Edition (DSM-5) criteria ."
+    },
+    {
+      "kif": "(attribute DdxPatient Depression)",
+      "status": "present",
+      "sentence": "The individual had a business failure approximately 30 years prior that resulted in severe anxiety and depression, after which he developed AUD, which was diagnosed independently by two experienced psychiatrists based on the Diagnostic and Statistical Manual of Mental Disorders-Fifth Edition (DSM-5) criteria ."
+    },
+    {
+      "kif": "(attribute DdxPatient Weakness)",
+      "status": "present",
+      "sentence": "He had a history of alcohol intoxication and had severe withdrawal reactions, including leg weakness and hand tremors, during the period when he stopped drinking."
+    },
+    {
+      "kif": "(attribute DdxPatient PathologicTremor)",
+      "status": "present",
+      "sentence": "He had a history of alcohol intoxication and had severe withdrawal reactions, including leg weakness and hand tremors, during the period when he stopped drinking."
+    }
+  ],
   "notes": []
 }

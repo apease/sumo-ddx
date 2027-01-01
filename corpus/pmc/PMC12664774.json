@@ -43,6 +43,57 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 41-year-old woman developed a sore throat and presented to a local otolaryngology clinic the following day."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Throat) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 41-year-old woman developed a sore throat and presented to a local otolaryngology clinic the following day."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Despite treatment, her throat pain worsened, and on day 5 after symptom onset, she was referred to our department for further evaluation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tonsil) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "At presentation, physical examination revealed bilateral tonsillar enlargement with tenderness in the upper neck, and endoscopy demonstrated white tonsillar exudates involving the palatine and lingual tonsils, as well as mild edema of the epiglottis (Figure 1A, B)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Neck) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "At presentation, physical examination revealed bilateral tonsillar enlargement with tenderness in the upper neck, and endoscopy demonstrated white tonsillar exudates involving the palatine and lingual tonsils, as well as mild edema of the epiglottis (Figure 1A, B)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "At presentation, physical examination revealed bilateral tonsillar enlargement with tenderness in the upper neck, and endoscopy demonstrated white tonsillar exudates involving the palatine and lingual tonsils, as well as mild edema of the epiglottis (Figure 1A, B)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Larynx) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Because of progressive difficulty with oral intake and laryngeal edema observed on flexible laryngoscopy, she was admitted for close monitoring and supportive care."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysphagia)",
+      "status": "present",
+      "sentence": "Because of progressive difficulty with oral intake and laryngeal edema observed on flexible laryngoscopy, she was admitted for close monitoring and supportive care."
+    },
+    {
+      "kif": "(attribute DdxPatient Splenomegaly)",
+      "status": "present",
+      "sentence": "Laboratory tests confirmed elevated liver enzymes (Table 1), and abdominal ultrasound revealed mild splenomegaly (Figure 2)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X AbscessFormation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Aspiration of the lateral tonsil yielded 0.5 mL of pus."
+    }
+  ],
   "notes": []
 }

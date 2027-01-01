@@ -54,6 +54,77 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A previously healthy 27-year-old female presented fever, nausea, vomiting, and diarrhea on February, 2017."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A previously healthy 27-year-old female presented fever, nausea, vomiting, and diarrhea on February, 2017."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A previously healthy 27-year-old female presented fever, nausea, vomiting, and diarrhea on February, 2017."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A previously healthy 27-year-old female presented fever, nausea, vomiting, and diarrhea on February, 2017."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "A previously healthy 27-year-old female presented fever, nausea, vomiting, and diarrhea on February, 2017."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "absent",
+      "sentence": "There was no change of weight, and she was not on any medication."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Her initial vital signs were as follow: Blood pressure 120/90 mmHg, heart rate 122/min, respiratory rate 24/min, and body temperature 38.7℃."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Neck) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The cervical mass was moderately palpated without tenderness on the midline of neck."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "The abdomen was soft and flat, while bowel sound was hyperactive and tenderness was identified at the epigastrium."
+    },
+    {
+      "kif": "(attribute DdxPatient Leukopenia)",
+      "status": "present",
+      "sentence": "The initial laboratory test results were: Hemoglobin 14.7 g/dL, white blood cell count 2,000/mm3, platelet count 186,300/mm3, CRP 19.9 mg/dL, AST 3,603 U/L, ALT 2,082 U/L, ALP 247 U/L, GGT 151 U/L, total bilirubin 2.30 mg/dL, total protein 6.8 g/dL, albumin 3.7 g/dL, PT INR 1.35, BUN 10.7 mg/dL, creatinine 0.4 mg/dL (Table 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HepatitisAVirus) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Further tests had shown positive IgM anti-HAV and autoantibodies for TSH receptor 10.9 IU/L (ref. <1.75 IU/L), thyroid peroxidase 381.5 IU/mL (ref. <34.0 IU/mL), and thyroglobulin 300.8 IU/mL (ref. <115.0 IU/mL)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HepatitisBVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "In other hepatic viral markers, HBsAg, anti-HCV, and IgM anti-HEV were all negative; anti-HBs was positive."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HepatitisCVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "In other hepatic viral markers, HBsAg, anti-HCV, and IgM anti-HEV were all negative; anti-HBs was positive."
+    },
+    {
+      "kif": "(attribute DdxPatient Ascites)",
+      "status": "absent",
+      "sentence": "Liver sonography showed normal echogenecity of the liver without focal lesion or ascites."
+    }
+  ],
   "notes": []
 }

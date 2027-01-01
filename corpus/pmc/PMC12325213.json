@@ -46,6 +46,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 54-year-old Chinese man with a body mass index of 24.38 kg/m2, a history of hypertension and coronary heart disease, and no history of diabetes mellitus (DM), medicine, or food allergy had been receiving tislelizumab (200 mg once, once every 3 weeks) as treatment for renal transitional cell carcinoma since July 2023."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 54-year-old Chinese man with a body mass index of 24.38 kg/m2, a history of hypertension and coronary heart disease, and no history of diabetes mellitus (DM), medicine, or food allergy had been receiving tislelizumab (200 mg once, once every 3 weeks) as treatment for renal transitional cell carcinoma since July 2023."
+    },
+    {
+      "kif": "(attribute DdxPatient Xerostomia)",
+      "status": "present",
+      "sentence": "After 11 cycles, the patient presented with dry mouth, polydipsia, and polyuria, without obvious induction."
+    },
+    {
+      "kif": "(attribute DdxPatient Polydipsia)",
+      "status": "present",
+      "sentence": "After 11 cycles, the patient presented with dry mouth, polydipsia, and polyuria, without obvious induction."
+    },
+    {
+      "kif": "(attribute DdxPatient Polyuria)",
+      "status": "present",
+      "sentence": "After 11 cycles, the patient presented with dry mouth, polydipsia, and polyuria, without obvious induction."
+    },
+    {
+      "kif": "(attribute DdxPatient Hyperglycemia)",
+      "status": "present",
+      "sentence": "The patient’s random blood glucose level was 21.37 mmol/L on 19 June 2024 (Day 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Owing to persistent symptoms of dry mouth, polydipsia, polyuria, along with hiccups, nausea, and vomiting for 4 days, the patient revisited our hospital on 10 July 2024 (Day 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Owing to persistent symptoms of dry mouth, polydipsia, polyuria, along with hiccups, nausea, and vomiting for 4 days, the patient revisited our hospital on 10 July 2024 (Day 1)."
+    }
+  ],
   "notes": []
 }

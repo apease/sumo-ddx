@@ -43,6 +43,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 64-year-old man with stage IIIB (T3N3M0) non–small cell lung cancer (NSCLC) presented to the emergency department (ED) in September 2021 with a 5-day history of diarrhea and worsening abdominal cramping, paresthesias, and carpopedal spasm."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Lung) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "His NSCLC involved a right upper lobe mass and contralateral para-aortic lymph nodes and had been previously treated with combination cisplatin and etoposide chemotherapy with radiotherapy to the right lung and mediastinum (66 Gy, 33#), followed by 12 months of durvalumab chemotherapy (completed August 2019)."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "A 64-year-old man with stage IIIB (T3N3M0) non–small cell lung cancer (NSCLC) presented to the emergency department (ED) in September 2021 with a 5-day history of diarrhea and worsening abdominal cramping, paresthesias, and carpopedal spasm."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "A 64-year-old man with stage IIIB (T3N3M0) non–small cell lung cancer (NSCLC) presented to the emergency department (ED) in September 2021 with a 5-day history of diarrhea and worsening abdominal cramping, paresthesias, and carpopedal spasm."
+    },
+    {
+      "kif": "(attribute DdxPatient Paresthesia)",
+      "status": "present",
+      "sentence": "A 64-year-old man with stage IIIB (T3N3M0) non–small cell lung cancer (NSCLC) presented to the emergency department (ED) in September 2021 with a 5-day history of diarrhea and worsening abdominal cramping, paresthesias, and carpopedal spasm."
+    },
+    {
+      "kif": "(attribute DdxPatient MuscleSpasm)",
+      "status": "present",
+      "sentence": "A 64-year-old man with stage IIIB (T3N3M0) non–small cell lung cancer (NSCLC) presented to the emergency department (ED) in September 2021 with a 5-day history of diarrhea and worsening abdominal cramping, paresthesias, and carpopedal spasm."
+    },
+    {
+      "kif": "(attribute DdxPatient Tetany)",
+      "status": "present",
+      "sentence": "Physical examination showed a positive Trousseau sign and negative Chvostek sign, and bedside electrocardiography showed QT interval prolongation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X AcuteKidneyInjury) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Furthermore, his blood tests showed acute renal impairment with a serum creatinine level of 219 μmol/L and an estimated glomerular filtration rate of 26 mL/min/1.73 m2."
+    }
+  ],
   "notes": []
 }

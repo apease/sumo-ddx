@@ -41,6 +41,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 71-year-old male with a recent history of recurrent episodes of left arm and face paresthesias was admitted to our department after a first generalized convulsive seizure."
+    },
+    {
+      "kif": "(attribute DdxPatient Paresthesia)",
+      "status": "present",
+      "sentence": "A 71-year-old male with a recent history of recurrent episodes of left arm and face paresthesias was admitted to our department after a first generalized convulsive seizure."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Arm) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 71-year-old male with a recent history of recurrent episodes of left arm and face paresthesias was admitted to our department after a first generalized convulsive seizure."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Seizure) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 71-year-old male with a recent history of recurrent episodes of left arm and face paresthesias was admitted to our department after a first generalized convulsive seizure."
+    }
+  ],
   "notes": []
 }

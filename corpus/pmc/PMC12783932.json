@@ -53,6 +53,107 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 44-year-old man with no chronic illnesses presented with a five-day history of sore throat and fever."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Throat) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 44-year-old man with no chronic illnesses presented with a five-day history of sore throat and fever."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 44-year-old man with no chronic illnesses presented with a five-day history of sore throat and fever."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 44-year-old man with no chronic illnesses presented with a five-day history of sore throat and fever."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "He denies a history of cough, rhinorrhea, or shortness of breath."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "absent",
+      "sentence": "He denies a history of cough, rhinorrhea, or shortness of breath."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "Three days later, he developed a facial rash, initially appearing on the left forehead, spreading to the right forehead, and subsequently involving the periorbital and maxillary regions."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "The lesions were raised, erythematous, painless, and non-pruritic, with the genital area and limbs spared."
+    },
+    {
+      "kif": "(attribute DdxPatient Pruritus)",
+      "status": "absent",
+      "sentence": "The lesions were raised, erythematous, painless, and non-pruritic, with the genital area and limbs spared."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "He denied mucosal involvement, visual disturbances, headache, back pain, joint pain, numbness, tingling, abdominal pain, diarrhea, or weight loss."
+    },
+    {
+      "kif": "(attribute DdxPatient Dorsalgia)",
+      "status": "absent",
+      "sentence": "He denied mucosal involvement, visual disturbances, headache, back pain, joint pain, numbness, tingling, abdominal pain, diarrhea, or weight loss."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "absent",
+      "sentence": "He denied mucosal involvement, visual disturbances, headache, back pain, joint pain, numbness, tingling, abdominal pain, diarrhea, or weight loss."
+    },
+    {
+      "kif": "(attribute DdxPatient Numbness)",
+      "status": "absent",
+      "sentence": "He denied mucosal involvement, visual disturbances, headache, back pain, joint pain, numbness, tingling, abdominal pain, diarrhea, or weight loss."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "absent",
+      "sentence": "He denied mucosal involvement, visual disturbances, headache, back pain, joint pain, numbness, tingling, abdominal pain, diarrhea, or weight loss."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "absent",
+      "sentence": "He denied mucosal involvement, visual disturbances, headache, back pain, joint pain, numbness, tingling, abdominal pain, diarrhea, or weight loss."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "absent",
+      "sentence": "He denied mucosal involvement, visual disturbances, headache, back pain, joint pain, numbness, tingling, abdominal pain, diarrhea, or weight loss."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Necrosis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Dermatologic examination showed scattered erythematous papules and nodules of varying sizes, some with central necrosis, predominantly involving the face, including the forehead and cheeks."
+    },
+    {
+      "kif": "(attribute DdxPatient Hepatomegaly)",
+      "status": "absent",
+      "sentence": "Abdominal examination was soft, non-tender, and no organomegaly; neurological examination was unremarkable, with no thickened or palpable peripheral nerves."
+    },
+    {
+      "kif": "(attribute DdxPatient Splenomegaly)",
+      "status": "absent",
+      "sentence": "Abdominal examination was soft, non-tender, and no organomegaly; neurological examination was unremarkable, with no thickened or palpable peripheral nerves."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "Initial laboratory investigations revealed leukocytosis with neutrophilia, mild anemia, transaminitis, and elevated CRP, while initial viral antigen tests were negative (Table 1)."
+    }
+  ],
   "notes": []
 }
