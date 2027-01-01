@@ -52,6 +52,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 58-year-old woman was presented to this department with involuntary jerking movements of her bilateral platysma muscles [Figure 1]."
+    },
+    {
+      "kif": "(attribute DdxPatient MuscleSpasm)",
+      "status": "present",
+      "sentence": "A 58-year-old woman was presented to this department with involuntary jerking movements of her bilateral platysma muscles [Figure 1]."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Muscle) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 58-year-old woman was presented to this department with involuntary jerking movements of her bilateral platysma muscles [Figure 1]."
+    }
+  ],
   "notes": []
 }

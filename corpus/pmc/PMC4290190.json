@@ -43,6 +43,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 5-year-old female child presented with two months history of tense fluid filled lesions."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SkinEruption) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 5-year-old female child presented with two months history of tense fluid filled lesions."
+    },
+    {
+      "kif": "(attribute DdxPatient Pruritus)",
+      "status": "present",
+      "sentence": "Two weeks prior to appearance of these lesions, she had dark coloured, scaly, itchy skin lesions over her trunk and extremities."
+    },
+    {
+      "kif": "(attribute DdxPatient Desquamation)",
+      "status": "present",
+      "sentence": "Two weeks prior to appearance of these lesions, she had dark coloured, scaly, itchy skin lesions over her trunk and extremities."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Skin) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Two weeks prior to appearance of these lesions, she had dark coloured, scaly, itchy skin lesions over her trunk and extremities."
+    }
+  ],
   "notes": []
 }

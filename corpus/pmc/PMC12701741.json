@@ -49,6 +49,17 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "The patient was a 10-year-old male with a three-year history of severe AD (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Dermatitis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient was a 10-year-old male with a three-year history of severe AD (Figure 1)."
+    }
+  ],
   "notes": []
 }

@@ -206,18 +206,18 @@ are findings SUMO does not give it.
 
 ### Hand-encoded cases
 
-79 PMC cases, up to six per ICD-10 chapter (the first six by PMC id whose
-diagnosis is in the matrix), have their presentation findings written by
-hand in each case file's `findings` field: 627 facts, each with the
-sentence it came from, using only the terms the matrix scores. The
-encoding was done from the presentation alone, without the diagnosis or the
-reveal, and a sentence announcing the diagnosis ("a diagnosis of X was
-made") was not encoded. An organism named by a reported laboratory result
-was encoded; one inferred from a stain's morphology was not. Two cases
-whose presentation is a bare heading, one series of three patients and one
-stillborn foal were left out, and `ddx-eval` uses an encoding instead of
-reading the text whenever a case has one. Against the lexical extractor on
-the same cases, in three batches:
+106 PMC cases, up to eight per ICD-10 chapter (the first eight by PMC id
+whose diagnosis is in the matrix), have their presentation findings written
+by hand in each case file's `findings` field: 813 facts, each with the
+sentence it came from, using only the terms the matrix scores. The encoding
+was done from the presentation alone, without the diagnosis or the reveal,
+and a sentence announcing the diagnosis ("a diagnosis of X was made") was
+not encoded. An organism named by a reported laboratory result was encoded;
+one inferred from a stain's morphology was not. Two cases whose
+presentation is a bare heading, one with no patient, one series of three
+patients and one stillborn foal were left out, and `ddx-eval` uses an
+encoding instead of reading the text whenever a case has one. Against the
+lexical extractor on the same cases, in four batches:
 
 | | Batch | Cases | Top-1 | Top-5 | Top-10 |
 |---|---|---|---|---|---|
@@ -227,10 +227,12 @@ the same cases, in three batches:
 | Encoded | 2 | 26 | 0 | 9 | 11 |
 | Lexical | 3 | 27 | 4 | 7 | 9 |
 | Encoded | 3 | 27 | 6 | 10 | 11 |
-| Lexical | all | 79 | 5 | 16 | 21 |
-| Encoded | all | 79 | 8 | 26 | 30 |
+| Lexical | 4 | 27 | 3 | 3 | 5 |
+| Encoded | 4 | 27 | 3 | 11 | 14 |
+| Lexical | all | 106 | 8 | 19 | 26 |
+| Encoded | all | 106 | 11 | 37 | 44 |
 
-So a perfect reader moves this sample from 20% to 33% in the top five, and
+So a perfect reader moves this sample from 18% to 35% in the top five, and
 the later batches, encoded after the first had been measured, agree with
 it. The rest of the gap is content and labels. The cases that rank worse
 when encoded are as telling as the ones that rank better. The lexical
@@ -244,10 +246,12 @@ any reading: a hypereosinophilic syndrome is labelled Pruritus from the
 "itching" in its title, and a carboplatin-induced hematuria is labelled
 from a presentation that stops before the drug is given. A report of
 smoking cessation after a head injury is labelled NicotineDependence, and
-the presentation is the injury. A condition the presentation already names
-(Bell's palsy, osteoarthritis) is a finding, not a candidate, so naming it
-does not rank it. The headline PMC figures above were measured before the
-encodings; a rerun scores these 79 from their encodings.
+the presentation is the injury. Cavitary lung lesions are labelled
+DentalCaries, and two years of backache PulmonaryHeartDisease. A condition
+the presentation already names (Bell's palsy, osteoarthritis) is a finding,
+not a candidate, so naming it does not rank it. The headline PMC figures
+above were measured before the encodings; a rerun scores these 106 from
+their encodings.
 
 ### Medication check
 

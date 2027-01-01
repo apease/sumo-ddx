@@ -50,6 +50,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "We report the case of a previously healthy 14-year-old girl who came to see us due to painful lesions of 6 months' duration on her thighs."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "We report the case of a previously healthy 14-year-old girl who came to see us due to painful lesions of 6 months' duration on her thighs."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "On dermatological examination, we observed erythematous and brownish plaques at the inner side of both thighs with multiple, underlying, painful, indurated nodules and, on the dorsal back, an injury with similar features (Figures 1 and 2)."
+    },
+    {
+      "kif": "(attribute DdxPatient SubcutaneousMass)",
+      "status": "present",
+      "sentence": "On dermatological examination, we observed erythematous and brownish plaques at the inner side of both thighs with multiple, underlying, painful, indurated nodules and, on the dorsal back, an injury with similar features (Figures 1 and 2)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X FatTissue) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Histopathological biopsy and culture of the lesion were performed, showing discrete mixed inflammatory infiltrate consisting of histiocytes, lymphocytes, occasional eosinophils and isolated neutrophils with perivascular and periadnexal arrangement, and vasculitic phenomenon associated with extension to subcutaneous fat lobules and septa; diagnosis: mild nonspecific septal and lobular dermohipodermitis."
+    },
+    {
+      "kif": "(attribute DdxPatient GaitAbnormality)",
+      "status": "present",
+      "sentence": "The lesions at the thighs became painful and erythematous, which made walking difficult."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Because of exacerbation of the pain, adding edema of upper and lower limbs, fever and coagulopathy (prothrombin time decreased), we decided to perform a new surgical biopsy and culture (Figure 3)."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "Because of exacerbation of the pain, adding edema of upper and lower limbs, fever and coagulopathy (prothrombin time decreased), we decided to perform a new surgical biopsy and culture (Figure 3)."
+    }
+  ],
   "notes": []
 }

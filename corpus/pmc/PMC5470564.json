@@ -49,6 +49,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 62-year-old man sought the Urology Department complaining of progressive enlargement of the left testicle during the last 12 months associated with 5 kg of weight loss (7.3% of total body weight)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Testis) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 62-year-old man sought the Urology Department complaining of progressive enlargement of the left testicle during the last 12 months associated with 5 kg of weight loss (7.3% of total body weight)."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "A 62-year-old man sought the Urology Department complaining of progressive enlargement of the left testicle during the last 12 months associated with 5 kg of weight loss (7.3% of total body weight)."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "He denied fever, testicular pain, or other local inflammatory sign."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "He denied fever, testicular pain, or other local inflammatory sign."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "His past medical history included hypertension and diabetes mellitus."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "His past medical history included hypertension and diabetes mellitus."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Scrotum) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The physical examination was normal except for thickening of the scrotal skin accompanied by left testicle enlargement."
+    }
+  ],
   "notes": []
 }

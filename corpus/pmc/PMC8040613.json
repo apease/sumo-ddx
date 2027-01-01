@@ -49,6 +49,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "We present a case about a 62-year-old Hispanic male brought to the hospital’s emergency room due to increasing shortness of breath and dizziness."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "We present a case about a 62-year-old Hispanic male brought to the hospital’s emergency room due to increasing shortness of breath and dizziness."
+    },
+    {
+      "kif": "(attribute DdxPatient Dizziness)",
+      "status": "present",
+      "sentence": "We present a case about a 62-year-old Hispanic male brought to the hospital’s emergency room due to increasing shortness of breath and dizziness."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "He had multiple comorbidities, including hypertension and hyperlipidemia."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypoxemia)",
+      "status": "present",
+      "sentence": "Before arrival at the emergency department (ED), emergency medical services (EMS) noted that his saturations were in the ’40s."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "He was febrile with a 38.5°C temperature and had tachypnea recorded in the ’30s on 100% O2 high-flow nasal cannula (NC) in the ED."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "When questioned further, he denied cough but did endorse anosmia starting 4 days earlier."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SARSCoV2) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A COVID-19 test was requested and returned positive for viral RNA with the severe acute respiratory syndrome coronavirus-2 (SARS-CoV-2) RT-PCR."
+    },
+    {
+      "kif": "(attribute DdxPatient Leukopenia)",
+      "status": "present",
+      "sentence": "Labs revealed that his WBC and sodium were low at 4.2 × 109/L and 130 mmol/L, respectively."
+    }
+  ],
   "notes": []
 }

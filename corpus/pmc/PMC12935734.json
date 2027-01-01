@@ -51,6 +51,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 56-year-old woman with kidney failure due to polycystic kidney disease, who had received in-center hemodialysis for > 10 years, presented with sudden severe back pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Kidney) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 56-year-old woman with kidney failure due to polycystic kidney disease, who had received in-center hemodialysis for > 10 years, presented with sudden severe back pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Dorsalgia)",
+      "status": "present",
+      "sentence": "A 56-year-old woman with kidney failure due to polycystic kidney disease, who had received in-center hemodialysis for > 10 years, presented with sudden severe back pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X VertebraBone) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Imaging revealed fractures of L3 and L4."
+    }
+  ],
   "notes": []
 }

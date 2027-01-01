@@ -46,6 +46,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 33-year-old married woman, with no history of high-risk sexual behavior and one sexually active partner (her husband), presented with complaints of multiple painful raw areas over her genitals for six weeks."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 33-year-old married woman, with no history of high-risk sexual behavior and one sexually active partner (her husband), presented with complaints of multiple painful raw areas over her genitals for six weeks."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On examination, three well-defined shallow ulcers with violaceous margins and granulation tissue at the base were present, one on the mons pubis and two on the vulva (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vulva) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On examination, three well-defined shallow ulcers with violaceous margins and granulation tissue at the base were present, one on the mons pubis and two on the vulva (Figure 1)."
+    }
+  ],
   "notes": []
 }

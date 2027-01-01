@@ -44,6 +44,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 15-month-old girl who had been having diarrhea 10-15 times per day, intermittent vomiting and fever for 2 weeks presented with a 3 day history of bilious vomiting, metabolic acidosis and severe hypokalemia (K: 1,6 mEq/L)."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "A 15-month-old girl who had been having diarrhea 10-15 times per day, intermittent vomiting and fever for 2 weeks presented with a 3 day history of bilious vomiting, metabolic acidosis and severe hypokalemia (K: 1,6 mEq/L)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 15-month-old girl who had been having diarrhea 10-15 times per day, intermittent vomiting and fever for 2 weeks presented with a 3 day history of bilious vomiting, metabolic acidosis and severe hypokalemia (K: 1,6 mEq/L)."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 15-month-old girl who had been having diarrhea 10-15 times per day, intermittent vomiting and fever for 2 weeks presented with a 3 day history of bilious vomiting, metabolic acidosis and severe hypokalemia (K: 1,6 mEq/L)."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "She was treated at another hospital for gastroenteritis and paralytic ileus, and was referred to our hospital with the prediagnosis of unknown hypertension etiology, acute gastroenteritis and paralytic ileus after having therapy-resistant hypokalemia, acidosis, diarrhea and manifest hypertension."
+    },
+    {
+      "kif": "(attribute DdxPatient Weakness)",
+      "status": "present",
+      "sentence": "On her examination, after being admitted to our clinic, she was weak, unwell and lethargic with a blood pressure of 140/93 mmHg."
+    },
+    {
+      "kif": "(attribute DdxPatient Somnolence)",
+      "status": "present",
+      "sentence": "On her examination, after being admitted to our clinic, she was weak, unwell and lethargic with a blood pressure of 140/93 mmHg."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Dehydration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She had severe dehydration and hyperactive bowel sounds, while other systemic examination was found normal."
+    },
+    {
+      "kif": "(attribute DdxPatient Proteinuria)",
+      "status": "present",
+      "sentence": "Urinanalysis results included urine specific gravity of 1006, a pH of 6, and protein of 150 mg/dL."
+    }
+  ],
   "notes": []
 }

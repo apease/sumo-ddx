@@ -54,6 +54,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 36-year-old female presented with a complaint of backache for 2 years."
+    },
+    {
+      "kif": "(attribute DdxPatient Dorsalgia)",
+      "status": "present",
+      "sentence": "A 36-year-old female presented with a complaint of backache for 2 years."
+    },
+    {
+      "kif": "(attribute DdxPatient Weakness)",
+      "status": "present",
+      "sentence": "She had gradual weakness and numbness of the right lower limb."
+    },
+    {
+      "kif": "(attribute DdxPatient Numbness)",
+      "status": "present",
+      "sentence": "She had gradual weakness and numbness of the right lower limb."
+    }
+  ],
   "notes": []
 }

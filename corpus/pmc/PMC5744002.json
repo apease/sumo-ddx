@@ -44,6 +44,57 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 70-year-old Asian man with a nonsignificant medical history visited a local clinic with a complaint of a palpable, painless, and nonmovable perineal mass for several months."
+    },
+    {
+      "kif": "(attribute DdxPatient SubcutaneousMass)",
+      "status": "present",
+      "sentence": "A 70-year-old Asian man with a nonsignificant medical history visited a local clinic with a complaint of a palpable, painless, and nonmovable perineal mass for several months."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "A 70-year-old Asian man with a nonsignificant medical history visited a local clinic with a complaint of a palpable, painless, and nonmovable perineal mass for several months."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "The overlying skin was slightly erythematous."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "absent",
+      "sentence": "He denied any recent history of unintended weight loss, fever, nausea, melena, or hematochezia."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "He denied any recent history of unintended weight loss, fever, nausea, melena, or hematochezia."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "He denied any recent history of unintended weight loss, fever, nausea, melena, or hematochezia."
+    },
+    {
+      "kif": "(attribute DdxPatient Melena)",
+      "status": "absent",
+      "sentence": "He denied any recent history of unintended weight loss, fever, nausea, melena, or hematochezia."
+    },
+    {
+      "kif": "(attribute DdxPatient GastrointestinalHemorrhage)",
+      "status": "absent",
+      "sentence": "He denied any recent history of unintended weight loss, fever, nausea, melena, or hematochezia."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "present",
+      "sentence": "On physical examination, painless palpable movable masses were detected in the bilateral inguinal area, which were presumed to be enlarged lymph nodes (LNs)."
+    }
+  ],
   "notes": []
 }

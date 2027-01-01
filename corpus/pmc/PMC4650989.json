@@ -42,6 +42,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 61-year-old Japanese woman visited our outpatient clinic with a 20-year history of multiple black plaques."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Skin) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 61-year-old Japanese woman visited our outpatient clinic with a 20-year history of multiple black plaques."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Foot) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On her initial visit, physical examination revealed multiple, black, pigmented plaques on the lateral side of her left dorsal foot (fig."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Epidermis) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A biopsy specimen showed markedly atypical melanocytes arranged in irregular nests and solitary units in all levels of the epidermis, which is demarcated by normal skin (fig."
+    }
+  ],
   "notes": []
 }

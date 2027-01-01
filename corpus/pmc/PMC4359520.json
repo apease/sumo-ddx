@@ -56,6 +56,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 58 year old Caucasian female presented with a 12 month history of progressively worsening numbness in her hands and feet and impaired balance which caused infrequent falls."
+    },
+    {
+      "kif": "(attribute DdxPatient Numbness)",
+      "status": "present",
+      "sentence": "A 58 year old Caucasian female presented with a 12 month history of progressively worsening numbness in her hands and feet and impaired balance which caused infrequent falls."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Hand) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 58 year old Caucasian female presented with a 12 month history of progressively worsening numbness in her hands and feet and impaired balance which caused infrequent falls."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Foot) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 58 year old Caucasian female presented with a 12 month history of progressively worsening numbness in her hands and feet and impaired balance which caused infrequent falls."
+    },
+    {
+      "kif": "(attribute DdxPatient GaitAbnormality)",
+      "status": "present",
+      "sentence": "A 58 year old Caucasian female presented with a 12 month history of progressively worsening numbness in her hands and feet and impaired balance which caused infrequent falls."
+    },
+    {
+      "kif": "(attribute DdxPatient Ataxia)",
+      "status": "present",
+      "sentence": "The patient’s stance and gait was wide-based, tandem gait was impaired, Romberg’s sign positive and her score on the Overall Neuropathy Limitations Scale (ONLS) was 3 (1 on the arm scale)."
+    },
+    {
+      "kif": "(attribute DdxPatient MuscleWeakness)",
+      "status": "absent",
+      "sentence": "She had absent all deep tendon reflexes, but normal muscle strength throughout, intact cranial nerves and flexor plantar responses."
+    }
+  ],
   "notes": []
 }

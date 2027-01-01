@@ -46,6 +46,67 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 50-year-old man was admitted to the hospital because of general malaise and haematuria."
+    },
+    {
+      "kif": "(attribute DdxPatient Malaise)",
+      "status": "present",
+      "sentence": "A 50-year-old man was admitted to the hospital because of general malaise and haematuria."
+    },
+    {
+      "kif": "(attribute DdxPatient Hematuria)",
+      "status": "present",
+      "sentence": "A 50-year-old man was admitted to the hospital because of general malaise and haematuria."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On admission, his blood pressure was 120/70 mmHg and his pulse was regular at 108/min with no fever."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "On admission, his blood pressure was 120/70 mmHg and his pulse was regular at 108/min with no fever."
+    },
+    {
+      "kif": "(attribute DdxPatient Pallor)",
+      "status": "present",
+      "sentence": "On physical examination, the patient looked pale and his conjunctivas were anaemic."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "On physical examination, the patient looked pale and his conjunctivas were anaemic."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ThyroidGland) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "His thyroid gland was enlarged and there were no exophthalmia, skin rash or edema in lower extremities."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "absent",
+      "sentence": "His thyroid gland was enlarged and there were no exophthalmia, skin rash or edema in lower extremities."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "His thyroid gland was enlarged and there were no exophthalmia, skin rash or edema in lower extremities."
+    },
+    {
+      "kif": "(attribute DdxPatient Proteinuria)",
+      "status": "present",
+      "sentence": "Urine analysis showed haematuria (4+) and proteinuria (2+)."
+    },
+    {
+      "kif": "(attribute DdxPatient ElevatedSedimentationRate)",
+      "status": "present",
+      "sentence": "Laboratory data at admission showed: hemoglobin 9.4 g/dL, serum urea 19.7 mmol/L (normal range: 2.5–7.5 mmol/L ), serum creatinine 413 μmol/L (normal range: 70–130 μmol/L); it was 54 μmol/L 8 months before, Proteinuria 1.1 g/d, haematuria 800 0000 red blood cells/mL, erythrocyte sedimentation rate 102 at 1 hour."
+    }
+  ],
   "notes": []
 }

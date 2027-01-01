@@ -46,6 +46,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 65-year-old female, with a history of nyctalopia presented with a sudden, profound, and painful loss of vision OU of three days duration."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "present",
+      "sentence": "A 65-year-old female, with a history of nyctalopia presented with a sudden, profound, and painful loss of vision OU of three days duration."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 65-year-old female, with a history of nyctalopia presented with a sudden, profound, and painful loss of vision OU of three days duration."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Eye) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 65-year-old female, with a history of nyctalopia presented with a sudden, profound, and painful loss of vision OU of three days duration."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Cornea) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "There was circumciliary congestion (CCC) with corneal edema (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "There was circumciliary congestion (CCC) with corneal edema (Figure 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Cataract)",
+      "status": "present",
+      "sentence": "The pupil was middilated and sluggishly reacting to light OS and presence of posterior subcapsular cataract (PSCC) OU."
+    }
+  ],
   "notes": []
 }
