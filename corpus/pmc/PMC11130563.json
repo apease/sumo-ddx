@@ -45,6 +45,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 68-year-old woman presented to the clinic with complaints of right shoulder pain for one month."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 68-year-old woman presented to the clinic with complaints of right shoulder pain for one month."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "A 68-year-old woman presented to the clinic with complaints of right shoulder pain for one month."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Shoulder) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 68-year-old woman presented to the clinic with complaints of right shoulder pain for one month."
+    },
+    {
+      "kif": "(attribute DdxPatient Osteoarthritis)",
+      "status": "present",
+      "sentence": "Her medical history included a five-year history of OA that initially affected her right knee, progressed to her hip, and finally manifested as pain in her right shoulder."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Knee) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Her medical history included a five-year history of OA that initially affected her right knee, progressed to her hip, and finally manifested as pain in her right shoulder."
+    },
+    {
+      "kif": "(attribute DdxPatient HipOsteoarthritis)",
+      "status": "present",
+      "sentence": "Her medical history included a five-year history of OA that initially affected her right knee, progressed to her hip, and finally manifested as pain in her right shoulder."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "Additionally, the patient had a medical history of type II diabetes, controlled with dietary modifications and diabetic medication."
+    },
+    {
+      "kif": "(attribute DdxPatient Hyperglycemia)",
+      "status": "present",
+      "sentence": "While the pain relief was effective, her uncomfortable experiences of high glucose levels as a side effect and the physical pain of the injection, outweighed the benefits and she requested to discontinue."
+    }
+  ],
   "notes": []
 }

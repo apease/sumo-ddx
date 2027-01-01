@@ -52,6 +52,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 45-year-old male visited the emergency room with chest pain for one day."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 45-year-old male visited the emergency room with chest pain for one day."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "He had postprandial epigastric discomfort and a belching sensation for one month, but he was under observation without treatment."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "At the time of admission, his vital signs were as follows: blood pressure 170/90 mmHg, pulse 86 beats per minute, respiratory rate 20 times per minute, and temperature 36.5℃."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "At the time of admission, his vital signs were as follows: blood pressure 170/90 mmHg, pulse 86 beats per minute, respiratory rate 20 times per minute, and temperature 36.5℃."
+    }
+  ],
   "notes": []
 }

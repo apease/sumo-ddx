@@ -49,6 +49,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 42-year-old male patient without medical and surgical history consulted the Department of Oral Medicine and Surgery of the dental clinic for a gingival swelling in the anterior maxilla over the last 2 months."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Gum) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 42-year-old male patient without medical and surgical history consulted the Department of Oral Medicine and Surgery of the dental clinic for a gingival swelling in the anterior maxilla over the last 2 months."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Lip) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The extra-oral examination revealed an upper lip swelling."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient denied using tobacco, alcohol, or medication, as well as local pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tooth) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The dental examination showed mobility of the upper central incisors, and the vitality test of the left upper central incisor was negative."
+    }
+  ],
   "notes": []
 }

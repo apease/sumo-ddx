@@ -42,6 +42,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "Our patient was a 63-year-old female with a past medical history of type 2 diabetes and hypertension with no significant family history."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "Our patient was a 63-year-old female with a past medical history of type 2 diabetes and hypertension with no significant family history."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "Our patient was a 63-year-old female with a past medical history of type 2 diabetes and hypertension with no significant family history."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Breast) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She had a lump in her breast for six months."
+    },
+    {
+      "kif": "(attribute DdxPatient SubcutaneousMass)",
+      "status": "present",
+      "sentence": "She had a lump in her breast for six months."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "present",
+      "sentence": "On clinical examination, a 6 cm x 10 cm mass was palpable in the left breast with palpable axillary lymph nodes."
+    }
+  ],
   "notes": []
 }

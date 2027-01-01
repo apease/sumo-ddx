@@ -43,6 +43,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "Seventy-one-year-old woman with newly diagnosed impaired fasting glucose, dyslipidemia, and osteopenia initially presented with a 3-year history of unintentional weight gain of 15 pounds despite a good diet and physical activity, as well as increased anxiety."
+    },
+    {
+      "kif": "(attribute DdxPatient Hyperglycemia)",
+      "status": "present",
+      "sentence": "Seventy-one-year-old woman with newly diagnosed impaired fasting glucose, dyslipidemia, and osteopenia initially presented with a 3-year history of unintentional weight gain of 15 pounds despite a good diet and physical activity, as well as increased anxiety."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightGain)",
+      "status": "present",
+      "sentence": "Seventy-one-year-old woman with newly diagnosed impaired fasting glucose, dyslipidemia, and osteopenia initially presented with a 3-year history of unintentional weight gain of 15 pounds despite a good diet and physical activity, as well as increased anxiety."
+    }
+  ],
   "notes": []
 }

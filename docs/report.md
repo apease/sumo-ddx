@@ -206,30 +206,43 @@ are findings SUMO does not give it.
 
 ### Hand-encoded cases
 
-26 PMC cases, two per ICD-10 chapter (the first two by PMC id whose
+52 PMC cases, up to four per ICD-10 chapter (the first four by PMC id whose
 diagnosis is in the matrix), have their presentation findings written by
-hand in each case file's `findings` field: 211 facts, each with the
+hand in each case file's `findings` field: 402 facts, each with the
 sentence it came from, using only the terms the matrix scores. The
 encoding was done from the presentation alone, without the diagnosis or the
-reveal; one case whose presentation is a bare heading was left out, and
-`ddx-eval` uses an encoding instead of reading the text whenever a case has
-one. Against the lexical extractor on the same 26:
+reveal, and a sentence announcing the diagnosis ("a diagnosis of X was
+made") was not encoded. Two cases whose presentation is a bare heading and
+one series of three patients were left out, and `ddx-eval` uses an encoding
+instead of reading the text whenever a case has one. Against the lexical
+extractor on the same cases, in two batches of 26:
 
-| | Top-1 | Top-5 | Top-10 |
-|---|---|---|---|
-| Lexical | 1 | 4 | 6 |
-| Encoded | 2 | 7 | 8 |
+| | Batch | Top-1 | Top-5 | Top-10 |
+|---|---|---|---|---|
+| Lexical | 1 | 1 | 4 | 6 |
+| Encoded | 1 | 2 | 7 | 8 |
+| Lexical | 2 | 0 | 5 | 6 |
+| Encoded | 2 | 0 | 9 | 11 |
+| Lexical | both | 1 | 9 | 12 |
+| Encoded | both | 2 | 16 | 19 |
 
-So a perfect reader moves this sample from 15% to 27% in the top five, and
-the rest of the gap is content. The cases that rank worse when encoded are
-as telling as the ones that rank better. The lexical reader puts a mother's
-rash and headache during pregnancy on a congenital rubella patient (rank 5),
-which the encoding rightly does not (rank 82): SUMO has no way to state a
-maternal history, which is the finding that case turns on. Accurate
-encodings of patients with many findings (aplastic anemia with 22, rheumatic
-fever with 18) rank low because every finding also brings in conditions
-that share it. The headline PMC figures above were measured before the
-encodings; a rerun scores these 26 from their encodings.
+So a perfect reader moves this sample from 17% to 31% in the top five, and
+the second batch, encoded after the first had been measured, agrees with
+it. The rest of the gap is content and labels. The cases that rank worse
+when encoded are as telling as the ones that rank better. The lexical
+reader puts a mother's rash and headache during pregnancy on a congenital
+rubella patient (rank 5), which the encoding rightly does not (rank 82):
+SUMO has no way to state a maternal history, which is the finding that case
+turns on. Accurate encodings of patients with many findings (aplastic
+anemia with 22, rheumatic fever with 18) rank low because every finding
+also brings in conditions that share it. Some labels cannot be reached from
+any reading: a hypereosinophilic syndrome is labelled Pruritus from the
+"itching" in its title, and a carboplatin-induced hematuria is labelled
+from a presentation that stops before the drug is given. A condition the
+presentation already names (Bell's palsy, osteoarthritis) is a finding, not
+a candidate, so naming it does not rank it. The headline PMC figures above
+were measured before the encodings; a rerun scores these 52 from their
+encodings.
 
 ### Medication check
 

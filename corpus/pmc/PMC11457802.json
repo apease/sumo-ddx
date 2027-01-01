@@ -48,6 +48,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 64-year-old white male was referred from the ophthalmology clinic because he was found to have an absence of corneal reflex on examination."
+    },
+    {
+      "kif": "(attribute DdxPatient Numbness)",
+      "status": "present",
+      "sentence": "In the neurology clinic, he was found to have chronic numbness and tingling sensations on the left side of his face, left-sided facial numbness, and paresthesia that “waxes and wanes,” particularly involving the left perioral region, along with cloudy vision and persistent dysgeusia."
+    },
+    {
+      "kif": "(attribute DdxPatient Paresthesia)",
+      "status": "present",
+      "sentence": "In the neurology clinic, he was found to have chronic numbness and tingling sensations on the left side of his face, left-sided facial numbness, and paresthesia that “waxes and wanes,” particularly involving the left perioral region, along with cloudy vision and persistent dysgeusia."
+    },
+    {
+      "kif": "(attribute DdxPatient BlurredVision)",
+      "status": "present",
+      "sentence": "In the neurology clinic, he was found to have chronic numbness and tingling sensations on the left side of his face, left-sided facial numbness, and paresthesia that “waxes and wanes,” particularly involving the left perioral region, along with cloudy vision and persistent dysgeusia."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SARSCoV2) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Of note, the patient reported having tested positive for the SARS-CoV-2 virus just prior to the onset of symptoms."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X TrigeminalNerve) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Physical examination revealed left hemi-facial numbness with partial sensory loss of temperature and pinprick sensation in the distribution of the trigeminal nerve (cranial nerve V)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient denied the presence of pain and, as such, was not appreciated during the encounter."
+    },
+    {
+      "kif": "(attribute DdxPatient MuscleWeakness)",
+      "status": "absent",
+      "sentence": "No obvious weakness of the muscles of mastication or facial droop was observed."
+    },
+    {
+      "kif": "(attribute DdxPatient FacialNerveDisorder)",
+      "status": "absent",
+      "sentence": "No obvious weakness of the muscles of mastication or facial droop was observed."
+    }
+  ],
   "notes": []
 }

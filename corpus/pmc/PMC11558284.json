@@ -51,6 +51,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 26-year-old female dietitian sustained a compressive injury to her right hand, caught between a catering truck and a wall."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Hand) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 26-year-old female dietitian sustained a compressive injury to her right hand, caught between a catering truck and a wall."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X BodyJoint) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Under general anesthesia, arthroscopic evaluation of SL instability was performed using the Geissler classification , revealing grade 3 instability at the SL joint and grade 1 instability at the lunotriquetral joint (Figures 2a, 2b)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Despite the patient reporting persistent postoperative pain, immobilization with a splint was continued."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "At five weeks postoperatively, the wrists were a little swollen overall; however, there was no redness or heat."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "absent",
+      "sentence": "At five weeks postoperatively, the wrists were a little swollen overall; however, there was no redness or heat."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bone) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Computed tomography (CT) imaging showed osseous destruction of the lunate and irregularity of the radial lunate fossa (Figures 6a, 6b), whereas magnetic resonance imaging (MRI) revealed bone marrow edema in the lunate and inflammatory changes extending to the palmar aspect of the wrist joint and surrounding flexor tendons (Figures 7a-7c)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Inflammation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Computed tomography (CT) imaging showed osseous destruction of the lunate and irregularity of the radial lunate fossa (Figures 6a, 6b), whereas magnetic resonance imaging (MRI) revealed bone marrow edema in the lunate and inflammatory changes extending to the palmar aspect of the wrist joint and surrounding flexor tendons (Figures 7a-7c)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tendon) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Computed tomography (CT) imaging showed osseous destruction of the lunate and irregularity of the radial lunate fossa (Figures 6a, 6b), whereas magnetic resonance imaging (MRI) revealed bone marrow edema in the lunate and inflammatory changes extending to the palmar aspect of the wrist joint and surrounding flexor tendons (Figures 7a-7c)."
+    }
+  ],
   "notes": []
 }

@@ -51,6 +51,57 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 33-year-old man presented to the emergency department with a two- to three-day history of intermittent bitemporal headaches, difficulty closing his left eye, drooping of the left eyelid, and slurred speech."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 33-year-old man presented to the emergency department with a two- to three-day history of intermittent bitemporal headaches, difficulty closing his left eye, drooping of the left eyelid, and slurred speech."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Eyelid) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 33-year-old man presented to the emergency department with a two- to three-day history of intermittent bitemporal headaches, difficulty closing his left eye, drooping of the left eyelid, and slurred speech."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysarthria)",
+      "status": "present",
+      "sentence": "A 33-year-old man presented to the emergency department with a two- to three-day history of intermittent bitemporal headaches, difficulty closing his left eye, drooping of the left eyelid, and slurred speech."
+    },
+    {
+      "kif": "(attribute DdxPatient Insomnia)",
+      "status": "present",
+      "sentence": "Five days prior, he had initially presented with a strange sensation on the right side of his face, insomnia, difficulty rinsing his mouth as water trickled out, and an inability to properly close his right eye, along with right auricular and posterior auricular pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Five days prior, he had initially presented with a strange sensation on the right side of his face, insomnia, difficulty rinsing his mouth as water trickled out, and an inability to properly close his right eye, along with right auricular and posterior auricular pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Numbness)",
+      "status": "present",
+      "sentence": "He also reported difficulty chewing, drooling on the right side, numbness and tingling on the right side of his face, a change in taste, and difficulty with articulation over the past five days."
+    },
+    {
+      "kif": "(attribute DdxPatient Paresthesia)",
+      "status": "present",
+      "sentence": "He also reported difficulty chewing, drooling on the right side, numbness and tingling on the right side of his face, a change in taste, and difficulty with articulation over the past five days."
+    },
+    {
+      "kif": "(attribute DdxPatient FacialNerveDisorder)",
+      "status": "present",
+      "sentence": "He exhibited symptoms of right-sided facial muscle weakness, including drooping of the right side of the mouth, loss of the nasolabial fold, and an inability to close his right eye."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysphagia)",
+      "status": "absent",
+      "sentence": "He was able to swallow and denied any dysphagia."
+    }
+  ],
   "notes": []
 }

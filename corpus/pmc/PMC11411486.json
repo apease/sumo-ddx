@@ -47,6 +47,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 58-year-old female patient, a known case of hypothyroidism and type 2 diabetes mellitus, presented as a case of bilateral pyelonephritis for 15 days."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 58-year-old female patient, a known case of hypothyroidism and type 2 diabetes mellitus, presented as a case of bilateral pyelonephritis for 15 days."
+    },
+    {
+      "kif": "(attribute DdxPatient Pyelonephritis)",
+      "status": "present",
+      "sentence": "A 58-year-old female patient, a known case of hypothyroidism and type 2 diabetes mellitus, presented as a case of bilateral pyelonephritis for 15 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Kidney) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 58-year-old female patient, a known case of hypothyroidism and type 2 diabetes mellitus, presented as a case of bilateral pyelonephritis for 15 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Clinical evaluation revealed a pulse of 112/min and a blood pressure of 94/44 mmHg, suggesting septic shock."
+    },
+    {
+      "kif": "(attribute DdxPatient LowBloodPressure)",
+      "status": "present",
+      "sentence": "Clinical evaluation revealed a pulse of 112/min and a blood pressure of 94/44 mmHg, suggesting septic shock."
+    },
+    {
+      "kif": "(attribute DdxPatient Shock)",
+      "status": "present",
+      "sentence": "Clinical evaluation revealed a pulse of 112/min and a blood pressure of 94/44 mmHg, suggesting septic shock."
+    }
+  ],
   "notes": []
 }

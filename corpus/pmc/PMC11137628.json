@@ -44,6 +44,67 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 73-year-old woman with a known case of hypertension and diabetes mellitus was admitted to the emergency room with a fever and purulent discharge from her right inguinal wound after catheter ablation in March 2020."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 73-year-old woman with a known case of hypertension and diabetes mellitus was admitted to the emergency room with a fever and purulent discharge from her right inguinal wound after catheter ablation in March 2020."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 73-year-old woman with a known case of hypertension and diabetes mellitus was admitted to the emergency room with a fever and purulent discharge from her right inguinal wound after catheter ablation in March 2020."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 73-year-old woman with a known case of hypertension and diabetes mellitus was admitted to the emergency room with a fever and purulent discharge from her right inguinal wound after catheter ablation in March 2020."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Arrhythmia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Past medical history revealed a surgical pericardial window for recurrent pericardial effusion three months ago, and thereafter, radiofrequency catheter ablation for atrial tachycardia refractory to antiarrhythmic drug treatment was performed one month before her admission."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "Her physical examination was normal (body temperature: 38 °C, blood pressure: 120/75 mmHg, respiratory rate: 16/min, SaO2: 91%), except for fever with warming and redness at the inguinal catheter access site."
+    },
+    {
+      "kif": "(attribute DdxPatient Thrombocytopenia)",
+      "status": "present",
+      "sentence": "A complete blood count yielded neutrophil-dominated leukocytosis (11.4 × 109/L) with mild thrombocytopenia (105 × 109/L) and anemia (10.2 g/dL)."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "A complete blood count yielded neutrophil-dominated leukocytosis (11.4 × 109/L) with mild thrombocytopenia (105 × 109/L) and anemia (10.2 g/dL)."
+    },
+    {
+      "kif": "(attribute DdxPatient Leukopenia)",
+      "status": "present",
+      "sentence": "During follow-up, pancytopenia (hemoglobin: 9.5 g/dL, leukocyte count: 3.8 × 109/L, and platelet count: 74 × 109/L) developed, and the patient complained of dyspnea on the fifth day of ampicillin-sulbactam treatment."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "During follow-up, pancytopenia (hemoglobin: 9.5 g/dL, leukocyte count: 3.8 × 109/L, and platelet count: 74 × 109/L) developed, and the patient complained of dyspnea on the fifth day of ampicillin-sulbactam treatment."
+    },
+    {
+      "kif": "(attribute DdxPatient RespiratoryFailure)",
+      "status": "present",
+      "sentence": "Her blood gas analysis (pH: 7.35, sO2: 87%, pO2: 50 mmHg, pCO2: 42 mmHg) showed that she had hypoxemic respiratory failure."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypoxemia)",
+      "status": "present",
+      "sentence": "Her blood gas analysis (pH: 7.35, sO2: 87%, pO2: 50 mmHg, pCO2: 42 mmHg) showed that she had hypoxemic respiratory failure."
+    }
+  ],
   "notes": []
 }

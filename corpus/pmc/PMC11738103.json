@@ -42,6 +42,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "We present a 50-year-old female patient referred to us by the Clinic of Radiation Oncology for mild radiodermatitis."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Dermatitis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "We present a 50-year-old female patient referred to us by the Clinic of Radiation Oncology for mild radiodermatitis."
+    },
+    {
+      "kif": "(attribute DdxPatient SubcutaneousMass)",
+      "status": "present",
+      "sentence": "The initial complaints were of a nodule in the area of the right breast in the upper outer quadrant, which the patient palpated."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Breast) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The initial complaints were of a nodule in the area of the right breast in the upper outer quadrant, which the patient palpated."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Five days after the visit, the patient was referred to us again with complaints of burning pain and a vesicular eruption in the previously affected area."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SkinEruption) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Five days after the visit, the patient was referred to us again with complaints of burning pain and a vesicular eruption in the previously affected area."
+    }
+  ],
   "notes": []
 }

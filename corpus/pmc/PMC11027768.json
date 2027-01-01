@@ -43,6 +43,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "The patient was a 3-year, 1-month-old, 14.4 kg boy with a past medical history of GD who presented for total thyroidectomy secondary to methimazole intolerance."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ThyroidGland) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient was a 3-year, 1-month-old, 14.4 kg boy with a past medical history of GD who presented for total thyroidectomy secondary to methimazole intolerance."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "However, he developed intolerance to methimazole, characterized by an urticarial rash, fever, and hand swelling that occurred 2 weeks after the initiation of therapy."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "However, he developed intolerance to methimazole, characterized by an urticarial rash, fever, and hand swelling that occurred 2 weeks after the initiation of therapy."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "However, he developed intolerance to methimazole, characterized by an urticarial rash, fever, and hand swelling that occurred 2 weeks after the initiation of therapy."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Hand) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "However, he developed intolerance to methimazole, characterized by an urticarial rash, fever, and hand swelling that occurred 2 weeks after the initiation of therapy."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "In the ED, he was also tachycardic to 147 beats/min (bpm) and hypertensive to 119/50 mm Hg; however, TS was not suspected as thyroid studies were improved from the time of diagnosis: free T4 2.6 ng/dL (normal range: 0.7 - 2.1 ng/dL), total T3 236 ng/dL (normal range: 99 - 220 ng/dL), thyroid-stimulating hormone (TSH) < 0.015 µIU/mL (normal range: 0.6 - 4.5 µIU/mL)."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "In the ED, he was also tachycardic to 147 beats/min (bpm) and hypertensive to 119/50 mm Hg; however, TS was not suspected as thyroid studies were improved from the time of diagnosis: free T4 2.6 ng/dL (normal range: 0.7 - 2.1 ng/dL), total T3 236 ng/dL (normal range: 99 - 220 ng/dL), thyroid-stimulating hormone (TSH) < 0.015 µIU/mL (normal range: 0.6 - 4.5 µIU/mL)."
+    }
+  ],
   "notes": []
 }

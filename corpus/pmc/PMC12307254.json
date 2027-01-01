@@ -52,6 +52,72 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 71-year-old male patient with kidney failure undergoing hemodialysis was admitted to our hospital with a 2-day history of fever, cough, and arthralgia."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 71-year-old male patient with kidney failure undergoing hemodialysis was admitted to our hospital with a 2-day history of fever, cough, and arthralgia."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 71-year-old male patient with kidney failure undergoing hemodialysis was admitted to our hospital with a 2-day history of fever, cough, and arthralgia."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "A 71-year-old male patient with kidney failure undergoing hemodialysis was admitted to our hospital with a 2-day history of fever, cough, and arthralgia."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "His medical history included lumbar disc herniation (age 20), hypertension, type 2 diabetes mellitus (age 56), cerebral infarction (age 60), secondary hyperparathyroidism (treated pharmacologically since dialysis initiation), and peripheral arterial disease with left femoral-popliteal artery bypass surgery (age 61)."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "His medical history included lumbar disc herniation (age 20), hypertension, type 2 diabetes mellitus (age 56), cerebral infarction (age 60), secondary hyperparathyroidism (treated pharmacologically since dialysis initiation), and peripheral arterial disease with left femoral-popliteal artery bypass surgery (age 61)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Infarction) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "His medical history included lumbar disc herniation (age 20), hypertension, type 2 diabetes mellitus (age 56), cerebral infarction (age 60), secondary hyperparathyroidism (treated pharmacologically since dialysis initiation), and peripheral arterial disease with left femoral-popliteal artery bypass surgery (age 61)."
+    },
+    {
+      "kif": "(attribute DdxPatient Pneumonia)",
+      "status": "present",
+      "sentence": "At age 66, he experienced hospitalization for bacterial pneumonia and lower-limb cellulitis."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Cellulitis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "At age 66, he experienced hospitalization for bacterial pneumonia and lower-limb cellulitis."
+    },
+    {
+      "kif": "(attribute DdxPatient Malaise)",
+      "status": "present",
+      "sentence": "However, the following day, the patient developed a fever of 39.0 °C, severe malaise, and difficulty moving, necessitating urgent transport to the emergency department."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "Initial blood and biochemical tests, limited to emergency department capabilities at night, revealed elevated inflammatory markers (white blood cell count 12.7 × 103 /μL, C-reactive protein 23.0 mg/dL), and anemia (red blood cell count 12.7 × 106 /μL, hemoglobin 10.3 g/dL, platelet count 16.1 × 103 /μL)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Electrocardiography revealed sinus tachycardia without significant changes from previous recordings."
+    },
+    {
+      "kif": "(attribute DdxPatient PleuralEffusion)",
+      "status": "absent",
+      "sentence": "Chest computed tomography (CT) demonstrated subtle interstitial lung changes bilaterally, without pleural effusion (Fig."
+    }
+  ],
   "notes": []
 }

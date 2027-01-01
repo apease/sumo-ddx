@@ -47,6 +47,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "Our first patient was a 65-year-old female who experienced poor vision OS on the 1st postoperative day of an uneventful manual small incision cataract surgery performed under retrobulbar anesthesia at our institute."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "present",
+      "sentence": "Our first patient was a 65-year-old female who experienced poor vision OS on the 1st postoperative day of an uneventful manual small incision cataract surgery performed under retrobulbar anesthesia at our institute."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "She was a known diabetic and hypertensive patient but had no history of cardiac illness."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "She was a known diabetic and hypertensive patient but had no history of cardiac illness."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Retina) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Fundus revealed marked retinal whitening in the macular region with cherry red spot suggestive of CRAO [Figure 1a]."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Hemorrhage) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Clinically, there was no evidence of retrobulbar hemorrhage or globe perforation."
+    }
+  ],
   "notes": []
 }

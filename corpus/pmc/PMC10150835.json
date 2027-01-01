@@ -45,6 +45,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 76-year-old female with nonmetastatic NSCLC treated with radiotherapy and pembrolizumab presented to the emergency department (ED) for abdominal cramping and diarrhea persistent for six weeks."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "A 76-year-old female with nonmetastatic NSCLC treated with radiotherapy and pembrolizumab presented to the emergency department (ED) for abdominal cramping and diarrhea persistent for six weeks."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "A 76-year-old female with nonmetastatic NSCLC treated with radiotherapy and pembrolizumab presented to the emergency department (ED) for abdominal cramping and diarrhea persistent for six weeks."
+    },
+    {
+      "kif": "(attribute DdxPatient FecalIncontinence)",
+      "status": "present",
+      "sentence": "She reported increased bowel movements to 8-12 watery bowel movements per day, associated with tenesmus, stool incontinence, and post-defecation hematochezia."
+    },
+    {
+      "kif": "(attribute DdxPatient GastrointestinalHemorrhage)",
+      "status": "present",
+      "sentence": "She reported increased bowel movements to 8-12 watery bowel movements per day, associated with tenesmus, stool incontinence, and post-defecation hematochezia."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Colitis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Computed tomography (CT) of the abdomen and pelvis indicated pancolitis; the reading radiologist raised suspicion for checkpoint inhibitor-induced inflammatory colitis."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Colon) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Colonoscopy showed pancolitis with adherent mucus and exudates (Figures 1A-1C), and no ulcers were visualized."
+    },
+    {
+      "kif": "(attribute DdxPatient ElevatedSedimentationRate)",
+      "status": "present",
+      "sentence": "Blood work indicated mild leukocytosis of 10.3/mm3 and mild elevation in CRP and ESR."
+    }
+  ],
   "notes": []
 }

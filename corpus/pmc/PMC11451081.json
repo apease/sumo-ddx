@@ -48,6 +48,72 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "We report the case of a 55-year-old male patient without thromboembolic risk factors, and having cardiovascular risk factors as age, male gender, overweight (body mass index at 26.5 kg/m²), and psychiatric history; several cousins followed for chronic psychoses and mood disorders, one of which committed suicide."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Delusion) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The course of thought was continuous, and the content was marked by the presence of a delirium of persecution toward those around him."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Hallucination) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He also reported auditory hallucinations with disturbed judgment and negative insight."
+    },
+    {
+      "kif": "(attribute DdxPatient Disorientation)",
+      "status": "present",
+      "sentence": "The evolution was marked by the onset of mental confusion on the second day of treatment, dyspnea with palpitations, and disturbance of consciousness."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "The evolution was marked by the onset of mental confusion on the second day of treatment, dyspnea with palpitations, and disturbance of consciousness."
+    },
+    {
+      "kif": "(attribute DdxPatient Palpitation)",
+      "status": "present",
+      "sentence": "The evolution was marked by the onset of mental confusion on the second day of treatment, dyspnea with palpitations, and disturbance of consciousness."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "The patient was hypertensive at 160/110 mmHg, tachycardic at 115 beats per minute, and polypneic with a respiratory rate of 25 cycles per minute, had an oxygen saturation at 97% in ambient air and blood sugar at 1.04 g/l without the notion of chest pain or syncope, and he was transferred to the unit of intensive cardiological care."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient was hypertensive at 160/110 mmHg, tachycardic at 115 beats per minute, and polypneic with a respiratory rate of 25 cycles per minute, had an oxygen saturation at 97% in ambient air and blood sugar at 1.04 g/l without the notion of chest pain or syncope, and he was transferred to the unit of intensive cardiological care."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient was hypertensive at 160/110 mmHg, tachycardic at 115 beats per minute, and polypneic with a respiratory rate of 25 cycles per minute, had an oxygen saturation at 97% in ambient air and blood sugar at 1.04 g/l without the notion of chest pain or syncope, and he was transferred to the unit of intensive cardiological care."
+    },
+    {
+      "kif": "(attribute DdxPatient Syncope)",
+      "status": "absent",
+      "sentence": "The patient was hypertensive at 160/110 mmHg, tachycardic at 115 beats per minute, and polypneic with a respiratory rate of 25 cycles per minute, had an oxygen saturation at 97% in ambient air and blood sugar at 1.04 g/l without the notion of chest pain or syncope, and he was transferred to the unit of intensive cardiological care."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Diaphragm) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He had an ECG that showed sinus tachycardia, a chest X-ray that showed an ascension of the right diaphragmatic dome, a complete biological workup with a normal blood count, a correct renal and hepatic function, a correct ionogram, a normal hemostasis, CRP (C-reactive protein) at 152 mg/l, CPK (creatine phosphokinase) at 453 IU/l, ultrasensitive troponin positive at 82 ug/l, positive D-dimers, proBNP (pro-brain natriuretic peptide) at 4569 pg/ml, and a negative lumbar puncture."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X LeftAtrium) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A cerebral CT scan with an injection of contrast product returned without peculiarities; echocardiography showed an undilated left ventricle, hypertrophied and of good systolic function, 60% ejection fraction, a dilated left atrium, a dilated right ventricle of systolic function borderline with a dry pericardium, and an inferior vena cava dilated and not very compliant."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X RightVentricle) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A cerebral CT scan with an injection of contrast product returned without peculiarities; echocardiography showed an undilated left ventricle, hypertrophied and of good systolic function, 60% ejection fraction, a dilated left atrium, a dilated right ventricle of systolic function borderline with a dry pericardium, and an inferior vena cava dilated and not very compliant."
+    }
+  ],
   "notes": []
 }

@@ -49,6 +49,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "The subject of this case study is a 30-year-old married male, who was admitted to our hospital on May 9, 2023, displaying symptoms of delusions, hallucinations, disorganized speech, and aberrant behavior that had persisted for a duration of 7 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Delusion) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The subject of this case study is a 30-year-old married male, who was admitted to our hospital on May 9, 2023, displaying symptoms of delusions, hallucinations, disorganized speech, and aberrant behavior that had persisted for a duration of 7 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Hallucination) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The subject of this case study is a 30-year-old married male, who was admitted to our hospital on May 9, 2023, displaying symptoms of delusions, hallucinations, disorganized speech, and aberrant behavior that had persisted for a duration of 7 days."
+    },
+    {
+      "kif": "(attribute DdxPatient Insomnia)",
+      "status": "present",
+      "sentence": "Approximately four days before hospitalization, the patient’s symptoms worsened, leading to insomnia, during which he incessantly initiated conversations with his wife, despite their incoherence."
+    },
+    {
+      "kif": "(attribute DdxPatient Irritability)",
+      "status": "present",
+      "sentence": "Upon discontinuation of betel nut consumption, he experienced mild irritability and restlessness, suggesting a possible withdrawal effect."
+    },
+    {
+      "kif": "(attribute DdxPatient Depression)",
+      "status": "absent",
+      "sentence": "Regarding his emotional state, there were no indications of depressive syndrome, anxiety syndrome, or manic syndrome."
+    }
+  ],
   "notes": []
 }

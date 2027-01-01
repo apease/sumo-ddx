@@ -50,6 +50,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 55-year-old Iranian woman with a history of two pregnancies and two deliveries presented with postmenopausal vaginal bleeding, which began 4 months after menopause and lasted for 10 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bleeding) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 55-year-old Iranian woman with a history of two pregnancies and two deliveries presented with postmenopausal vaginal bleeding, which began 4 months after menopause and lasted for 10 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vagina) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 55-year-old Iranian woman with a history of two pregnancies and two deliveries presented with postmenopausal vaginal bleeding, which began 4 months after menopause and lasted for 10 days."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "Laboratory tests showed moderate normochromic normocytic anemia (hemoglobin 9.8 g/dL, Mean Corpuscular Volume (MCV) 85 fl, Mean Corpuscular Hemoglobin (MCH) 27 pg, and Mean Corpuscular Hemoglobin Concentration (MCHC) 31.6 g/dL)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Uterus) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On pelvic physical examination, a mass in the uterus was detected."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Myometrium) (part ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The transabdominal ultrasound scan demonstrated two solid heterogeneous hypoechoic masses (141 mm × 110 mm and 81 mm × 61 mm) in the myometrium of the uterine fundus."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Necrosis) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "No necrosis was found in the tumor."
+    }
+  ],
   "notes": []
 }
