@@ -43,6 +43,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "An 88-year-old woman with a history of chronic lymphocytic leukaemia presented for routine ophthalmologic examination."
+    },
+    {
+      "kif": "(attribute DdxPatient LymphoidLeukemia)",
+      "status": "present",
+      "sentence": "An 88-year-old woman with a history of chronic lymphocytic leukaemia presented for routine ophthalmologic examination."
+    },
+    {
+      "kif": "(attribute DdxPatient Pruritus)",
+      "status": "present",
+      "sentence": "She complained of ‘itchy, burning eyes’ and general visual decline."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "present",
+      "sentence": "She complained of ‘itchy, burning eyes’ and general visual decline."
+    }
+  ],
   "notes": []
 }

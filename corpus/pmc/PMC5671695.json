@@ -43,6 +43,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "An 81-year-old Japanese man with no history of autoimmune disorders and no other significant past medical history underwent tumorectomy for primary anterior mediastinal malignant melanoma, and 4 years later, he was administered nivolumab (3 mg/kg) for multiple liver metastases."
+    },
+    {
+      "kif": "(attribute DdxPatient MuscleWeakness)",
+      "status": "present",
+      "sentence": "On the 8th day after nivolumab administration, he developed symmetric weakness of the proximal muscles of the lower extremities."
+    },
+    {
+      "kif": "(attribute DdxPatient Neuropathy)",
+      "status": "present",
+      "sentence": "Neurological examination showed symmetric proximal muscle weakness of all four limbs, as well as left ulnar nerve and bilateral peroneal nerve palsies."
+    }
+  ],
   "notes": []
 }

@@ -44,6 +44,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 26-year-old male was allegedly assaulted by multiple unknown assailants with sharp weapons (knives and sickle) on his head."
+    },
+    {
+      "kif": "(attribute DdxPatient Paralysis)",
+      "status": "present",
+      "sentence": "On motor system examination, the patient had quadriplegia, with Medical Research Council (MRC) grade 0/5 power in all four limbs along with decreased tone."
+    },
+    {
+      "kif": "(attribute DdxPatient Numbness)",
+      "status": "absent",
+      "sentence": "On sensory examination, the patient had intact crude touch, pain, and temperature sensations in all four limbs."
+    }
+  ],
   "notes": []
 }

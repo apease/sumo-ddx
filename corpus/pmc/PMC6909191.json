@@ -47,6 +47,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A female patient of 41 years of age sought medical care after presenting with 12 of abdominal pain."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "A female patient of 41 years of age sought medical care after presenting with 12 of abdominal pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The pain started abruptly and sharp, with diffuse presentation but slightly stronger in the left hypocondrium, periumbilical and epigastric regions, associated with one episode of vomiting."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "The patient stated that the pain progressed intensity and she developed hiporexia and diarrhea after a few hours."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "The patient stated that the pain progressed intensity and she developed hiporexia and diarrhea after a few hours."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "She was hemodinamically stable, afebrile, but with a diffuse abdominal rigidity with diffuse peritoneal irritation signs after initial medical assessment and examination."
+    }
+  ],
   "notes": []
 }

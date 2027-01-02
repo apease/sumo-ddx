@@ -52,6 +52,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 26-year-old woman undergoing follow-up for acute anterior uveitis (AAU) in the right eye (OR) of 4 years of evolution, in relation to an ulcerative colitis diagnosed in 2005, with a complicated development, underwent total colectomy in 2010, emergency intestinal flange surgery in 2012, and umbilical hemorrhage in 2014."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Iridocyclitis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 26-year-old woman undergoing follow-up for acute anterior uveitis (AAU) in the right eye (OR) of 4 years of evolution, in relation to an ulcerative colitis diagnosed in 2005, with a complicated development, underwent total colectomy in 2010, emergency intestinal flange surgery in 2012, and umbilical hemorrhage in 2014."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Colitis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 26-year-old woman undergoing follow-up for acute anterior uveitis (AAU) in the right eye (OR) of 4 years of evolution, in relation to an ulcerative colitis diagnosed in 2005, with a complicated development, underwent total colectomy in 2010, emergency intestinal flange surgery in 2012, and umbilical hemorrhage in 2014."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "present",
+      "sentence": "Topical and systemic corticosteroids were suspended, using methotrexate (20 mg/week) as maintenance treatment, but a decrease in BCVA was observed in the patient’s OR (20/30)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Funduscopic examination showed a cystic macular edema (CME) of aproximately 400 microns, so treatment with acetazolamide 375 mg/day was initated."
+    },
+    {
+      "kif": "(attribute DdxPatient Cataract)",
+      "status": "present",
+      "sentence": "At 6 months, the BCVA decreased (20/60), and the development of a posterior subcapsular cataract was observed."
+    }
+  ],
   "notes": []
 }

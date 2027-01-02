@@ -44,6 +44,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 45-year-old woman was referred to the Department of Oral Pathology and Microbiology with a month long history of painful oral ulcers."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 45-year-old woman was referred to the Department of Oral Pathology and Microbiology with a month long history of painful oral ulcers."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 45-year-old woman was referred to the Department of Oral Pathology and Microbiology with a month long history of painful oral ulcers."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "absent",
+      "sentence": "No skin lesions were seen [Figure 3]."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Gingivitis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Generalized gingivitis was seen along with generalized attrition of teeth and gingival recession."
+    }
+  ],
   "notes": []
 }

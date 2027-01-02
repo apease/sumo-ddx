@@ -45,6 +45,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 25-year-old male presented with painless loss of vision in right eye (RE) since 2 months."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "present",
+      "sentence": "A 25-year-old male presented with painless loss of vision in right eye (RE) since 2 months."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "A 25-year-old male presented with painless loss of vision in right eye (RE) since 2 months."
+    },
+    {
+      "kif": "(attribute DdxPatient Blind)",
+      "status": "present",
+      "sentence": "Visual acuity was perception of light in both eyes (BE), while projection of rays was inaccurate in LE."
+    },
+    {
+      "kif": "(attribute DdxPatient Cataract)",
+      "status": "present",
+      "sentence": "BE visual axis was involved by limbal dermoids and complicated cataract with low IOP."
+    }
+  ],
   "notes": []
 }

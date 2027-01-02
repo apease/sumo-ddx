@@ -42,6 +42,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 15-year-old boy was referred to our hospital because of a 1-year history of swelling in the right submandibular region."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 15-year-old boy was referred to our hospital because of a 1-year history of swelling in the right submandibular region."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "He gave a history of pruritic vesicular rash, chest pain, and general malaise 1 year ago."
+    },
+    {
+      "kif": "(attribute DdxPatient Pruritus)",
+      "status": "present",
+      "sentence": "He gave a history of pruritic vesicular rash, chest pain, and general malaise 1 year ago."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He gave a history of pruritic vesicular rash, chest pain, and general malaise 1 year ago."
+    },
+    {
+      "kif": "(attribute DdxPatient Malaise)",
+      "status": "present",
+      "sentence": "He gave a history of pruritic vesicular rash, chest pain, and general malaise 1 year ago."
+    }
+  ],
   "notes": []
 }

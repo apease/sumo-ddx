@@ -43,6 +43,82 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "An 85-year-old male with a medical history of hypertension, chronic venous insufficiency, leg ulcers, deep vein thrombosis (DVT), aortic insufficiency, and hyperlipidemia presented to the Emergency Department with complaints of fatigue, lightheadedness, and dizziness for the past two days."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "An 85-year-old male with a medical history of hypertension, chronic venous insufficiency, leg ulcers, deep vein thrombosis (DVT), aortic insufficiency, and hyperlipidemia presented to the Emergency Department with complaints of fatigue, lightheadedness, and dizziness for the past two days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "An 85-year-old male with a medical history of hypertension, chronic venous insufficiency, leg ulcers, deep vein thrombosis (DVT), aortic insufficiency, and hyperlipidemia presented to the Emergency Department with complaints of fatigue, lightheadedness, and dizziness for the past two days."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "An 85-year-old male with a medical history of hypertension, chronic venous insufficiency, leg ulcers, deep vein thrombosis (DVT), aortic insufficiency, and hyperlipidemia presented to the Emergency Department with complaints of fatigue, lightheadedness, and dizziness for the past two days."
+    },
+    {
+      "kif": "(attribute DdxPatient Dizziness)",
+      "status": "present",
+      "sentence": "An 85-year-old male with a medical history of hypertension, chronic venous insufficiency, leg ulcers, deep vein thrombosis (DVT), aortic insufficiency, and hyperlipidemia presented to the Emergency Department with complaints of fatigue, lightheadedness, and dizziness for the past two days."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "The patient also stated that he was experiencing decreased appetite and decreased thirst for two days due to a strange taste in his mouth."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "The patient denied fever, chills, shortness of breath (SOB), nausea, and vomiting."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Chills) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient denied fever, chills, shortness of breath (SOB), nausea, and vomiting."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "absent",
+      "sentence": "The patient denied fever, chills, shortness of breath (SOB), nausea, and vomiting."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient denied fever, chills, shortness of breath (SOB), nausea, and vomiting."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient denied fever, chills, shortness of breath (SOB), nausea, and vomiting."
+    },
+    {
+      "kif": "(attribute DdxPatient Pneumonia)",
+      "status": "present",
+      "sentence": "CT scan of the chest without contrast showed areas of infiltrates and consolidation within the left lower lobe."
+    },
+    {
+      "kif": "(attribute DdxPatient PleuralEffusion)",
+      "status": "absent",
+      "sentence": "No pleural effusion or lymphadenopathy was noted (Figure 2)."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "absent",
+      "sentence": "No pleural effusion or lymphadenopathy was noted (Figure 2)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SARSCoV2) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) reverse transcription-polymerase chain reaction (RT-PCR) and rapid influenza B antigen were positive."
+    }
+  ],
   "notes": []
 }

@@ -46,6 +46,92 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "We report a case of a 40-year-old Hispanic female who was evaluated in the emergency room (ER) for worsening abdominal pain and distension."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "We report a case of a 40-year-old Hispanic female who was evaluated in the emergency room (ER) for worsening abdominal pain and distension."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalDistension)",
+      "status": "present",
+      "sentence": "We report a case of a 40-year-old Hispanic female who was evaluated in the emergency room (ER) for worsening abdominal pain and distension."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "The initial workup form PCP office showed mild anemia, hepatomegaly secondary to fatty infiltration and ascites on ultrasound of abdomen."
+    },
+    {
+      "kif": "(attribute DdxPatient Hepatomegaly)",
+      "status": "present",
+      "sentence": "The initial workup form PCP office showed mild anemia, hepatomegaly secondary to fatty infiltration and ascites on ultrasound of abdomen."
+    },
+    {
+      "kif": "(attribute DdxPatient Ascites)",
+      "status": "present",
+      "sentence": "The initial workup form PCP office showed mild anemia, hepatomegaly secondary to fatty infiltration and ascites on ultrasound of abdomen."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "There was no nausea, vomiting, diarrhea, constipation, weight loss or change in appetite."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "There was no nausea, vomiting, diarrhea, constipation, weight loss or change in appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "absent",
+      "sentence": "There was no nausea, vomiting, diarrhea, constipation, weight loss or change in appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient Constipation)",
+      "status": "absent",
+      "sentence": "There was no nausea, vomiting, diarrhea, constipation, weight loss or change in appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "absent",
+      "sentence": "There was no nausea, vomiting, diarrhea, constipation, weight loss or change in appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "absent",
+      "sentence": "There was no nausea, vomiting, diarrhea, constipation, weight loss or change in appetite."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bleeding) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She had regular bowel movements but had noticed several episodes of blood while wiping herself a few weeks ago."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysuria)",
+      "status": "present",
+      "sentence": "Two weeks before this presentation she had dysuria, which had resolved spontaneously in 1 day."
+    },
+    {
+      "kif": "(attribute DdxPatient Dorsalgia)",
+      "status": "absent",
+      "sentence": "However, she did not have flank pain, foul-smelling urine, vaginal discharge or fever during that episode."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "However, she did not have flank pain, foul-smelling urine, vaginal discharge or fever during that episode."
+    },
+    {
+      "kif": "(attribute DdxPatient HeartFailure)",
+      "status": "absent",
+      "sentence": "An echocardiogram was performed which did not show any signs of heart failure."
+    }
+  ],
   "notes": []
 }

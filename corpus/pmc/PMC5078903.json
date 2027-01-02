@@ -55,6 +55,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 20-year-old man of Dravidian origin presented to our Department of Oral Medicine and Radiology with the chief complaint of facial asymmetry over the past 2 years."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysarthria)",
+      "status": "present",
+      "sentence": "He also reported difficulty in articulation and a loss of taste sensation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Atrophy) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A visually evident loss of fat, muscles, and subcutaneous tissue resulted in a shrunken appearance to the left side of his face."
+    }
+  ],
   "notes": []
 }

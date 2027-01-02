@@ -49,6 +49,12 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 48-year-old Japanese woman with a medical history of multiple sclerosis presented to our hospital complaining of compression in her abdomen and an abdominal mass."
+    }
+  ],
   "notes": []
 }

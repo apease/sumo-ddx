@@ -42,6 +42,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 34-year-old pregnant woman was referred to our emergency ward, complaining of intensification of skin lesions which had started six days earlier."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "Initially, vesicular lesions had started from head and face accompanied by fever which turn to generalized pustular lesions expanded to the whole body within four days (figure 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "Initially, vesicular lesions had started from head and face accompanied by fever which turn to generalized pustular lesions expanded to the whole body within four days (figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SkinEruption) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Initially, vesicular lesions had started from head and face accompanied by fever which turn to generalized pustular lesions expanded to the whole body within four days (figure 1)."
+    }
+  ],
   "notes": []
 }

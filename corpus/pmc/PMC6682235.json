@@ -49,6 +49,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 43-year-old male construction worker with a history of chronic back pain and recent kyphoplasty two days prior, presented to the emergency department (ED) for the second time that day for dyspnea."
+    },
+    {
+      "kif": "(attribute DdxPatient Dorsalgia)",
+      "status": "present",
+      "sentence": "A 43-year-old male construction worker with a history of chronic back pain and recent kyphoplasty two days prior, presented to the emergency department (ED) for the second time that day for dyspnea."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "A 43-year-old male construction worker with a history of chronic back pain and recent kyphoplasty two days prior, presented to the emergency department (ED) for the second time that day for dyspnea."
+    },
+    {
+      "kif": "(attribute DdxPatient Wheezing)",
+      "status": "absent",
+      "sentence": "He exhibited no wheezing, rhonchi, or rales."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Embolism) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The CXR revealed pulmonary cement embolism with mild vascular crowding and atelectasis at the lung bases (Image 1)."
+    }
+  ],
   "notes": []
 }

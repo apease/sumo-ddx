@@ -44,6 +44,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 68-year-old male presented with a ‘blood filled cyst’ in his right eye of three months duration."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient denied pain, change in vision, size, or color of the lesion over this time period."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "absent",
+      "sentence": "The patient denied pain, change in vision, size, or color of the lesion over this time period."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Hemorrhage) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The ophthalmic evaluation including a dilated fundus examination was unremarkable except for the slit lamp exam of the right eye which revealed a 2.5 mm, partially mobile, solid conjunctival hemorrhagic lesion with well-defined borders, without feeder vessels or overlying lissamine green stain."
+    }
+  ],
   "notes": []
 }

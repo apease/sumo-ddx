@@ -48,6 +48,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 27-year-old female patient was referred from another facility with the suspicion of pulmonary embolism 48-hours post elective Caesarean section."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "She denied any history of chest pain or haemoptysis."
+    },
+    {
+      "kif": "(attribute DdxPatient Hemoptysis)",
+      "status": "absent",
+      "sentence": "She denied any history of chest pain or haemoptysis."
+    },
+    {
+      "kif": "(attribute DdxPatient RespiratoryDistress)",
+      "status": "present",
+      "sentence": "Upon arrival, she was in respiratory distress with tachypnea (RR: 25/min) and tachycardia (116/min), but normal blood pressure (130/80)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Upon arrival, she was in respiratory distress with tachypnea (RR: 25/min) and tachycardia (116/min), but normal blood pressure (130/80)."
+    }
+  ],
   "notes": []
 }

@@ -43,6 +43,57 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A nine-year-old female referred to our hospital from the nearby primary hospital after she presented with two weeks of complaint of abnormal purposeless, non-rhythmic movement involving upper extremities and the face that improve during sleep."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Chorea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A nine-year-old female referred to our hospital from the nearby primary hospital after she presented with two weeks of complaint of abnormal purposeless, non-rhythmic movement involving upper extremities and the face that improve during sleep."
+    },
+    {
+      "kif": "(attribute DdxPatient Aphasia)",
+      "status": "present",
+      "sentence": "Associated with this she had an inability to speak since the onset of the complaint, but she can comprehend during communication."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "A day prior to presentation she started to have non-pruritic skin lesions which are circular, red in color and painless involving the abdomen, and lower chest anteriorly, that extend to all extremities and the back."
+    },
+    {
+      "kif": "(attribute DdxPatient Pruritus)",
+      "status": "absent",
+      "sentence": "A day prior to presentation she started to have non-pruritic skin lesions which are circular, red in color and painless involving the abdomen, and lower chest anteriorly, that extend to all extremities and the back."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pharyngitis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Two months back she had a history of sore throat and treatment with unspecified medication (syrup – likely to be antibiotics)."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "There was no derangement in her vital signs except for low-grade fever."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ValveRegurgitation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Erythrocyte sedimentation rate was 58 mm/h, chest X-ray was normal while echocardiography study revealed carditis with moderate to severe MR, mild TR, no pulmonary hypertension, and good biventricular function with no pericardial effusion."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Myocarditis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Erythrocyte sedimentation rate was 58 mm/h, chest X-ray was normal while echocardiography study revealed carditis with moderate to severe MR, mild TR, no pulmonary hypertension, and good biventricular function with no pericardial effusion."
+    },
+    {
+      "kif": "(attribute DdxPatient ElevatedSedimentationRate)",
+      "status": "present",
+      "sentence": "Erythrocyte sedimentation rate was 58 mm/h, chest X-ray was normal while echocardiography study revealed carditis with moderate to severe MR, mild TR, no pulmonary hypertension, and good biventricular function with no pericardial effusion."
+    }
+  ],
   "notes": []
 }

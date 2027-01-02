@@ -56,6 +56,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "An exclusively brestfed boy infant developed AD at the age of 4 months."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Dermatitis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "In the beginning, the eczema was treated with antibiotics, topical steroids and brief courses of oral steroids."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysphonia)",
+      "status": "present",
+      "sentence": "After about 2 months of this diet, the child began to reject the food, in particular solid foods and to suffer from dysphonia and dysphagia due to the occurrence of laryngeal edema."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysphagia)",
+      "status": "present",
+      "sentence": "After about 2 months of this diet, the child began to reject the food, in particular solid foods and to suffer from dysphonia and dysphagia due to the occurrence of laryngeal edema."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "After about 2 months of this diet, the child began to reject the food, in particular solid foods and to suffer from dysphonia and dysphagia due to the occurrence of laryngeal edema."
+    },
+    {
+      "kif": "(attribute DdxPatient Oliguria)",
+      "status": "present",
+      "sentence": "After a few days the edema appeared on his feet, legs and upper extremities followed by a reduced urine output."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He had no symptoms of gastroesophageal reflux, but he had forceful vomiting."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "He was also found to be anemic with a haemoglobin 5.7 g/dl and he received 4 g of albumin three times in 48 h, a red blood cells transfusion, oral iron and folic acid."
+    },
+    {
+      "kif": "(attribute DdxPatient Proteinuria)",
+      "status": "absent",
+      "sentence": "Protein was not found in the urine."
+    }
+  ],
   "notes": []
 }

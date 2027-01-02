@@ -55,6 +55,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "Case 1: On 3 November 2022, a five years old girl (case 1) who resides in the urban area of Shanghai, east China, developed symptoms of nasal stuffiness and cough, with a body temperature of 37.3°C (Table 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Case 1: On 3 November 2022, a five years old girl (case 1) who resides in the urban area of Shanghai, east China, developed symptoms of nasal stuffiness and cough, with a body temperature of 37.3°C (Table 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Pneumonia)",
+      "status": "present",
+      "sentence": "Chest computed tomography (CT) indicated inflammation in the upper and lower lobe of the right lung (Figure 1A)."
+    }
+  ],
   "notes": []
 }

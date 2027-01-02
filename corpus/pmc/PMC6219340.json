@@ -40,6 +40,12 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 12-year-old boy presented to us with complaints of hyperpigmented lesion on the left side of the faceand eyelids since birth."
+    }
+  ],
   "notes": []
 }

@@ -49,6 +49,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 51-year-old male presented with a 3 year history of a mass in his right foot with recent enlargement associated with pain."
+    },
+    {
+      "kif": "(attribute DdxPatient SubcutaneousMass)",
+      "status": "present",
+      "sentence": "A 51-year-old male presented with a 3 year history of a mass in his right foot with recent enlargement associated with pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 51-year-old male presented with a 3 year history of a mass in his right foot with recent enlargement associated with pain."
+    }
+  ],
   "notes": []
 }

@@ -48,6 +48,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 49-year-old white man with type 1 diabetes has, from the age of 20, been treated with NovoRapid® (insulin aspart; 3U breakfast time, 8U lunch time, and 10U dinner time) and Lantus® (insulin glargine; 14U 10 p.m.) for glycaemic control for more than 20 years."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 49-year-old white man with type 1 diabetes has, from the age of 20, been treated with NovoRapid® (insulin aspart; 3U breakfast time, 8U lunch time, and 10U dinner time) and Lantus® (insulin glargine; 14U 10 p.m.) for glycaemic control for more than 20 years."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "He has been hypertensive since 2006 and receives treatment with ramipril: one tablet 5mg at breakfast time."
+    }
+  ],
   "notes": []
 }

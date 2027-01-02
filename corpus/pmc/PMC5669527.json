@@ -41,6 +41,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "In September 2015, a 52-year-old healthy male was seen in the outpatient department for slow progressive of dysphagia, bilateral eyelids ptosis, and generalized fatigue."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysphagia)",
+      "status": "present",
+      "sentence": "In September 2015, a 52-year-old healthy male was seen in the outpatient department for slow progressive of dysphagia, bilateral eyelids ptosis, and generalized fatigue."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "In September 2015, a 52-year-old healthy male was seen in the outpatient department for slow progressive of dysphagia, bilateral eyelids ptosis, and generalized fatigue."
+    },
+    {
+      "kif": "(attribute DdxPatient MuscleWeakness)",
+      "status": "present",
+      "sentence": "And around one year earlier, the patient started experiencing difficulty standing from the sitting position, and trouble climbing the stairs associated with an intermittent funny feeling in his right upper and lower extremities that he described as mild tingling and a sensation of numbness."
+    },
+    {
+      "kif": "(attribute DdxPatient Paresthesia)",
+      "status": "present",
+      "sentence": "And around one year earlier, the patient started experiencing difficulty standing from the sitting position, and trouble climbing the stairs associated with an intermittent funny feeling in his right upper and lower extremities that he described as mild tingling and a sensation of numbness."
+    },
+    {
+      "kif": "(attribute DdxPatient Numbness)",
+      "status": "present",
+      "sentence": "And around one year earlier, the patient started experiencing difficulty standing from the sitting position, and trouble climbing the stairs associated with an intermittent funny feeling in his right upper and lower extremities that he described as mild tingling and a sensation of numbness."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "He was afebrile, with a blood pressure of 123/79 mmHg and a heart rate of 72 beats per minute (bpm)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Atrophy) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "There was no muscles atrophy or tenderness, no fasciculation or twitching was noted."
+    },
+    {
+      "kif": "(attribute DdxPatient Fasciculation)",
+      "status": "absent",
+      "sentence": "There was no muscles atrophy or tenderness, no fasciculation or twitching was noted."
+    }
+  ],
   "notes": []
 }

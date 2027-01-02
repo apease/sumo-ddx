@@ -50,6 +50,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 37-year-old male, approximately 50 kg, was diagnosed with a fracture mid-shaft of the right femur following a road traffic accident (RTA) and planned for open reduction and internal fixation (ORIF) with titanium elastic nailing system (TENS)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient had no history of head injury, nausea, vomiting, loss of consciousness, seizure, and ear, nose, and throat bleeding."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient had no history of head injury, nausea, vomiting, loss of consciousness, seizure, and ear, nose, and throat bleeding."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Seizure) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient had no history of head injury, nausea, vomiting, loss of consciousness, seizure, and ear, nose, and throat bleeding."
+    }
+  ],
   "notes": []
 }
