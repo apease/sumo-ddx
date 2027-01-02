@@ -50,6 +50,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 29-year-old male presented to the emergency department with altered mental status and a hypertensive crisis, with an upper limit blood pressure recording at 218/80 mmHg."
+    },
+    {
+      "kif": "(attribute DdxPatient Disorientation)",
+      "status": "present",
+      "sentence": "A 29-year-old male presented to the emergency department with altered mental status and a hypertensive crisis, with an upper limit blood pressure recording at 218/80 mmHg."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 29-year-old male presented to the emergency department with altered mental status and a hypertensive crisis, with an upper limit blood pressure recording at 218/80 mmHg."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "absent",
+      "sentence": "Upon questioning, he did not recall any insect bites, skin rash, or subjective fever."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "Upon questioning, he did not recall any insect bites, skin rash, or subjective fever."
+    },
+    {
+      "kif": "(attribute DdxPatient NeckStiffness)",
+      "status": "absent",
+      "sentence": "Common symptoms of meningitis or encephalitis, including neck stiffness, photosensitivity, and noise sensitivity, were absent."
+    },
+    {
+      "kif": "(attribute DdxPatient Photophobia)",
+      "status": "absent",
+      "sentence": "Common symptoms of meningitis or encephalitis, including neck stiffness, photosensitivity, and noise sensitivity, were absent."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X BorreliaBurgdorferi) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Titers for Lyme disease, Ehrlichia, and Babesia microti returned negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ehrlichia) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Titers for Lyme disease, Ehrlichia, and Babesia microti returned negative."
+    }
+  ],
   "notes": []
 }

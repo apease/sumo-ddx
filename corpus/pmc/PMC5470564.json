@@ -51,6 +51,16 @@
   },
   "findings": [
     {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "present",
+      "sentence": "He had been a smoker of 20 packs/year but was abstinent for years."
+    },
+    {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X Asbestos) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "absent",
+      "sentence": "There was no reported history of cancer in his family; neither was there an occupation related to asbestos exposure."
+    },
+    {
       "kif": "(attribute DdxPatient Male)",
       "status": "present",
       "sentence": "A 62-year-old man sought the Urology Department complaining of progressive enlargement of the left testicle during the last 12 months associated with 5 kg of weight loss (7.3% of total body weight)."

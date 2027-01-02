@@ -56,6 +56,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 35-year-old male presented with chief complaints of severe back pain and dehydration."
+    },
+    {
+      "kif": "(attribute DdxPatient Dorsalgia)",
+      "status": "present",
+      "sentence": "A 35-year-old male presented with chief complaints of severe back pain and dehydration."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Dehydration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 35-year-old male presented with chief complaints of severe back pain and dehydration."
+    }
+  ],
   "notes": []
 }

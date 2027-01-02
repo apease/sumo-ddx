@@ -47,6 +47,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "We present the case of a 12 year old white male patient with height 156 cm and weight 53.5 kg."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He was admitted to our emergency Department with a history of headaches and fever over the past 3 days, responsive to paracetamol and corticosteroid treatment, without the typical chest pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "He was admitted to our emergency Department with a history of headaches and fever over the past 3 days, responsive to paracetamol and corticosteroid treatment, without the typical chest pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "He was admitted to our emergency Department with a history of headaches and fever over the past 3 days, responsive to paracetamol and corticosteroid treatment, without the typical chest pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Polydipsia)",
+      "status": "present",
+      "sentence": "In the previous 3 months the patient presented polydipsia and experienced a weight loss of 5 kg in the past 4 weeks."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "In the previous 3 months the patient presented polydipsia and experienced a weight loss of 5 kg in the past 4 weeks."
+    },
+    {
+      "kif": "(attribute DdxPatient Hyperglycemia)",
+      "status": "present",
+      "sentence": "Laboratory testing demonstrated hyperglycemia (> 400 mg/dl, normal range 60–100) with c-peptide level 2.47 ng/mL (normal range 1.10–4.40) and haemoglobin A1c (HbA1c) of 122 mmol/mol (> 48 decisional level for diabetes diagnosis), without ketoacidosis (ph 7.34, BE -5.8 HCO3 std 19.5)."
+    }
+  ],
   "notes": []
 }

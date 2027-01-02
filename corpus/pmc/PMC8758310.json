@@ -42,6 +42,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 36-year-old Black woman was brought to the emergency department for agitation and alcohol intoxication."
+    },
+    {
+      "kif": "(attribute DdxPatient Irritability)",
+      "status": "present",
+      "sentence": "Additionally, they reported agitation in the preceding weeks, such as “meanness” and irritability not characteristic of the patient's baseline demeanor."
+    },
+    {
+      "kif": "(attribute DdxPatient Depression)",
+      "status": "present",
+      "sentence": "She described her mood as depressed and anxious during those months due to ongoing postoperative medical needs that required her to take time off work, contributing to social isolation."
+    }
+  ],
   "notes": []
 }

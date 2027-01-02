@@ -49,6 +49,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 43-year-old premenopausal Caucasian woman with a medical history of hypertension was admitted to her local hospital following an episode of focal seizure."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 43-year-old premenopausal Caucasian woman with a medical history of hypertension was admitted to her local hospital following an episode of focal seizure."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Seizure) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 43-year-old premenopausal Caucasian woman with a medical history of hypertension was admitted to her local hospital following an episode of focal seizure."
+    },
+    {
+      "kif": "(attribute DdxPatient UrinaryRetention)",
+      "status": "present",
+      "sentence": "A few weeks prior to admission, she developed urinary retention while at home for which she required urinary catheterization."
+    },
+    {
+      "kif": "(attribute DdxPatient MuscleWeakness)",
+      "status": "present",
+      "sentence": "Additionally, she had developed increasing leg weakness and reported vivid auditory hallucinations with attendant insomnia."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Hallucination) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Additionally, she had developed increasing leg weakness and reported vivid auditory hallucinations with attendant insomnia."
+    },
+    {
+      "kif": "(attribute DdxPatient Insomnia)",
+      "status": "present",
+      "sentence": "Additionally, she had developed increasing leg weakness and reported vivid auditory hallucinations with attendant insomnia."
+    },
+    {
+      "kif": "(attribute DdxPatient RespiratoryDistress)",
+      "status": "present",
+      "sentence": "She was referred to the Neurology team after developing bilateral ptosis, complex gaze palsy with suspected bilateral oculomotor nerve lesions, a suspected internuclear ophthalmoplegia, and diminished reflexes, and was later intubated on the grounds of worsening respiratory fatigue with impending respiratory arrest."
+    }
+  ],
   "notes": []
 }

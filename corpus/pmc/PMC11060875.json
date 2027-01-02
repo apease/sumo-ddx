@@ -45,6 +45,72 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 63-year-old male with diabetes and hypertension presented to the emergency room with swelling of the throat occurring the morning of the presentation."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 63-year-old male with diabetes and hypertension presented to the emergency room with swelling of the throat occurring the morning of the presentation."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 63-year-old male with diabetes and hypertension presented to the emergency room with swelling of the throat occurring the morning of the presentation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 63-year-old male with diabetes and hypertension presented to the emergency room with swelling of the throat occurring the morning of the presentation."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "present",
+      "sentence": "His physical exam was remarkable for left submental lymphadenopathy that was tender to palpation and an erythematous soft palate."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "His physical exam was remarkable for left submental lymphadenopathy that was tender to palpation and an erythematous soft palate."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SARSCoV2) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "COVID-19, rapid strep, and mononucleosis tests were negative and procalcitonin level was unremarkable."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X StreptococcusA) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "COVID-19, rapid strep, and mononucleosis tests were negative and procalcitonin level was unremarkable."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X EpsteinBarrVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "COVID-19, rapid strep, and mononucleosis tests were negative and procalcitonin level was unremarkable."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On the first day of admission, the otolaryngology consult evaluated the patient and cleared him for discharge after the throat pain and swelling resolved."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "However, earlier that morning, the patient had a low-grade fever of 37.9°C and he complained of a generalized headache, for which he was subsequently given ketorolac 15 mg IV twice."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "However, earlier that morning, the patient had a low-grade fever of 37.9°C and he complained of a generalized headache, for which he was subsequently given ketorolac 15 mg IV twice."
+    },
+    {
+      "kif": "(attribute DdxPatient NeckStiffness)",
+      "status": "present",
+      "sentence": "Upon re-evaluation, the patient was found to have nuchal rigidity with positive Kernig’s sign, Brudzinski’s sign, and Jolt accentuation."
+    }
+  ],
   "notes": []
 }

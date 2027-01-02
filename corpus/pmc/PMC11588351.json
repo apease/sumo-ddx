@@ -45,6 +45,11 @@
   },
   "findings": [
     {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "present",
+      "sentence": "A 74-year-old man with medical history notable for long-term tobacco use and prostate cancer status post radical prostatectomy and radiation who was found on CT scan to have a ground glass opacity measuring 1.2 cm in his right upper lobe of his lung."
+    },
+    {
       "kif": "(attribute DdxPatient Male)",
       "status": "present",
       "sentence": "A 74-year-old man with medical history notable for long-term tobacco use and prostate cancer status post radical prostatectomy and radiation who was found on CT scan to have a ground glass opacity measuring 1.2 cm in his right upper lobe of his lung."

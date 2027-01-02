@@ -42,6 +42,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 32-year old man was born without prenatal complications."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SkinEruption) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Physical examination revealed several bullous lesions on different parts of his body and a chronic scar on the head (left parietal side) (Fig."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Scarring) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Physical examination revealed several bullous lesions on different parts of his body and a chronic scar on the head (left parietal side) (Fig."
+    }
+  ],
   "notes": []
 }

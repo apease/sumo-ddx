@@ -50,6 +50,11 @@
   },
   "findings": [
     {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "present",
+      "sentence": "His medical history included bladder cancer in remission, hypertension, peripheral artery disease, a history of smoking, and moderate alcohol consumption."
+    },
+    {
       "kif": "(attribute DdxPatient Male)",
       "status": "present",
       "sentence": "We present the case of a 71-year-old male who arrived at the emergency department with complaints of subjective fevers, generalized weakness with myalgia, and persistent hiccups over the last two days."

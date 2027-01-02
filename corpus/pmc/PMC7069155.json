@@ -45,6 +45,11 @@
   },
   "findings": [
     {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient gave a positive history for smoking and other deleterious habits."
+    },
+    {
       "kif": "(attribute DdxPatient Male)",
       "status": "present",
       "sentence": "A 60-year-old male patient reported with a chief complaint of swelling in the upper back region."

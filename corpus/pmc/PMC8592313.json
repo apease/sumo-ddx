@@ -49,6 +49,57 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "present",
+      "sentence": "A 34-year-old female with no significant past medical history other than tobacco smoking presented to the emergency department after she began to have trouble speaking and right arm weakness that started the day before."
+    },
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 34-year-old female with no significant past medical history other than tobacco smoking presented to the emergency department after she began to have trouble speaking and right arm weakness that started the day before."
+    },
+    {
+      "kif": "(attribute DdxPatient Aphasia)",
+      "status": "present",
+      "sentence": "A 34-year-old female with no significant past medical history other than tobacco smoking presented to the emergency department after she began to have trouble speaking and right arm weakness that started the day before."
+    },
+    {
+      "kif": "(attribute DdxPatient MuscleWeakness)",
+      "status": "present",
+      "sentence": "A 34-year-old female with no significant past medical history other than tobacco smoking presented to the emergency department after she began to have trouble speaking and right arm weakness that started the day before."
+    },
+    {
+      "kif": "(attribute DdxPatient FacialNerveDisorder)",
+      "status": "present",
+      "sentence": "Initial physical examination showed a right facial droop without ocular involvement."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "Laboratory analysis was significant for a hemoglobin of 9.1 g/dL, a hematocrit of 31.3%, an MCH of 19.6 pg, and an MCV of 66.9 fL."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Infarction) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Magnetic resonance imaging (MRI) of the head, as seen in Figure 1, revealed multifocal infarcts."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ValveRegurgitation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Transthoracic echocardiogram (TTE) with bubble study showed an ejection fraction greater than 55%, mildly enlarged left atrium, trace mitral regurgitation, mild-moderate tricuspid regurgitation, and no patent foramen ovale (PFO)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bleeding) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On further history, it was found that she has been having issues with menorrhagia."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypotension)",
+      "status": "present",
+      "sentence": "Her hospital course was unremarkable, except for one episode of hypotension that resolved itself."
+    }
+  ],
   "notes": []
 }

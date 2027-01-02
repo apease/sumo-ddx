@@ -44,6 +44,87 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 35-year-old female presented to the clinic with a complaint of dull aching pain in the left flank region with occasional sharp episodes and no radiation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 35-year-old female presented to the clinic with a complaint of dull aching pain in the left flank region with occasional sharp episodes and no radiation."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "She had no history of fever, burning micturition, hematuria, and increased urinary frequency and urgency."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysuria)",
+      "status": "absent",
+      "sentence": "She had no history of fever, burning micturition, hematuria, and increased urinary frequency and urgency."
+    },
+    {
+      "kif": "(attribute DdxPatient Hematuria)",
+      "status": "absent",
+      "sentence": "She had no history of fever, burning micturition, hematuria, and increased urinary frequency and urgency."
+    },
+    {
+      "kif": "(attribute DdxPatient UrinaryFrequency)",
+      "status": "absent",
+      "sentence": "She had no history of fever, burning micturition, hematuria, and increased urinary frequency and urgency."
+    },
+    {
+      "kif": "(attribute DdxPatient UrinaryUrgency)",
+      "status": "absent",
+      "sentence": "She had no history of fever, burning micturition, hematuria, and increased urinary frequency and urgency."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "She complained of occasional fatigue but denied nausea, weight loss, blurred vision, headache, neck swelling, excessive thirst, constipation, muscle and joints pain, mood changes, amenorrhea, and galactorrhoea."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "She complained of occasional fatigue but denied nausea, weight loss, blurred vision, headache, neck swelling, excessive thirst, constipation, muscle and joints pain, mood changes, amenorrhea, and galactorrhoea."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "absent",
+      "sentence": "She complained of occasional fatigue but denied nausea, weight loss, blurred vision, headache, neck swelling, excessive thirst, constipation, muscle and joints pain, mood changes, amenorrhea, and galactorrhoea."
+    },
+    {
+      "kif": "(attribute DdxPatient BlurredVision)",
+      "status": "absent",
+      "sentence": "She complained of occasional fatigue but denied nausea, weight loss, blurred vision, headache, neck swelling, excessive thirst, constipation, muscle and joints pain, mood changes, amenorrhea, and galactorrhoea."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "She complained of occasional fatigue but denied nausea, weight loss, blurred vision, headache, neck swelling, excessive thirst, constipation, muscle and joints pain, mood changes, amenorrhea, and galactorrhoea."
+    },
+    {
+      "kif": "(attribute DdxPatient Polydipsia)",
+      "status": "absent",
+      "sentence": "She complained of occasional fatigue but denied nausea, weight loss, blurred vision, headache, neck swelling, excessive thirst, constipation, muscle and joints pain, mood changes, amenorrhea, and galactorrhoea."
+    },
+    {
+      "kif": "(attribute DdxPatient Constipation)",
+      "status": "absent",
+      "sentence": "She complained of occasional fatigue but denied nausea, weight loss, blurred vision, headache, neck swelling, excessive thirst, constipation, muscle and joints pain, mood changes, amenorrhea, and galactorrhoea."
+    },
+    {
+      "kif": "(attribute DdxPatient Myalgia)",
+      "status": "absent",
+      "sentence": "She complained of occasional fatigue but denied nausea, weight loss, blurred vision, headache, neck swelling, excessive thirst, constipation, muscle and joints pain, mood changes, amenorrhea, and galactorrhoea."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "absent",
+      "sentence": "She complained of occasional fatigue but denied nausea, weight loss, blurred vision, headache, neck swelling, excessive thirst, constipation, muscle and joints pain, mood changes, amenorrhea, and galactorrhoea."
+    }
+  ],
   "notes": []
 }

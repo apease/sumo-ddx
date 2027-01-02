@@ -49,6 +49,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 4-week-old boy presented to the emergency department with a history of hyporeactivity, feeding difficulties and failure to thrive."
+    },
+    {
+      "kif": "(attribute DdxPatient FailureToThrive)",
+      "status": "present",
+      "sentence": "A 4-week-old boy presented to the emergency department with a history of hyporeactivity, feeding difficulties and failure to thrive."
+    },
+    {
+      "kif": "(attribute DdxPatient Pallor)",
+      "status": "present",
+      "sentence": "On examination, he was pale, hyporeactive with dystrophic appearance."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "After 10 days of hospitalization, he developed low-grade fever (37.5 °C maximum temperature) and a tender spinal tumefaction in the thoracolumbar region."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "After 10 days of hospitalization, he developed low-grade fever (37.5 °C maximum temperature) and a tender spinal tumefaction in the thoracolumbar region."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X StaphylococcusAureus) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Blood cultures were positive for Staphylococcus aureus and intravenous vancomycin only was continued for total 6 weeks."
+    }
+  ],
   "notes": []
 }

@@ -44,6 +44,11 @@
   },
   "findings": [
     {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient is a frequent smoker, smoking 1-2 cigars per day over the past 40 years."
+    },
+    {
       "kif": "(attribute DdxPatient Male)",
       "status": "present",
       "sentence": "A 72-year-old white male with a history of systemic hypertension, asthma, chronic obstructive pulmonary disease (COPD), and hyperlipidemia presented to the office with patchy depigmented lesions on the knees, shins, toes, hands, fingers, and elbows (Figure 1 and Figure 2)."

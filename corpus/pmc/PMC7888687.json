@@ -43,6 +43,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 44-year-old Japanese man was admitted to the emergency department because of acute diarrhea, nausea, and mild abdominal pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "A 44-year-old Japanese man was admitted to the emergency department because of acute diarrhea, nausea, and mild abdominal pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 44-year-old Japanese man was admitted to the emergency department because of acute diarrhea, nausea, and mild abdominal pain."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "A 44-year-old Japanese man was admitted to the emergency department because of acute diarrhea, nausea, and mild abdominal pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pancreatitis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He had a medical history of alcoholic pancreatitis and pancreatic cyst for which he had undergone distal pancreatectomy two years earlier."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "On admission, his vital signs showed an axillary body temperature of 38.2℃, a heart rate of 124 beats per minute, a blood pressure of 137/80 mmHg, oxygen saturation of 99% on room air, and a respiratory rate of 27 breaths per minute."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On admission, his vital signs showed an axillary body temperature of 38.2℃, a heart rate of 124 beats per minute, a blood pressure of 137/80 mmHg, oxygen saturation of 99% on room air, and a respiratory rate of 27 breaths per minute."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He looked unwell and was worried about his epigastric pain; however, physical examination revealed normal peristaltic sounds and no abdominal tenderness and was otherwise unremarkable."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypoglycemia)",
+      "status": "present",
+      "sentence": "Arterial blood gas tests on room air revealed a pH of 7.33, a PCO2 of 29.7 mmHg, bicarbonate of 15.3 mEq/L, an anion gap of 27.5 mEq/L, lactate of 8.4 mmol/L, and glucose of 45 mg/dL (Table 1)."
+    }
+  ],
   "notes": []
 }

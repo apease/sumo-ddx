@@ -45,6 +45,11 @@
   },
   "findings": [
     {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "present",
+      "sentence": "Her social history included cigarette smoking (seven cigarettes a day with a five-pack-year history)."
+    },
+    {
       "kif": "(attribute DdxPatient Female)",
       "status": "present",
       "sentence": "A 57-year-old, white female presented to the optometry clinic with eye strain and a gradual decrease in her vision for the last three weeks."

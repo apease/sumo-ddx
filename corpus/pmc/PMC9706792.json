@@ -44,6 +44,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 73-year-old right-handed male patient who had been previously diagnosed with primary hypertension and type 2 diabetes mellitus presented to the emergency service with weakness in the right half of their body and speech difficulty."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 73-year-old right-handed male patient who had been previously diagnosed with primary hypertension and type 2 diabetes mellitus presented to the emergency service with weakness in the right half of their body and speech difficulty."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 73-year-old right-handed male patient who had been previously diagnosed with primary hypertension and type 2 diabetes mellitus presented to the emergency service with weakness in the right half of their body and speech difficulty."
+    },
+    {
+      "kif": "(attribute DdxPatient Hemiplegia)",
+      "status": "present",
+      "sentence": "A 73-year-old right-handed male patient who had been previously diagnosed with primary hypertension and type 2 diabetes mellitus presented to the emergency service with weakness in the right half of their body and speech difficulty."
+    },
+    {
+      "kif": "(attribute DdxPatient Aphasia)",
+      "status": "present",
+      "sentence": "A 73-year-old right-handed male patient who had been previously diagnosed with primary hypertension and type 2 diabetes mellitus presented to the emergency service with weakness in the right half of their body and speech difficulty."
+    }
+  ],
   "notes": []
 }

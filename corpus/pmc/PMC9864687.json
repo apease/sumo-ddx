@@ -46,6 +46,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 40-year-old woman with a fever and rash was referred to the infection control unit at the University Hospital “Dr."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 40-year-old woman with a fever and rash was referred to the infection control unit at the University Hospital “Dr."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "A 40-year-old woman with a fever and rash was referred to the infection control unit at the University Hospital “Dr."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "She had a history of type 2 diabetes, hypertension, and obesity without pharmacological treatment."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "She had a history of type 2 diabetes, hypertension, and obesity without pharmacological treatment."
+    },
+    {
+      "kif": "(attribute DdxPatient Obesity)",
+      "status": "present",
+      "sentence": "She had a history of type 2 diabetes, hypertension, and obesity without pharmacological treatment."
+    }
+  ],
   "notes": []
 }

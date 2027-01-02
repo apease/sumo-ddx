@@ -46,6 +46,11 @@
   },
   "findings": [
     {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "present",
+      "sentence": "A 68-year-old man with a history of type II diabetes, hypertension, overweight, dyslipidemia, gastroparesis, and past smoking (70 pack years) was being evaluated in an outpatient appointment after an episode of community-acquired pneumonia in November 2020, for which he received a seven-day course of amoxicillin and clavulanate."
+    },
+    {
       "kif": "(attribute DdxPatient Male)",
       "status": "present",
       "sentence": "A 68-year-old man with a history of type II diabetes, hypertension, overweight, dyslipidemia, gastroparesis, and past smoking (70 pack years) was being evaluated in an outpatient appointment after an episode of community-acquired pneumonia in November 2020, for which he received a seven-day course of amoxicillin and clavulanate."

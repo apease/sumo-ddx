@@ -49,6 +49,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 24-year-old woman presented with painless proptosis in her left eye, which started and progressed during her pregnancy about 10 months ago."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "A 24-year-old woman presented with painless proptosis in her left eye, which started and progressed during her pregnancy about 10 months ago."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "While the Hertel exophthalmometry revealed an anterior displacement of the globe with 4 mm of proptosis, the fundoscopy showed a left optic disc edema."
+    }
+  ],
   "notes": []
 }

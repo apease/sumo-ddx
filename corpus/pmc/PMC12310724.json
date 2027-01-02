@@ -49,6 +49,11 @@
   },
   "findings": [
     {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "present",
+      "sentence": "However, he had a substantial smoking history, consuming at least 50 cigarettes daily for decades, with minimal alcohol consumption."
+    },
+    {
       "kif": "(attribute DdxPatient Male)",
       "status": "present",
       "sentence": "An 87-year-old man was admitted to the hospital with complaints of headache and vomiting lasting over 8 h following a fall at home."

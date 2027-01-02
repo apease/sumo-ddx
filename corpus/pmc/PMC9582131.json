@@ -48,6 +48,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 27-year-old Italian woman living in London who returned to Italy recently suddenly presented fever, sore throat, headache, nausea, vomiting, and transient binocular diplopia (for the disease timeline see Figure 1 )."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 27-year-old Italian woman living in London who returned to Italy recently suddenly presented fever, sore throat, headache, nausea, vomiting, and transient binocular diplopia (for the disease timeline see Figure 1 )."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 27-year-old Italian woman living in London who returned to Italy recently suddenly presented fever, sore throat, headache, nausea, vomiting, and transient binocular diplopia (for the disease timeline see Figure 1 )."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 27-year-old Italian woman living in London who returned to Italy recently suddenly presented fever, sore throat, headache, nausea, vomiting, and transient binocular diplopia (for the disease timeline see Figure 1 )."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 27-year-old Italian woman living in London who returned to Italy recently suddenly presented fever, sore throat, headache, nausea, vomiting, and transient binocular diplopia (for the disease timeline see Figure 1 )."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 27-year-old Italian woman living in London who returned to Italy recently suddenly presented fever, sore throat, headache, nausea, vomiting, and transient binocular diplopia (for the disease timeline see Figure 1 )."
+    },
+    {
+      "kif": "(attribute DdxPatient Diplopia)",
+      "status": "present",
+      "sentence": "A 27-year-old Italian woman living in London who returned to Italy recently suddenly presented fever, sore throat, headache, nausea, vomiting, and transient binocular diplopia (for the disease timeline see Figure 1 )."
+    },
+    {
+      "kif": "(attribute DdxPatient FacialNerveDisorder)",
+      "status": "present",
+      "sentence": "However, the following day (7 days after the first symptom suggestive of infection), the patient rapidly developed progressive diplopia with evidence of bilateral abducens nerve palsy, mild left facial nerve palsy with involvement of both superior and inferior branches, nuchal rigidity, and Lasègue’s sign."
+    },
+    {
+      "kif": "(attribute DdxPatient NeckStiffness)",
+      "status": "present",
+      "sentence": "However, the following day (7 days after the first symptom suggestive of infection), the patient rapidly developed progressive diplopia with evidence of bilateral abducens nerve palsy, mild left facial nerve palsy with involvement of both superior and inferior branches, nuchal rigidity, and Lasègue’s sign."
+    }
+  ],
   "notes": []
 }

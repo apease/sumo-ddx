@@ -37,7 +37,7 @@ has been changed.
 - `reveal`: the rest of the case section.
 - `findings`: the presentation's findings encoded by hand in SUO-KIF, each
   with its source sentence; empty until the case is encoded. Every synthetic
-  case and 254 PMC cases are encoded. The evaluator uses an encoding instead
+  case and 271 PMC cases are encoded. The evaluator uses an encoding instead
   of reading the text whenever a case has one.
 - `final_diagnosis.reviewed`: `false` until a person has checked the
   diagnosis and the split. Unreviewed cases are reported separately.

@@ -51,6 +51,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "An 86-year-old man was hospitalized in December 2019 with a chief complaint of sudden-onset severe lower abdominal pain."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "An 86-year-old man was hospitalized in December 2019 with a chief complaint of sudden-onset severe lower abdominal pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Ascites)",
+      "status": "present",
+      "sentence": "Abdominal computed tomography (CT) revealed a thickening with calcification on the posterior wall of the bladder adjacent to the ileum along with ascites in the rectovesical pouch, suggesting a spontaneous bladder perforation into the peritoneal cavity potentially associated with a bladder tumor (Figures 1(a) and 1(b))."
+    },
+    {
+      "kif": "(attribute DdxPatient Hematuria)",
+      "status": "present",
+      "sentence": "A urine test indicated slight microscopic hematuria and pyuria."
+    }
+  ],
   "notes": []
 }

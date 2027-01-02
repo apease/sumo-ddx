@@ -42,6 +42,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 25-year-old male patient was referred to the cytopathology outpatient department for FNAC from swelling on the left elbow."
+    },
+    {
+      "kif": "(attribute DdxPatient SubcutaneousMass)",
+      "status": "present",
+      "sentence": "Multiple swellings on the left big toe, right ankle, and third fingers of both hands were shortly noticed after the initial complaint of swelling on the left elbow."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He also complained of occasional episodes of dull aching pain which was aggravated on movement."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "In laboratory investigations, blood chemistry revealed leukocytosis 17.900/cumm, serum uric acid levels of 7.2mg/dl (normal range 3.5-7.2mg/dl), serum creatinine 1.3 mg/dL, mildly raised erythrocyte sedimentation rate (ESR), and mild anemia."
+    },
+    {
+      "kif": "(attribute DdxPatient ElevatedSedimentationRate)",
+      "status": "present",
+      "sentence": "In laboratory investigations, blood chemistry revealed leukocytosis 17.900/cumm, serum uric acid levels of 7.2mg/dl (normal range 3.5-7.2mg/dl), serum creatinine 1.3 mg/dL, mildly raised erythrocyte sedimentation rate (ESR), and mild anemia."
+    }
+  ],
   "notes": []
 }
