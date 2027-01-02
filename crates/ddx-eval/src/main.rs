@@ -103,7 +103,7 @@ enum Reader {
     /// nl2kif-rs's translations alone.
     Nl2kif,
     /// nl2kif-rs's translations, and the lexical extractor on the sentences
-    /// nl2kif-rs did not translate.
+    /// nl2kif-rs did not translate or translated only after dropping words.
     Fallback,
     /// Both, on every sentence; a fact either finds present is present.
     Union,
@@ -632,7 +632,10 @@ fn run(args: Args) -> Result<(), String> {
                 Reader::Nl2kif => ("nl2kif", reading.findings),
                 Reader::Fallback => (
                     "fallback",
-                    merge(reading.findings, extract(&reading.untranslated, &lexicon)),
+                    merge(
+                        reading.findings,
+                        extract(&reading.untranslated_or_shortened, &lexicon),
+                    ),
                 ),
                 Reader::Union => (
                     "union",

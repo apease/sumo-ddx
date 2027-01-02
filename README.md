@@ -116,8 +116,9 @@ Such a case can instead be read by [nl2kif-rs](https://github.com/apease/nl2kif-
 --process-types none --no-frontier --no-transcript --no-ask --kif-out KIF`
 translates; `--nl2kif KIF --reader nl2kif|fallback|union` then reads the
 facts its translations state about each case's patient (`fallback` adds the
-lexical reading of the sentences nl2kif-rs did not translate, `union` that of
-every sentence). The default `--reader lexical` is the lexical reading alone.
+lexical reading of the sentences nl2kif-rs did not translate, or translated
+only after dropping words with `--drop-modifiers`, `union` that of every
+sentence). The default `--reader lexical` is the lexical reading alone.
 
 ```bash
 python3 tools/import_hpo.py --sumo ../sumo --sources build/sources --out build/hpo

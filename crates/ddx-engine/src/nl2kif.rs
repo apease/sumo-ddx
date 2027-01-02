@@ -83,9 +83,20 @@ pub struct Reading {
     pub findings: Vec<Finding>,
     /// The sentences nl2kif-rs did not translate, in order.
     pub untranslated: Vec<String>,
+    /// The sentences it translated only after dropping words it does not
+    /// know (`--drop-modifiers`), in order: the translation says nothing of
+    /// what the dropped words named.
+    pub shortened: Vec<String>,
+    /// The sentences of `untranslated` and `shortened` together, in order:
+    /// those whose facts are not all in the translations.
+    pub untranslated_or_shortened: Vec<String>,
     /// How many sentences it translated.
     pub translated: usize,
 }
+
+/// The comment nl2kif-rs's `--drop-modifiers` writes before a translation
+/// made after dropping words.
+const DROPPED: &str = "; not translated (words the lexicon does not know):";
 
 /// Read nl2kif-rs's `--kif-out` file back, given the sentence order
 /// [`input`] returned. Returns each case's reading by case id.
@@ -94,26 +105,39 @@ pub fn read(kif_out: &str, order: &[(String, String)]) -> BTreeMap<String, Readi
     let mut found: BTreeMap<String, BTreeMap<Fact, Finding>> = BTreeMap::new();
     let mut current: Option<usize> = None;
     let mut has_formula = false;
-    let finish =
-        |current: Option<usize>, has_formula: bool, out: &mut BTreeMap<String, Reading>| {
-            if let Some((case, sentence)) = current.and_then(|n| order.get(n)) {
-                let reading = out.entry(case.clone()).or_default();
-                if has_formula {
-                    reading.translated += 1;
-                } else {
-                    reading.untranslated.push(sentence.clone());
+    let mut dropped = false;
+    let finish = |current: Option<usize>,
+                  has_formula: bool,
+                  dropped: bool,
+                  out: &mut BTreeMap<String, Reading>| {
+        if let Some((case, sentence)) = current.and_then(|n| order.get(n)) {
+            let reading = out.entry(case.clone()).or_default();
+            if has_formula {
+                reading.translated += 1;
+                if dropped {
+                    reading.shortened.push(sentence.clone());
+                    reading.untranslated_or_shortened.push(sentence.clone());
                 }
+            } else {
+                reading.untranslated.push(sentence.clone());
+                reading.untranslated_or_shortened.push(sentence.clone());
             }
-        };
+        }
+    };
     for line in kif_out.lines() {
         if let Some(rest) = line.strip_prefix("; sentence ") {
-            finish(current, has_formula, &mut out);
+            finish(current, has_formula, dropped, &mut out);
             current = rest
                 .split(':')
                 .next()
                 .and_then(|n| n.trim().parse::<usize>().ok())
                 .map(|n| n - 1);
             has_formula = false;
+            dropped = false;
+            continue;
+        }
+        if line.starts_with(DROPPED) {
+            dropped = true;
             continue;
         }
         if !line.starts_with('(') {
@@ -138,7 +162,7 @@ pub fn read(kif_out: &str, order: &[(String, String)]) -> BTreeMap<String, Readi
             }
         }
     }
-    finish(current, has_formula, &mut out);
+    finish(current, has_formula, dropped, &mut out);
     for (case, facts) in found {
         out.entry(case).or_default().findings = facts.into_values().collect();
     }
@@ -419,6 +443,8 @@ mod tests {
         assert_eq!(read["a"].untranslated, vec!["Glorp the wug.".to_string()]);
         assert_eq!(read["a"].findings.len(), 2);
         assert_eq!(read["b"].findings.len(), 2);
+        assert!(read["a"].shortened.is_empty());
+        assert_eq!(read["a"].untranslated_or_shortened, read["a"].untranslated);
         assert_eq!(
             read["a"]
                 .findings
@@ -429,5 +455,25 @@ mod tests {
                 .as_deref(),
             Some("A woman has a fever.")
         );
+    }
+
+    #[test]
+    fn a_sentence_translated_after_dropping_words_is_shortened() {
+        let order = vec![
+            (
+                "a".to_string(),
+                "She had fever, zorbs and chills.".to_string(),
+            ),
+            ("a".to_string(), "She had a rash.".to_string()),
+        ];
+        let kif = "; sentence 1: She had fever, zorbs and chills.\n; the case's patient: Case_a\n; not translated (words the lexicon does not know): \", zorbs\"\n(attribute Case_a Fever)\n\n; sentence 2: She had a rash.\n(attribute Case_a Rash)\n";
+        let read = read(kif, &order);
+        assert_eq!(read["a"].translated, 2);
+        assert!(read["a"].untranslated.is_empty());
+        assert_eq!(
+            read["a"].shortened,
+            vec!["She had fever, zorbs and chills.".to_string()]
+        );
+        assert_eq!(read["a"].untranslated_or_shortened, read["a"].shortened);
     }
 }

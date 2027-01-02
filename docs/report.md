@@ -366,6 +366,28 @@ reading of them is then lost. The lexical reader loses one case on the
 statements: DDXPlus's "Where is the swelling located? nowhere." read as
 swelling present, and "She has no swelling." is read as swelling absent.
 
+### Shortened sentences read lexically too (2027-01-02)
+
+With `--drop-modifiers`, nl2kif-rs translates a sentence after dropping the
+words it does not know, and its translation says nothing of what they named:
+"he complained of fever, chills, malaise, headaches, ..." gives fever, chills,
+malaise and abdominal pain, not headaches. The `fallback` reader now also reads
+these sentences lexically (nl2kif-rs marks them with a "not translated" comment),
+as it reads the sentences nl2kif-rs does not translate. With the PMC changes of
+nl2kif-rs's `doc/pmc-sentences-20270101.md`, on the same 643 cases:
+
+| `--drop-modifiers`, lexical fallback | PMC top-5 | PMC MRR | DDXPlus top-5 | DDXPlus MRR |
+|---|---|---|---|---|
+| before | 87 | 0.117 | 89 | 0.263 |
+| nl2kif-rs's PMC changes | 88 | 0.117 | 89 | 0.263 |
+| and shortened sentences read lexically too | 89 | 0.122 | 89 | 0.264 |
+| without `--drop-modifiers` | 89 | 0.122 | 89 | 0.264 |
+
+So `--drop-modifiers` no longer costs the fallback any case; it still gains
+none in the top 5. Of the 36 cases whose facts it changes, the ranks of 3 get
+better (scrub typhus from 69th to 33rd) and of 2 worse (murine typhus from
+112th to 125th, furuncle from 69th to 85th).
+
 ## Findings about SUMO and sigma-rs
 
 - **SUMO axioms.** The prover found the bronchitis axiom made the KB
