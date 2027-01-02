@@ -44,6 +44,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 76-year-old male with a history of mitral regurgitation, endocarditis, and a GIH was seen in the emergency department for symptoms of small bowel obstruction (SBO)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ValveRegurgitation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 76-year-old male with a history of mitral regurgitation, endocarditis, and a GIH was seen in the emergency department for symptoms of small bowel obstruction (SBO)."
+    },
+    {
+      "kif": "(attribute DdxPatient IntestinalObstruction)",
+      "status": "present",
+      "sentence": "A 76-year-old male with a history of mitral regurgitation, endocarditis, and a GIH was seen in the emergency department for symptoms of small bowel obstruction (SBO)."
+    }
+  ],
   "notes": []
 }

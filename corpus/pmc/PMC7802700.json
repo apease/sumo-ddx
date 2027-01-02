@@ -55,6 +55,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A previously healthy 37-year-old man developed fever, headache and a unilateral, painful neck swelling while working on an offshore platform."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A previously healthy 37-year-old man developed fever, headache and a unilateral, painful neck swelling while working on an offshore platform."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A previously healthy 37-year-old man developed fever, headache and a unilateral, painful neck swelling while working on an offshore platform."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A previously healthy 37-year-old man developed fever, headache and a unilateral, painful neck swelling while working on an offshore platform."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A previously healthy 37-year-old man developed fever, headache and a unilateral, painful neck swelling while working on an offshore platform."
+    }
+  ],
   "notes": []
 }

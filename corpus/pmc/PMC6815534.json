@@ -56,6 +56,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "We describe a case of a 46-year-old man with hypertension and dyslipidemia diagnosed 4-months before, as well as new-onset diabetes mellitus (DM) unveiled 1 month earlier (on oral anti-diabetic drugs), referred to emergency department for hypokalemia of 2.5 mEq/L [reference value (RV): 3.5–5.1]."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "We describe a case of a 46-year-old man with hypertension and dyslipidemia diagnosed 4-months before, as well as new-onset diabetes mellitus (DM) unveiled 1 month earlier (on oral anti-diabetic drugs), referred to emergency department for hypokalemia of 2.5 mEq/L [reference value (RV): 3.5–5.1]."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "We describe a case of a 46-year-old man with hypertension and dyslipidemia diagnosed 4-months before, as well as new-onset diabetes mellitus (DM) unveiled 1 month earlier (on oral anti-diabetic drugs), referred to emergency department for hypokalemia of 2.5 mEq/L [reference value (RV): 3.5–5.1]."
+    }
+  ],
   "notes": []
 }

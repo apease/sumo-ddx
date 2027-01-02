@@ -43,6 +43,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 60-year-old male patient reported with a chief complaint of swelling in the upper back region."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 60-year-old male patient reported with a chief complaint of swelling in the upper back region."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The swelling was associated with pain since 2 months."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bleeding) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient observed bleeding in the area of swelling during brushing."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "The medical history was hypertensive and is on antihypertensive drugs since 1 year."
+    }
+  ],
   "notes": []
 }

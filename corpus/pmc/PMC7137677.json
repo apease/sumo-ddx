@@ -44,6 +44,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 64-year-old African-American male with non-ischemic cardiomyopathy managed with a HeartWare VAD presented to an outside emergency room (ER) via wheelchair with complaints of left knee pain for 12 days."
+    },
+    {
+      "kif": "(attribute DdxPatient Cardiomyopathy)",
+      "status": "present",
+      "sentence": "A 64-year-old African-American male with non-ischemic cardiomyopathy managed with a HeartWare VAD presented to an outside emergency room (ER) via wheelchair with complaints of left knee pain for 12 days."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "A 64-year-old African-American male with non-ischemic cardiomyopathy managed with a HeartWare VAD presented to an outside emergency room (ER) via wheelchair with complaints of left knee pain for 12 days."
+    }
+  ],
   "notes": []
 }

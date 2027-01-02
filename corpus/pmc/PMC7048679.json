@@ -61,6 +61,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A male infant presented at age 4 months with roving eye movements and impaired visual function."
+    },
+    {
+      "kif": "(attribute DdxPatient Nystagmus)",
+      "status": "present",
+      "sentence": "A male infant presented at age 4 months with roving eye movements and impaired visual function."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "present",
+      "sentence": "A male infant presented at age 4 months with roving eye movements and impaired visual function."
+    },
+    {
+      "kif": "(attribute DdxPatient PretermBirth)",
+      "status": "present",
+      "sentence": "Born at 35 weeks’ gestation to a healthy mother age 33 years, he weighed 1.93 kg (–1.47 SD score [SDS]) and measured 42 cm (–2.13 SDS)."
+    },
+    {
+      "kif": "(attribute DdxPatient IntellectualDisability)",
+      "status": "present",
+      "sentence": "By age 31 months, he had global developmental delay with marked hypotonia."
+    }
+  ],
   "notes": []
 }

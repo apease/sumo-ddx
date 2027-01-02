@@ -42,6 +42,67 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A school-age male child with a past medical history of asthma presents with his mother for a rash he has had for three days."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "A school-age male child with a past medical history of asthma presents with his mother for a rash he has had for three days."
+    },
+    {
+      "kif": "(attribute DdxPatient Desquamation)",
+      "status": "present",
+      "sentence": "On the patient’s left scapular area are three gray scaly oval herald patches aligned on and directly below his shoulder blade (Figure 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Pruritus)",
+      "status": "absent",
+      "sentence": "The rash is not pruritic or painful but is blanching."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The rash is not pruritic or painful but is blanching."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "He denies cough, neck pain, sore throat, and diarrhea."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "absent",
+      "sentence": "He denies cough, neck pain, sore throat, and diarrhea."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "The patient has no fever, syncope, shortness of breath, tongue swelling, nausea, or vomiting."
+    },
+    {
+      "kif": "(attribute DdxPatient Syncope)",
+      "status": "absent",
+      "sentence": "The patient has no fever, syncope, shortness of breath, tongue swelling, nausea, or vomiting."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "absent",
+      "sentence": "The patient has no fever, syncope, shortness of breath, tongue swelling, nausea, or vomiting."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient has no fever, syncope, shortness of breath, tongue swelling, nausea, or vomiting."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient has no fever, syncope, shortness of breath, tongue swelling, nausea, or vomiting."
+    }
+  ],
   "notes": []
 }

@@ -45,6 +45,17 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 53-year-old Caucasian man with a distant history of stage IA (T1aN0M0) malignant melanoma treated surgically with wide local excision presented to his primary care provider with several weeks of progressively worsening right knee and thigh pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 53-year-old Caucasian man with a distant history of stage IA (T1aN0M0) malignant melanoma treated surgically with wide local excision presented to his primary care provider with several weeks of progressively worsening right knee and thigh pain."
+    }
+  ],
   "notes": []
 }

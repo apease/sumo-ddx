@@ -47,6 +47,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 77-year-old female with a past medical history significant for type 2 diabetes mellitus, hypertension, ischemic heart disease status after percutaneous intervention with stent placement, and cardiac ablation presented for evaluation of a positive HBsAg blood test."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 77-year-old female with a past medical history significant for type 2 diabetes mellitus, hypertension, ischemic heart disease status after percutaneous intervention with stent placement, and cardiac ablation presented for evaluation of a positive HBsAg blood test."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 77-year-old female with a past medical history significant for type 2 diabetes mellitus, hypertension, ischemic heart disease status after percutaneous intervention with stent placement, and cardiac ablation presented for evaluation of a positive HBsAg blood test."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HepatitisBVirus) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 77-year-old female with a past medical history significant for type 2 diabetes mellitus, hypertension, ischemic heart disease status after percutaneous intervention with stent placement, and cardiac ablation presented for evaluation of a positive HBsAg blood test."
+    }
+  ],
   "notes": []
 }

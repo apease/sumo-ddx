@@ -48,6 +48,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "We present the case of a 71-year-old male who arrived at the emergency department with complaints of subjective fevers, generalized weakness with myalgia, and persistent hiccups over the last two days."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "We present the case of a 71-year-old male who arrived at the emergency department with complaints of subjective fevers, generalized weakness with myalgia, and persistent hiccups over the last two days."
+    },
+    {
+      "kif": "(attribute DdxPatient Weakness)",
+      "status": "present",
+      "sentence": "We present the case of a 71-year-old male who arrived at the emergency department with complaints of subjective fevers, generalized weakness with myalgia, and persistent hiccups over the last two days."
+    },
+    {
+      "kif": "(attribute DdxPatient Myalgia)",
+      "status": "present",
+      "sentence": "We present the case of a 71-year-old male who arrived at the emergency department with complaints of subjective fevers, generalized weakness with myalgia, and persistent hiccups over the last two days."
+    },
+    {
+      "kif": "(attribute DdxPatient Disorientation)",
+      "status": "present",
+      "sentence": "Notably, upon arrival, the patient displayed increasing confusion and agitation."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "His medical history included bladder cancer in remission, hypertension, peripheral artery disease, a history of smoking, and moderate alcohol consumption."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "During the physical examination, the patient exhibited tachycardia (heart rate: 110/min), tachypnea (respiratory rate: 20/min), elevated blood pressure (150/90 mmHg), and a high fever, peaking at 103.3°F."
+    },
+    {
+      "kif": "(attribute DdxPatient Emphysema)",
+      "status": "present",
+      "sentence": "Chest x-ray results showed emphysematous changes, and a CT scan of the abdomen and pelvis indicated diverticulosis as shown in Figures 1A, 1B."
+    }
+  ],
   "notes": []
 }

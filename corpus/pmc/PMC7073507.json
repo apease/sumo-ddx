@@ -46,6 +46,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 37-year-old male was admitted to the Acute Psychiatry Unit for a manic condition in which sleep disorders (insomnia of conciliation and maintenance), dysphoria, inadequate attitude, and altered cognitions predominated."
+    },
+    {
+      "kif": "(attribute DdxPatient Insomnia)",
+      "status": "present",
+      "sentence": "A 37-year-old male was admitted to the Acute Psychiatry Unit for a manic condition in which sleep disorders (insomnia of conciliation and maintenance), dysphoria, inadequate attitude, and altered cognitions predominated."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "For three years, the patient had also been in regular contact with the Department of Endocrinology, due to a mild hypertension and hypokalemia that received no treatment."
+    }
+  ],
   "notes": []
 }

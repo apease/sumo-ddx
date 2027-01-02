@@ -41,6 +41,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 65-year-old, diabetic male was scheduled for emergency re-explorative laparotomy in view of suspected anastomotic leak following subtotal gastrectomy."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 65-year-old, diabetic male was scheduled for emergency re-explorative laparotomy in view of suspected anastomotic leak following subtotal gastrectomy."
+    },
+    {
+      "kif": "(attribute DdxPatient Pallor)",
+      "status": "present",
+      "sentence": "He was clinically pale with the hemoglobin (Hb) of 8.5 g/dl."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "Due to the preexisting anemia and intraoperative blood loss, one unit of PRBC (volume: 300 ml) was transfused after checking the blood compatibility form and the blood bag."
+    }
+  ],
   "notes": []
 }

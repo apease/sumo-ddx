@@ -49,6 +49,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "Patient A, an 18-year-old male from a lower socio-economic class with no prior mental health issues presented to the emergency department with complete mutism, marked psychomotor retardation, posturing along with a refusal to drink or eat, and complete lack of self-care for about two months."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Delusion) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The onset of the disease was gradual with positive psychotic symptoms of bizarre delusions and auditory hallucinations over a span of 14 months, but then his condition gradually deteriorated over months to marked negative symptoms and catatonia."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Hallucination) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The onset of the disease was gradual with positive psychotic symptoms of bizarre delusions and auditory hallucinations over a span of 14 months, but then his condition gradually deteriorated over months to marked negative symptoms and catatonia."
+    },
+    {
+      "kif": "(attribute DdxPatient FecalIncontinence)",
+      "status": "present",
+      "sentence": "Self-care decreased to the point of passing urine and stool in the clothes for the past few months."
+    }
+  ],
   "notes": []
 }

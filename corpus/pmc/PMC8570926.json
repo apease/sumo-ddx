@@ -46,6 +46,12 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 4-year-old girl was referred from an otorhinolaryngology (ORL) clinic for eye assessment."
+    }
+  ],
   "notes": []
 }

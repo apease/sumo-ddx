@@ -42,6 +42,12 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 32-year-old G3P1 patient delivered her second child at a gestational age of 39 1/7 weeks via repeat low transverse cesarean section with vacuum assistance due to infant macrosomia."
+    }
+  ],
   "notes": []
 }

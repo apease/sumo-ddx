@@ -41,6 +41,12 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "The male patient was 66 years old."
+    }
+  ],
   "notes": []
 }

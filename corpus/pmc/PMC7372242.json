@@ -42,6 +42,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 36-year-old woman presented with an eight-month history of asymptomatic, patchy hair loss."
+    },
+    {
+      "kif": "(attribute DdxPatient Alopecia)",
+      "status": "present",
+      "sentence": "A 36-year-old woman presented with an eight-month history of asymptomatic, patchy hair loss."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "Her history revealed gestational diabetes and iron-deficiency anemia for which she was taking iron supplements."
+    },
+    {
+      "kif": "(attribute DdxPatient Proteinuria)",
+      "status": "present",
+      "sentence": "However, she was found to have a 1:160 titer of antinuclear antibodies (ANA) with a nuclear dot pattern (normal, less than 1:40), 5.5 antibody index Smith/ribonucleoprotein (Sm/RNP) antibodies (normal, less than 1.0 antibody index), and 29 mg/dL dipstick proteinuria (normal, 5-24 mg/dL)."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "Additional history revealed that she also had photosensitivity and joint pain of her hands and shoulders."
+    }
+  ],
   "notes": []
 }

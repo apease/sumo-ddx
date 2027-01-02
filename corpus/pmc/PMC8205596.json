@@ -41,6 +41,12 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "We present a 47-year-old woman with no medical history, who presented to the hospital after a motor vehicle accident."
+    }
+  ],
   "notes": []
 }

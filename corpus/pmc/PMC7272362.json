@@ -43,6 +43,12 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 75-year-old man was referred to Chung-Ang University Hospital because of anosmia for 3 months."
+    }
+  ],
   "notes": []
 }

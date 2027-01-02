@@ -54,6 +54,17 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 62-year-old man was admitted to our department complaining of a sudden decrease in visual acuity consisting of a small shadow in front of his left eye with the sensation of covered vision after 1 cycle of systemic chemotherapy (cisplatin [CDDP] 75 mg/m2d1 + paclitaxel [PTX] 135 mg/m2d1, q 21 d) on November 27, 2019."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "present",
+      "sentence": "A 62-year-old man was admitted to our department complaining of a sudden decrease in visual acuity consisting of a small shadow in front of his left eye with the sensation of covered vision after 1 cycle of systemic chemotherapy (cisplatin [CDDP] 75 mg/m2d1 + paclitaxel [PTX] 135 mg/m2d1, q 21 d) on November 27, 2019."
+    }
+  ],
   "notes": []
 }

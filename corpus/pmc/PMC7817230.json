@@ -44,6 +44,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "The case was a female preterm infant with a gestational age of 25 1/7 weeks delivered by cesarean section (weight, 703 grams; length, 31 centimeter; and head circumference, 22 centimeters, appropriate for gestational age) for placental abruption."
+    },
+    {
+      "kif": "(attribute DdxPatient PretermBirth)",
+      "status": "present",
+      "sentence": "The case was a female preterm infant with a gestational age of 25 1/7 weeks delivered by cesarean section (weight, 703 grams; length, 31 centimeter; and head circumference, 22 centimeters, appropriate for gestational age) for placental abruption."
+    },
+    {
+      "kif": "(attribute DdxPatient RespiratoryDistress)",
+      "status": "present",
+      "sentence": "The infant was admitted to the neonatal intensive care unit (NICU) and treated for respiratory distress via mechanical ventilation."
+    }
+  ],
   "notes": []
 }
