@@ -49,6 +49,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 70-year-old female consulted for 2-year evolution symptoms consisting of syncopal episodes, with loss of postural tone and without the presence of abnormal movements, relaxation of sphincters or other associated symptoms."
+    },
+    {
+      "kif": "(attribute DdxPatient Syncope)",
+      "status": "present",
+      "sentence": "A 70-year-old female consulted for 2-year evolution symptoms consisting of syncopal episodes, with loss of postural tone and without the presence of abnormal movements, relaxation of sphincters or other associated symptoms."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ThinkingDifficulty) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "During the initial evaluation, the patient is found in a Glasgow Coma Scale (GCS) as follows: GCS of 15, acceptable general condition, with vital signs within normal limits, with craniofacial trauma stigmas, bradypsychic, cranial nerves without alterations, preserved muscle strength in all 4 limbs, without sensory deficits and without the presence of pathological reflexes."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Significant vasogenic edema in the extension of the left frontal lobe with volume effect and deviation of the midline to the right is evidenced on the skull CT (Fig."
+    }
+  ],
   "notes": []
 }

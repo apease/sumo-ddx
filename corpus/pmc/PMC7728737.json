@@ -58,6 +58,67 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 9-week-old male (ex 34 weeks gestational age, corrected age 3 weeks) had been referred to our Emergency Department with suspected surgical abdomen."
+    },
+    {
+      "kif": "(attribute DdxPatient PretermBirth)",
+      "status": "present",
+      "sentence": "A 9-week-old male (ex 34 weeks gestational age, corrected age 3 weeks) had been referred to our Emergency Department with suspected surgical abdomen."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He presented a 3-day history of non-bilious, non-bloody vomiting and a 2-week-history of increasing abdominal distention and scrotal swelling."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalDistension)",
+      "status": "present",
+      "sentence": "He presented a 3-day history of non-bilious, non-bloody vomiting and a 2-week-history of increasing abdominal distention and scrotal swelling."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He presented a 3-day history of non-bilious, non-bloody vomiting and a 2-week-history of increasing abdominal distention and scrotal swelling."
+    },
+    {
+      "kif": "(attribute DdxPatient Irritability)",
+      "status": "present",
+      "sentence": "At presentation, the infant was alert, irritable, pale and grunting."
+    },
+    {
+      "kif": "(attribute DdxPatient Pallor)",
+      "status": "present",
+      "sentence": "At presentation, the infant was alert, irritable, pale and grunting."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "absent",
+      "sentence": "There was no rash, no jaundice, no petechiae or ecchymoses."
+    },
+    {
+      "kif": "(attribute DdxPatient Jaundice)",
+      "status": "absent",
+      "sentence": "There was no rash, no jaundice, no petechiae or ecchymoses."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He was tachycardic at 175 beats per minute and tachypneic."
+    },
+    {
+      "kif": "(attribute DdxPatient Ascites)",
+      "status": "present",
+      "sentence": "The abdomen was distended, tense and shiny with large ascites and no palpably enlarged liver or spleen."
+    },
+    {
+      "kif": "(attribute DdxPatient Hepatomegaly)",
+      "status": "absent",
+      "sentence": "The abdomen was distended, tense and shiny with large ascites and no palpably enlarged liver or spleen."
+    }
+  ],
   "notes": []
 }

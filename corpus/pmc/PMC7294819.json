@@ -43,6 +43,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 2-year-old male toddler weighing 15 kg presented with a history of fever which is high grade continuous type associated with chills and rigors."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 2-year-old male toddler weighing 15 kg presented with a history of fever which is high grade continuous type associated with chills and rigors."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Chills) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 2-year-old male toddler weighing 15 kg presented with a history of fever which is high grade continuous type associated with chills and rigors."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient had cough (wet cough more in amount) whitish colour sputum not foul smelling."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Swelling over face was present which initially started around peri-orbital (which is more during morning) and gradually progressed to face which decreases by evening."
+    },
+    {
+      "kif": "(attribute DdxPatient Oliguria)",
+      "status": "present",
+      "sentence": "The toddler had decreased urine output (oligouria)."
+    }
+  ],
   "notes": []
 }

@@ -53,6 +53,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "She was born at 40 weeks gestation after an uncomplicated pregnancy and delivery in a non-consanguineous family."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "She also had scoliosis and hypertension (on losartan 100 mg)."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "She was referred with atypical diabetes to the maturity onset diabetes of the young (MODY) clinic in 2017 with a HbA1c of 59 mmol/l on gliclazide which was increased to 60 mg daily."
+    }
+  ],
   "notes": []
 }

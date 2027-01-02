@@ -39,6 +39,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A healthy 54-year-old man presented with an acute progressive blurring of vision in both eyes."
+    },
+    {
+      "kif": "(attribute DdxPatient BlurredVision)",
+      "status": "present",
+      "sentence": "A healthy 54-year-old man presented with an acute progressive blurring of vision in both eyes."
+    },
+    {
+      "kif": "(attribute DdxPatient Blind)",
+      "status": "present",
+      "sentence": "It started with generalized blurring and he became totally blind within six weeks."
+    }
+  ],
   "notes": []
 }

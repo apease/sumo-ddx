@@ -44,6 +44,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 17-year-old male presented to the emergency department (ED) due to new onset seizure activity."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Seizure) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 17-year-old male presented to the emergency department (ED) due to new onset seizure activity."
+    },
+    {
+      "kif": "(attribute DdxPatient Hemiplegia)",
+      "status": "present",
+      "sentence": "By age 14, his neurological symptoms continued to progress leading to complete right hemilateral weakness causing him to hold his arm in a “drawn-up” fashion and walking with a limp, prompting the need to obtain an MRI at age 14."
+    },
+    {
+      "kif": "(attribute DdxPatient GaitAbnormality)",
+      "status": "present",
+      "sentence": "By age 14, his neurological symptoms continued to progress leading to complete right hemilateral weakness causing him to hold his arm in a “drawn-up” fashion and walking with a limp, prompting the need to obtain an MRI at age 14."
+    }
+  ],
   "notes": []
 }

@@ -52,6 +52,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 40-year-old male patient presented to the emergency ward with pain and swelling on the lateral aspect of the right knee due to lateral trauma to the fibula during external rotation of the leg with his foot on the ground while playing football."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 40-year-old male patient presented to the emergency ward with pain and swelling on the lateral aspect of the right knee due to lateral trauma to the fibula during external rotation of the leg with his foot on the ground while playing football."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 40-year-old male patient presented to the emergency ward with pain and swelling on the lateral aspect of the right knee due to lateral trauma to the fibula during external rotation of the leg with his foot on the ground while playing football."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "Physical examination revealed minimal effusion in the knee joint, a prominent fibular head, and pain in the proximal tibiofibular joint."
+    }
+  ],
   "notes": []
 }

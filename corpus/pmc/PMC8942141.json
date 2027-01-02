@@ -42,6 +42,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 10-year-old male patient from the Bocas del Toro Islands of Panama presented with fever for two weeks and multiple, irregular crops of irritable superficial plaques with hyperpigmentation and some with the honey-like surface on the chin, arm, forearm, right hand, and the inner side of the left thigh that have progressively worsened over two months."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 10-year-old male patient from the Bocas del Toro Islands of Panama presented with fever for two weeks and multiple, irregular crops of irritable superficial plaques with hyperpigmentation and some with the honey-like surface on the chin, arm, forearm, right hand, and the inner side of the left thigh that have progressively worsened over two months."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "A 10-year-old male patient from the Bocas del Toro Islands of Panama presented with fever for two weeks and multiple, irregular crops of irritable superficial plaques with hyperpigmentation and some with the honey-like surface on the chin, arm, forearm, right hand, and the inner side of the left thigh that have progressively worsened over two months."
+    }
+  ],
   "notes": []
 }

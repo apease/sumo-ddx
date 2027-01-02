@@ -45,6 +45,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 35-year-old femalepresented with widespread painful crusted skin lesions over both palms and digits [Figure 1]."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SkinEruption) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 35-year-old femalepresented with widespread painful crusted skin lesions over both palms and digits [Figure 1]."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 35-year-old femalepresented with widespread painful crusted skin lesions over both palms and digits [Figure 1]."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Further, genital examination revealed numerous painful genital ulcers over the labia majora, labia minora, and inner aspect of the thigh covered with a pale creamy discharge [Figure 2]."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "present",
+      "sentence": "The inguinal lymph nodes were enlarged and tender."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HIVVirus) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She was diagnosed to be HIV positive 10 years ago and has been on regular “highly active antiretroviral treatment” since then."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HerpesSimplexVirus) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The serological test for HSV IgM was strongly positive."
+    }
+  ],
   "notes": []
 }

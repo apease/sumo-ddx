@@ -41,6 +41,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "On April 10, a previously healthy 37-year-old female experienced odynophagia and anosmia with no other respiratory symptoms."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SARSCoV2) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Her laboratory exams confirmed COVID-19 (RT-PCR for SARS-Cov-2) and was prescribed symptomatic treatment for her mild disease improving completely in the following days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A month after her initial presentation, she presented to the ENT doctor with severe neck pain (8/10) irradiating to the right jaw and ear as well as fatigue."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "A month after her initial presentation, she presented to the ENT doctor with severe neck pain (8/10) irradiating to the right jaw and ear as well as fatigue."
+    },
+    {
+      "kif": "(attribute DdxPatient PathologicTremor)",
+      "status": "absent",
+      "sentence": "She did not mention any clinical signs of hyperthyroidism (tremor, anxiety, or diaphoresis) but was referred to the endocrinologist with the suspicion of SAT."
+    },
+    {
+      "kif": "(attribute DdxPatient Sweating)",
+      "status": "absent",
+      "sentence": "She did not mention any clinical signs of hyperthyroidism (tremor, anxiety, or diaphoresis) but was referred to the endocrinologist with the suspicion of SAT."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "present",
+      "sentence": "At this time, her physical exam was significant only for a moderately enlarged tender thyroid gland and neck adenopathies."
+    },
+    {
+      "kif": "(attribute DdxPatient ElevatedSedimentationRate)",
+      "status": "present",
+      "sentence": "Her lab test results showed elevated ESR (72 mm/hr) and CRP (66 mg/L), anemia (Hb10.4 g/dL), and normal platelet and leukocyte counts."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "Her lab test results showed elevated ESR (72 mm/hr) and CRP (66 mg/L), anemia (Hb10.4 g/dL), and normal platelet and leukocyte counts."
+    }
+  ],
   "notes": []
 }

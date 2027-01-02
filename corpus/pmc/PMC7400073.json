@@ -46,6 +46,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A young female patient, non-smoker, presented for small joint pain mainly of the hands."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "A young female patient, non-smoker, presented for small joint pain mainly of the hands."
+    },
+    {
+      "kif": "(attribute DdxPatient Arthritis)",
+      "status": "present",
+      "sentence": "She had been diagnosed two years prior with anti-citrullinated peptide antibodies (ACPA)-positive RA and treated with sulfasalazine with partial improvement."
+    }
+  ],
   "notes": []
 }

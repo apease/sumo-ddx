@@ -51,6 +51,17 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 32-year-old Caucasian pregnant woman (week 19) with a 2-day history of a scotoma of her right eye presented with visual acuity (VA) of 5/200 (Snellen)."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "present",
+      "sentence": "A 32-year-old Caucasian pregnant woman (week 19) with a 2-day history of a scotoma of her right eye presented with visual acuity (VA) of 5/200 (Snellen)."
+    }
+  ],
   "notes": []
 }

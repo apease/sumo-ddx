@@ -67,6 +67,12 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 31-year-old male patient was diagnosed in another service with non-Hodgkin's lymphoma without other specifications (WOS) in December 2016."
+    }
+  ],
   "notes": []
 }

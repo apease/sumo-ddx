@@ -44,6 +44,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 28‐year‐old woman who was 7 months pregnant experienced persistent fever and myalgia."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 28‐year‐old woman who was 7 months pregnant experienced persistent fever and myalgia."
+    },
+    {
+      "kif": "(attribute DdxPatient Myalgia)",
+      "status": "present",
+      "sentence": "A 28‐year‐old woman who was 7 months pregnant experienced persistent fever and myalgia."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SARSCoV2) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Both tests for severe acute respiratory syndrome coronavirus 2 (SARS‐Cov‐2) antigen and influenza were negative."
+    },
+    {
+      "kif": "(attribute DdxPatient Disorientation)",
+      "status": "present",
+      "sentence": "The patient initially stayed at home and took acetaminophen but eventually felt worse, with fever, confusion, and restlessness."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypoxemia)",
+      "status": "present",
+      "sentence": "The blood test showed hypoxemia, lactic acidosis, thrombocytopenia, systemic inflammation, and coagulation dysfunction (Table 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Thrombocytopenia)",
+      "status": "present",
+      "sentence": "The blood test showed hypoxemia, lactic acidosis, thrombocytopenia, systemic inflammation, and coagulation dysfunction (Table 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X StreptococcusA) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Both nasopharyngeal swab SARS‐Cov‐2 PCR and vaginal discharge antigen test for group A β‐hemolytic streptococcus were negative."
+    },
+    {
+      "kif": "(attribute DdxPatient Pneumonia)",
+      "status": "present",
+      "sentence": "After giving meropenem for severe pneumonia, the patient was admitted to the intensive care unit (ICU)."
+    }
+  ],
   "notes": []
 }

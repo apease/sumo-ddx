@@ -43,6 +43,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 50-year-old female Asian patient reported to the Department of Oral Medicine and Radiology with a two month history of multiple painful oral ulcers with difficulty in eating and swallowing solid food ."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 50-year-old female Asian patient reported to the Department of Oral Medicine and Radiology with a two month history of multiple painful oral ulcers with difficulty in eating and swallowing solid food ."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 50-year-old female Asian patient reported to the Department of Oral Medicine and Radiology with a two month history of multiple painful oral ulcers with difficulty in eating and swallowing solid food ."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysphagia)",
+      "status": "present",
+      "sentence": "A 50-year-old female Asian patient reported to the Department of Oral Medicine and Radiology with a two month history of multiple painful oral ulcers with difficulty in eating and swallowing solid food ."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SkinEruption) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Initially she noticed a bullae in her left buccal mucosa which was initially small and later involved the entire oral cavity."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "absent",
+      "sentence": "The patient showed no signs of skin and other mucosal involvement."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bleeding) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The ulcers were tender, with a yellowish white pseudomembrane on the floor that peeled off leaving an erythematous area that bled on palpation."
+    }
+  ],
   "notes": []
 }

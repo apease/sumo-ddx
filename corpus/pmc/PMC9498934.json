@@ -46,6 +46,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A young female patient in her early 20s of Hispanic descent with a past medical history of migraine presented with new-onset chest pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Migraine)",
+      "status": "present",
+      "sentence": "A young female patient in her early 20s of Hispanic descent with a past medical history of migraine presented with new-onset chest pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A young female patient in her early 20s of Hispanic descent with a past medical history of migraine presented with new-onset chest pain."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "On further questioning, she did endorse around 20 pounds of unintentional weight loss in the past year."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "On physical examination, she was found to have elevated blood pressure around 200s/100s, equal in both arms, and sinus tachycardia up to 110, and she did not show typical signs of diminished pulses or carotid or aortic bruit."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On physical examination, she was found to have elevated blood pressure around 200s/100s, equal in both arms, and sinus tachycardia up to 110, and she did not show typical signs of diminished pulses or carotid or aortic bruit."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "The initial laboratory work revealed mild leukocytosis with a WBC count of 11.47 × 103/uL and microcytic anemia with hemoglobin of 11.1 g/dL."
+    },
+    {
+      "kif": "(attribute DdxPatient ElevatedSedimentationRate)",
+      "status": "present",
+      "sentence": "Her C-reactive protein (CRP) was elevated at 51.1 mg/L, and her erythrocyte sedimentation rate (ESR) was >130 mm/hour."
+    }
+  ],
   "notes": []
 }

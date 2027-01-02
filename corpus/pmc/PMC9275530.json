@@ -43,6 +43,57 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 54-year-old African American male with a past medical history of hypertension, heart failure with reduced ejection fraction (20%-25%), chronic obstructive pulmonary disease (COPD) on inhalers presented with a two-week history of right mouth/jaw pain, foul taste, and one week of anterior neck swelling."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 54-year-old African American male with a past medical history of hypertension, heart failure with reduced ejection fraction (20%-25%), chronic obstructive pulmonary disease (COPD) on inhalers presented with a two-week history of right mouth/jaw pain, foul taste, and one week of anterior neck swelling."
+    },
+    {
+      "kif": "(attribute DdxPatient HeartFailure)",
+      "status": "present",
+      "sentence": "A 54-year-old African American male with a past medical history of hypertension, heart failure with reduced ejection fraction (20%-25%), chronic obstructive pulmonary disease (COPD) on inhalers presented with a two-week history of right mouth/jaw pain, foul taste, and one week of anterior neck swelling."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 54-year-old African American male with a past medical history of hypertension, heart failure with reduced ejection fraction (20%-25%), chronic obstructive pulmonary disease (COPD) on inhalers presented with a two-week history of right mouth/jaw pain, foul taste, and one week of anterior neck swelling."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 54-year-old African American male with a past medical history of hypertension, heart failure with reduced ejection fraction (20%-25%), chronic obstructive pulmonary disease (COPD) on inhalers presented with a two-week history of right mouth/jaw pain, foul taste, and one week of anterior neck swelling."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "He was febrile at 102of, tachycardic to 140, normotensive, and oxygen saturation of 92% on room air at presentation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He was febrile at 102of, tachycardic to 140, normotensive, and oxygen saturation of 92% on room air at presentation."
+    },
+    {
+      "kif": "(attribute DdxPatient MuscleSpasm)",
+      "status": "present",
+      "sentence": "Prominent trismus and crepitus in the anterior upper chest wall were also noted."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HIVVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Human immunodeficiency virus (HIV) and Hepatitis C virus (HCV) were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HepatitisCVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Human immunodeficiency virus (HIV) and Hepatitis C virus (HCV) were negative."
+    }
+  ],
   "notes": []
 }

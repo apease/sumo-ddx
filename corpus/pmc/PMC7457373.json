@@ -55,6 +55,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "An 83-year-old woman presented with severe abdominal pain and nausea at the emergency department of the hospital."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "An 83-year-old woman presented with severe abdominal pain and nausea at the emergency department of the hospital."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "An 83-year-old woman presented with severe abdominal pain and nausea at the emergency department of the hospital."
+    }
+  ],
   "notes": []
 }

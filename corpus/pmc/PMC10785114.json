@@ -44,6 +44,57 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 66-year-old unemployed unmarried male presented with skin lesions of 2½ months duration."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "A 66-year-old unemployed unmarried male presented with skin lesions of 2½ months duration."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "The lesions were asymptomatic and initially started on the upper lip as an erythematous area followed by raised lesion at the same site."
+    },
+    {
+      "kif": "(attribute DdxPatient Desquamation)",
+      "status": "present",
+      "sentence": "Later, the patient noted raised and scaly lesions on the scrotum, gluteal region, palms and soles, and then trunk."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "absent",
+      "sentence": "There was no generalized lymphadenopathy and other general examination findings were noncontributory."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On dermatological examination, the patient had a well-defined erythematous plaque with an ulceration of 2 cm × 3 cm on the upper lip extending from the lateral aspect to the midline."
+    },
+    {
+      "kif": "(attribute DdxPatient Delirium)",
+      "status": "present",
+      "sentence": "A psychiatric evaluation denoted hypomania and hyperactive delirium."
+    },
+    {
+      "kif": "(attribute DdxPatient GaitAbnormality)",
+      "status": "present",
+      "sentence": "The motor examination revealed an absent ankle and knee jerk and on cerebellar function examination, the tandem walking was found to be impaired, but the Romberg's test was negative."
+    },
+    {
+      "kif": "(attribute DdxPatient Hepatomegaly)",
+      "status": "absent",
+      "sentence": "The cardiovascular system was normal, there was no hepato-splenomegaly and bladder function were normal."
+    },
+    {
+      "kif": "(attribute DdxPatient Splenomegaly)",
+      "status": "absent",
+      "sentence": "The cardiovascular system was normal, there was no hepato-splenomegaly and bladder function were normal."
+    }
+  ],
   "notes": []
 }

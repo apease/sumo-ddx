@@ -43,6 +43,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 40-year-old female patient presented to the hospital with a symptom of cyclical umbilical bleeding for one year (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bleeding) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 40-year-old female patient presented to the hospital with a symptom of cyclical umbilical bleeding for one year (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient denied umbilical pain, dyspareunia, dysmenorrhea, infertility and any past history of endometriosis."
+    },
+    {
+      "kif": "(attribute DdxPatient SubcutaneousMass)",
+      "status": "present",
+      "sentence": "Diagnosis was further confirmed by ultrasound imaging that referred to evidence of subcutaneous, sub-umbilical, hypo-echoic and heterogenous mass lesion (28 mm × 22 mm) with vascularity suggesting an endometrioma."
+    }
+  ],
   "notes": []
 }
