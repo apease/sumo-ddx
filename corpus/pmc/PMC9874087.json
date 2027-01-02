@@ -53,6 +53,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "He was born via spontaneous vertex delivery and antenatally was uneventful."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Atrophy) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 7-month-old floppy baby was initially investigated and a CT brain revealed cerebral atrophy."
+    },
+    {
+      "kif": "(attribute DdxPatient ADHD)",
+      "status": "present",
+      "sentence": "He was diagnosed with attention deficit hyperactive disorder (ADHD) and intellectual disability at 9 years old by a child psychiatrist."
+    },
+    {
+      "kif": "(attribute DdxPatient IntellectualDisability)",
+      "status": "present",
+      "sentence": "He was diagnosed with attention deficit hyperactive disorder (ADHD) and intellectual disability at 9 years old by a child psychiatrist."
+    },
+    {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "present",
+      "sentence": "He started to smoke when he was 13 years old."
+    },
+    {
+      "kif": "(attribute DdxPatient Irritability)",
+      "status": "present",
+      "sentence": "He became impulsive, easily irritable, physically aggressive, and often threw a tantrum."
+    }
+  ],
   "notes": []
 }

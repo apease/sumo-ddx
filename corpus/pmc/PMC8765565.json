@@ -48,6 +48,112 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 25-year-old Saudi woman, known case of ulcerative colitis (UC) diagnosed in 2015, was maintained on azathioprine."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Colitis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 25-year-old Saudi woman, known case of ulcerative colitis (UC) diagnosed in 2015, was maintained on azathioprine."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "However, a year after that she was admitted to our hospital, King Abdullah Medical City (KAMC) in Makkah with fever of 10 days duration."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Chills) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The fever continued and was associated with chills, rigors, and non-projectile vomiting."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The fever continued and was associated with chills, rigors, and non-projectile vomiting."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "absent",
+      "sentence": "She denied any symptoms of abdominal pain, dysuria, hematuria, frequency, or urgency."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysuria)",
+      "status": "absent",
+      "sentence": "She denied any symptoms of abdominal pain, dysuria, hematuria, frequency, or urgency."
+    },
+    {
+      "kif": "(attribute DdxPatient UrinaryFrequency)",
+      "status": "absent",
+      "sentence": "She denied any symptoms of abdominal pain, dysuria, hematuria, frequency, or urgency."
+    },
+    {
+      "kif": "(attribute DdxPatient UrinaryUrgency)",
+      "status": "absent",
+      "sentence": "She denied any symptoms of abdominal pain, dysuria, hematuria, frequency, or urgency."
+    },
+    {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "absent",
+      "sentence": "She had not traveled recently, and she never smoked."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient appeared ill with a temperature of 39°C, heart rate of 143 beats/minute, blood pressure of 107/52 mmHg, respiratory rate of 18/minute, and oxygen saturation of 100% on air."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Dehydration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She looked dehydrated, pale, with no peripheral lymphadenopathy."
+    },
+    {
+      "kif": "(attribute DdxPatient Pallor)",
+      "status": "present",
+      "sentence": "She looked dehydrated, pale, with no peripheral lymphadenopathy."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "absent",
+      "sentence": "She looked dehydrated, pale, with no peripheral lymphadenopathy."
+    },
+    {
+      "kif": "(attribute DdxPatient Proteinuria)",
+      "status": "present",
+      "sentence": "Urine examination showed traces of protein and blood, red blood cells 5-10/high power field, white cell count 0-2/high power field, no red blood cell casts or dysmorphic cells."
+    },
+    {
+      "kif": "(attribute DdxPatient Hematuria)",
+      "status": "present",
+      "sentence": "Urine examination showed traces of protein and blood, red blood cells 5-10/high power field, white cell count 0-2/high power field, no red blood cell casts or dysmorphic cells."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X EpsteinBarrVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Stool examination, blood culture, urine culture, Epstein-Bar virus, cytomegalovirus (CMV), brucella serology, and acid-fast bacilli on three early morning sputum samples were negative (Table 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Cytomegalovirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Stool examination, blood culture, urine culture, Epstein-Bar virus, cytomegalovirus (CMV), brucella serology, and acid-fast bacilli on three early morning sputum samples were negative (Table 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X BrucellaBacterium) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Stool examination, blood culture, urine culture, Epstein-Bar virus, cytomegalovirus (CMV), brucella serology, and acid-fast bacilli on three early morning sputum samples were negative (Table 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X AbscessFormation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "CT scan for the abdomen showed horseshoe-shaped kidney in addition to heterogeneous hypodense soft tissue mass in the lower pole of left kidney crossing the midline measuring 5.5 x 2 x 4 cm, with multiple variable size abscesses involving the left lower kidney (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X MycobacteriumTuberculosis) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "In addition, a renal tissue polymerase chain (PCR) reaction and culture for tuberculosis (TB) were negative."
+    }
+  ],
   "notes": []
 }

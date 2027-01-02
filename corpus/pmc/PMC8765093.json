@@ -47,6 +47,72 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 35-year-old male with no prior medical history presented to the emergency department with fatigue, palpitations, bright red blood per rectum, and one episode of hematemesis."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "A 35-year-old male with no prior medical history presented to the emergency department with fatigue, palpitations, bright red blood per rectum, and one episode of hematemesis."
+    },
+    {
+      "kif": "(attribute DdxPatient Palpitation)",
+      "status": "present",
+      "sentence": "A 35-year-old male with no prior medical history presented to the emergency department with fatigue, palpitations, bright red blood per rectum, and one episode of hematemesis."
+    },
+    {
+      "kif": "(attribute DdxPatient GastrointestinalHemorrhage)",
+      "status": "present",
+      "sentence": "A 35-year-old male with no prior medical history presented to the emergency department with fatigue, palpitations, bright red blood per rectum, and one episode of hematemesis."
+    },
+    {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "absent",
+      "sentence": "He said that he occasionally drinks alcohol but has no history of smoking or using illicit drugs."
+    },
+    {
+      "kif": "(attribute DdxPatient MuscleSpasm)",
+      "status": "present",
+      "sentence": "On further investigation after calling his wife, it was found that he had been suffering from leg cramps at night and therefore a friend told him that he should drink tonic water."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypoxemia)",
+      "status": "present",
+      "sentence": "Examination of the patient revealed a lethargic and hypoxic appearing middle-aged man in mild distress, with a heart rate of 125 beats/min, blood pressure was 110/76 mmHg, respiratory rate of 30/min, and a temperature of 38.3 degrees Celsius."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Examination of the patient revealed a lethargic and hypoxic appearing middle-aged man in mild distress, with a heart rate of 125 beats/min, blood pressure was 110/76 mmHg, respiratory rate of 30/min, and a temperature of 38.3 degrees Celsius."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "Examination of the patient revealed a lethargic and hypoxic appearing middle-aged man in mild distress, with a heart rate of 125 beats/min, blood pressure was 110/76 mmHg, respiratory rate of 30/min, and a temperature of 38.3 degrees Celsius."
+    },
+    {
+      "kif": "(attribute DdxPatient Hyperglycemia)",
+      "status": "present",
+      "sentence": "His blood glucose was elevated to 255 mg/dL."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "He had diffuse abdominal tenderness without rebound tenderness or hepatosplenomegaly, and the rest of the examination was normal."
+    },
+    {
+      "kif": "(attribute DdxPatient Hepatomegaly)",
+      "status": "absent",
+      "sentence": "He had diffuse abdominal tenderness without rebound tenderness or hepatosplenomegaly, and the rest of the examination was normal."
+    },
+    {
+      "kif": "(attribute DdxPatient Splenomegaly)",
+      "status": "absent",
+      "sentence": "He had diffuse abdominal tenderness without rebound tenderness or hepatosplenomegaly, and the rest of the examination was normal."
+    }
+  ],
   "notes": []
 }

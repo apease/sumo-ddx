@@ -47,6 +47,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 30-year-old man, with no past medical history, presented initially to the emergency room for a three-day history of chest constrictive pain with productive cough, headaches and diarrhea associated with fever at 39 °C."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 30-year-old man, with no past medical history, presented initially to the emergency room for a three-day history of chest constrictive pain with productive cough, headaches and diarrhea associated with fever at 39 °C."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 30-year-old man, with no past medical history, presented initially to the emergency room for a three-day history of chest constrictive pain with productive cough, headaches and diarrhea associated with fever at 39 °C."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 30-year-old man, with no past medical history, presented initially to the emergency room for a three-day history of chest constrictive pain with productive cough, headaches and diarrhea associated with fever at 39 °C."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "A 30-year-old man, with no past medical history, presented initially to the emergency room for a three-day history of chest constrictive pain with productive cough, headaches and diarrhea associated with fever at 39 °C."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 30-year-old man, with no past medical history, presented initially to the emergency room for a three-day history of chest constrictive pain with productive cough, headaches and diarrhea associated with fever at 39 °C."
+    },
+    {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "absent",
+      "sentence": "He was a non-smoker and a non-drug user but did drink alcohol occasionally."
+    },
+    {
+      "kif": "(attribute DdxPatient Wheezing)",
+      "status": "present",
+      "sentence": "At admission, physical examination confirmed a high temperature of 39 °C, revealed a normal blood pressure of 135/80 mmHg, normal pulse rate of 90 bpm and right basal sibilants on pulmonary auscultation."
+    },
+    {
+      "kif": "(attribute DdxPatient Leukopenia)",
+      "status": "present",
+      "sentence": "Laboratory tests showed mild leukolymphopenia (leukocytes 3240 µL [normal range 4000–10,000 µL]), lymphocytes 780 µL (normal range 1500–4000 µL), with a normal platelet count (280 000 µL [normal range 150,000–400,000 µL])."
+    }
+  ],
   "notes": []
 }

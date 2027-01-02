@@ -43,6 +43,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 32-year-old African American male with a history of a prior abdominal gunshot wound that did not require a gastrointestinal tract repair presented to the emergency room with two weeks of bilateral vision loss."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "present",
+      "sentence": "A 32-year-old African American male with a history of a prior abdominal gunshot wound that did not require a gastrointestinal tract repair presented to the emergency room with two weeks of bilateral vision loss."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "Prior to presentation, he had been experiencing months of unintentional weight loss (60lbs) and orthostatic hypotension in the setting of profuse diarrhea."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypotension)",
+      "status": "present",
+      "sentence": "Prior to presentation, he had been experiencing months of unintentional weight loss (60lbs) and orthostatic hypotension in the setting of profuse diarrhea."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "Prior to presentation, he had been experiencing months of unintentional weight loss (60lbs) and orthostatic hypotension in the setting of profuse diarrhea."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Slit lamp examination revealed left greater than right corneal stromal opacities involving the inferior 60-80% of the corneas with epithelial defects in the same distribution and associated stromal edema in both eyes (Figure 1)."
+    }
+  ],
   "notes": []
 }

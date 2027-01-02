@@ -40,6 +40,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 40-year-old man who have sex with man (MSM) presented with a purple ulcerated plaque 2cm × 2cm in diameter on the left side of his hard palate which started a month before presentation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 40-year-old man who have sex with man (MSM) presented with a purple ulcerated plaque 2cm × 2cm in diameter on the left side of his hard palate which started a month before presentation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HIVVirus) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He had been diagnosed with human immunodeficiency virus (HIV) infection on the basis of serum antibodies 3 years before presentation with a marked reduction in the T4:T8 lymphocyte ratio."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "present",
+      "sentence": "On physical examination, slightly tender lymphadenopathies were found on both sides of the neck and groins."
+    }
+  ],
   "notes": []
 }

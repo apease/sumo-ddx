@@ -45,6 +45,97 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 63 year-old-female with hypothyroidism, carpal tunnel syndrome, and seasonal allergies presented to an urgent care clinic with fevers, dysuria, right-sided flank pain, and abdominal pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 63 year-old-female with hypothyroidism, carpal tunnel syndrome, and seasonal allergies presented to an urgent care clinic with fevers, dysuria, right-sided flank pain, and abdominal pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysuria)",
+      "status": "present",
+      "sentence": "A 63 year-old-female with hypothyroidism, carpal tunnel syndrome, and seasonal allergies presented to an urgent care clinic with fevers, dysuria, right-sided flank pain, and abdominal pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 63 year-old-female with hypothyroidism, carpal tunnel syndrome, and seasonal allergies presented to an urgent care clinic with fevers, dysuria, right-sided flank pain, and abdominal pain."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "A 63 year-old-female with hypothyroidism, carpal tunnel syndrome, and seasonal allergies presented to an urgent care clinic with fevers, dysuria, right-sided flank pain, and abdominal pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "However, with no improvement after three days of antibiotic use and worsening fevers along with nausea and vomiting, she presented to the hospital."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "However, with no improvement after three days of antibiotic use and worsening fevers along with nausea and vomiting, she presented to the hospital."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypotension)",
+      "status": "present",
+      "sentence": "On physical exam, she was hypotensive and febrile to 39oCelsius."
+    },
+    {
+      "kif": "(attribute DdxPatient Somnolence)",
+      "status": "present",
+      "sentence": "She appeared lethargic and drowsy, and an abdominal exam was pertinent for tenderness in the right upper quadrant without peritoneal signs."
+    },
+    {
+      "kif": "(attribute DdxPatient NeckStiffness)",
+      "status": "absent",
+      "sentence": "She had no meningeal signs and had a normal cardiopulmonary examination."
+    },
+    {
+      "kif": "(attribute DdxPatient Leukopenia)",
+      "status": "present",
+      "sentence": "On laboratory evaluation, the complete blood count showed mild leukopenia, mild anemia, and thrombocytopenia; the chemistry panel showed hyponatremia, acute kidney injury, and transaminitis."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "On laboratory evaluation, the complete blood count showed mild leukopenia, mild anemia, and thrombocytopenia; the chemistry panel showed hyponatremia, acute kidney injury, and transaminitis."
+    },
+    {
+      "kif": "(attribute DdxPatient Thrombocytopenia)",
+      "status": "present",
+      "sentence": "On laboratory evaluation, the complete blood count showed mild leukopenia, mild anemia, and thrombocytopenia; the chemistry panel showed hyponatremia, acute kidney injury, and transaminitis."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X AcuteKidneyInjury) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On laboratory evaluation, the complete blood count showed mild leukopenia, mild anemia, and thrombocytopenia; the chemistry panel showed hyponatremia, acute kidney injury, and transaminitis."
+    },
+    {
+      "kif": "(attribute DdxPatient PleuralEffusion)",
+      "status": "present",
+      "sentence": "Chest X-ray showed mild basilar atelectasis and small left-sided pleural effusion."
+    },
+    {
+      "kif": "(attribute DdxPatient Splenomegaly)",
+      "status": "present",
+      "sentence": "Ultrasound (US) of the abdomen showed splenomegaly measuring up to 15.6 cm and cholelithiasis without acute cholecystitis."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Three days after admission, she developed typical chest pain with a pressure-like sensation in the chest."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ValveRegurgitation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Echocardiography of the heart showed a normal ejection fraction of 60%, mildly dilated left atrium, and mild to moderate mitral regurgitation."
+    }
+  ],
   "notes": []
 }

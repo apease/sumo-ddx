@@ -50,6 +50,77 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 44-year-old woman visited our emergency department with complaints of altered consciousness and generalized myalgia that first appeared three days prior."
+    },
+    {
+      "kif": "(attribute DdxPatient Disorientation)",
+      "status": "present",
+      "sentence": "A 44-year-old woman visited our emergency department with complaints of altered consciousness and generalized myalgia that first appeared three days prior."
+    },
+    {
+      "kif": "(attribute DdxPatient Myalgia)",
+      "status": "present",
+      "sentence": "A 44-year-old woman visited our emergency department with complaints of altered consciousness and generalized myalgia that first appeared three days prior."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "The patient had intermittent low-grade fever, general weakness, and decreased food intake for the past 10 days due to nausea, vomiting, and loss of appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient Weakness)",
+      "status": "present",
+      "sentence": "The patient had intermittent low-grade fever, general weakness, and decreased food intake for the past 10 days due to nausea, vomiting, and loss of appetite."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient had intermittent low-grade fever, general weakness, and decreased food intake for the past 10 days due to nausea, vomiting, and loss of appetite."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient had intermittent low-grade fever, general weakness, and decreased food intake for the past 10 days due to nausea, vomiting, and loss of appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "The patient had intermittent low-grade fever, general weakness, and decreased food intake for the past 10 days due to nausea, vomiting, and loss of appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "absent",
+      "sentence": "She was diagnosed with hypothyroidism 10 years prior to admission but did not have diabetes mellitus, hypertension, tuberculosis, or kidney disease."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "absent",
+      "sentence": "She was diagnosed with hypothyroidism 10 years prior to admission but did not have diabetes mellitus, hypertension, tuberculosis, or kidney disease."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Seizure) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "There were no recent episodes of trauma, seizures, tremors, or muscle stiffness."
+    },
+    {
+      "kif": "(attribute DdxPatient PathologicTremor)",
+      "status": "absent",
+      "sentence": "There were no recent episodes of trauma, seizures, tremors, or muscle stiffness."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Dehydration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "While the oral mucosa was not dry, the patient had decreased skin turgor."
+    },
+    {
+      "kif": "(attribute DdxPatient Somnolence)",
+      "status": "present",
+      "sentence": "The patient was lethargic but showed normal pupillary reflexes."
+    }
+  ],
   "notes": []
 }

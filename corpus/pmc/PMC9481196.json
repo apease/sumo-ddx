@@ -43,6 +43,77 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "Our patient is an 83-year-old female, ex-smoker, with a medical history of hypertension, hyperlipidemia, and type II diabetes who presented to the emergency department with a one-week history of shortness of breath and orthopnea."
+    },
+    {
+      "kif": "(exists (?E ?X) (and (instance ?E Process) (instance ?X TobaccoSmoke) (patient ?E ?X) (experiencer ?E DdxPatient)))",
+      "status": "present",
+      "sentence": "Our patient is an 83-year-old female, ex-smoker, with a medical history of hypertension, hyperlipidemia, and type II diabetes who presented to the emergency department with a one-week history of shortness of breath and orthopnea."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "Our patient is an 83-year-old female, ex-smoker, with a medical history of hypertension, hyperlipidemia, and type II diabetes who presented to the emergency department with a one-week history of shortness of breath and orthopnea."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "Our patient is an 83-year-old female, ex-smoker, with a medical history of hypertension, hyperlipidemia, and type II diabetes who presented to the emergency department with a one-week history of shortness of breath and orthopnea."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "Our patient is an 83-year-old female, ex-smoker, with a medical history of hypertension, hyperlipidemia, and type II diabetes who presented to the emergency department with a one-week history of shortness of breath and orthopnea."
+    },
+    {
+      "kif": "(attribute DdxPatient Pneumonia)",
+      "status": "present",
+      "sentence": "One week prior to presentation, she was treated for community-acquired pneumonia with antibiotics at another facility and was subsequently discharged."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "The patient reported weight loss and decreased appetite over the last few months, but no associated symptoms of night sweats or chills were reported."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "The patient reported weight loss and decreased appetite over the last few months, but no associated symptoms of night sweats or chills were reported."
+    },
+    {
+      "kif": "(attribute DdxPatient Sweating)",
+      "status": "absent",
+      "sentence": "The patient reported weight loss and decreased appetite over the last few months, but no associated symptoms of night sweats or chills were reported."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Chills) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient reported weight loss and decreased appetite over the last few months, but no associated symptoms of night sweats or chills were reported."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "On presentation, she was afebrile and hemodynamically stable but hypoxic with oxygen saturations in the high 80s requiring supplemental oxygen."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypoxemia)",
+      "status": "present",
+      "sentence": "On presentation, she was afebrile and hemodynamically stable but hypoxic with oxygen saturations in the high 80s requiring supplemental oxygen."
+    },
+    {
+      "kif": "(attribute DdxPatient PleuralEffusion)",
+      "status": "present",
+      "sentence": "Chest X-ray was remarkable for left pleural effusion; subsequently, chest/abdomen/pelvis CTA revealed a large hilar mass along with left pleural effusion, pleural nodularity, liver hypodensities, and surrounding lymphadenopathy (Figures 1-3)."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "present",
+      "sentence": "Chest X-ray was remarkable for left pleural effusion; subsequently, chest/abdomen/pelvis CTA revealed a large hilar mass along with left pleural effusion, pleural nodularity, liver hypodensities, and surrounding lymphadenopathy (Figures 1-3)."
+    }
+  ],
   "notes": []
 }

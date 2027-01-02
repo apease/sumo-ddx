@@ -45,6 +45,12 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "The patient was a 27-year-old primigravida woman."
+    }
+  ],
   "notes": []
 }

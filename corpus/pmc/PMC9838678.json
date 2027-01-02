@@ -46,6 +46,12 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 61-year-old female with a history of multiple nodular goiter submitted to total thyroidectomy 32 years ago, developed hypothyroidism and HP after the procedure."
+    }
+  ],
   "notes": []
 }
