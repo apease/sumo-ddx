@@ -43,6 +43,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "Immunizations were complete for his age."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SkinEruption) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 2-month-old infant was presented to the pediatric outpatient department with erythematous blisters near the nose and mouth."
+    },
+    {
+      "kif": "(attribute DdxPatient Irritability)",
+      "status": "present",
+      "sentence": "The child was irritable and afebrile at that point of time."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HIVVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The HIV test was negative."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "Within 24 h of admission, the infant developed a mild-grade fever; diffuse erythroderma; blisters on the chest, axilla, and gluteal region, which ruptured with minimal pressure; and desquamation of the skin."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "Within 24 h of admission, the infant developed a mild-grade fever; diffuse erythroderma; blisters on the chest, axilla, and gluteal region, which ruptured with minimal pressure; and desquamation of the skin."
+    },
+    {
+      "kif": "(attribute DdxPatient Desquamation)",
+      "status": "present",
+      "sentence": "Within 24 h of admission, the infant developed a mild-grade fever; diffuse erythroderma; blisters on the chest, axilla, and gluteal region, which ruptured with minimal pressure; and desquamation of the skin."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "At this point, the infant grew more irritable, refused to feed, and developed tachycardia (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Conjunctivitis) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The conjunctiva of both eyes did not show any signs of inflammation."
+    }
+  ],
   "notes": []
 }

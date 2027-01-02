@@ -42,6 +42,57 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 51-year-old previously healthy male was presented to the emergency department with complaints of fever, headache, myalgia, diarrhea, and shortness of breath that had persisted for three days."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 51-year-old previously healthy male was presented to the emergency department with complaints of fever, headache, myalgia, diarrhea, and shortness of breath that had persisted for three days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 51-year-old previously healthy male was presented to the emergency department with complaints of fever, headache, myalgia, diarrhea, and shortness of breath that had persisted for three days."
+    },
+    {
+      "kif": "(attribute DdxPatient Myalgia)",
+      "status": "present",
+      "sentence": "A 51-year-old previously healthy male was presented to the emergency department with complaints of fever, headache, myalgia, diarrhea, and shortness of breath that had persisted for three days."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "A 51-year-old previously healthy male was presented to the emergency department with complaints of fever, headache, myalgia, diarrhea, and shortness of breath that had persisted for three days."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "A 51-year-old previously healthy male was presented to the emergency department with complaints of fever, headache, myalgia, diarrhea, and shortness of breath that had persisted for three days."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypotension)",
+      "status": "present",
+      "sentence": "Upon admission, the patient was hypotensive (blood pressure 88/65 mmHg), tachycardic (heart rate 124 beats/min), and subfebrile (temperature 37.5°C); he was in a state of shock."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Upon admission, the patient was hypotensive (blood pressure 88/65 mmHg), tachycardic (heart rate 124 beats/min), and subfebrile (temperature 37.5°C); he was in a state of shock."
+    },
+    {
+      "kif": "(attribute DdxPatient Shock)",
+      "status": "present",
+      "sentence": "Upon admission, the patient was hypotensive (blood pressure 88/65 mmHg), tachycardic (heart rate 124 beats/min), and subfebrile (temperature 37.5°C); he was in a state of shock."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X AcuteKidneyInjury) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He had acute renal failure with elevated serum creatinine (505 µmol/L) and a glomerular filtration rate of 11 mL/min/1.73 m2."
+    }
+  ],
   "notes": []
 }

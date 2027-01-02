@@ -49,6 +49,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A previously healthy 67-year old male presented to another hospital complaining of dry cough, wheezing and mild dyspnea."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A previously healthy 67-year old male presented to another hospital complaining of dry cough, wheezing and mild dyspnea."
+    },
+    {
+      "kif": "(attribute DdxPatient Wheezing)",
+      "status": "present",
+      "sentence": "A previously healthy 67-year old male presented to another hospital complaining of dry cough, wheezing and mild dyspnea."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "A previously healthy 67-year old male presented to another hospital complaining of dry cough, wheezing and mild dyspnea."
+    }
+  ],
   "notes": []
 }

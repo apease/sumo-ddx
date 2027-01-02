@@ -40,6 +40,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "We present a case of 48-year-old female with two years history of right-sided TN in V2 and hemifacial spasm."
+    },
+    {
+      "kif": "(attribute DdxPatient MuscleSpasm)",
+      "status": "present",
+      "sentence": "We present a case of 48-year-old female with two years history of right-sided TN in V2 and hemifacial spasm."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The symptoms of electric pain in V2 were provoked by chewing, speaking, etc., reflecting the typical TN."
+    }
+  ],
   "notes": []
 }

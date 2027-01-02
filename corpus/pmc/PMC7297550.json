@@ -44,6 +44,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 62-year-old woman visited our hospital with a 1-day history of lower abdominal pain and bulging from a right groin lesion."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "A 62-year-old woman visited our hospital with a 1-day history of lower abdominal pain and bulging from a right groin lesion."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Her physical examination showed a right inguinal bulge and pain."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalDistension)",
+      "status": "absent",
+      "sentence": "Her abdomen was not distended and was without rebound tenderness and muscular defense."
+    },
+    {
+      "kif": "(attribute DdxPatient IntestinalObstruction)",
+      "status": "absent",
+      "sentence": "1B), with no intestinal obstruction or ischemia."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ischemia) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "1B), with no intestinal obstruction or ischemia."
+    }
+  ],
   "notes": []
 }

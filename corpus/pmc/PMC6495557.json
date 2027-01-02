@@ -50,6 +50,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 54-year old man presenting with progressive cognitive impairment was admitted to the memory clinic at the Department of Psychiatry and Psychotherapy."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ThinkingDifficulty) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 54-year old man presenting with progressive cognitive impairment was admitted to the memory clinic at the Department of Psychiatry and Psychotherapy."
+    },
+    {
+      "kif": "(attribute DdxPatient Insomnia)",
+      "status": "present",
+      "sentence": "The patient received this treatment because of a sleep disorder and restlessness."
+    }
+  ],
   "notes": []
 }

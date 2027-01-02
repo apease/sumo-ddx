@@ -45,6 +45,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 61-year-old man was admitted with acute painless urethral bleeding associated with lower urinary tract symptoms (LUTS), mainly voiding obstruction."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bleeding) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 61-year-old man was admitted with acute painless urethral bleeding associated with lower urinary tract symptoms (LUTS), mainly voiding obstruction."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "He had past medical history of hypertension (HT) and dyslipidemia."
+    }
+  ],
   "notes": []
 }

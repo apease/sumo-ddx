@@ -46,6 +46,62 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "An 18-year-old man presented with complaints of fever for 3 days, which was high grade, continuous in nature, and not associated with chills and rigor."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "An 18-year-old man presented with complaints of fever for 3 days, which was high grade, continuous in nature, and not associated with chills and rigor."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Chills) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "An 18-year-old man presented with complaints of fever for 3 days, which was high grade, continuous in nature, and not associated with chills and rigor."
+    },
+    {
+      "kif": "(attribute DdxPatient Disorientation)",
+      "status": "present",
+      "sentence": "The patient developed altered sensorium 1 day prior to admission."
+    },
+    {
+      "kif": "(attribute DdxPatient Coma)",
+      "status": "present",
+      "sentence": "On examination, he was unconscious with Glasgow Coma Scale (GCS) score of E4V1M4."
+    },
+    {
+      "kif": "(attribute DdxPatient Spasticity)",
+      "status": "present",
+      "sentence": "CNS examination revealed spastic tone along with bilateral positive Babinski sign."
+    },
+    {
+      "kif": "(attribute DdxPatient NeckStiffness)",
+      "status": "present",
+      "sentence": "Meningeal signs were positive, and no cranial nerve involvement was seen."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HIVVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Tests for viral hepatitis, malaria serology, and HIV were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X MalarialPlasmodium) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Tests for viral hepatitis, malaria serology, and HIV were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X DengueFeverVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Dengue serology and chikungunya serology were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChikungunyaVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Dengue serology and chikungunya serology were negative."
+    }
+  ],
   "notes": []
 }

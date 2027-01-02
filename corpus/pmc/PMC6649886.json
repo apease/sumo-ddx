@@ -43,6 +43,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 66-year-old male with history significant for coronary artery disease, presented with an erythematous rash on his back, myalgia, fever, and confusion."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "A 66-year-old male with history significant for coronary artery disease, presented with an erythematous rash on his back, myalgia, fever, and confusion."
+    },
+    {
+      "kif": "(attribute DdxPatient Myalgia)",
+      "status": "present",
+      "sentence": "A 66-year-old male with history significant for coronary artery disease, presented with an erythematous rash on his back, myalgia, fever, and confusion."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 66-year-old male with history significant for coronary artery disease, presented with an erythematous rash on his back, myalgia, fever, and confusion."
+    },
+    {
+      "kif": "(attribute DdxPatient Disorientation)",
+      "status": "present",
+      "sentence": "A 66-year-old male with history significant for coronary artery disease, presented with an erythematous rash on his back, myalgia, fever, and confusion."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Infarction) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "MRI of the brain revealed patchy restricted diffusion and acute infarction concerning for central nervous system (CNS) vasculitis (Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HepatitisCVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Testing for hepatitis C antibody and polymerase chain reaction were negatives."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X AcuteKidneyInjury) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "In the following days, his creatinine got worse gradually reaching 5.8 mg/dL on hospital day four, so he was started on hemodialysis."
+    }
+  ],
   "notes": []
 }

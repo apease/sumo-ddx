@@ -47,6 +47,17 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 68-year-old male had low back pain radiating to bilateral lower limbs, accompanying with intermittent claudication that lasted for 3 months and aggravated 5 days ago."
+    },
+    {
+      "kif": "(attribute DdxPatient Dorsalgia)",
+      "status": "present",
+      "sentence": "A 68-year-old male had low back pain radiating to bilateral lower limbs, accompanying with intermittent claudication that lasted for 3 months and aggravated 5 days ago."
+    }
+  ],
   "notes": []
 }

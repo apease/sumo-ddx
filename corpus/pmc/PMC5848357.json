@@ -45,6 +45,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 34-year-old south Indian female came to our outpatient department with complaints of insidious onset blurring of vision with gradual progression in the right eye for 2 months."
+    },
+    {
+      "kif": "(attribute DdxPatient BlurredVision)",
+      "status": "present",
+      "sentence": "A 34-year-old south Indian female came to our outpatient department with complaints of insidious onset blurring of vision with gradual progression in the right eye for 2 months."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The fall in vision was not associated with any pain or redness."
+    }
+  ],
   "notes": []
 }

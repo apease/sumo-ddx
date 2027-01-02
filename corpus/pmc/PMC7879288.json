@@ -47,6 +47,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 64-year-old woman presented in February 2014 with a painless loss of vision of the right eye (RE) 3 weeks after uncomplicated phacoemulsification and posterior chamber intraocular lens implantation by her local physician."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "present",
+      "sentence": "A 64-year-old woman presented in February 2014 with a painless loss of vision of the right eye (RE) 3 weeks after uncomplicated phacoemulsification and posterior chamber intraocular lens implantation by her local physician."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "A 64-year-old woman presented in February 2014 with a painless loss of vision of the right eye (RE) 3 weeks after uncomplicated phacoemulsification and posterior chamber intraocular lens implantation by her local physician."
+    }
+  ],
   "notes": []
 }

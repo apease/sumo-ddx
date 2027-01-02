@@ -63,6 +63,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "Male patient, aged 6 years and 11 months, with good weight/height gain up to approximately 2 years old."
+    },
+    {
+      "kif": "(attribute DdxPatient FailureToThrive)",
+      "status": "present",
+      "sentence": "After that time, there was an evident weight gain deceleration, which apparently occurred without any definite cause."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "absent",
+      "sentence": "She denied the occurrence of diarrhea, constipation, abdominal pain and/or distension or any other gastrointestinal symptoms."
+    },
+    {
+      "kif": "(attribute DdxPatient Constipation)",
+      "status": "absent",
+      "sentence": "She denied the occurrence of diarrhea, constipation, abdominal pain and/or distension or any other gastrointestinal symptoms."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "absent",
+      "sentence": "She denied the occurrence of diarrhea, constipation, abdominal pain and/or distension or any other gastrointestinal symptoms."
+    },
+    {
+      "kif": "(attribute DdxPatient Cachexia)",
+      "status": "present",
+      "sentence": "On physical examination, the patient showed a regular general status, extremely emaciated, pale (+/4+), apathetic, with scarce subcutaneous tissue, muscle atrophy of the gluteal region and abdominal distension."
+    },
+    {
+      "kif": "(attribute DdxPatient Pallor)",
+      "status": "present",
+      "sentence": "On physical examination, the patient showed a regular general status, extremely emaciated, pale (+/4+), apathetic, with scarce subcutaneous tissue, muscle atrophy of the gluteal region and abdominal distension."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Atrophy) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On physical examination, the patient showed a regular general status, extremely emaciated, pale (+/4+), apathetic, with scarce subcutaneous tissue, muscle atrophy of the gluteal region and abdominal distension."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalDistension)",
+      "status": "present",
+      "sentence": "On physical examination, the patient showed a regular general status, extremely emaciated, pale (+/4+), apathetic, with scarce subcutaneous tissue, muscle atrophy of the gluteal region and abdominal distension."
+    }
+  ],
   "notes": []
 }

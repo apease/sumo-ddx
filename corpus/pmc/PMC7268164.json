@@ -46,6 +46,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "After 3 weeks at the ICU, the patient did not improve and was put on a ventilator; however, his gut eviscerated and he was submitted to a peritoneostomy (Bogota bag technique)."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "A 37-year-old patient victim of a motorcycle accident was presented to the emergency room with shortness of breath, pale and unstable, with a 155 bpm, 96% O2 saturation, a blood pressure of 90 × 60 mmHg and a Glasgow score of 12."
+    },
+    {
+      "kif": "(attribute DdxPatient Pallor)",
+      "status": "present",
+      "sentence": "A 37-year-old patient victim of a motorcycle accident was presented to the emergency room with shortness of breath, pale and unstable, with a 155 bpm, 96% O2 saturation, a blood pressure of 90 × 60 mmHg and a Glasgow score of 12."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Hemorrhage) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A considerable amount of blood was found inside the abdominal cavity."
+    }
+  ],
   "notes": []
 }

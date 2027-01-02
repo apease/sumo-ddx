@@ -48,6 +48,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 55-year-old woman presented with the chief complaints of increasing dizziness and memory impairment for more than 5 years."
+    },
+    {
+      "kif": "(attribute DdxPatient Dizziness)",
+      "status": "present",
+      "sentence": "A 55-year-old woman presented with the chief complaints of increasing dizziness and memory impairment for more than 5 years."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X MemoryLoss) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 55-year-old woman presented with the chief complaints of increasing dizziness and memory impairment for more than 5 years."
+    },
+    {
+      "kif": "(attribute DdxPatient KidneyStone)",
+      "status": "present",
+      "sentence": "Her medical history revealed recurrent nephrolithiasis, hypertension, and osteoporosis."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "Her medical history revealed recurrent nephrolithiasis, hypertension, and osteoporosis."
+    },
+    {
+      "kif": "(attribute DdxPatient Osteoporosis)",
+      "status": "present",
+      "sentence": "Her medical history revealed recurrent nephrolithiasis, hypertension, and osteoporosis."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bradycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Upon physical exam, her resting pulse varied between 38 and 62 bpm with a systolic blood pressure range of 85 to 105 mmHg."
+    }
+  ],
   "notes": []
 }

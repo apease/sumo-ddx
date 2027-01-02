@@ -47,6 +47,102 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 12-year-old premenstrual female of Native American ancestry with mild intermittent asthma and recurrent self-resolving nosebleeds for the past several years presented to an outside institution with sharp, left-sided constant chest pain worsening on deep inspiration accompanied by shortness of breath starting the day of presentation."
+    },
+    {
+      "kif": "(attribute DdxPatient Epistaxis)",
+      "status": "present",
+      "sentence": "A 12-year-old premenstrual female of Native American ancestry with mild intermittent asthma and recurrent self-resolving nosebleeds for the past several years presented to an outside institution with sharp, left-sided constant chest pain worsening on deep inspiration accompanied by shortness of breath starting the day of presentation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 12-year-old premenstrual female of Native American ancestry with mild intermittent asthma and recurrent self-resolving nosebleeds for the past several years presented to an outside institution with sharp, left-sided constant chest pain worsening on deep inspiration accompanied by shortness of breath starting the day of presentation."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "A 12-year-old premenstrual female of Native American ancestry with mild intermittent asthma and recurrent self-resolving nosebleeds for the past several years presented to an outside institution with sharp, left-sided constant chest pain worsening on deep inspiration accompanied by shortness of breath starting the day of presentation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She also reported a five to six-day history of nausea, vomiting, diarrhea, and fevers as high as 103°F the day prior, two months of worsening polyarthralgias, weight loss of 5 kilograms (10% body weight), and malaise."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She also reported a five to six-day history of nausea, vomiting, diarrhea, and fevers as high as 103°F the day prior, two months of worsening polyarthralgias, weight loss of 5 kilograms (10% body weight), and malaise."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "She also reported a five to six-day history of nausea, vomiting, diarrhea, and fevers as high as 103°F the day prior, two months of worsening polyarthralgias, weight loss of 5 kilograms (10% body weight), and malaise."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "She also reported a five to six-day history of nausea, vomiting, diarrhea, and fevers as high as 103°F the day prior, two months of worsening polyarthralgias, weight loss of 5 kilograms (10% body weight), and malaise."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "She also reported a five to six-day history of nausea, vomiting, diarrhea, and fevers as high as 103°F the day prior, two months of worsening polyarthralgias, weight loss of 5 kilograms (10% body weight), and malaise."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "She also reported a five to six-day history of nausea, vomiting, diarrhea, and fevers as high as 103°F the day prior, two months of worsening polyarthralgias, weight loss of 5 kilograms (10% body weight), and malaise."
+    },
+    {
+      "kif": "(attribute DdxPatient Malaise)",
+      "status": "present",
+      "sentence": "She also reported a five to six-day history of nausea, vomiting, diarrhea, and fevers as high as 103°F the day prior, two months of worsening polyarthralgias, weight loss of 5 kilograms (10% body weight), and malaise."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Vital signs on arrival were significant for persistent tachycardia and intermittent hypoxemia requiring oxygen supplementation."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypoxemia)",
+      "status": "present",
+      "sentence": "Vital signs on arrival were significant for persistent tachycardia and intermittent hypoxemia requiring oxygen supplementation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Physical exam during the first 24 hours of her stay demonstrated a friction rub and signs of fluid overload with pretibial pitting edema and jugular venous distention."
+    },
+    {
+      "kif": "(attribute DdxPatient ElevatedSedimentationRate)",
+      "status": "present",
+      "sentence": "Initial workup showed an elevated erythrocyte sedimentation rate (ESR) of 136 mm/hr (normal <20 mm/hr), and significant microcytic anemia with hemoglobin of 7.3g/dL (last checked at the age of four, when it was normal)."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "Initial workup showed an elevated erythrocyte sedimentation rate (ESR) of 136 mm/hr (normal <20 mm/hr), and significant microcytic anemia with hemoglobin of 7.3g/dL (last checked at the age of four, when it was normal)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ValveRegurgitation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Findings were also significant for moderate mitral regurgitation with associated significant left atrial enlargement, tricuspid regurgitation, trivial aortic insufficiency, and moderate pulmonary hypertension with right ventricular systolic pressures 36 cm above that of the right atrium."
+    },
+    {
+      "kif": "(attribute DdxPatient Proteinuria)",
+      "status": "present",
+      "sentence": "Renal ultrasound with Doppler performed due to proteinuria of 22 mg/dL (normal 1-14 mg/dL) showed no signs of intrinsic disease."
+    },
+    {
+      "kif": "(attribute DdxPatient Hemoptysis)",
+      "status": "present",
+      "sentence": "During this period, she had several episodes of small-volume hemoptysis that improved in conjunction with diuresis."
+    }
+  ],
   "notes": []
 }

@@ -50,6 +50,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "We present the case of a 4-year-old Caucasian boy with a blistering skin syndrome."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SkinEruption) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "We present the case of a 4-year-old Caucasian boy with a blistering skin syndrome."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "He presented to an emergency room with a history of loss of appetite, constipation, and agitation of 1-week duration."
+    },
+    {
+      "kif": "(attribute DdxPatient Constipation)",
+      "status": "present",
+      "sentence": "He presented to an emergency room with a history of loss of appetite, constipation, and agitation of 1-week duration."
+    },
+    {
+      "kif": "(attribute DdxPatient Irritability)",
+      "status": "present",
+      "sentence": "He presented to an emergency room with a history of loss of appetite, constipation, and agitation of 1-week duration."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Furthermore, he experienced pain at his buttocks, lower back, thorax, and face."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "At physical examination, erythema and exfoliation were present."
+    },
+    {
+      "kif": "(attribute DdxPatient Desquamation)",
+      "status": "present",
+      "sentence": "At physical examination, erythema and exfoliation were present."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "He was apyretic."
+    }
+  ],
   "notes": []
 }

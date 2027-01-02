@@ -47,6 +47,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 55-year-old woman with undiagnosed familial hypercholesterolaemia, pre-diabetes, tobacco use, physical inactivity, diet consisting of fried and processed foods, and morbid obesity was admitted with chest pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Obesity)",
+      "status": "present",
+      "sentence": "A 55-year-old woman with undiagnosed familial hypercholesterolaemia, pre-diabetes, tobacco use, physical inactivity, diet consisting of fried and processed foods, and morbid obesity was admitted with chest pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 55-year-old woman with undiagnosed familial hypercholesterolaemia, pre-diabetes, tobacco use, physical inactivity, diet consisting of fried and processed foods, and morbid obesity was admitted with chest pain."
+    }
+  ],
   "notes": []
 }

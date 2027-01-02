@@ -51,6 +51,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A previously healthy 35-year-old Hispanic man with a remote history of mild performance anxiety in late adolescence presented to our family medicine residency clinic to establish and seek care for acute onset of anxiety."
+    },
+    {
+      "kif": "(attribute DdxPatient AnxietyDisorder)",
+      "status": "present",
+      "sentence": "A previously healthy 35-year-old Hispanic man with a remote history of mild performance anxiety in late adolescence presented to our family medicine residency clinic to establish and seek care for acute onset of anxiety."
+    },
+    {
+      "kif": "(attribute DdxPatient Palpitation)",
+      "status": "present",
+      "sentence": "On the third day after ingesting MDMA, he began to experience an increase in worry and agitation; he reported having panicked thoughts and development of palpitations, blurry vision, flushing, increased thirst, and insomnia."
+    },
+    {
+      "kif": "(attribute DdxPatient BlurredVision)",
+      "status": "present",
+      "sentence": "On the third day after ingesting MDMA, he began to experience an increase in worry and agitation; he reported having panicked thoughts and development of palpitations, blurry vision, flushing, increased thirst, and insomnia."
+    },
+    {
+      "kif": "(attribute DdxPatient Polydipsia)",
+      "status": "present",
+      "sentence": "On the third day after ingesting MDMA, he began to experience an increase in worry and agitation; he reported having panicked thoughts and development of palpitations, blurry vision, flushing, increased thirst, and insomnia."
+    },
+    {
+      "kif": "(attribute DdxPatient Insomnia)",
+      "status": "present",
+      "sentence": "On the third day after ingesting MDMA, he began to experience an increase in worry and agitation; he reported having panicked thoughts and development of palpitations, blurry vision, flushing, increased thirst, and insomnia."
+    }
+  ],
   "notes": []
 }

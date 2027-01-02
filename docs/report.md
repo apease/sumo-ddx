@@ -206,18 +206,18 @@ are findings SUMO does not give it.
 
 ### Hand-encoded cases
 
-134 PMC cases, up to ten per ICD-10 chapter (the first ten by PMC id whose
-diagnosis is in the matrix), have their presentation findings written by
-hand in each case file's `findings` field: 973 facts, each with the sentence
-it came from, using only the terms the matrix scores. The encoding was done
-from the presentation alone, without the diagnosis or the reveal, and a
-sentence announcing the diagnosis ("a diagnosis of X was made") was not
-encoded. An organism named by a reported laboratory result was encoded; one
-inferred from a stain's morphology was not. Two cases whose presentation is
-a bare heading, one with no patient, one series of three patients and one
+160 PMC cases, up to twelve per ICD-10 chapter (the first twelve by PMC id
+whose diagnosis is in the matrix), have their presentation findings written
+by hand in each case file's `findings` field: 1,120 facts, each with the
+sentence it came from, using only the terms the matrix scores. The encoding
+was done from the presentation alone, without the diagnosis or the reveal,
+and a sentence announcing the diagnosis ("a diagnosis of X was made") was
+not encoded. An organism named by a reported laboratory result was encoded;
+one inferred from a stain's morphology was not. Two cases whose presentation
+is a bare heading, one with no patient, one series of three patients and one
 stillborn foal were left out, and `ddx-eval` uses an encoding instead of
 reading the text whenever a case has one. Against the lexical extractor on
-the same cases, in five batches:
+the same cases, in six batches:
 
 | | Batch | Cases | Top-1 | Top-5 | Top-10 |
 |---|---|---|---|---|---|
@@ -231,8 +231,10 @@ the same cases, in five batches:
 | Encoded | 4 | 27 | 3 | 11 | 14 |
 | Lexical | 5 | 28 | 2 | 4 | 6 |
 | Encoded | 5 | 28 | 4 | 7 | 8 |
-| Lexical | all | 134 | 10 | 23 | 32 |
-| Encoded | all | 134 | 15 | 44 | 52 |
+| Lexical | 6 | 26 | 3 | 4 | 6 |
+| Encoded | 6 | 26 | 4 | 9 | 9 |
+| Lexical | all | 160 | 13 | 27 | 38 |
+| Encoded | all | 160 | 19 | 53 | 61 |
 
 So a perfect reader moves this sample from 17% to 33% in the top five, and
 the later batches, encoded after the first had been measured, agree with it.
@@ -242,22 +244,23 @@ a mother's rash and headache during pregnancy on a congenital rubella
 patient (rank 5), which the encoding rightly does not (rank 82): SUMO has no
 way to state a maternal history, which is the finding that case turns on.
 Accurate encodings of patients with many findings (aplastic anemia with 22,
-rheumatic fever with 18) rank low because every finding also brings in
-conditions that share it. A pneumonia labelled bacterial whose SARS-CoV-2
-test was positive falls from rank 6 to 107 once the organism is encoded,
-since the case reports both infections and the label picks the other. Some
-labels cannot be reached from any reading: a hypereosinophilic syndrome is
-labelled Pruritus from the "itching" in its title, and a carboplatin-induced
-hematuria is labelled from a presentation that stops before the drug is
-given. A report of smoking cessation after a head injury is labelled
-NicotineDependence, and the presentation is the injury. Cavitary lung
-lesions are labelled DentalCaries, two years of backache
+two rheumatic fevers with 18 and 19) rank low because every finding also
+brings in conditions that share it. A pneumonia labelled bacterial whose
+SARS-CoV-2 test was positive falls from rank 6 to 107 once the organism is
+encoded, since the case reports both infections and the label picks the
+other. Some labels cannot be reached from any reading: a hypereosinophilic
+syndrome is labelled Pruritus from the "itching" in its title, and a
+carboplatin-induced hematuria is labelled from a presentation that stops
+before the drug is given. A report of smoking cessation after a head injury
+is labelled NicotineDependence, and the presentation is the injury. Cavitary
+lung lesions are labelled DentalCaries, two years of backache
 PulmonaryHeartDisease, a femur fracture Poliomyelitis, scalp wounds with
-quadriplegia Depression, and a fibroid embolization AcuteKidneyFailure. A
-condition the presentation already names (Bell's palsy, osteoarthritis) is a
-finding, not a candidate, so naming it does not rank it. The headline PMC
-figures above were measured before the encodings; a rerun scores these 134
-from their encodings.
+quadriplegia Depression, a fibroid embolization AcuteKidneyFailure, a
+cerebral vasculitis with cryoglobulins ProstateCancer, and a dry cough with
+wheezing MyelodysplasticSyndrome. A condition the presentation already names
+(Bell's palsy, osteoarthritis) is a finding, not a candidate, so naming it
+does not rank it. The headline PMC figures above were measured before the
+encodings; a rerun scores these 160 from their encodings.
 
 ### Medication check
 

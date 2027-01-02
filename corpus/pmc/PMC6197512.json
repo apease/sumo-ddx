@@ -43,6 +43,17 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "The police brought a 30-year-old man to the emergency department at Frederick Memorial Hospital in Frederick, Maryland, at the request of his mother."
+    },
+    {
+      "kif": "(attribute DdxPatient Irritability)",
+      "status": "present",
+      "sentence": "She reported that he had been unusually volatile for the past three weeks with multiple violent outbursts."
+    }
+  ],
   "notes": []
 }
