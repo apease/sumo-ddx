@@ -66,7 +66,11 @@ pub fn next_questions(
                 .collect::<Option<_>>()?;
             let p_present: f64 = prior.iter().zip(&p).map(|(w, p)| w * p).sum();
             let mut yes: Vec<f64> = prior.iter().zip(&p).map(|(w, p)| w * p).collect();
-            let mut no: Vec<f64> = prior.iter().zip(&p).map(|(w, p)| w * (1.0 - p)).collect();
+            let mut no: Vec<f64> = if fact.shape.is_exposure() {
+                prior.clone()
+            } else {
+                prior.iter().zip(&p).map(|(w, p)| w * (1.0 - p)).collect()
+            };
             normalize(&mut yes);
             normalize(&mut no);
             let expected = p_present * entropy(&yes) + (1.0 - p_present) * entropy(&no);
@@ -174,6 +178,40 @@ mod tests {
         assert!(
             q.iter().all(|x| x.fact.term != "Fever"),
             "an observed finding is not asked"
+        );
+    }
+
+    #[test]
+    fn a_denied_exposure_tells_nothing() {
+        let tick = Row {
+            kind: Kind::Vector,
+            relation: "diseaseVector".into(),
+            ..row("LymeDisease", "Tick")
+        };
+        let mut rows = vec![
+            tick,
+            row("LymeDisease", "Fever"),
+            row("LymeDisease", "Rash"),
+            row("Influenza", "Fever"),
+            row("Influenza", "Rash"),
+        ];
+        rows.extend((0..20).map(|i| row(&format!("Other{i:02}"), "Itch")));
+        let m = model(rows);
+        let obs = [present("Fever"), present("Rash")];
+        let ranked = rank(&m, &obs);
+        let q = next_questions(&m, &ranked, &obs, 5, 3);
+        let bite = q.iter().find(|x| x.fact.shape == Shape::Bitten).unwrap();
+        let lyme = m.likelihood("LymeDisease", &bite.fact).unwrap();
+        let flu = m.likelihood("Influenza", &bite.fact).unwrap();
+        let p = 0.5 * lyme + 0.5 * flu;
+        assert!((bite.p_present - p).abs() < 1e-9);
+        let h = |w: &[f64]| -> f64 { w.iter().map(|x| -x * x.log2()).sum() };
+        let yes = [0.5 * lyme / p, 0.5 * flu / p];
+        let h0 = h(&[0.5, 0.5]);
+        let denial_uninformative = h0 - (p * h(&yes) + (1.0 - p) * h0);
+        assert!(
+            (bite.gain - denial_uninformative).abs() < 1e-9,
+            "only a reported bite moves the leaders"
         );
     }
 

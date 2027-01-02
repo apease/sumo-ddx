@@ -10,7 +10,12 @@
 //! list is strong evidence for it. An observed fact adds
 //! `ln(P(f | C) / q(f))`, a ruled-out fact `ln((1 - P(f | C)) / (1 - q(f)))`,
 //! and a fact of `C` the case does not mention `ln(1 - STATED * MENTIONED)`.
-//! Terms that are zero, from facts `C` does not have, are left out.
+//! Terms that are zero, from facts `C` does not have, are left out. A
+//! mechanism ([`OBLIGATE_RELATIONS`]), a toxin ([`SILENT_KINDS`]) or an
+//! exposure ([`Shape::is_exposure`](crate::facts::Shape::is_exposure)) that
+//! the case does not mention adds nothing, since case reports seldom state
+//! them. A denied exposure adds nothing either: patients often miss or
+//! forget one, such as a tick bite.
 
 use std::collections::BTreeMap;
 
@@ -18,7 +23,7 @@ use serde::Serialize;
 
 use crate::case::FindingStatus;
 use crate::facts::{Fact, Observation};
-use crate::matrix::{Basis, Matrix, ProofVerdict, Row};
+use crate::matrix::{Basis, Kind, Matrix, ProofVerdict, Row};
 
 /// `P(f | C)` for a fact the matrix states of `C` with no frequency band.
 /// Such a fact says the condition has the finding and nothing about how
@@ -39,6 +44,11 @@ const P_BOUNDS: (f64, f64) = (0.001, 0.999);
 /// ulceration) that a case report seldom names even when it is there, so a
 /// case that does not mention one is no evidence either way.
 pub const OBLIGATE_RELATIONS: &[&str] = &["diseaseProcess"];
+
+/// Row kinds whose value a case report seldom names even when it is there,
+/// so a case that does not mention one is no evidence against the
+/// condition: a toxin is inferred from the disease, not reported.
+pub const SILENT_KINDS: &[Kind] = &[Kind::Toxin];
 
 /// What a model knows of one fact of one condition.
 #[derive(Debug, Clone, Copy, PartialEq)]
@@ -128,7 +138,9 @@ impl Model {
                 let stated = Stated {
                     row: i,
                     p,
-                    counts_unmentioned: !mechanism,
+                    counts_unmentioned: !mechanism
+                        && !SILENT_KINDS.contains(&row.kind)
+                        && !fact.shape.is_exposure(),
                 };
                 let slot = facts
                     .entry(row.condition.clone())
@@ -220,6 +232,9 @@ pub fn rank(model: &Model, observations: &[Observation]) -> Vec<Ranked> {
         }
         let mut terms = Vec::new();
         for (o, q) in &observed {
+            if o.status == FindingStatus::Absent && o.fact.shape.is_exposure() {
+                continue;
+            }
             let Some(Stated { row, p: band, .. }) = facts.get(&o.fact).copied() else {
                 continue;
             };
@@ -507,6 +522,60 @@ mod tests {
             a.terms.iter().all(|t| t.reason != Reason::Unmentioned),
             "an unmentioned mechanism costs nothing"
         );
+    }
+
+    #[test]
+    fn exposures_count_when_reported_and_not_when_left_out() {
+        let vector = |c: &str| Row {
+            kind: Kind::Vector,
+            relation: "diseaseVector".into(),
+            ..row(c, "Tick", direct(), None)
+        };
+        let mut rows = vec![
+            vector("LymeDisease"),
+            row("LymeDisease", "Fever", direct(), None),
+            row("Influenza", "Fever", direct(), None),
+        ];
+        rows.extend((0..20).map(|i| row(&format!("Other{i:02}"), "Itch", direct(), None)));
+        let m = Model::new(&matrix(rows), RowSet::All);
+        let tick = |status| Observation {
+            fact: Fact {
+                shape: Shape::Bitten,
+                term: "Tick".into(),
+            },
+            status,
+        };
+        let score = |r: &[Ranked], c: &str| r.iter().find(|x| x.condition == c).unwrap().score;
+        let fever = obs("Fever", FindingStatus::Present);
+        let silent = rank(&m, std::slice::from_ref(&fever));
+        assert!(
+            (score(&silent, "LymeDisease") - score(&silent, "Influenza")).abs() < 1e-12,
+            "an unmentioned exposure costs nothing"
+        );
+        let bitten = rank(&m, &[fever.clone(), tick(FindingStatus::Present)]);
+        assert_eq!(bitten[0].condition, "LymeDisease");
+        assert!(score(&bitten, "LymeDisease") > score(&bitten, "Influenza") + 1.5);
+        let denied = rank(&m, &[fever.clone(), tick(FindingStatus::Absent)]);
+        assert_eq!(score(&denied, "LymeDisease"), score(&silent, "LymeDisease"));
+    }
+
+    #[test]
+    fn an_unmentioned_toxin_costs_nothing() {
+        let toxin = Row {
+            kind: Kind::Toxin,
+            relation: "diseaseToxin".into(),
+            ..row("Pertussis", "PertussisToxin", direct(), None)
+        };
+        let mut rows = vec![
+            toxin,
+            row("Pertussis", "Coughing", direct(), None),
+            row("Bronchitis", "Coughing", direct(), None),
+        ];
+        rows.extend((0..20).map(|i| row(&format!("Other{i:02}"), "Itch", direct(), None)));
+        let m = Model::new(&matrix(rows), RowSet::All);
+        let r = rank(&m, &[obs("Coughing", FindingStatus::Present)]);
+        let p = r.iter().find(|x| x.condition == "Pertussis").unwrap();
+        assert!(p.terms.iter().all(|t| t.reason != Reason::Unmentioned));
     }
 
     #[test]

@@ -137,6 +137,20 @@ obligate, but a case that does not mention one is no evidence against it.
 A finding with no band has an unknown frequency, and weighs at 0.5, the
 expected value of an unknown frequency under a uniform prior.
 
+Besides findings, sites, tissues and pathogens, the scorer reads three
+kinds of row as facts about the patient: a `diseaseToxin` value as a toxin
+located in the patient (the rule SUMO states for it), a `diseaseVector`
+value as the patient having been bitten by an animal of that class, and a
+`diseaseCarcinogen` value as the patient having been exposed to that
+substance (SUMO's rule for it, without the time). A toxin is inferred from
+the disease rather than reported, and an exposure is seldom stated, so one a
+case does not mention is no evidence against the condition; a denied
+exposure is no evidence either, since patients often miss or forget one,
+such as a tick bite. On the corpus this moves five vector-borne cases up
+(Rocky Mountain spotted fever from 127 to 35 and from 32 to 6, Lyme disease
+from 32 to 11, ehrlichiosis from 10 to 2, tularemia from 3 to 1) and one
+down, where the lexical reader misses a negation.
+
 English names are read from a separate KB: the proving files plus
 `domainEnglishFormat.kif` (`--name-files`), which slows every proof.
 

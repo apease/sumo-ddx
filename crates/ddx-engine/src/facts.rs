@@ -18,8 +18,23 @@ pub enum Shape {
     Process,
     /// An instance of `T` that is part of P: sites and tissues.
     Part,
-    /// An instance of `T` located in P: pathogens.
+    /// An instance of `T` located in P: pathogens and toxins.
     Located,
+    /// An instance of `T` bit P: `diseaseVector` values, such as ticks.
+    Bitten,
+    /// P took part in a process whose patient is an instance of `T`:
+    /// `diseaseCarcinogen` values, such as asbestos, read as SUMO's rule for
+    /// that relation reads them.
+    Exposed,
+}
+
+impl Shape {
+    /// An exposure: something that happened to the patient rather than a
+    /// sign of the condition. A case report seldom says an exposure did not
+    /// happen, so one it leaves out is no evidence either way.
+    pub fn is_exposure(self) -> bool {
+        matches!(self, Shape::Bitten | Shape::Exposed)
+    }
 }
 
 /// One fact about the patient.
@@ -37,7 +52,9 @@ impl Fact {
             (Kind::Finding, "diseaseSymptom" | FREQUENCY_RELATION) => Shape::Attribute,
             (Kind::Finding, _) => Shape::Process,
             (Kind::Site | Kind::Tissue, _) => Shape::Part,
-            (Kind::Pathogen, _) => Shape::Located,
+            (Kind::Pathogen | Kind::Toxin, _) => Shape::Located,
+            (Kind::Vector, _) => Shape::Bitten,
+            (Kind::Carcinogen, _) => Shape::Exposed,
             _ => return None,
         };
         Some(Fact {
@@ -56,6 +73,12 @@ impl Fact {
             }
             Shape::Part => format!("(exists (?X) (and (instance ?X {t}) (part ?X {p})))"),
             Shape::Located => format!("(exists (?X) (and (instance ?X {t}) (located ?X {p})))"),
+            Shape::Bitten => format!(
+                "(exists (?B ?X) (and (instance ?B Biting) (instance ?X {t}) (agent ?B ?X) (patient ?B {p})))"
+            ),
+            Shape::Exposed => format!(
+                "(exists (?E ?X) (and (instance ?E Process) (instance ?X {t}) (patient ?E ?X) (experiencer ?E {p})))"
+            ),
         }
     }
 
@@ -75,6 +98,16 @@ impl Fact {
                     _ => return None,
                 };
                 (shape, *t)
+            }
+            ["exists", "?B", "?X", "and", "instance", "?B", "Biting", "instance", "?X", t, "agent", "?B", "?X", "patient", "?B", p]
+                if *p == PATIENT =>
+            {
+                (Shape::Bitten, *t)
+            }
+            ["exists", "?E", "?X", "and", "instance", "?E", "Process", "instance", "?X", t, "patient", "?E", "?X", "experiencer", "?E", p]
+                if *p == PATIENT =>
+            {
+                (Shape::Exposed, *t)
             }
             _ => return None,
         };
@@ -140,6 +173,13 @@ mod tests {
         assert_eq!(f(Kind::Finding, "pathologicSymptom"), Some(Shape::Process));
         assert_eq!(f(Kind::Site, "diseaseSite"), Some(Shape::Part));
         assert_eq!(f(Kind::Pathogen, "diseasePathogen"), Some(Shape::Located));
+        assert_eq!(f(Kind::Toxin, "diseaseToxin"), Some(Shape::Located));
+        assert_eq!(f(Kind::Vector, "diseaseVector"), Some(Shape::Bitten));
+        assert_eq!(
+            f(Kind::Carcinogen, "diseaseCarcinogen"),
+            Some(Shape::Exposed)
+        );
+        assert_eq!(f(Kind::Transmission, "diseaseTransmission"), None);
         assert_eq!(f(Kind::Gene, "diseaseGene"), None);
     }
 
@@ -150,6 +190,8 @@ mod tests {
             Shape::Process,
             Shape::Part,
             Shape::Located,
+            Shape::Bitten,
+            Shape::Exposed,
         ] {
             let fact = Fact {
                 shape,
@@ -157,6 +199,29 @@ mod tests {
             };
             assert_eq!(Fact::parse(&fact.kif()), Some(fact));
         }
+    }
+
+    #[test]
+    fn exposures_read_as_sumo_states_them() {
+        let tick = Fact {
+            shape: Shape::Bitten,
+            term: "Tick".into(),
+        };
+        assert_eq!(
+            tick.kif(),
+            "(exists (?B ?X) (and (instance ?B Biting) (instance ?X Tick) (agent ?B ?X) (patient ?B DdxPatient)))"
+        );
+        let asbestos = Fact {
+            shape: Shape::Exposed,
+            term: "Asbestos".into(),
+        };
+        assert!(asbestos.kif().contains("(experiencer ?E DdxPatient)"));
+        assert!(tick.shape.is_exposure() && asbestos.shape.is_exposure());
+        assert!(!Shape::Located.is_exposure());
+        assert_eq!(
+            Fact::parse(&tick.kif().replace("agent ?B ?X", "agent ?X ?B")),
+            None
+        );
     }
 
     #[test]
