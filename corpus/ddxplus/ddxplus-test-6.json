@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 52-year-old male patient.",
-    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: heavy. Do you feel pain somewhere? iliac fossa(R). Do you feel pain somewhere? iliac fossa(L). Do you feel pain somewhere? hip(R). Do you feel pain somewhere? hip(L). Do you feel pain somewhere? testicle(L). Does the pain radiate to another location? nowhere. Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? pale. Do your lesions peel off? N. Where is the affected region located? iliac fossa(L). Is the lesion (or are the lesions) larger than 1cm? Y. Were you born prematurely or did you suffer any complication at birth? Do you have intense coughing fits? Have you traveled out of the country in the last 4 weeks? N. Are the symptoms or pain increased with coughing, with an effort like lifting a weight or from forcing a bowel movement?"
+    "The patient is a 52-year-old male.",
+    "He has pain related to his reason for consulting. His pain is heavy. He has pain in the right iliac fossa. He has pain in the left iliac fossa. He has pain in the right hip. He has pain in the left hip. He has pain in the left testicle. The pain does not radiate to another location. He has lesions, redness or problems on his skin that he believes are related to the condition he is consulting for. The rash is pale. His lesions do not peel off. The affected region is the left iliac fossa. The lesion is larger than 1 cm. He was born prematurely or had a complication at birth. He has intense coughing fits. He has not traveled out of the country in the last 4 weeks. The symptoms or pain are increased with coughing, with an effort like lifting a weight, or with forcing a bowel movement."
   ],
   "final_diagnosis": {
     "sumo": [

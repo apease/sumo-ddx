@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 33-year-old male patient.",
-    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: haunting. Characterize your pain: a knife stroke. Characterize your pain: sharp. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? breast(R). Do you feel pain somewhere? posterior chest wall(R). Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? posterior chest wall(R). Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you have intense coughing fits? Have you traveled out of the country in the last 4 weeks? N. Do you have pain that is increased with movement? Do you have pain that is increased when you breathe in deeply?"
+    "The patient is a 33-year-old male.",
+    "He has pain related to his reason for consulting. His pain is haunting. His pain feels like a knife stroke. His pain is sharp. He has pain in the right side of the chest. He has pain in the left side of the chest. He has pain in the right breast. He has pain in the right posterior chest wall. He has pain in the left posterior chest wall. The pain radiates to the right posterior chest wall. He has significant shortness of breath or difficulty breathing. He drinks alcohol excessively or has an addiction to alcohol. He has intense coughing fits. He has not traveled out of the country in the last 4 weeks. He has pain that is increased with movement. He has pain that is increased when he breathes in deeply."
   ],
   "final_diagnosis": {
     "sumo": [

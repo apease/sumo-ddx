@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 13-year-old female patient.",
-    "Have you noticed weakness in your facial muscles and/or eyes? Do you feel weakness in both arms and/or both legs? Have you had weakness or paralysis on one side of the face, which may still be present or completely resolved? Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body? Have you traveled out of the country in the last 4 weeks? N."
+    "The patient is a 13-year-old female.",
+    "She has noticed weakness in her facial muscles or eyes. She feels weakness in both arms or both legs. She has had weakness or paralysis on one side of the face, which may still be present or may have resolved. She has or had numbness, loss of sensitivity or tingling somewhere on her body. She has not traveled out of the country in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

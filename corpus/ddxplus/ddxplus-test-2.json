@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 49-year-old male patient.",
-    "Have you started or taken any antipsychotic medication within the last 7 days? Have you ever felt like you were suffocating for a very short time associated with inability to breathe or speak? Have you been treated in hospital recently for nausea, agitation, intoxication or aggressive behavior and received medication via an intravenous or intramuscular route? Do you have trouble keeping your tongue in your mouth? Do you have a hard time opening/raising one or both eyelids? Do you have annoying muscle spasms in your face, neck or any other part of your body? Have you traveled out of the country in the last 4 weeks? N."
+    "The patient is a 49-year-old male.",
+    "He has started or taken antipsychotic medication within the last 7 days. He has felt like he was suffocating for a very short time, with an inability to breathe or speak. He has recently been treated in hospital for nausea, agitation, intoxication or aggressive behavior, and received medication by an intravenous or intramuscular route. He has trouble keeping his tongue in his mouth. He has a hard time opening or raising one or both eyelids. He has annoying muscle spasms in his face, neck or another part of his body. He has not traveled out of the country in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

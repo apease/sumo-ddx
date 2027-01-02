@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 48-year-old male patient.",
-    "Do you have a poor diet? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: tugging. Characterize your pain: a cramp. Do you feel pain somewhere? top of the head. Do you feel pain somewhere? temple(L). Does the pain radiate to another location? nowhere. Do you feel slightly dizzy or lightheaded? Do you constantly feel fatigued or do you have non-restful sleep? Do you have chronic kidney failure? Are you taking any new oral anticoagulants ((NOACs)? Have you noticed light red blood or blood clots in your stool? Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight?"
+    "The patient is a 48-year-old male.",
+    "He has a poor diet. He has pain related to his reason for consulting. His pain is tugging. His pain feels like a cramp. He has pain in the top of the head. He has pain in the left temple. The pain does not radiate to another location. He feels slightly dizzy or lightheaded. He constantly feels fatigued or has non-restful sleep. He has chronic kidney failure. He is taking a new oral anticoagulant. He has noticed light red blood or blood clots in his stool. He has not traveled out of the country in the last 4 weeks. His BMI is less than 18.5, or he is underweight."
   ],
   "final_diagnosis": {
     "sumo": [

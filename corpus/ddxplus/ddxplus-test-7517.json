@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 53-year-old female patient.",
-    "Do you have chest pain even at rest? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: a knife stroke. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? breast(R). Do you feel pain somewhere? breast(L). Does the pain radiate to another location? nowhere. Do you have a chronic obstructive pulmonary disease (COPD)? Have you traveled out of the country in the last 4 weeks? N. Do you have pain that is increased when you breathe in deeply?"
+    "The patient is a 53-year-old female.",
+    "She has chest pain even at rest. She has pain related to her reason for consulting. Her pain feels like a knife stroke. She has pain in the lower chest. She has pain in the right breast. She has pain in the left breast. The pain does not radiate to another location. She has chronic obstructive pulmonary disease. She has not traveled out of the country in the last 4 weeks. She has pain that is increased when she breathes in deeply."
   ],
   "final_diagnosis": {
     "sumo": [

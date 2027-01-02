@@ -4,12 +4,14 @@
 DDXPlus (Fansi Tchango et al., 2022; CC BY) is a set of synthetic patients
 over 49 conditions. This maps each condition to a SUMO condition through its
 ICD-10 code and SUMO's codeMapping facts, and writes a deterministic sample
-of the test split as case files whose presentation is the English text of
-each evidence the patient has: the question, and for a categorical or
-multi-choice evidence the chosen value. `ddx-eval` then reads them with the
+of the test split as case files whose presentation states each evidence the
+patient has, in the third person: tools/ddxplus-statements.tsv gives, for each
+DDXPlus question, the statement a "yes" makes true ("She has a cough." for
+"Do you have a cough?"), and for a categorical or multi-choice evidence the
+statement with the chosen value. `ddx-eval` then reads them with the
 same lexical extraction as the published case reports.
 
-A patient whose evidence text names the diagnosis is left out, as a case
+A patient whose evidence questions name the diagnosis is left out, as a case
 report whose presentation names it would be. Standard library only.
 
   python3 tools/ddxplus.py --sumo ../sumo --sources build/sources/ddxplus \
@@ -35,8 +37,8 @@ SOURCE_URL = "https://figshare.com/articles/dataset/DDXPlus_Dataset/20043374"
 ATTRIBUTION = (
     "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset "
     "For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. "
-    "Licensed under CC-BY-4.0. A test-split patient, written out as the English "
-    "text of the evidence it has."
+    "Licensed under CC-BY-4.0. A test-split patient, written out as statements of "
+    "the evidence it has."
 )
 
 
@@ -105,6 +107,74 @@ def evidence_text(token, evidences):
     return text
 
 
+def load_statements(path):
+    """Evidence code (or CODE@VALUE) -> its statement, from the reviewed table."""
+    out = {}
+    for line in open(path, encoding="utf-8"):
+        if line.startswith("#") or not line.strip():
+            continue
+        code, statement = line.rstrip("\n").split("\t")[:2]
+        out[code] = statement
+    return out
+
+
+# DDXPlus value labels that are not the English name of the place: French
+# words left untranslated, and notes in parentheses
+PLACES = {
+    "epigastric": "epigastrium",
+    "palace": "palate",
+    "ischio jambier": "hamstring",
+    "back of head": "back of the head",
+    "finger (index)": "index finger",
+    "finger (little finger)": "little finger",
+    "finger (middle)": "middle finger",
+    "finger (ring finger)": "ring finger",
+    "toe (1)": "first toe",
+    "toe (2)": "second toe",
+    "toe (3)": "third toe",
+    "little toe (4)": "fourth toe",
+    "Caraibes": "the Caribbean",
+}
+
+
+def value_words(label):
+    """A value label as words: 'hypochondrium(R)' -> 'right hypochondrium'."""
+    side = ""
+    for mark, word in (("(R)", "right "), ("(L)", "left ")):
+        if label.endswith(mark):
+            label, side = label[: -len(mark)].strip(), word
+    return side + PLACES.get(label, label)
+
+
+def pronouns(sex):
+    """The placeholders of a statement for a patient of this sex ('F', 'M' or other)."""
+    subject, possessive, obj = {"F": ("she", "her", "her"), "M": ("he", "his", "him")}.get(
+        sex, ("the patient", "the patient's", "the patient")
+    )
+    return {"S": subject.capitalize(), "s": subject, "P": possessive.capitalize(), "p": possessive, "o": obj}
+
+
+def evidence_statement(token, evidences, statements, words):
+    """The statement of one EVIDENCES token for a patient, or None: the table's row for
+    the code and value, else for the code with the value put in."""
+    name, _, value = token.partition("_@_")
+    e = evidences.get(name)
+    if e is None:
+        return None
+    label = None
+    if value:
+        meaning = e.get("value_meaning", {}).get(value, {})
+        label = meaning.get("en") if isinstance(meaning, dict) else None
+        if not label or label.upper() == "NA":
+            return None
+    template = statements.get(f"{name}@{label}") if label else None
+    if template is None:
+        template = statements.get(name)
+    if template is None or ("{v}" in template and not label):
+        return None
+    return template.format(v=value_words(label) if label else "", **words)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--sumo", required=True)
@@ -112,12 +182,15 @@ def main():
     ap.add_argument("--per-condition", type=int, default=10)
     ap.add_argument("--out", default="build/ddxplus")
     ap.add_argument("--overrides", default=os.path.join(os.path.dirname(__file__), "ddxplus-sumo.tsv"))
+    ap.add_argument("--statements", default=os.path.join(os.path.dirname(__file__), "ddxplus-statements.tsv"))
+    ap.add_argument("--retrieved", default=datetime.date.today().isoformat(), help="the date the sources were retrieved")
     args = ap.parse_args()
 
     conditions = json.load(open(os.path.join(args.sources, "release_conditions.json"), encoding="utf-8"))
     evidences = json.load(open(os.path.join(args.sources, "release_evidences.json"), encoding="utf-8"))
     sumo = Sumo(args.sumo)
     mapping = map_conditions(conditions, sumo, load_overrides(args.overrides))
+    statements = load_statements(args.statements)
 
     os.makedirs(args.out, exist_ok=True)
     with open(os.path.join(args.out, "conditions.tsv"), "w", encoding="utf-8") as f:
@@ -128,7 +201,7 @@ def main():
 
     cases_dir = os.path.join(args.out, "cases", "ddxplus")
     os.makedirs(cases_dir, exist_ok=True)
-    today = datetime.date.today().isoformat()
+    today = args.retrieved
     taken = collections.Counter()
     leaks = collections.Counter()
     zf = zipfile.ZipFile(os.path.join(args.sources, "release_test_patients.zip"))
@@ -144,20 +217,28 @@ def main():
         if term is None or taken[name] >= args.per_condition:
             continue
         texts = []
+        told = []
+        words = pronouns(row["SEX"])
         for token in ast.literal_eval(row["EVIDENCES"]):
             t = evidence_text(token, evidences)
             if t and t not in texts:
                 texts.append(t)
+            told_one = evidence_statement(token, evidences, statements, words)
+            if told_one and told_one not in told:
+                told.append(told_one)
         if not texts:
             continue
         sex = {"F": "female", "M": "male"}.get(row["SEX"], "")
         opening = f"A {row['AGE']}-year-old {sex} patient.".replace("  ", " ")
-        presentation = [opening, " ".join(texts)]
         stated = conditions[name]["cond-name-eng"]
-        text = " ".join(presentation).lower()
+        # whether the evidence names the diagnosis is judged on DDXPlus's own questions
+        text = " ".join([opening] + texts).lower()
         if stated.lower() in text or name.lower() in text:
             leaks[name] += 1
             continue
+        # the presentation states the evidence: "She has a cough." for "Do you have a cough?"
+        opening = f"The patient is a {row['AGE']}-year-old {sex}.".replace("  ", " ") if sex else f"The patient is {row['AGE']} years old."
+        presentation = [opening, " ".join(told)]
         case = {
             "schema_version": 1,
             "id": f"synthetic:ddxplus-test-{i}",

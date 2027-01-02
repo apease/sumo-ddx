@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 61-year-old female patient.",
-    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: burning. Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? upper chest. Do you feel pain somewhere? pharynx. Do you feel pain somewhere? breast(R). Do you feel pain somewhere? posterior chest wall(R). Does the pain radiate to another location? nowhere. Do you have a cough that produces colored or more abundant sputum than usual? Do you have a fever (either felt or measured with a thermometer)? Do you have a sore throat? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have nasal congestion or a clear runny nose? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Have you noticed a wheezing sound when you exhale?"
+    "The patient is a 61-year-old female.",
+    "She has pain related to her reason for consulting. Her pain is sensitive. Her pain is burning. She has pain in the left side of the chest. She has pain in the upper chest. She has pain in the pharynx. She has pain in the right breast. She has pain in the right posterior chest wall. The pain does not radiate to another location. She has a cough that produces colored or more abundant sputum than usual. She has a fever. She has a sore throat. She has chronic obstructive pulmonary disease. She has nasal congestion or a clear runny nose. She has a cough. She has not traveled out of the country in the last 4 weeks. She has noticed a wheezing sound when she exhales."
   ],
   "final_diagnosis": {
     "sumo": [

@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 49-year-old female patient.",
-    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: haunting. Characterize your pain: sensitive. Characterize your pain: tugging. Characterize your pain: burning. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? upper chest. Do you feel pain somewhere? hypochondrium(R). Does the pain radiate to another location? lower chest. Does the pain radiate to another location? upper chest. Are you significantly overweight compared to people of the same height as you? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you have a hiatal hernia? Have you recently had stools that were black (like coal)? Do you think you are pregnant or are you currently pregnant? Do you have a burning sensation that starts in your stomach then goes up into your throat, and can be associated with a bitter taste in your mouth? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Are your symptoms worse when lying down and alleviated while sitting up?"
+    "The patient is a 49-year-old female.",
+    "She has pain related to her reason for consulting. Her pain is haunting. Her pain is sensitive. Her pain is tugging. Her pain is burning. She has pain in the lower chest. She has pain in the upper chest. She has pain in the right hypochondrium. The pain radiates to the lower chest. The pain radiates to the upper chest. She is significantly overweight compared to people of the same height. She drinks alcohol excessively or has an addiction to alcohol. She has a hiatal hernia. She has recently had black stools. She thinks she is pregnant, or she is pregnant. She has a burning sensation that starts in her stomach and goes up into her throat, and can be associated with a bitter taste in her mouth. She has a cough. She has not traveled out of the country in the last 4 weeks. Her symptoms are worse when lying down and alleviated while sitting up."
   ],
   "final_diagnosis": {
     "sumo": [

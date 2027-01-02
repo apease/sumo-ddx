@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 2-year-old female patient.",
-    "Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a fever (either felt or measured with a thermometer)? Do you have nasal congestion or a clear runny nose? Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Are your symptoms more prominent at night?"
+    "The patient is a 2-year-old female.",
+    "She has significant shortness of breath or difficulty breathing. She has a fever. She has nasal congestion or a clear runny nose. She has not traveled out of the country in the last 4 weeks. Her vaccinations are up to date. Her symptoms are more prominent at night."
   ],
   "final_diagnosis": {
     "sumo": [

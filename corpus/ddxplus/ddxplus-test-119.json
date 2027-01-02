@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 31-year-old male patient.",
-    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: tedious. Characterize your pain: exhausting. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? biceps(L). Do you feel pain somewhere? breast(R). Do you feel pain somewhere? posterior chest wall(R). Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? biceps(R). Does the pain radiate to another location? biceps(L). Does the pain radiate to another location? thyroid cartilage. Does the pain radiate to another location? thoracic spine. Does the pain radiate to another location? shoulder(R). Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have diabetes? Are you significantly overweight compared to people of the same height as you? Do you drink alcohol excessively or do you have an addiction to alcohol? Do you smoke cigarettes? Do you constantly feel fatigued or do you have non-restful sleep? Do you have high blood pressure or do you take medications to treat high blood pressure? Do you exercise regularly, 4 times per week or more? Have you traveled out of the country in the last 4 weeks? N. Do you have symptoms that are increased with physical exertion but alleviated with rest?"
+    "The patient is a 31-year-old male.",
+    "He has pain related to his reason for consulting. His pain is tedious. His pain is exhausting. He has pain in the lower chest. He has pain in the left biceps. He has pain in the right breast. He has pain in the right posterior chest wall. He has pain in the left posterior chest wall. The pain radiates to the right biceps. The pain radiates to the left biceps. The pain radiates to the thyroid cartilage. The pain radiates to the thoracic spine. The pain radiates to the right shoulder. He has significant shortness of breath or difficulty breathing. He has diabetes. He is significantly overweight compared to people of the same height. He drinks alcohol excessively or has an addiction to alcohol. He smokes cigarettes. He constantly feels fatigued or has non-restful sleep. He has high blood pressure or takes medications to treat high blood pressure. He exercises regularly, 4 times per week or more. He has not traveled out of the country in the last 4 weeks. He has symptoms that are increased with physical exertion but alleviated with rest."
   ],
   "final_diagnosis": {
     "sumo": [

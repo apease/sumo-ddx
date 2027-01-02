@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 48-year-old male patient.",
-    "Are you significantly overweight compared to people of the same height as you? Do you wheeze while inhaling or is your breathing noisy after coughing spells? Do you have asthma or have you ever had to use a bronchodilator in the past? Did you vomit after coughing? Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date?"
+    "The patient is a 48-year-old male.",
+    "He is significantly overweight compared to people of the same height. He wheezes while inhaling, or his breathing is noisy after coughing spells. He has asthma or has had to use a bronchodilator in the past. He vomited after coughing. He has not traveled out of the country in the last 4 weeks. His vaccinations are up to date."
   ],
   "final_diagnosis": {
     "sumo": [

@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 33-year-old female patient.",
-    "Have you been diagnosed with hyperthyroidism? Do you have severe Chronic Obstructive Pulmonary Disease (COPD)? Are you experiencing shortness of breath or difficulty breathing in a significant way? Are you significantly overweight compared to people of the same height as you? Do you have high blood pressure or do you take medications to treat high blood pressure? Have you ever had a heart attack or do you have angina (chest pain)? Do you have a known heart defect? Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Do you feel your heart is beating very irregularly or in a disorganized pattern? Have you traveled out of the country in the last 4 weeks? N. Do you have symptoms that are increased with physical exertion but alleviated with rest?"
+    "The patient is a 33-year-old female.",
+    "She has been diagnosed with hyperthyroidism. She has severe chronic obstructive pulmonary disease. She has significant shortness of breath or difficulty breathing. She is significantly overweight compared to people of the same height. She has high blood pressure or takes medications to treat high blood pressure. She has had a heart attack or has angina. She has a known heart defect. She feels that her heart is beating fast or irregularly, or feels palpitations. She feels that her heart is beating very irregularly or in a disorganized pattern. She has not traveled out of the country in the last 4 weeks. She has symptoms that are increased with physical exertion but alleviated with rest."
   ],
   "final_diagnosis": {
     "sumo": [

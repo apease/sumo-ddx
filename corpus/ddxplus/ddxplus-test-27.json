@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 49-year-old female patient.",
-    "Do you have an active cancer? Have you been coughing up blood? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: sharp. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? scapula(R). Do you feel pain somewhere? scapula(L). Do you feel pain somewhere? posterior chest wall(R). Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? side of the chest(L). Does the pain radiate to another location? scapula(L). Does the pain radiate to another location? breast(R). Does the pain radiate to another location? breast(L). Does the pain radiate to another location? posterior chest wall(R). Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you currently take hormones? Have you ever had deep vein thrombosis (DVT)? Where is the swelling located? nowhere. Did you lose consciousness? Have you had surgery within the last month? Have you traveled out of the country in the last 4 weeks? North America."
+    "The patient is a 49-year-old female.",
+    "She has an active cancer. She has been coughing up blood. She has pain related to her reason for consulting. Her pain is sensitive. Her pain is sharp. She has pain in the right side of the chest. She has pain in the right scapula. She has pain in the left scapula. She has pain in the right posterior chest wall. She has pain in the left posterior chest wall. The pain radiates to the left side of the chest. The pain radiates to the left scapula. The pain radiates to the right breast. The pain radiates to the left breast. The pain radiates to the right posterior chest wall. She has significant shortness of breath or difficulty breathing. She currently takes hormones. She has had deep vein thrombosis. She has no swelling. She lost consciousness. She has had surgery within the last month. She has traveled to North America in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

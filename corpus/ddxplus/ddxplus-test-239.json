@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 61-year-old female patient.",
-    "Do you have chronic pancreatitis? Have you had diarrhea or an increase in stool frequency? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: a cramp. Do you feel pain somewhere? flank(L). Do you feel pain somewhere? belly. Does the pain radiate to another location? thoracic spine. Do you have diabetes? Do you constantly feel fatigued or do you have non-restful sleep? Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? yellow. Do your lesions peel off? N. Where is the affected region located? epigastric. Is the lesion (or are the lesions) larger than 1cm? Y. Are you feeling nauseous or do you feel like vomiting? Have you had an involuntary weight loss over the last 3 months? Have you traveled out of the country in the last 4 weeks? N."
+    "The patient is a 61-year-old female.",
+    "She has chronic pancreatitis. She has had diarrhea or an increase in stool frequency. She has pain related to her reason for consulting. Her pain is sensitive. Her pain feels like a cramp. She has pain in the left flank. She has pain in the belly. The pain radiates to the thoracic spine. She has diabetes. She constantly feels fatigued or has non-restful sleep. She has lesions, redness or problems on her skin that she believes are related to the condition she is consulting for. The rash is yellow. Her lesions do not peel off. The affected region is the epigastrium. The lesion is larger than 1 cm. She feels nauseous or feels like vomiting. She has had an involuntary weight loss over the last 3 months. She has not traveled out of the country in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

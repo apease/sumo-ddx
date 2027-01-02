@@ -1,0 +1,239 @@
+# DDXPlus evidence as statements, reviewed: for each evidence code, the statement
+# that a patient who answers "yes" makes true, written in the third person.
+# tools/ddxplus.py writes these in place of the questions.
+#
+# {S} {s}: she or he; {P} {p}: her or his; {o}: her or him (from the patient's sex).
+# {v}: the chosen value of a categorical or multi-choice evidence. A row
+# CODE@VALUE is the statement for that value alone (the English value label);
+# a value with no statement of its own uses the CODE row. A code with no row
+# here is left out, as are the 0-10 scales (their values have no English label).
+# Abbreviations in parentheses ("(COPD)") are left out: they add nothing to the statement.
+#
+# code	statement
+E_0	{S} has recently had a viral infection.
+E_1	{S} is currently being treated or has recently been treated with an oral antibiotic for an ear infection.
+E_2	{S} is infected with the human immunodeficiency virus.
+E_3	{S} has had pericarditis.
+E_4	{S} or a member of {p} family has had croup.
+E_5	{S} has had fluid in {p} lungs.
+E_6	{S} has chronic pancreatitis.
+E_7	{S} has a poor diet.
+E_8	{S} currently undergoes dialysis.
+E_9	{S} has swollen or painful lymph nodes.
+E_10	{S} is currently taking or has recently taken non-steroidal anti-inflammatory drugs.
+E_11	{S} has breastfed one of {p} children for more than 9 months.
+E_12	{S} has a known severe food allergy.
+E_13	{P} symptoms have worsened over the last 2 weeks, and progressively less effort is required to cause them.
+E_14	{S} has chest pain even at rest.
+E_15	{S} has started or taken antipsychotic medication within the last 7 days.
+E_16	{S} feels anxious.
+E_17	{S} is of Asian descent.
+E_18	{S} has cystic fibrosis.
+E_19	{S} has been diagnosed with hyperthyroidism.
+E_20	{S} has rheumatoid arthritis.
+E_21	{S} has had a spontaneous pneumothorax.
+E_22	{S} has a known issue with one of {p} heart valves.
+E_23	{S} sometimes temporarily stops breathing while asleep.
+E_24	{S} has had a diagnosis of anemia.
+E_25	A member of {p} family has been diagnosed with cluster headaches.
+E_26	A member of {p} family has been diagnosed with anemia.
+E_27	{S} has had a sexually transmitted infection.
+E_28	A member of {p} family has been diagnosed with myasthenia gravis.
+E_29	A member of {p} immediate family has a psychiatric illness.
+E_30	{P} abdomen feels bloated or distended.
+E_31	{S} has severe chronic obstructive pulmonary disease.
+E_32	{S} has a decrease in appetite.
+E_33	{S} has pain that improves when {s} leans forward.
+E_34	{S} has an active cancer.
+E_35	{S} regularly drinks coffee or tea.
+E_37	{S} has metastatic cancer.
+E_38	{S} has pain or weakness in {p} jaw.
+E_39	{S} has felt confused or disoriented lately.
+E_40	{S} has been in contact with someone who has had pertussis.
+E_41	{S} has been in contact with a person with similar symptoms in the past 2 weeks.
+E_42	{S} has been in contact with or eaten something that {s} is allergic to.
+E_43	{S} has lost consciousness with violent and sustained muscle contractions, or has had an absence episode.
+E_44	{S} takes corticosteroids.
+E_45	{S} has been coughing up blood.
+E_46	{S} has had 2 or more asthma attacks in the past year.
+E_47	{S} has Crohn's disease or ulcerative colitis.
+E_48	{S} lives with 4 or more people.
+E_49	{S} attends or works in a daycare.
+E_50	{S} has had significantly increased sweating.
+E_51	{S} has had diarrhea or an increase in stool frequency.
+E_52	{S} has double vision.
+E_53	{S} has pain related to {p} reason for consulting.
+E_54	{P} pain is {v}.
+E_54@a cramp	{P} pain feels like a cramp.
+E_54@a knife stroke	{P} pain feels like a knife stroke.
+E_54@a pulse	{P} pain feels like a pulse.
+E_55	{S} has pain in the {v}.
+E_55@nowhere	{S} has no pain.
+E_57	The pain radiates to the {v}.
+E_57@nowhere	The pain does not radiate to another location.
+E_60	{S} consumes energy drinks regularly.
+E_61	{S} is currently using intravenous drugs.
+E_62	{S} regularly takes stimulant drugs.
+E_63	{S} has difficulty articulating words or speaking.
+E_64	{S} feels out of breath with minimal physical effort.
+E_65	{S} has difficulty swallowing, or a feeling of discomfort or blockage when swallowing.
+E_66	{S} has significant shortness of breath or difficulty breathing.
+E_67	{S} has bouts of choking or shortness of breath that wake {o} up at night.
+E_69	{S} has diabetes.
+E_70	{S} is significantly overweight compared to people of the same height.
+E_71	{S} has high cholesterol or takes medications to treat high cholesterol.
+E_72	{S} has had one or several flare-ups of chronic obstructive pulmonary disease in the past year.
+E_73	In the last month, {s} has been in contact with someone infected with the Ebola virus.
+E_74	{S} has noticed a diffuse redness in one or both eyes.
+E_75	{S} feels like {s} is or was choking or suffocating.
+E_76	{S} feels slightly dizzy or lightheaded.
+E_77	{S} has a cough that produces colored or more abundant sputum than usual.
+E_78	{S} drinks alcohol excessively or has an addiction to alcohol.
+E_79	{S} smokes cigarettes.
+E_80	{S} has been diagnosed with depression.
+E_81	{S} has chronic anxiety.
+E_82	{S} feels lightheaded and dizzy, or feels that {s} is about to faint.
+E_83	{S} has noticed weakness in {p} facial muscles or eyes.
+E_84	{S} feels weakness in both arms or both legs.
+E_86	A close family member of {p} has allergies, hay fever or eczema.
+E_87	A member of {p} family has asthma.
+E_88	{S} is so tired that {s} is unable to do {p} usual activities, or stays in bed all day.
+E_89	{S} constantly feels fatigued or has non-restful sleep.
+E_90	{P} muscle weakness increases with fatigue or stress.
+E_91	{S} has a fever.
+E_92	{P} cheeks suddenly turned red.
+E_93	{S} has numbness, loss of sensation or tingling in the feet.
+E_94	{S} has had chills or shivers.
+E_95	{S} has Parkinson's disease.
+E_96	{S} has gained weight recently.
+E_97	{S} has a sore throat.
+E_98	{S} has a hiatal hernia.
+E_99	{S} has had a migraine, or a member of {p} family is known to have migraines.
+E_100	{S} currently takes hormones.
+E_101	{S} has been hospitalized for an asthma attack in the past year.
+E_102	{S} is consulting because {s} has high blood pressure.
+E_103	{S} has lost {p} sense of smell.
+E_104	{S} has high blood pressure or takes medications to treat high blood pressure.
+E_105	{S} has had a heart attack or has angina.
+E_106	{S} has heart failure.
+E_107	{S} has had a stroke.
+E_108	{S} has a problem with poor circulation.
+E_109	{S} has had deep vein thrombosis.
+E_110	{S} has been unable to move or get up for more than 3 consecutive days within the last 4 weeks.
+E_111	{S} feels like {s} is dying, or was afraid that {s} was about to die.
+E_112	{S} wheezes while inhaling, or {p} breathing is noisy after coughing spells.
+E_113	{S} has chronic kidney failure.
+E_114	{S} is more irritable, or {p} mood has been very unstable recently.
+E_115	{S} has had unprotected sex with more than one partner in the last 6 months.
+E_116	{S} has had a cold in the last 2 weeks.
+E_118	{S} has had pneumonia.
+E_119	{S} has been diagnosed with chronic sinusitis.
+E_120	{S} has polyps in {p} nose.
+E_121	{S} has a deviated nasal septum.
+E_123	{S} has chronic obstructive pulmonary disease.
+E_124	{S} has asthma or has had to use a bronchodilator in the past.
+E_125	{S} has been diagnosed with gastroesophageal reflux.
+E_126	{S} has liver cirrhosis.
+E_127	{P} eyes produce excessive tears.
+E_128	{S} has felt like {s} was suffocating for a very short time, with an inability to breathe or speak.
+E_129	{S} has lesions, redness or problems on {p} skin that {s} believes are related to the condition {s} is consulting for.
+E_130	The rash is {v}.
+E_131@Y	{P} lesions peel off.
+E_131@N	{P} lesions do not peel off.
+E_133	The affected region is the {v}.
+E_133@nowhere	No region is affected.
+E_135@Y	The lesion is larger than 1 cm.
+E_135@N	The lesion is not larger than 1 cm.
+E_137	{S} has had surgery to remove lymph nodes.
+E_138	{S} has fibromyalgia.
+E_139	{S} has a known heart defect.
+E_140	{S} has recently had black stools.
+E_141	{S} had {p} first menstrual period before the age of 12.
+E_142	{P} mother has asthma.
+E_143	{S} exercises regularly, 4 times per week or more.
+E_144	{S} has diffuse muscle pain.
+E_145	{S} has very abundant or very long menstrual periods.
+E_146	{S} is taking a new oral anticoagulant.
+E_147	{S} has recently been treated in hospital for nausea, agitation, intoxication or aggressive behavior, and received medication by an intravenous or intramuscular route.
+E_148	{S} feels nauseous or feels like vomiting.
+E_149	{S} takes a calcium channel blocker.
+E_150	{S} has been able to pass stools or gas since {p} symptoms increased.
+E_151	{S} has swelling in one or more areas of {p} body.
+E_152	{S} has swelling in the {v}.
+E_152@nowhere	{S} has no swelling.
+E_153	{S} is being treated for osteoporosis.
+E_154	{P} skin is much paler than usual.
+E_155	{S} feels that {p} heart is beating fast or irregularly, or feels palpitations.
+E_156	{S} has had weakness or paralysis on one side of the face, which may still be present or may have resolved.
+E_157	{S} has recently had numbness, loss of sensation or tingling in both arms and legs and around {p} mouth.
+E_158	{S} has been diagnosed with an endocrine disease or a hormone dysfunction.
+E_159	{S} lost consciousness.
+E_160	{S} was born prematurely or had a complication at birth.
+E_161	{S} has recently had a loss of appetite, or gets full more quickly than usual.
+E_162	{S} has had an involuntary weight loss over the last 3 months.
+E_163	{S} has had vaginal discharge.
+E_164	{S} feels that {p} heart is beating very irregularly or in a disorganized pattern.
+E_165	A member of {p} family has had a pneumothorax.
+E_166	{S} vomited after coughing.
+E_167	{S} thinks {s} is pregnant, or {s} is pregnant.
+E_168	{S} has trouble keeping {p} tongue in {p} mouth.
+E_169	{P} nose or the back of {p} throat is itchy.
+E_170	{S} has severe itching in one or both eyes.
+E_171	{S} feels detached from {p} own body or {p} surroundings.
+E_172	{S} has a hard time opening or raising one or both eyelids.
+E_173	{S} has a burning sensation that starts in {p} stomach and goes up into {p} throat, and can be associated with a bitter taste in {p} mouth.
+E_174	{S} has been unintentionally losing weight or has lost {p} appetite.
+E_175	{S} has noticed new fatigue, generalized and vague discomfort, diffuse muscle aches or a change in {p} general well-being.
+E_176	{S} has or had weakness or paralysis in one or more of {p} limbs or in {p} face.
+E_177	{S} has or had numbness, loss of sensitivity or tingling somewhere on {p} body.
+E_178	{S} has noticed unusual bleeding or bruising.
+E_179	{S} has noticed light red blood or blood clots in {p} stool.
+E_180	{S} is unable to control the direction of {p} eyes.
+E_181	{S} has nasal congestion or a clear runny nose.
+E_182	{S} has greenish or yellowish nasal discharge.
+E_183	{S} lives in a rural area.
+E_184	{S} takes medication that dilates {p} blood vessels.
+E_185	{S} has had a head trauma.
+E_186	{S} has been diagnosed with obstructive sleep apnea.
+E_187	{S} ate dark-fleshed fish, such as tuna, or Swiss cheese before the reaction occurred.
+E_188	{S} has pale stools and dark urine.
+E_189	{S} has had sexual intercourse with an HIV-positive partner in the past 12 months.
+E_190	{S} has noticed that {s} produces more saliva than usual.
+E_191	{S} is a former smoker.
+E_192	Muscle spasms or soreness in {p} neck keep {o} from turning {p} head to one side.
+E_193	{S} has annoying muscle spasms in {p} face, neck or another part of {p} body.
+E_194	{S} has noticed a high-pitched sound when breathing in.
+E_195	{S} lives in the suburbs.
+E_196	{S} has had surgery within the last month.
+E_197	{S} has a known kidney problem resulting in an inability to retain proteins.
+E_198	{S} works in agriculture.
+E_199	{S} works in construction.
+E_200	{S} works in the mining sector.
+E_201	{S} has a cough.
+E_202	{S} has whooping cough.
+E_203	{S} has intense coughing fits.
+E_204	{S} has traveled to {v} in the last 4 weeks.
+E_204@N	{S} has not traveled out of the country in the last 4 weeks.
+E_205	{S} suddenly has difficulty or an inability to open {p} mouth, or has jaw pain when opening it.
+E_206	{S} has painful mouth ulcers or sores.
+E_207	{S} lives in a big city.
+E_208	{P} BMI is less than 18.5, or {s} is underweight.
+E_209	{P} vaccinations are up to date.
+E_210	{S} has recently vomited blood or something resembling coffee grounds.
+E_211	{S} has vomited several times or has made several efforts to vomit.
+E_212	{S} has noticed that the tone of {p} voice has become deeper, softer or hoarse.
+E_213	{S} has recently taken decongestants or other substances that may have stimulant effects.
+E_214	{S} has noticed a wheezing sound when {s} exhales.
+E_215	{S} has symptoms that get worse after eating.
+E_216	{S} has pain that is increased with movement.
+E_217	{P} symptoms are worse when lying down and alleviated while sitting up.
+E_218	{S} has symptoms that are increased with physical exertion but alleviated with rest.
+E_219	{P} symptoms are more prominent at night.
+E_220	{S} has pain that is increased when {s} breathes in deeply.
+E_221	The symptoms or pain are increased with coughing, with an effort like lifting a weight, or with forcing a bowel movement.
+E_222	{S} is exposed to secondhand cigarette smoke daily.
+E_223	A member of {p} family has been diagnosed with pancreatic cancer.
+E_224	A member of {p} family has had lung cancer.
+E_225	A close family member of {p} had a cardiovascular disease before the age of 50.
+E_226	{S} is more likely to develop common allergies than the general population.
+E_227	{S} is immunosuppressed.

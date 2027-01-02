@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 23-year-old male patient.",
-    "Do you have a poor diet? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: tugging. Characterize your pain: a cramp. Do you feel pain somewhere? back of head. Do you feel pain somewhere? forehead. Do you feel pain somewhere? temple(R). Does the pain radiate to another location? nowhere. Do you feel slightly dizzy or lightheaded? Do you feel lightheaded and dizzy or do you feel like you are about to faint? Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long? Do you constantly feel fatigued or do you have non-restful sleep? Do you have chronic kidney failure? Are you taking any new oral anticoagulants ((NOACs)? Is your skin much paler than usual? Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight?"
+    "The patient is a 23-year-old male.",
+    "He has a poor diet. He has pain related to his reason for consulting. His pain is sensitive. His pain is tugging. His pain feels like a cramp. He has pain in the back of the head. He has pain in the forehead. He has pain in the right temple. The pain does not radiate to another location. He feels slightly dizzy or lightheaded. He feels lightheaded and dizzy, or feels that he is about to faint. He is so tired that he is unable to do his usual activities, or stays in bed all day. He constantly feels fatigued or has non-restful sleep. He has chronic kidney failure. He is taking a new oral anticoagulant. His skin is much paler than usual. He has not traveled out of the country in the last 4 weeks. His BMI is less than 18.5, or he is underweight."
   ],
   "final_diagnosis": {
     "sumo": [

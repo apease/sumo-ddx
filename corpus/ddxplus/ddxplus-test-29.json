@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 51-year-old male patient.",
-    "Do you have a known issue with one of your heart valves? Do you have high blood pressure or do you take medications to treat high blood pressure? Have you ever had a heart attack or do you have angina (chest pain)? Do you have a known heart defect? Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Do you feel your heart is beating very irregularly or in a disorganized pattern? Have you traveled out of the country in the last 4 weeks? N."
+    "The patient is a 51-year-old male.",
+    "He has a known issue with one of his heart valves. He has high blood pressure or takes medications to treat high blood pressure. He has had a heart attack or has angina. He has a known heart defect. He feels that his heart is beating fast or irregularly, or feels palpitations. He feels that his heart is beating very irregularly or in a disorganized pattern. He has not traveled out of the country in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

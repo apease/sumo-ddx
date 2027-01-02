@@ -243,7 +243,8 @@ from section 1.
 - D2 to D7 as SUMO pull requests in the usual "File.kif: subject" style,
   each with its own tests; D5 and D8 only with the maintainer's word.
 - D9 in sumo-ddx: rewrite DDXPlus evidence as statements in
-  `tools/ddxplus.py`.
+  `tools/ddxplus.py`. Done 2027-01-01 (`tools/ddxplus-statements.tsv`; results
+  in `docs/report.md`).
 
 ### Phase 10: connect to sumo-ddx
 - Replace sumo-ddx's lexical extractor with nl2kif-rs output for case text,

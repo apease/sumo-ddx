@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 81-year-old male patient.",
-    "Have you been coughing up blood? Do you feel pain somewhere? nowhere. Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you smoke cigarettes? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Are you exposed to secondhand cigarette smoke on a daily basis? Do you have family members who have had lung cancer?"
+    "The patient is a 81-year-old male.",
+    "He has been coughing up blood. He has no pain. The pain does not radiate to another location. He has significant shortness of breath or difficulty breathing. He smokes cigarettes. He has a cough. He has not traveled out of the country in the last 4 weeks. He is exposed to secondhand cigarette smoke daily. A member of his family has had lung cancer."
   ],
   "final_diagnosis": {
     "sumo": [

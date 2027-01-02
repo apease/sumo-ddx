@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 25-year-old female patient.",
-    "Do you have cystic fibrosis? Do you have Rheumatoid Arthritis? Do you suffer from Crohn\u2019s disease or ulcerative colitis (UC)? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a cough that produces colored or more abundant sputum than usual? Have you ever had pneumonia? Do you have a chronic obstructive pulmonary disease (COPD)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Are you immunosuppressed?"
+    "The patient is a 25-year-old female.",
+    "She has cystic fibrosis. She has rheumatoid arthritis. She has Crohn's disease or ulcerative colitis. She has significant shortness of breath or difficulty breathing. She has a cough that produces colored or more abundant sputum than usual. She has had pneumonia. She has chronic obstructive pulmonary disease. She has a cough. She has not traveled out of the country in the last 4 weeks. She is immunosuppressed."
   ],
   "final_diagnosis": {
     "sumo": [

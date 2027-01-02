@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 25-year-old female patient.",
-    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? scapula(L). Do you feel pain somewhere? breast(R). Do you feel pain somewhere? posterior chest wall(R). Does the pain radiate to another location? side of the chest(R). Does the pain radiate to another location? upper chest. Does the pain radiate to another location? scapula(L). Does the pain radiate to another location? breast(R). Does the pain radiate to another location? posterior chest wall(L). Are you experiencing shortness of breath or difficulty breathing in a significant way? Have you ever had deep vein thrombosis (DVT)? Where is the swelling located? nowhere. Have you traveled out of the country in the last 4 weeks? North America. Do you have pain that is increased when you breathe in deeply?"
+    "The patient is a 25-year-old female.",
+    "She has pain related to her reason for consulting. Her pain is sensitive. She has pain in the right side of the chest. She has pain in the left side of the chest. She has pain in the left scapula. She has pain in the right breast. She has pain in the right posterior chest wall. The pain radiates to the right side of the chest. The pain radiates to the upper chest. The pain radiates to the left scapula. The pain radiates to the right breast. The pain radiates to the left posterior chest wall. She has significant shortness of breath or difficulty breathing. She has had deep vein thrombosis. She has no swelling. She has traveled to North America in the last 4 weeks. She has pain that is increased when she breathes in deeply."
   ],
   "final_diagnosis": {
     "sumo": [

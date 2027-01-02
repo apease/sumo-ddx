@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 16-year-old female patient.",
-    "Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Are you currently using intravenous drugs? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a fever (either felt or measured with a thermometer)? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight?"
+    "The patient is a 16-year-old female.",
+    "She is infected with the human immunodeficiency virus. She takes corticosteroids. She is currently using intravenous drugs. She has significant shortness of breath or difficulty breathing. She has a fever. She has a cough. She has not traveled out of the country in the last 4 weeks. Her BMI is less than 18.5, or she is underweight."
   ],
   "final_diagnosis": {
     "sumo": [

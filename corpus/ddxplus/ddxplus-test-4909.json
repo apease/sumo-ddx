@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 12-year-old female patient.",
-    "Do you have chest pain even at rest? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: heartbreaking. Characterize your pain: a knife stroke. Characterize your pain: violent. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? breast(R). Do you feel pain somewhere? breast(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you smoke cigarettes? Do you have a chronic obstructive pulmonary disease (COPD)? Have any of your family members ever had a pneumothorax? Have you traveled out of the country in the last 4 weeks? N. Do you have pain that is increased when you breathe in deeply?"
+    "The patient is a 12-year-old female.",
+    "She has chest pain even at rest. She has pain related to her reason for consulting. Her pain is heartbreaking. Her pain feels like a knife stroke. Her pain is violent. She has pain in the lower chest. She has pain in the right side of the chest. She has pain in the left side of the chest. She has pain in the right breast. She has pain in the left breast. The pain does not radiate to another location. She has significant shortness of breath or difficulty breathing. She smokes cigarettes. She has chronic obstructive pulmonary disease. A member of her family has had a pneumothorax. She has not traveled out of the country in the last 4 weeks. She has pain that is increased when she breathes in deeply."
   ],
   "final_diagnosis": {
     "sumo": [

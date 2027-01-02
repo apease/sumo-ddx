@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 72-year-old female patient.",
-    "Do you have swollen or painful lymph nodes? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: burning. Do you feel pain somewhere? finger (ring finger)(L). Do you feel pain somewhere? finger (little finger)(R). Do you feel pain somewhere? finger (index)(R). Do you feel pain somewhere? finger (middle)(R). Do you feel pain somewhere? shoulder(R). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Are you significantly overweight compared to people of the same height as you? Do your lesions peel off? N. Where is the affected region located? nowhere. Is the lesion (or are the lesions) larger than 1cm? N. Have you traveled out of the country in the last 4 weeks? N."
+    "The patient is a 72-year-old female.",
+    "She has swollen or painful lymph nodes. She has pain related to her reason for consulting. Her pain is burning. She has pain in the left ring finger. She has pain in the right little finger. She has pain in the right index finger. She has pain in the right middle finger. She has pain in the right shoulder. The pain does not radiate to another location. She has significant shortness of breath or difficulty breathing. She is significantly overweight compared to people of the same height. Her lesions do not peel off. No region is affected. The lesion is not larger than 1 cm. She has not traveled out of the country in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

@@ -26,7 +26,7 @@ has been changed.
 | Directory | Source |
 |---|---|
 | `pmc/` | PubMed Central open-access case reports, collected by `tools/collect_pmc.py`. `index.tsv` lists the cases kept; `rejected.tsv` lists the articles examined and why each was left out |
-| `ddxplus/` | Synthetic patients from the test split of DDXPlus (Fansi Tchango et al., 2022, CC BY 4.0), ten per condition that maps to SUMO, written by `tools/ddxplus.py`. The presentation is the English text of each evidence the patient has. `conditions.tsv` is the mapping of the 49 DDXPlus conditions to SUMO; a patient whose evidence text names the diagnosis is left out |
+| `ddxplus/` | Synthetic patients from the test split of DDXPlus (Fansi Tchango et al., 2022, CC BY 4.0), ten per condition that maps to SUMO, written by `tools/ddxplus.py`. The presentation states each evidence the patient has, in the third person (`tools/ddxplus-statements.tsv`: "She has a cough." for DDXPlus's question "Do you have a cough?"). `conditions.tsv` is the mapping of the 49 DDXPlus conditions to SUMO; a patient whose evidence text names the diagnosis is left out |
 | `synthetic/` | Our own reasoning-pitfall cases (anchoring, premature closure, framing, diagnostic momentum, psychiatric labelling, availability, search satisficing, representativeness, confirmation bias, triage cueing, a missed exposure history, a missed pulmonary embolism), CC BY 4.0. Each `notes` field names the pitfall and the findings that do not fit the first label |
 
 ## Case fields that matter for evaluation

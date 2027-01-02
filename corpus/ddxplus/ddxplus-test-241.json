@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 19-year-old male patient.",
-    "Have you had 2 or more asthma attacks in the past year? Have you been hospitalized for an asthma attack in the past year? Have you had a cold in the last 2 weeks? Have you been diagnosed with chronic sinusitis? Do you have asthma or have you ever had to use a bronchodilator in the past? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Have you noticed a wheezing sound when you exhale? Are you exposed to secondhand cigarette smoke on a daily basis? Are you more likely to develop common allergies than the general population?"
+    "The patient is a 19-year-old male.",
+    "He has had 2 or more asthma attacks in the past year. He has been hospitalized for an asthma attack in the past year. He has had a cold in the last 2 weeks. He has been diagnosed with chronic sinusitis. He has asthma or has had to use a bronchodilator in the past. He has a cough. He has not traveled out of the country in the last 4 weeks. He has noticed a wheezing sound when he exhales. He is exposed to secondhand cigarette smoke daily. He is more likely to develop common allergies than the general population."
   ],
   "final_diagnosis": {
     "sumo": [

@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 12-year-old male patient.",
-    "Do you take corticosteroids? Have you been coughing up blood? Are you currently using intravenous drugs? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have diabetes? Do you drink alcohol excessively or do you have an addiction to alcohol? Have you had an involuntary weight loss over the last 3 months? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N."
+    "The patient is a 12-year-old male.",
+    "He takes corticosteroids. He has been coughing up blood. He is currently using intravenous drugs. He has significant shortness of breath or difficulty breathing. He has diabetes. He drinks alcohol excessively or has an addiction to alcohol. He has had an involuntary weight loss over the last 3 months. He has a cough. He has not traveled out of the country in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

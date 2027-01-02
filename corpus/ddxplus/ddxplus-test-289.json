@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 20-year-old male patient.",
-    "Are you infected with the human immunodeficiency virus (HIV)? Do you take corticosteroids? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have diabetes? Do you have a fever (either felt or measured with a thermometer)? Have you had an involuntary weight loss over the last 3 months? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N."
+    "The patient is a 20-year-old male.",
+    "He is infected with the human immunodeficiency virus. He takes corticosteroids. He has significant shortness of breath or difficulty breathing. He has diabetes. He has a fever. He has had an involuntary weight loss over the last 3 months. He has a cough. He has not traveled out of the country in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

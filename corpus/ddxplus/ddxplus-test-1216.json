@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 25-year-old male patient.",
-    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: sharp. Do you feel pain somewhere? ankle(R). Do you feel pain somewhere? dorsal aspect of the wrist(R). Do you feel pain somewhere? dorsal aspect of the wrist(L). Do you feel pain somewhere? shoulder(R). Do you feel pain somewhere? shoulder(L). Does the pain radiate to another location? nowhere. Do you smoke cigarettes? Are you consulting because you have high blood pressure? Do your lesions peel off? N. Where is the affected region located? nowhere. Is the lesion (or are the lesions) larger than 1cm? N. Have you traveled out of the country in the last 4 weeks? N. Do you have painful mouth ulcers or sores?"
+    "The patient is a 25-year-old male.",
+    "He has pain related to his reason for consulting. His pain is sensitive. His pain is sharp. He has pain in the right ankle. He has pain in the right dorsal aspect of the wrist. He has pain in the left dorsal aspect of the wrist. He has pain in the right shoulder. He has pain in the left shoulder. The pain does not radiate to another location. He smokes cigarettes. He is consulting because he has high blood pressure. His lesions do not peel off. No region is affected. The lesion is not larger than 1 cm. He has not traveled out of the country in the last 4 weeks. He has painful mouth ulcers or sores."
   ],
   "final_diagnosis": {
     "sumo": [

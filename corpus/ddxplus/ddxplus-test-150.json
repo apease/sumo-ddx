@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 24-year-old male patient.",
-    "Do you regularly take stimulant drugs? Have you been treated in hospital recently for nausea, agitation, intoxication or aggressive behavior and received medication via an intravenous or intramuscular route? Do you have a hard time opening/raising one or both eyelids? Do you feel that muscle spasms or soreness in your neck are keeping you from turning your head to one side? Have you traveled out of the country in the last 4 weeks? N."
+    "The patient is a 24-year-old male.",
+    "He regularly takes stimulant drugs. He has recently been treated in hospital for nausea, agitation, intoxication or aggressive behavior, and received medication by an intravenous or intramuscular route. He has a hard time opening or raising one or both eyelids. Muscle spasms or soreness in his neck keep him from turning his head to one side. He has not traveled out of the country in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

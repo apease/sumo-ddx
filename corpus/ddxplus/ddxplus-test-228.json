@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 48-year-old female patient.",
-    "Do you have swollen or painful lymph nodes? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: tedious. Characterize your pain: sensitive. Characterize your pain: tugging. Characterize your pain: a cramp. Characterize your pain: a pulse. Characterize your pain: exhausting. Do you feel pain somewhere? back of head. Do you feel pain somewhere? occiput. Do you feel pain somewhere? temple(R). Do you feel pain somewhere? temple(L). Do you feel pain somewhere? epigastric. Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a fever (either felt or measured with a thermometer)? Where is the swelling located? nowhere. Have you traveled out of the country in the last 4 weeks? N."
+    "The patient is a 48-year-old female.",
+    "She has swollen or painful lymph nodes. She has pain related to her reason for consulting. Her pain is tedious. Her pain is sensitive. Her pain is tugging. Her pain feels like a cramp. Her pain feels like a pulse. Her pain is exhausting. She has pain in the back of the head. She has pain in the occiput. She has pain in the right temple. She has pain in the left temple. She has pain in the epigastrium. The pain does not radiate to another location. She has significant shortness of breath or difficulty breathing. She has a fever. She has no swelling. She has not traveled out of the country in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

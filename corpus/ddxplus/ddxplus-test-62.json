@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 7-year-old female patient.",
-    "Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have trouble keeping your tongue in your mouth? Do you have a hard time opening/raising one or both eyelids? Do you feel that muscle spasms or soreness in your neck are keeping you from turning your head to one side? Have you traveled out of the country in the last 4 weeks? N. Do you suddenly have difficulty or an inability to open your mouth or have jaw pain when opening it?"
+    "The patient is a 7-year-old female.",
+    "She has significant shortness of breath or difficulty breathing. She has trouble keeping her tongue in her mouth. She has a hard time opening or raising one or both eyelids. Muscle spasms or soreness in her neck keep her from turning her head to one side. She has not traveled out of the country in the last 4 weeks. She suddenly has difficulty or an inability to open her mouth, or has jaw pain when opening it."
   ],
   "final_diagnosis": {
     "sumo": [

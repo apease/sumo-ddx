@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 58-year-old female patient.",
-    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: burning. Do you feel pain somewhere? back of head. Does the pain radiate to another location? nowhere. Do you regularly take stimulant drugs? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you feel slightly dizzy or lightheaded? Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Have you traveled out of the country in the last 4 weeks? N."
+    "The patient is a 58-year-old female.",
+    "She has pain related to her reason for consulting. Her pain is burning. She has pain in the back of the head. The pain does not radiate to another location. She regularly takes stimulant drugs. She has significant shortness of breath or difficulty breathing. She feels slightly dizzy or lightheaded. She feels that her heart is beating fast or irregularly, or feels palpitations. She has not traveled out of the country in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

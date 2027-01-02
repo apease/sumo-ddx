@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 29-year-old male patient.",
-    "Are you experiencing shortness of breath or difficulty breathing in a significant way? Have you noticed weakness in your facial muscles and/or eyes? Do you feel weakness in both arms and/or both legs? Do you have numbness, loss of sensation or tingling in the feet? Did you previously, or do you currently, have any weakness/paralysis in one or more of your limbs or in your face? Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body? Have you traveled out of the country in the last 4 weeks? N."
+    "The patient is a 29-year-old male.",
+    "He has significant shortness of breath or difficulty breathing. He has noticed weakness in his facial muscles or eyes. He feels weakness in both arms or both legs. He has numbness, loss of sensation or tingling in the feet. He has or had weakness or paralysis in one or more of his limbs or in his face. He has or had numbness, loss of sensitivity or tingling somewhere on his body. He has not traveled out of the country in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

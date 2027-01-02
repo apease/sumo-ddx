@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 54-year-old male patient.",
-    "Do you have severe Chronic Obstructive Pulmonary Disease (COPD)? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you smoke cigarettes? Do you have a chronic obstructive pulmonary disease (COPD)? Do you work in construction? Do you work in the mining sector? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Have you noticed a wheezing sound when you exhale?"
+    "The patient is a 54-year-old male.",
+    "He has severe chronic obstructive pulmonary disease. He has significant shortness of breath or difficulty breathing. He smokes cigarettes. He has chronic obstructive pulmonary disease. He works in construction. He works in the mining sector. He has a cough. He has not traveled out of the country in the last 4 weeks. He has noticed a wheezing sound when he exhales."
   ],
   "final_diagnosis": {
     "sumo": [

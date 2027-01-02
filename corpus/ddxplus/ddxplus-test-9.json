@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 50-year-old male patient.",
-    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: haunting. Characterize your pain: sensitive. Characterize your pain: burning. Characterize your pain: sickening. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? hypochondrium(R). Do you feel pain somewhere? hypochondrium(L). Do you feel pain somewhere? belly. Do you feel pain somewhere? epigastric. Does the pain radiate to another location? upper chest. Do you drink alcohol excessively or do you have an addiction to alcohol? Do you smoke cigarettes? Do you have a hiatal hernia? Do you have asthma or have you ever had to use a bronchodilator in the past? Have you recently had stools that were black (like coal)? Do you have a burning sensation that starts in your stomach then goes up into your throat, and can be associated with a bitter taste in your mouth? Do you have a cough? Have you traveled out of the country in the last 4 weeks? N. Do you have symptoms that get worse after eating? Are your symptoms worse when lying down and alleviated while sitting up?"
+    "The patient is a 50-year-old male.",
+    "He has pain related to his reason for consulting. His pain is haunting. His pain is sensitive. His pain is burning. His pain is sickening. He has pain in the lower chest. He has pain in the right hypochondrium. He has pain in the left hypochondrium. He has pain in the belly. He has pain in the epigastrium. The pain radiates to the upper chest. He drinks alcohol excessively or has an addiction to alcohol. He smokes cigarettes. He has a hiatal hernia. He has asthma or has had to use a bronchodilator in the past. He has recently had black stools. He has a burning sensation that starts in his stomach and goes up into his throat, and can be associated with a bitter taste in his mouth. He has a cough. He has not traveled out of the country in the last 4 weeks. He has symptoms that get worse after eating. His symptoms are worse when lying down and alleviated while sitting up."
   ],
   "final_diagnosis": {
     "sumo": [

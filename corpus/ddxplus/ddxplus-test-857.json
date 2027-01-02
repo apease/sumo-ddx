@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 36-year-old male patient.",
-    "Do you have swollen or painful lymph nodes? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: tedious. Characterize your pain: sensitive. Characterize your pain: tugging. Characterize your pain: sharp. Characterize your pain: exhausting. Do you feel pain somewhere? back of head. Do you feel pain somewhere? cervical spine. Do you feel pain somewhere? flank(L). Do you feel pain somewhere? forehead. Do you feel pain somewhere? epigastric. Does the pain radiate to another location? nowhere. Are you feeling nauseous or do you feel like vomiting? Where is the swelling located? nowhere. Have you noticed any new fatigue, generalized and vague discomfort, diffuse (widespread) muscle aches or a change in your general well-being related to your consultation today? Have you traveled out of the country in the last 4 weeks? N."
+    "The patient is a 36-year-old male.",
+    "He has swollen or painful lymph nodes. He has pain related to his reason for consulting. His pain is tedious. His pain is sensitive. His pain is tugging. His pain is sharp. His pain is exhausting. He has pain in the back of the head. He has pain in the cervical spine. He has pain in the left flank. He has pain in the forehead. He has pain in the epigastrium. The pain does not radiate to another location. He feels nauseous or feels like vomiting. He has no swelling. He has noticed new fatigue, generalized and vague discomfort, diffuse muscle aches or a change in his general well-being. He has not traveled out of the country in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

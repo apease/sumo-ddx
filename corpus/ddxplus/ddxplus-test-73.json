@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 51-year-old male patient.",
-    "Do you regularly drink coffee or tea? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: haunting. Characterize your pain: a cramp. Characterize your pain: heavy. Do you feel pain somewhere? back of head. Do you feel pain somewhere? temple(R). Does the pain radiate to another location? nowhere. Do you feel slightly dizzy or lightheaded? Do you feel lightheaded and dizzy or do you feel like you are about to faint? Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations? Have you traveled out of the country in the last 4 weeks? N. Have you recently taken decongestants or other substances that may have stimulant effects?"
+    "The patient is a 51-year-old male.",
+    "He regularly drinks coffee or tea. He has pain related to his reason for consulting. His pain is haunting. His pain feels like a cramp. His pain is heavy. He has pain in the back of the head. He has pain in the right temple. The pain does not radiate to another location. He feels slightly dizzy or lightheaded. He feels lightheaded and dizzy, or feels that he is about to faint. He feels that his heart is beating fast or irregularly, or feels palpitations. He has not traveled out of the country in the last 4 weeks. He has recently taken decongestants or other substances that may have stimulant effects."
   ],
   "final_diagnosis": {
     "sumo": [

@@ -304,6 +304,48 @@ patient's, but case text needs the long sentences read first: clauses joined
 with "and", "with" and "after", prepositional phrases, numbers with units,
 and DDXPlus's questions rewritten as statements (plan item D9).
 
+### DDXPlus as statements (2027-01-01)
+
+Plan item D9 is done: `tools/ddxplus.py` writes each DDXPlus evidence as the
+statement a "yes" makes true, from the reviewed table
+`tools/ddxplus-statements.tsv` ("She has a cough." for "Do you have a
+cough?", "She has pain in the right hypochondrium." for "Do you feel pain
+somewhere? hypochondrium(R)."), and the opening as "The patient is a
+49-year-old female.". The same 279 cases are chosen (a case is still left out
+when its DDXPlus questions name the diagnosis), with the same fields but the
+presentation. nl2kif-rs also keeps later sentences of a case about its
+patient (its `doc/discourse-20270101.md`): before, "Her symptoms", and the
+WordNet senses of "pain" and "heavy" that name a person, could start a
+second person that later pronouns referred to.
+
+By then 134 PMC cases and the 6 pitfall cases read from text before had
+hand-encoded findings, so 643 cases (364 PMC and 279 DDXPlus, 9,195
+sentences) are read from text. With the grammar of SUMO `d46bc76b`:
+
+| | Before | After |
+|---|---|---|
+| DDXPlus sentences translated | 7 of 4,907 | 1,596 of 4,528 |
+| PMC sentences translated | 54 of 4,667 | 54, the same translations |
+| with `--drop-modifiers` | 204 | 1,940 |
+
+| Reader | PMC top-5 | DDXPlus top-5 | DDXPlus MRR |
+|---|---|---|---|
+| lexical, DDXPlus as questions | 18% (90) | 35% (98) | 0.277 |
+| lexical, DDXPlus as statements | 18% (90) | 35% (97) | 0.270 |
+| nl2kif-rs alone | 9% (44) | 5% (14) | 0.047 |
+| nl2kif-rs, lexical on the sentences it does not translate | 18% (89) | 32% (89) | 0.264 |
+| both on every sentence | 18% (90) | 36% (100) | 0.289 |
+
+The PMC figure of "nl2kif-rs alone" is that of the hand-encoded cases, which
+no reader changes. Reading
+both ways gives the best DDXPlus ranking, 100 of 279 in the top 5. nl2kif-rs
+alone, or as the first reader, does worse: of the sentences it translates,
+some give no fact about the patient ("The pain radiates to the lower chest."
+is about the pain, "Her pain is burning." gives no finding), and the lexical
+reading of them is then lost. The lexical reader loses one case on the
+statements: DDXPlus's "Where is the swelling located? nowhere." read as
+swelling present, and "She has no swelling." is read as swelling absent.
+
 ## Findings about SUMO and sigma-rs
 
 - **SUMO axioms.** The prover found the bronchitis axiom made the KB

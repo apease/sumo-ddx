@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 54-year-old female patient.",
-    "Have you lost consciousness associated with violent and sustained muscle contractions or had an absence episode? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: burning. Do you feel pain somewhere? finger (ring finger)(R). Do you feel pain somewhere? finger (ring finger)(L). Do you feel pain somewhere? finger (index)(R). Do you feel pain somewhere? finger (index)(L). Do you feel pain somewhere? finger (middle)(R). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Are you significantly overweight compared to people of the same height as you? Do your lesions peel off? N. Where is the affected region located? nowhere. Is the lesion (or are the lesions) larger than 1cm? N. Have you had any vaginal discharge? Have you traveled out of the country in the last 4 weeks? N."
+    "The patient is a 54-year-old female.",
+    "She has lost consciousness with violent and sustained muscle contractions, or has had an absence episode. She has pain related to her reason for consulting. Her pain is burning. She has pain in the right ring finger. She has pain in the left ring finger. She has pain in the right index finger. She has pain in the left index finger. She has pain in the right middle finger. The pain does not radiate to another location. She has significant shortness of breath or difficulty breathing. She is significantly overweight compared to people of the same height. Her lesions do not peel off. No region is affected. The lesion is not larger than 1 cm. She has had vaginal discharge. She has not traveled out of the country in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

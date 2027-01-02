@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 13-year-old male patient.",
-    "Have you been diagnosed with hyperthyroidism? Do you have a known issue with one of your heart valves? Are you experiencing shortness of breath or difficulty breathing in a significant way? Are you significantly overweight compared to people of the same height as you? Do you feel your heart is beating very irregularly or in a disorganized pattern? Have you traveled out of the country in the last 4 weeks? N. Do you have symptoms that are increased with physical exertion but alleviated with rest?"
+    "The patient is a 13-year-old male.",
+    "He has been diagnosed with hyperthyroidism. He has a known issue with one of his heart valves. He has significant shortness of breath or difficulty breathing. He is significantly overweight compared to people of the same height. He feels that his heart is beating very irregularly or in a disorganized pattern. He has not traveled out of the country in the last 4 weeks. He has symptoms that are increased with physical exertion but alleviated with rest."
   ],
   "final_diagnosis": {
     "sumo": [

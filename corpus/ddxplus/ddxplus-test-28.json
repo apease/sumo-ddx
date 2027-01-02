@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 64-year-old male patient.",
-    "Do you have metastatic cancer? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: heartbreaking. Characterize your pain: haunting. Characterize your pain: a knife stroke. Characterize your pain: violent. Do you feel pain somewhere? lower chest. Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? upper chest. Does the pain radiate to another location? posterior chest wall(R). Does the pain radiate to another location? posterior chest wall(L). Do you drink alcohol excessively or do you have an addiction to alcohol? Are you being treated for osteoporosis? Do you have a cough? Do you have intense coughing fits? Have you traveled out of the country in the last 4 weeks? N. Do you have pain that is increased with movement? Do you have pain that is increased when you breathe in deeply?"
+    "The patient is a 64-year-old male.",
+    "He has metastatic cancer. He has pain related to his reason for consulting. His pain is heartbreaking. His pain is haunting. His pain feels like a knife stroke. His pain is violent. He has pain in the lower chest. He has pain in the left side of the chest. He has pain in the upper chest. The pain radiates to the right posterior chest wall. The pain radiates to the left posterior chest wall. He drinks alcohol excessively or has an addiction to alcohol. He is being treated for osteoporosis. He has a cough. He has intense coughing fits. He has not traveled out of the country in the last 4 weeks. He has pain that is increased with movement. He has pain that is increased when he breathes in deeply."
   ],
   "final_diagnosis": {
     "sumo": [

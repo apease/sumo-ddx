@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 67-year-old female patient.",
-    "Do you have a poor diet? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: a cramp. Characterize your pain: exhausting. Do you feel pain somewhere? back of head. Do you feel pain somewhere? top of the head. Do you feel pain somewhere? temple(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you feel lightheaded and dizzy or do you feel like you are about to faint? Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long? Do you have chronic kidney failure? Have you recently had stools that were black (like coal)? Is your skin much paler than usual? Do you think you are pregnant or are you currently pregnant? Have you noticed light red blood or blood clots in your stool? Have you traveled out of the country in the last 4 weeks? N. Is your BMI less than 18.5, or are you underweight?"
+    "The patient is a 67-year-old female.",
+    "She has a poor diet. She has pain related to her reason for consulting. Her pain is sensitive. Her pain feels like a cramp. Her pain is exhausting. She has pain in the back of the head. She has pain in the top of the head. She has pain in the left temple. The pain does not radiate to another location. She has significant shortness of breath or difficulty breathing. She feels lightheaded and dizzy, or feels that she is about to faint. She is so tired that she is unable to do her usual activities, or stays in bed all day. She has chronic kidney failure. She has recently had black stools. Her skin is much paler than usual. She thinks she is pregnant, or she is pregnant. She has noticed light red blood or blood clots in her stool. She has not traveled out of the country in the last 4 weeks. Her BMI is less than 18.5, or she is underweight."
   ],
   "final_diagnosis": {
     "sumo": [

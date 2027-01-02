@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 50-year-old female patient.",
-    "Have you ever had a pericarditis? Do you have pain somewhere, related to your reason for consulting? Characterize your pain: sensitive. Characterize your pain: sharp. Do you feel pain somewhere? ankle(R). Do you feel pain somewhere? dorsal aspect of the wrist(L). Do you feel pain somewhere? palmar face of the wrist(R). Do you feel pain somewhere? shoulder(R). Do you feel pain somewhere? shoulder(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you smoke cigarettes? Do you have any lesions, redness or problems on your skin that you believe are related to the condition you are consulting for? What color is the rash? red. Do your lesions peel off? N. Where is the affected region located? cheek(R). Where is the affected region located? cheek(L). Is the lesion (or are the lesions) larger than 1cm? Y. Did you have your first menstrual period before the age of 12? Have you traveled out of the country in the last 4 weeks? N. Do you have painful mouth ulcers or sores?"
+    "The patient is a 50-year-old female.",
+    "She has had pericarditis. She has pain related to her reason for consulting. Her pain is sensitive. Her pain is sharp. She has pain in the right ankle. She has pain in the left dorsal aspect of the wrist. She has pain in the right palmar face of the wrist. She has pain in the right shoulder. She has pain in the left shoulder. The pain does not radiate to another location. She has significant shortness of breath or difficulty breathing. She smokes cigarettes. She has lesions, redness or problems on her skin that she believes are related to the condition she is consulting for. The rash is red. Her lesions do not peel off. The affected region is the right cheek. The affected region is the left cheek. The lesion is larger than 1 cm. She had her first menstrual period before the age of 12. She has not traveled out of the country in the last 4 weeks. She has painful mouth ulcers or sores."
   ],
   "final_diagnosis": {
     "sumo": [

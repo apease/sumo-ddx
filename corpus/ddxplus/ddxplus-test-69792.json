@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 59-year-old male patient.",
-    "Have you felt confused or disorientated lately? Have you been in contact with a person with similar symptoms in the past 2 weeks? Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you constantly feel fatigued or do you have non-restful sleep? Do you have a fever (either felt or measured with a thermometer)? Are you feeling nauseous or do you feel like vomiting? Have you noticed any unusual bleeding or bruising related to your consultation today? Have you traveled out of the country in the last 4 weeks? West Africa."
+    "The patient is a 59-year-old male.",
+    "He has felt confused or disoriented lately. He has been in contact with a person with similar symptoms in the past 2 weeks. He has significant shortness of breath or difficulty breathing. He constantly feels fatigued or has non-restful sleep. He has a fever. He feels nauseous or feels like vomiting. He has noticed unusual bleeding or bruising. He has traveled to West Africa in the last 4 weeks."
   ],
   "final_diagnosis": {
     "sumo": [

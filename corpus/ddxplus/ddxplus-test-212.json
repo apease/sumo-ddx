@@ -17,12 +17,12 @@
   "license": {
     "spdx": "CC-BY-4.0",
     "url": "https://creativecommons.org/licenses/by/4.0/",
-    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as the English text of the evidence it has."
+    "attribution": "Fansi Tchango A, Goel R, Wen Z, Martel J, Ghosn J. DDXPlus: A New Dataset For Automatic Medical Diagnosis. NeurIPS Datasets and Benchmarks, 2022. Licensed under CC-BY-4.0. A test-split patient, written out as statements of the evidence it has."
   },
   "retrieved": "2026-12-27",
   "presentation": [
-    "A 65-year-old male patient.",
-    "Do you have pain somewhere, related to your reason for consulting? Characterize your pain: burning. Do you feel pain somewhere? side of the chest(R). Do you feel pain somewhere? side of the chest(L). Do you feel pain somewhere? breast(L). Do you feel pain somewhere? posterior chest wall(L). Does the pain radiate to another location? nowhere. Are you experiencing shortness of breath or difficulty breathing in a significant way? Do you have a cough that produces colored or more abundant sputum than usual? Do you have a fever (either felt or measured with a thermometer)? Have you traveled out of the country in the last 4 weeks? N. Are your vaccinations up to date? Have you noticed a wheezing sound when you exhale? Are your symptoms more prominent at night?"
+    "The patient is a 65-year-old male.",
+    "He has pain related to his reason for consulting. His pain is burning. He has pain in the right side of the chest. He has pain in the left side of the chest. He has pain in the left breast. He has pain in the left posterior chest wall. The pain does not radiate to another location. He has significant shortness of breath or difficulty breathing. He has a cough that produces colored or more abundant sputum than usual. He has a fever. He has not traveled out of the country in the last 4 weeks. His vaccinations are up to date. He has noticed a wheezing sound when he exhales. His symptoms are more prominent at night."
   ],
   "final_diagnosis": {
     "sumo": [
