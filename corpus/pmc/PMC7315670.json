@@ -47,6 +47,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 37-year-old woman with no past medical history was diagnosed with a left-sided breast cancer in July 2018."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Within 2 weeks of starting neratinib, the patient developed grade 3 mucositis in the form of oral ulcers."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "Neratinib was held, and while the oral ulcers began to improve, the patient developed abdominal pain and nausea."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Neratinib was held, and while the oral ulcers began to improve, the patient developed abdominal pain and nausea."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalDistension)",
+      "status": "present",
+      "sentence": "Her symptoms were associated with bloating and epigastric pain radiating to the back."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "There was no fever or diarrhea."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "absent",
+      "sentence": "There was no fever or diarrhea."
+    }
+  ],
   "notes": []
 }

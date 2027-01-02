@@ -44,6 +44,12 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "An asymptomatic Asian man in his 20s underwent a chest X-ray for a medical check-up, which revealed an abnormality in the left upper lung field."
+    }
+  ],
   "notes": []
 }

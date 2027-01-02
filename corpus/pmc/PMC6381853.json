@@ -48,6 +48,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 42-year-old Saudi male from Jizan, with a comorbidity of hypertension and type 2 diabetes mellitus diagnosed 6 years prior (well controlled by oral antidiabetic agents: metformin 1000 mg twice daily and gliclazide 30 mg once daily), presented with impaired renal function and hematuria."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 42-year-old Saudi male from Jizan, with a comorbidity of hypertension and type 2 diabetes mellitus diagnosed 6 years prior (well controlled by oral antidiabetic agents: metformin 1000 mg twice daily and gliclazide 30 mg once daily), presented with impaired renal function and hematuria."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 42-year-old Saudi male from Jizan, with a comorbidity of hypertension and type 2 diabetes mellitus diagnosed 6 years prior (well controlled by oral antidiabetic agents: metformin 1000 mg twice daily and gliclazide 30 mg once daily), presented with impaired renal function and hematuria."
+    },
+    {
+      "kif": "(attribute DdxPatient Hematuria)",
+      "status": "present",
+      "sentence": "A 42-year-old Saudi male from Jizan, with a comorbidity of hypertension and type 2 diabetes mellitus diagnosed 6 years prior (well controlled by oral antidiabetic agents: metformin 1000 mg twice daily and gliclazide 30 mg once daily), presented with impaired renal function and hematuria."
+    }
+  ],
   "notes": []
 }

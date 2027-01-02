@@ -58,6 +58,17 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 66-year-old man with a previously diagnosed giant arachnoid cyst presented at the memory clinic of the Department of Geriatric Psychiatry of the Central Institute for Mental Health Mannheim, University of Heidelberg, Germany, for further assessment and therapeutic counseling of mild, gradual short-term memory deficits."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X MemoryLoss) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 66-year-old man with a previously diagnosed giant arachnoid cyst presented at the memory clinic of the Department of Geriatric Psychiatry of the Central Institute for Mental Health Mannheim, University of Heidelberg, Germany, for further assessment and therapeutic counseling of mild, gradual short-term memory deficits."
+    }
+  ],
   "notes": []
 }

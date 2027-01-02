@@ -48,6 +48,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 32-year-old Chinese male complained of mildly pruritic rashes for 20 days."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "A 32-year-old Chinese male complained of mildly pruritic rashes for 20 days."
+    },
+    {
+      "kif": "(attribute DdxPatient Pruritus)",
+      "status": "present",
+      "sentence": "A 32-year-old Chinese male complained of mildly pruritic rashes for 20 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SkinEruption) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Secondary eruptions appeared on the neck, trunk, and extremities, and they increased in number."
+    }
+  ],
   "notes": []
 }

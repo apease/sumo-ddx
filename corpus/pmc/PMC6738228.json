@@ -44,6 +44,17 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 66-year-old woman with a history of Hashimoto's thyroiditis and thyroid nodules initially presented for fine needle biopsy (FNB)."
+    },
+    {
+      "kif": "(attribute DdxPatient Thyroiditis)",
+      "status": "present",
+      "sentence": "A 66-year-old woman with a history of Hashimoto's thyroiditis and thyroid nodules initially presented for fine needle biopsy (FNB)."
+    }
+  ],
   "notes": []
 }

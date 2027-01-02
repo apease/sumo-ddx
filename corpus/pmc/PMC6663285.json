@@ -47,6 +47,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "An 18-day-old male baby, first product of a non-consanguineous marriage, born at full term through normal vaginal delivery was brought to the emergency department in an unresponsive state."
+    },
+    {
+      "kif": "(attribute DdxPatient Coma)",
+      "status": "present",
+      "sentence": "An 18-day-old male baby, first product of a non-consanguineous marriage, born at full term through normal vaginal delivery was brought to the emergency department in an unresponsive state."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "According to the parents, the child had been vomiting and eating poorly for the past two days."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "According to the parents, the child had been vomiting and eating poorly for the past two days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bradycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He was bradycardiac (heart rate 40/minute) and moderately dehydrated."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Dehydration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He was bradycardiac (heart rate 40/minute) and moderately dehydrated."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Arrhythmia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "An electrocardiogram (ECG) was instantly obtained which revealed ventricular tachycardia (Figure 1)."
+    }
+  ],
   "notes": []
 }

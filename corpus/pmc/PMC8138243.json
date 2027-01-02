@@ -51,6 +51,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A Caucasian 68-year-old male, without systemic diseases, was admitted in March 2020 to a tertiary care center (Hospital Vera Cruz, Campinas, São Paulo, Brazil) with history of right upper eyelid swelling and redness for 10 days, which became progressively worse."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A Caucasian 68-year-old male, without systemic diseases, was admitted in March 2020 to a tertiary care center (Hospital Vera Cruz, Campinas, São Paulo, Brazil) with history of right upper eyelid swelling and redness for 10 days, which became progressively worse."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "A Caucasian 68-year-old male, without systemic diseases, was admitted in March 2020 to a tertiary care center (Hospital Vera Cruz, Campinas, São Paulo, Brazil) with history of right upper eyelid swelling and redness for 10 days, which became progressively worse."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "He denied fever, worsening of visual acuity, or pain due to eye movements."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "absent",
+      "sentence": "He denied fever, worsening of visual acuity, or pain due to eye movements."
+    },
+    {
+      "kif": "(attribute DdxPatient Cataract)",
+      "status": "present",
+      "sentence": "Ophthalmologic exam at the time of admission showed visual acuity of 0.4 logMAR in both eyes (OU) with spectacles, clear conjunctiva, clear cornea, and nuclear cataract 2+ in OU."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X AbscessFormation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Computerized tomography revealed preseptal and soft tissue edema with an abscess in the anterior right upper eyelid but no signs of orbital involvement or orbital fractures."
+    }
+  ],
   "notes": []
 }

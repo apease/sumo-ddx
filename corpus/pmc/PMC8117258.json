@@ -43,6 +43,47 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 57-year-old, white female presented to the optometry clinic with eye strain and a gradual decrease in her vision for the last three weeks."
+    },
+    {
+      "kif": "(attribute DdxPatient VisualImpairment)",
+      "status": "present",
+      "sentence": "A 57-year-old, white female presented to the optometry clinic with eye strain and a gradual decrease in her vision for the last three weeks."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "Her medical history was remarkable for obstructive sleep apnea, hyperlipidemia, and polyneuropathy secondary to continued uncontrolled type 2 diabetes (most recent hemoglobin A1c = 12.8%), osteopenia, and restless legs syndrome."
+    },
+    {
+      "kif": "(attribute DdxPatient Neuropathy)",
+      "status": "present",
+      "sentence": "Her medical history was remarkable for obstructive sleep apnea, hyperlipidemia, and polyneuropathy secondary to continued uncontrolled type 2 diabetes (most recent hemoglobin A1c = 12.8%), osteopenia, and restless legs syndrome."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Additionally, she noted having no other symptoms such as headache, dry eyes, double vision, vision loss, spots, or threads in her vision."
+    },
+    {
+      "kif": "(attribute DdxPatient Diplopia)",
+      "status": "absent",
+      "sentence": "Additionally, she noted having no other symptoms such as headache, dry eyes, double vision, vision loss, spots, or threads in her vision."
+    },
+    {
+      "kif": "(attribute DdxPatient Glaucoma)",
+      "status": "absent",
+      "sentence": "Her optic cups appeared normal with no signs of glaucoma."
+    },
+    {
+      "kif": "(attribute DdxPatient BlurredVision)",
+      "status": "present",
+      "sentence": "The patient reported having improved sleep but associated gradual blurry vision which made her visit the optometry clinic."
+    }
+  ],
   "notes": []
 }

@@ -45,6 +45,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 73-year-old woman presented with the complaint of left ankle pain that had exacerbated with walking for the previous month."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "A 73-year-old woman presented with the complaint of left ankle pain that had exacerbated with walking for the previous month."
+    },
+    {
+      "kif": "(attribute DdxPatient GaitAbnormality)",
+      "status": "present",
+      "sentence": "She had a limping gait and complained of a limited walking ability of 5–10 minutes with a cane because of pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Stroke) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She originally had limited walking ability due to a cerebral infarction 10 years prior that was classified as least-limited community walker according to the classification by Perry et al. ; however, she had been able to walk without a cane for 30 minutes prior to symptom onset."
+    }
+  ],
   "notes": []
 }

@@ -47,6 +47,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 36-year-old woman with a medical history of asthma and urticaria under treatment with levocetirizine and a combined oral contraceptive was admitted to the hospital for the study of acute diarrhea (1-2 liquid stools per day with no blood or mucus), associated with abdominal discomfort, abdominal swelling, early satiety, and asthenia with onset 2 weeks before."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "A 36-year-old woman with a medical history of asthma and urticaria under treatment with levocetirizine and a combined oral contraceptive was admitted to the hospital for the study of acute diarrhea (1-2 liquid stools per day with no blood or mucus), associated with abdominal discomfort, abdominal swelling, early satiety, and asthenia with onset 2 weeks before."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "A 36-year-old woman with a medical history of asthma and urticaria under treatment with levocetirizine and a combined oral contraceptive was admitted to the hospital for the study of acute diarrhea (1-2 liquid stools per day with no blood or mucus), associated with abdominal discomfort, abdominal swelling, early satiety, and asthenia with onset 2 weeks before."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalDistension)",
+      "status": "present",
+      "sentence": "A 36-year-old woman with a medical history of asthma and urticaria under treatment with levocetirizine and a combined oral contraceptive was admitted to the hospital for the study of acute diarrhea (1-2 liquid stools per day with no blood or mucus), associated with abdominal discomfort, abdominal swelling, early satiety, and asthenia with onset 2 weeks before."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "A 36-year-old woman with a medical history of asthma and urticaria under treatment with levocetirizine and a combined oral contraceptive was admitted to the hospital for the study of acute diarrhea (1-2 liquid stools per day with no blood or mucus), associated with abdominal discomfort, abdominal swelling, early satiety, and asthenia with onset 2 weeks before."
+    },
+    {
+      "kif": "(attribute DdxPatient Wheezing)",
+      "status": "present",
+      "sentence": "The patient also reported wheezing episodes on the previous week."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "Physical examination revealed normal blood pressure (122/64 mm Hg) and heart rate (77 bpm), no fever (auricular temperature 36.5°C), 98% peripheral oxygen saturation, no mucocutaneous alterations, and cardiac and pulmonary auscultation without alterations, with moderate volume ascites as the only remarkable finding."
+    },
+    {
+      "kif": "(attribute DdxPatient Ascites)",
+      "status": "present",
+      "sentence": "Physical examination revealed normal blood pressure (122/64 mm Hg) and heart rate (77 bpm), no fever (auricular temperature 36.5°C), 98% peripheral oxygen saturation, no mucocutaneous alterations, and cardiac and pulmonary auscultation without alterations, with moderate volume ascites as the only remarkable finding."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "absent",
+      "sentence": "1c), without lymph node enlargement."
+    }
+  ],
   "notes": []
 }

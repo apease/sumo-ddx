@@ -43,6 +43,127 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 54-year-old Hispanic female with hypertension presented to the emergency department for fatigue, headache, hematochezia, rash on all extremities, and bleeding from the oral mucosa."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 54-year-old Hispanic female with hypertension presented to the emergency department for fatigue, headache, hematochezia, rash on all extremities, and bleeding from the oral mucosa."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "A 54-year-old Hispanic female with hypertension presented to the emergency department for fatigue, headache, hematochezia, rash on all extremities, and bleeding from the oral mucosa."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 54-year-old Hispanic female with hypertension presented to the emergency department for fatigue, headache, hematochezia, rash on all extremities, and bleeding from the oral mucosa."
+    },
+    {
+      "kif": "(attribute DdxPatient GastrointestinalHemorrhage)",
+      "status": "present",
+      "sentence": "A 54-year-old Hispanic female with hypertension presented to the emergency department for fatigue, headache, hematochezia, rash on all extremities, and bleeding from the oral mucosa."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "A 54-year-old Hispanic female with hypertension presented to the emergency department for fatigue, headache, hematochezia, rash on all extremities, and bleeding from the oral mucosa."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Bleeding) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 54-year-old Hispanic female with hypertension presented to the emergency department for fatigue, headache, hematochezia, rash on all extremities, and bleeding from the oral mucosa."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She reported that about two weeks prior to admission she went to an outside emergency room (ER) for three days of nausea, vomiting, diarrhea, and abdominal pain, which subsequently improved with antiemetics and hydration."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She reported that about two weeks prior to admission she went to an outside emergency room (ER) for three days of nausea, vomiting, diarrhea, and abdominal pain, which subsequently improved with antiemetics and hydration."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "She reported that about two weeks prior to admission she went to an outside emergency room (ER) for three days of nausea, vomiting, diarrhea, and abdominal pain, which subsequently improved with antiemetics and hydration."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "She reported that about two weeks prior to admission she went to an outside emergency room (ER) for three days of nausea, vomiting, diarrhea, and abdominal pain, which subsequently improved with antiemetics and hydration."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Two days later during a follow up visit with her primary care physician, she complained of a cough and flulike symptoms for which she was prescribed Keflex."
+    },
+    {
+      "kif": "(attribute DdxPatient Hemoptysis)",
+      "status": "present",
+      "sentence": "However, the patient discontinued the antibiotic two days later when she developed hemoptysis, hematochezia, and a rash on her extremities."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "During the current ER visit, the physical exam was significant for tachycardia, pallor, oral wet purpura, and petechiae on the lower extremities."
+    },
+    {
+      "kif": "(attribute DdxPatient Pallor)",
+      "status": "present",
+      "sentence": "During the current ER visit, the physical exam was significant for tachycardia, pallor, oral wet purpura, and petechiae on the lower extremities."
+    },
+    {
+      "kif": "(attribute DdxPatient Purpura)",
+      "status": "present",
+      "sentence": "During the current ER visit, the physical exam was significant for tachycardia, pallor, oral wet purpura, and petechiae on the lower extremities."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Hemolysis) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "LDH was elevated at 623 U/L but direct and indirect coombs were negative, and there was no elevated bilirubin or AST, thus ruling out hemolysis."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HIVVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Serology for HCV, HBV, and HIV were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HepatitisCVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Serology for HCV, HBV, and HIV were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HepatitisBVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Serology for HCV, HBV, and HIV were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X EpsteinBarrVirus) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Ebstein Barr Virus (EBV) titer was found to be 1344 U/l and cytomegalovirus (CMV) was undetectable by PCR."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Cytomegalovirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Ebstein Barr Virus (EBV) titer was found to be 1344 U/l and cytomegalovirus (CMV) was undetectable by PCR."
+    },
+    {
+      "kif": "(attribute DdxPatient Thrombocytopenia)",
+      "status": "present",
+      "sentence": "Given the patient’s headache in the setting of severe thrombocytopenia, a CT head without contrast completed in the ER ruled out intracranial bleeding."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypoxemia)",
+      "status": "present",
+      "sentence": "The patient subsequently developed hypoxia and chest imaging revealed bilateral infiltrates."
+    }
+  ],
   "notes": []
 }

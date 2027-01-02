@@ -48,6 +48,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "In our case report, a 73-year-old female patient was admitted to the Emergency Department for complaints in the right inguinal area, which had started one day earlier."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "The patient complained of cramp-like abdominal pain and nausea."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient complained of cramp-like abdominal pain and nausea."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "Bowel movements were normal, and the patient had no fever."
+    }
+  ],
   "notes": []
 }

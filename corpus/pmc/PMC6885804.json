@@ -47,6 +47,102 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "We present a 61-year-old female with a past medical history of diabetes mellitus, hypertension, stroke, and hypothyroidism who presented with altered mental status, nausea, multiple episodes of nonbloody, nonbilious vomiting, and dizziness."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "We present a 61-year-old female with a past medical history of diabetes mellitus, hypertension, stroke, and hypothyroidism who presented with altered mental status, nausea, multiple episodes of nonbloody, nonbilious vomiting, and dizziness."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "We present a 61-year-old female with a past medical history of diabetes mellitus, hypertension, stroke, and hypothyroidism who presented with altered mental status, nausea, multiple episodes of nonbloody, nonbilious vomiting, and dizziness."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Stroke) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "We present a 61-year-old female with a past medical history of diabetes mellitus, hypertension, stroke, and hypothyroidism who presented with altered mental status, nausea, multiple episodes of nonbloody, nonbilious vomiting, and dizziness."
+    },
+    {
+      "kif": "(attribute DdxPatient Disorientation)",
+      "status": "present",
+      "sentence": "We present a 61-year-old female with a past medical history of diabetes mellitus, hypertension, stroke, and hypothyroidism who presented with altered mental status, nausea, multiple episodes of nonbloody, nonbilious vomiting, and dizziness."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "We present a 61-year-old female with a past medical history of diabetes mellitus, hypertension, stroke, and hypothyroidism who presented with altered mental status, nausea, multiple episodes of nonbloody, nonbilious vomiting, and dizziness."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "We present a 61-year-old female with a past medical history of diabetes mellitus, hypertension, stroke, and hypothyroidism who presented with altered mental status, nausea, multiple episodes of nonbloody, nonbilious vomiting, and dizziness."
+    },
+    {
+      "kif": "(attribute DdxPatient Dizziness)",
+      "status": "present",
+      "sentence": "We present a 61-year-old female with a past medical history of diabetes mellitus, hypertension, stroke, and hypothyroidism who presented with altered mental status, nausea, multiple episodes of nonbloody, nonbilious vomiting, and dizziness."
+    },
+    {
+      "kif": "(attribute DdxPatient Sweating)",
+      "status": "present",
+      "sentence": "Review of systems was positive for intermittent night sweat, diffuse body aches, and unintentional weight loss of 10 pounds over three months."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Review of systems was positive for intermittent night sweat, diffuse body aches, and unintentional weight loss of 10 pounds over three months."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "Review of systems was positive for intermittent night sweat, diffuse body aches, and unintentional weight loss of 10 pounds over three months."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "The patient denied any fever, chills, runny nose, sore throat, cough, or shortness of breath."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Chills) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient denied any fever, chills, runny nose, sore throat, cough, or shortness of breath."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "The patient denied any fever, chills, runny nose, sore throat, cough, or shortness of breath."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "absent",
+      "sentence": "The patient denied any fever, chills, runny nose, sore throat, cough, or shortness of breath."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Dehydration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Physical examination showed dry oral mucosa and multiple enlarged lymph nodes involving the left anterior cervical area, right axilla, and right inguinal area."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "present",
+      "sentence": "Physical examination showed dry oral mucosa and multiple enlarged lymph nodes involving the left anterior cervical area, right axilla, and right inguinal area."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "Apart from microcytic anemia and monocytosis, initial blood work results were significant for hypercalcemia of 16.5 (see Table 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X AcuteKidneyInjury) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Blood work also showed a prerenal pattern of acute kidney injury (BUN/creatinine ratio > 20) and hypochloremic metabolic alkalosis, which is attributable to the diuresis effect of calcium."
+    }
+  ],
   "notes": []
 }

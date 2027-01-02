@@ -44,6 +44,12 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 54-year-old woman with an unremarkable medical history visited our hospital for screening colonoscopy, which showed a pigmented flat area occupying a quarter of the colonic wall in the ascending colon (Fig."
+    }
+  ],
   "notes": []
 }

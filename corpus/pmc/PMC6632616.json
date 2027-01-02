@@ -46,6 +46,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "While mixing the material, the assisting dentist – a 25-year-old male with noncontributory medical history – accidentally spilled a moderate amount of the Vitremer™ liquid over the gloved fingers of the left hand."
+    },
+    {
+      "kif": "(attribute DdxPatient Erythema)",
+      "status": "present",
+      "sentence": "The following day, the dentist noted that the skin on the fingers of the left hand began to become erythematous and intensely pruritic."
+    },
+    {
+      "kif": "(attribute DdxPatient Pruritus)",
+      "status": "present",
+      "sentence": "The following day, the dentist noted that the skin on the fingers of the left hand began to become erythematous and intensely pruritic."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SkinEruption) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Over the next 3 days, closely set vesicles developed on the fingers of the left hand, sparing the dorsal and ventral surfaces [Figure 1a]."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The vesicles were both pruritic and tender to touch and progressively worsened in intensity over the following days."
+    },
+    {
+      "kif": "(attribute DdxPatient Paresthesia)",
+      "status": "present",
+      "sentence": "The thickening was accompanied by altered sensation on the fingertip of the index finger."
+    }
+  ],
   "notes": []
 }

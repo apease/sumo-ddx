@@ -41,6 +41,17 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 60-year-old female presented with bilateral knee pain, right more than left for 10 years."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "A 60-year-old female presented with bilateral knee pain, right more than left for 10 years."
+    }
+  ],
   "notes": []
 }

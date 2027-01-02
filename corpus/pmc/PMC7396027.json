@@ -41,6 +41,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 31-year-old female presented for a routine clinic visit with her primary care physician and was found to have an elevated blood pressure of 150/100 that was sustained on repeat measurement."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "A 31-year-old female presented for a routine clinic visit with her primary care physician and was found to have an elevated blood pressure of 150/100 that was sustained on repeat measurement."
+    },
+    {
+      "kif": "(attribute DdxPatient Migraine)",
+      "status": "present",
+      "sentence": "Past medical history was significant for migraine headaches and the patient had no past surgical history."
+    }
+  ],
   "notes": []
 }

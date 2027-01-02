@@ -42,6 +42,17 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 12-year-old girl presented to the emergency department with new-onset grand mal seizure."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Seizure) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 12-year-old girl presented to the emergency department with new-onset grand mal seizure."
+    }
+  ],
   "notes": []
 }

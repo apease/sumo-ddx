@@ -46,6 +46,12 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 28-year-old aboriginal Australian woman from a remote community with known severe MS was found to be 13 weeks pregnant despite contraceptive depot injections, after presenting for routine review at the local community clinic."
+    }
+  ],
   "notes": []
 }

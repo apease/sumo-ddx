@@ -56,6 +56,42 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "We report the case of a 45-year-old Caucasian man presenting with an indolent mass in his neck of 4 months’ duration, who was otherwise in good clinical condition."
+    },
+    {
+      "kif": "(attribute DdxPatient SubcutaneousMass)",
+      "status": "present",
+      "sentence": "At a physical examination his thyroid appeared normal, while a subcutaneous 2 cm swelling of his neck was present at the superior margin of the right sternocleidomastoid muscle."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "He did not take any prescribed medications and did not report any history of allergy, tobacco smoking, fever, sweating, headache, or hypertension."
+    },
+    {
+      "kif": "(attribute DdxPatient Sweating)",
+      "status": "absent",
+      "sentence": "He did not take any prescribed medications and did not report any history of allergy, tobacco smoking, fever, sweating, headache, or hypertension."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "He did not take any prescribed medications and did not report any history of allergy, tobacco smoking, fever, sweating, headache, or hypertension."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "absent",
+      "sentence": "He did not take any prescribed medications and did not report any history of allergy, tobacco smoking, fever, sweating, headache, or hypertension."
+    },
+    {
+      "kif": "(attribute DdxPatient Lymphadenopathy)",
+      "status": "present",
+      "sentence": "Palpation also revealed a right submandibular 1.5 cm lymph node enlargement."
+    }
+  ],
   "notes": []
 }

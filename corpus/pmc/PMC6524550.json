@@ -40,6 +40,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 55-year-old woman presenting with fever (up to 39°C) and left flank pain was admitted to our hospital."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 55-year-old woman presenting with fever (up to 39°C) and left flank pain was admitted to our hospital."
+    },
+    {
+      "kif": "(attribute DdxPatient Dorsalgia)",
+      "status": "present",
+      "sentence": "A 55-year-old woman presenting with fever (up to 39°C) and left flank pain was admitted to our hospital."
+    },
+    {
+      "kif": "(attribute DdxPatient Hematuria)",
+      "status": "present",
+      "sentence": "Urine analysis showed >100 leukocytes and 20–30 erythrocytes per high-power field."
+    }
+  ],
   "notes": []
 }

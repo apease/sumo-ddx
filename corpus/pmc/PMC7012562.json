@@ -43,6 +43,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A previously healthy 10-year-old Hispanic male presented with a chief complaint of a rash on his left chest and back for three days."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "A previously healthy 10-year-old Hispanic male presented with a chief complaint of a rash on his left chest and back for three days."
+    },
+    {
+      "kif": "(attribute DdxPatient Pruritus)",
+      "status": "present",
+      "sentence": "The rash began gradually, which was described as both itching and burning in sensation."
+    },
+    {
+      "kif": "(attribute DdxPatient Paresthesia)",
+      "status": "present",
+      "sentence": "Prior to the onset of the rash, the patient stated that he had felt a burning sensation to the area where the rash eventually developed."
+    }
+  ],
   "notes": []
 }
