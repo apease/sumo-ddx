@@ -45,6 +45,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 13-year-old young man presents to the emergency department with cough, fever, and chest pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 13-year-old young man presents to the emergency department with cough, fever, and chest pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 13-year-old young man presents to the emergency department with cough, fever, and chest pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 13-year-old young man presents to the emergency department with cough, fever, and chest pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Pneumonia)",
+      "status": "present",
+      "sentence": "He was diagnosed clinically with pneumonia and treated as an outpatient."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He currently reports pain with deep respirations that fails to improve with acetaminophen."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "His appetite has decreased, and he has lost 10 pounds over the past month."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "His appetite has decreased, and he has lost 10 pounds over the past month."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X AbscessFormation) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Two months ago, he had a superficial abscess over his left chest wall which was incised and drained by his primary care physician."
+    }
+  ],
   "notes": []
 }

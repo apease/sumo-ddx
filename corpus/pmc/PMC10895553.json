@@ -46,6 +46,67 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 56-year-old male came to the hospital with complaints of pain with swelling of the left lower limb for 20 days with an ulcer over the dorsum of the left lower limb for 15 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 56-year-old male came to the hospital with complaints of pain with swelling of the left lower limb for 20 days with an ulcer over the dorsum of the left lower limb for 15 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 56-year-old male came to the hospital with complaints of pain with swelling of the left lower limb for 20 days with an ulcer over the dorsum of the left lower limb for 15 days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 56-year-old male came to the hospital with complaints of pain with swelling of the left lower limb for 20 days with an ulcer over the dorsum of the left lower limb for 15 days."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "The patient had a known case of diabetes mellitus and initially presented with cellulitic changes over the left lower limb to the knee which eventually gave way to an ulcer formation over the foot."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Cellulitis) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "The patient had a known case of diabetes mellitus and initially presented with cellulitic changes over the left lower limb to the knee which eventually gave way to an ulcer formation over the foot."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "On general examination, the patient was febrile, normotensive, tachycardic, and tachypneic."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On general examination, the patient was febrile, normotensive, tachycardic, and tachypneic."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "On postoperative day 8, the patient started complaining of pain in abdomen, loss of appetite with distension, and multiple episodes of passing liquid consistency stools."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "On postoperative day 8, the patient started complaining of pain in abdomen, loss of appetite with distension, and multiple episodes of passing liquid consistency stools."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalDistension)",
+      "status": "present",
+      "sentence": "On postoperative day 8, the patient started complaining of pain in abdomen, loss of appetite with distension, and multiple episodes of passing liquid consistency stools."
+    },
+    {
+      "kif": "(attribute DdxPatient Diarrhea)",
+      "status": "present",
+      "sentence": "On postoperative day 8, the patient started complaining of pain in abdomen, loss of appetite with distension, and multiple episodes of passing liquid consistency stools."
+    }
+  ],
   "notes": []
 }

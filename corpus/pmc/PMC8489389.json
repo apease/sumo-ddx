@@ -40,6 +40,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "This is a case report of a 59‐year‐old man who in 2016 presented with joint pains affecting the ribs, lower back, hips, and knees."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "This is a case report of a 59‐year‐old man who in 2016 presented with joint pains affecting the ribs, lower back, hips, and knees."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "He denied fever, night sweats, loss of weight, or loss of appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient Sweating)",
+      "status": "absent",
+      "sentence": "He denied fever, night sweats, loss of weight, or loss of appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "absent",
+      "sentence": "He denied fever, night sweats, loss of weight, or loss of appetite."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "absent",
+      "sentence": "He denied fever, night sweats, loss of weight, or loss of appetite."
+    }
+  ],
   "notes": []
 }

@@ -43,6 +43,32 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "Male, 58-year-old, seller, referring nail dystrophy in all the quirodactyls (Fig."
+    },
+    {
+      "kif": "(attribute DdxPatient Pallor)",
+      "status": "present",
+      "sentence": "He also presented pallor on mucous membranes, periorbital edema (Fig."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He also presented pallor on mucous membranes, periorbital edema (Fig."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "4), more exuberant on the right eye, skin of yellowish and fragile tonality, xeroderma, fissures in palms and plants, asthenia and dizziness with reports of falls."
+    },
+    {
+      "kif": "(attribute DdxPatient Dizziness)",
+      "status": "present",
+      "sentence": "4), more exuberant on the right eye, skin of yellowish and fragile tonality, xeroderma, fissures in palms and plants, asthenia and dizziness with reports of falls."
+    }
+  ],
   "notes": []
 }

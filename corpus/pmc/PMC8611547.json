@@ -51,6 +51,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 62-year-old woman, illiterate, homemaker, living alone, hailing from low socioeconomic class was apparently alright 5 months back until she believed that her body is malodorous."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Delusion) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She had somatic delusions, delusion of reference, and olfactory hallucination."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Hallucination) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She had somatic delusions, delusion of reference, and olfactory hallucination."
+    }
+  ],
   "notes": []
 }

@@ -41,6 +41,77 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 76 year-old-man with DM controlled on metformin was admitted for a decline in his overall well-being."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "A 76 year-old-man with DM controlled on metformin was admitted for a decline in his overall well-being."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "His friends reported he had become fatigued, forgetful, less involved, missed medications, and had lost some weight."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X MemoryLoss) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "His friends reported he had become fatigued, forgetful, less involved, missed medications, and had lost some weight."
+    },
+    {
+      "kif": "(attribute DdxPatient WeightLoss)",
+      "status": "present",
+      "sentence": "His friends reported he had become fatigued, forgetful, less involved, missed medications, and had lost some weight."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysuria)",
+      "status": "absent",
+      "sentence": "He reported passing foul-smelling dark urine but denied dysuria, frequency, fevers, chills, or rigors."
+    },
+    {
+      "kif": "(attribute DdxPatient UrinaryFrequency)",
+      "status": "absent",
+      "sentence": "He reported passing foul-smelling dark urine but denied dysuria, frequency, fevers, chills, or rigors."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "He reported passing foul-smelling dark urine but denied dysuria, frequency, fevers, chills, or rigors."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Chills) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "He reported passing foul-smelling dark urine but denied dysuria, frequency, fevers, chills, or rigors."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "absent",
+      "sentence": "He denied abdominal pain, nausea, vomiting, or a history of recent urinary bladder instrumentation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Nausea) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "He denied abdominal pain, nausea, vomiting, or a history of recent urinary bladder instrumentation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "He denied abdominal pain, nausea, vomiting, or a history of recent urinary bladder instrumentation."
+    },
+    {
+      "kif": "(attribute DdxPatient Disorientation)",
+      "status": "absent",
+      "sentence": "His physical examination was unremarkable, and he was alert and oriented to person, place and year."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X TreponemaPallidum) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Rapid plasma reagin (RPR) was negative, and vitamin B12 and thyroid-stimulating hormone levels were normal."
+    }
+  ],
   "notes": []
 }

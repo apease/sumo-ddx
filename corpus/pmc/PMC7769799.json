@@ -42,6 +42,62 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 21-year-old gravida-4 para-3 female at four weeks gestation by last menstrual period with a history of hyperemesis gravidarum presented with a four-day history of joint pain, fevers, urinary frequency, and profuse vomiting, associated with dizziness and palpitations."
+    },
+    {
+      "kif": "(attribute DdxPatient JointPain)",
+      "status": "present",
+      "sentence": "A 21-year-old gravida-4 para-3 female at four weeks gestation by last menstrual period with a history of hyperemesis gravidarum presented with a four-day history of joint pain, fevers, urinary frequency, and profuse vomiting, associated with dizziness and palpitations."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "A 21-year-old gravida-4 para-3 female at four weeks gestation by last menstrual period with a history of hyperemesis gravidarum presented with a four-day history of joint pain, fevers, urinary frequency, and profuse vomiting, associated with dizziness and palpitations."
+    },
+    {
+      "kif": "(attribute DdxPatient UrinaryFrequency)",
+      "status": "present",
+      "sentence": "A 21-year-old gravida-4 para-3 female at four weeks gestation by last menstrual period with a history of hyperemesis gravidarum presented with a four-day history of joint pain, fevers, urinary frequency, and profuse vomiting, associated with dizziness and palpitations."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 21-year-old gravida-4 para-3 female at four weeks gestation by last menstrual period with a history of hyperemesis gravidarum presented with a four-day history of joint pain, fevers, urinary frequency, and profuse vomiting, associated with dizziness and palpitations."
+    },
+    {
+      "kif": "(attribute DdxPatient Dizziness)",
+      "status": "present",
+      "sentence": "A 21-year-old gravida-4 para-3 female at four weeks gestation by last menstrual period with a history of hyperemesis gravidarum presented with a four-day history of joint pain, fevers, urinary frequency, and profuse vomiting, associated with dizziness and palpitations."
+    },
+    {
+      "kif": "(attribute DdxPatient Palpitation)",
+      "status": "present",
+      "sentence": "A 21-year-old gravida-4 para-3 female at four weeks gestation by last menstrual period with a history of hyperemesis gravidarum presented with a four-day history of joint pain, fevers, urinary frequency, and profuse vomiting, associated with dizziness and palpitations."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Tachycardia) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She was distressed, febrile (39.6°C), and tachypneic (27/min), with tachycardia (129 BPM) unresponsive to intravenous fluid resuscitation."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HIVVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Furthermore, the HIV test was negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X EscherichiaColi) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Reflex urine culture following a concerning urinalysis revealed Escherichia coli."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Twenty-four hours later, she developed swelling of the left knee and right metatarsophalangeal joints."
+    }
+  ],
   "notes": []
 }

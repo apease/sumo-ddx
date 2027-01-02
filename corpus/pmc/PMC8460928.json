@@ -45,6 +45,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 43-year-old man presented to the hospital with a history of progressive memory loss."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X MemoryLoss) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 43-year-old man presented to the hospital with a history of progressive memory loss."
+    },
+    {
+      "kif": "(attribute DdxPatient Disorientation)",
+      "status": "present",
+      "sentence": "He would get lost frequently, had trouble recalling recent events, and had been sent home from his job on several occasions due to the inability to perform his duties."
+    },
+    {
+      "kif": "(attribute DdxPatient Hyperglycemia)",
+      "status": "present",
+      "sentence": "Eight months prior to his presentation, he had been admitted to the hospital for a hyperosmolar hyperglycemic state and found to have a small subacute infarct involving the left posterior cerebral artery distribution."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Infarction) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "Eight months prior to his presentation, he had been admitted to the hospital for a hyperosmolar hyperglycemic state and found to have a small subacute infarct involving the left posterior cerebral artery distribution."
+    },
+    {
+      "kif": "(attribute DdxPatient Diabetes)",
+      "status": "present",
+      "sentence": "He was started on 80 mg of atorvastatin and dual antiplatelet therapy with aspirin and clopidogrel as well as insulin for diabetes."
+    }
+  ],
   "notes": []
 }

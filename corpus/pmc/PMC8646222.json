@@ -44,6 +44,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 72-year-old female lady who was otherwise healthy presented to our outpatient department with a complaint of left lateral chest pain."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 72-year-old female lady who was otherwise healthy presented to our outpatient department with a complaint of left lateral chest pain."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "A week after the receipt of the vaccine, she witnessed a rash on the left lateral chest that had not crossed the midline."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Scarring) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She has a healed herpetic scar on the left T4 dermatome (shown in Figure 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HIVVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "During the investigation, we found the fasting blood sugar (FBS) to be 85 mg/dl; her HIV antibody test was nonreactive."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X TreponemaPallidum) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Similarly, Rapid Plasma Reagin (RPR, syphilitic test) was negative."
+    }
+  ],
   "notes": []
 }

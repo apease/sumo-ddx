@@ -43,6 +43,67 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "A 63-year-old Caucasian female presented to the emergency department with worsening left-sided flank pain for five days."
+    },
+    {
+      "kif": "(attribute DdxPatient Dorsalgia)",
+      "status": "present",
+      "sentence": "A 63-year-old Caucasian female presented to the emergency department with worsening left-sided flank pain for five days."
+    },
+    {
+      "kif": "(attribute DdxPatient Dysuria)",
+      "status": "absent",
+      "sentence": "She did not report symptoms of dysuria, urinary frequency, or hematuria."
+    },
+    {
+      "kif": "(attribute DdxPatient UrinaryFrequency)",
+      "status": "absent",
+      "sentence": "She did not report symptoms of dysuria, urinary frequency, or hematuria."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "absent",
+      "sentence": "She did not report a fever, chills, or night sweats."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Chills) (experiencer ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "She did not report a fever, chills, or night sweats."
+    },
+    {
+      "kif": "(attribute DdxPatient Sweating)",
+      "status": "absent",
+      "sentence": "She did not report a fever, chills, or night sweats."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "Her past medical history includes only hypertension and depression."
+    },
+    {
+      "kif": "(attribute DdxPatient Depression)",
+      "status": "present",
+      "sentence": "Her past medical history includes only hypertension and depression."
+    },
+    {
+      "kif": "(attribute DdxPatient KidneyStone)",
+      "status": "absent",
+      "sentence": "She has never had urinary tract stones in the past."
+    },
+    {
+      "kif": "(attribute DdxPatient AbdominalPain)",
+      "status": "present",
+      "sentence": "The abdominal exam was notable for some mild tenderness over the left upper and lower quadrants, without guarding or rigidity."
+    },
+    {
+      "kif": "(attribute DdxPatient Hematuria)",
+      "status": "present",
+      "sentence": "The urinalysis only demonstrated a moderate amount of blood with 15 red blood cells per high power field."
+    }
+  ],
   "notes": []
 }

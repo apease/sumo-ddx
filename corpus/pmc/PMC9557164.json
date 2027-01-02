@@ -44,6 +44,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 6-year-old boy who had cervical pain and torticollis for 2 weeks was admitted to the unit of the pediatric trauma department in our hospital."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 6-year-old boy who had cervical pain and torticollis for 2 weeks was admitted to the unit of the pediatric trauma department in our hospital."
+    },
+    {
+      "kif": "(attribute DdxPatient Dystonia)",
+      "status": "present",
+      "sentence": "A 6-year-old boy who had cervical pain and torticollis for 2 weeks was admitted to the unit of the pediatric trauma department in our hospital."
+    }
+  ],
   "notes": []
 }

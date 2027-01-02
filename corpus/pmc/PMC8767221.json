@@ -45,6 +45,22 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 15-year-old male patient was brought to our hospital with complaints of intermittent seizures."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Seizure) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 15-year-old male patient was brought to our hospital with complaints of intermittent seizures."
+    },
+    {
+      "kif": "(attribute DdxPatient Ataxia)",
+      "status": "present",
+      "sentence": "He is a known case of cerebellar ataxia (diagnosed at 6 years of age) and experienced his first episode of convulsions at the age of 8 years."
+    }
+  ],
   "notes": []
 }

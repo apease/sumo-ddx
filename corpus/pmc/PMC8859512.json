@@ -49,6 +49,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "An 83‐year‐old woman presented to a local hospital with fever, general malaise and loss of appetite of 20 days' duration (starting at day −40)."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "An 83‐year‐old woman presented to a local hospital with fever, general malaise and loss of appetite of 20 days' duration (starting at day −40)."
+    },
+    {
+      "kif": "(attribute DdxPatient Malaise)",
+      "status": "present",
+      "sentence": "An 83‐year‐old woman presented to a local hospital with fever, general malaise and loss of appetite of 20 days' duration (starting at day −40)."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "An 83‐year‐old woman presented to a local hospital with fever, general malaise and loss of appetite of 20 days' duration (starting at day −40)."
+    }
+  ],
   "notes": []
 }

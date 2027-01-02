@@ -48,6 +48,57 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Female)",
+      "status": "present",
+      "sentence": "The patient was a 45-year-ld female and a teacher by profession."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "present",
+      "sentence": "She had no documented comorbidities except for a history of chronic anemia since the age of 21."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "She presented with intermittent fever and worsening dyspnea on exertion for the last three weeks and left upper limb edema since four days."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "She presented with intermittent fever and worsening dyspnea on exertion for the last three weeks and left upper limb edema since four days."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "She presented with intermittent fever and worsening dyspnea on exertion for the last three weeks and left upper limb edema since four days."
+    },
+    {
+      "kif": "(attribute DdxPatient Splenomegaly)",
+      "status": "present",
+      "sentence": "An ultrasound scan of the abdomen showed a mild fatty liver with minimal splenomegaly with multiple irregular hypoechoic lesions in the spleen."
+    },
+    {
+      "kif": "(attribute DdxPatient PleuralEffusion)",
+      "status": "present",
+      "sentence": "There was also a right ovarian cyst and left-sided moderate pleural effusion with basal consolidation."
+    },
+    {
+      "kif": "(attribute DdxPatient Pallor)",
+      "status": "present",
+      "sentence": "She had significant pallor, bilateral pitting edema on both lower limbs and she also left upper limb edema."
+    },
+    {
+      "kif": "(attribute DdxPatient Jaundice)",
+      "status": "absent",
+      "sentence": "There was no icterus or cyanosis."
+    },
+    {
+      "kif": "(attribute DdxPatient Cyanosis)",
+      "status": "absent",
+      "sentence": "There was no icterus or cyanosis."
+    }
+  ],
   "notes": []
 }

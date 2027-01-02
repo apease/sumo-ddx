@@ -206,18 +206,18 @@ are findings SUMO does not give it.
 
 ### Hand-encoded cases
 
-235 PMC cases, up to eighteen per ICD-10 chapter (the first eighteen by PMC
-id whose diagnosis is in the matrix), have their presentation findings
-written by hand in each case file's `findings` field: 1,500 facts, each with
-the sentence it came from, using only the terms the matrix scores. The
-encoding was done from the presentation alone, without the diagnosis or the
-reveal, and a sentence announcing the diagnosis ("a diagnosis of X was
-made") was not encoded. An organism named by a reported laboratory result
-was encoded; one inferred from a stain's morphology was not. Two cases whose
-presentation is a bare heading, two with no patient, one series of three
-patients, one stillborn foal and one dog were left out, and `ddx-eval` uses
-an encoding instead of reading the text whenever a case has one. Against the
-lexical extractor on the same cases, in nine batches:
+254 PMC cases, up to twenty per ICD-10 chapter (the first twenty by PMC id
+whose diagnosis is in the matrix), have their presentation findings written
+by hand in each case file's `findings` field: 1,656 facts, each with the
+sentence it came from, using only the terms the matrix scores. The encoding
+was done from the presentation alone, without the diagnosis or the reveal,
+and a sentence announcing the diagnosis ("a diagnosis of X was made") was
+not encoded. An organism named by a reported laboratory result was encoded;
+one inferred from a stain's morphology was not. Two cases whose presentation
+is a bare heading, two with no patient, one series of three patients, one
+stillborn foal and one dog were left out, and `ddx-eval` uses an encoding
+instead of reading the text whenever a case has one. Against the lexical
+extractor on the same cases, in ten batches:
 
 | | Batch | Cases | Top-1 | Top-5 | Top-10 |
 |---|---|---|---|---|---|
@@ -239,36 +239,43 @@ lexical extractor on the same cases, in nine batches:
 | Encoded | 8 | 24 | 2 | 4 | 6 |
 | Lexical | 9 | 25 | 1 | 3 | 4 |
 | Encoded | 9 | 25 | 0 | 3 | 5 |
-| Lexical | all | 235 | 20 | 41 | 56 |
-| Encoded | all | 235 | 21 | 68 | 83 |
+| Lexical | 10 | 19 | 1 | 1 | 4 |
+| Encoded | 10 | 19 | 0 | 1 | 3 |
+| Lexical | all | 254 | 21 | 42 | 60 |
+| Encoded | all | 254 | 21 | 69 | 86 |
 
-So a perfect reader moves this sample from 17% to 29% in the top five. The
-gain is largest in the first six batches; the later ones carry fewer
-findings per case (about 5, against 7.5 in the first), and the two readers
-come close there. The rest of the gap is content and labels. The cases that
-rank worse when encoded are as telling as the ones that rank better. Batch 7
-is the one batch where the lexical reader wins at the top (3 to 0): two of
-its wins, an eyelid abscess and a duodenal ulcer, come from crediting the
-body part the text names (eyelid, duodenum), which every patient has and the
-encoding does not state. Batch 8 is the thinnest: five of its presentations
-give nothing but the patient's sex, and the lexical reader's small lead
-comes from names in the text, such as an inguinoscrotal hernia. The lexical
-reader puts a mother's rash and headache during pregnancy on a congenital
-rubella patient (rank 5), which the encoding rightly does not (rank 82):
-SUMO has no way to state a maternal history, which is the finding that case
-turns on. Accurate encodings of patients with many findings (aplastic anemia
-with 22, two rheumatic fevers with 18 and 19) rank low because every finding
-also brings in conditions that share it. A pneumonia labelled bacterial
-whose SARS-CoV-2 test was positive falls from rank 6 to 107 once the
-organism is encoded, since the case reports both infections and the label
-picks the other. Some labels cannot be reached from any reading: a
-hypereosinophilic syndrome is labelled Pruritus from the "itching" in its
-title, and a carboplatin-induced hematuria is labelled from a presentation
-that stops before the drug is given. A report of smoking cessation after a
-head injury is labelled NicotineDependence, and the presentation is the
-injury. Cavitary lung lesions are labelled DentalCaries, two years of
-backache PulmonaryHeartDisease, a femur fracture Poliomyelitis, scalp wounds
-with quadriplegia Depression, a fibroid embolization AcuteKidneyFailure, a
+So a perfect reader moves this sample from 17% to 27% in the top five, but
+not evenly. In the first six batches it is 53 cases against 27; in the last
+four, 16 against 15, and the lexical reader has more first places (8 to 2).
+Those later cases carry somewhat fewer findings (5.7 per case against 7.0),
+but batch 10, at 8.2, gains nothing either: its diagnoses turn on findings
+the matrix has no term for (dark, foul urine for a cystitis, a JAK2 result
+for polycythemia vera), or are reached only through a named site (a tongue
+cancer ranks first lexically, from "tongue", and 63rd encoded). The rest of
+the gap is content and labels. The cases that rank worse when encoded are as
+telling as the ones that rank better. Batch 7 is the one batch where the
+lexical reader wins at the top (3 to 0): two of its wins, an eyelid abscess
+and a duodenal ulcer, come from crediting the body part the text names
+(eyelid, duodenum), which every patient has and the encoding does not state.
+Batch 8 is the thinnest: five of its presentations give nothing but the
+patient's sex, and the lexical reader's small lead comes from names in the
+text, such as an inguinoscrotal hernia. The lexical reader puts a mother's
+rash and headache during pregnancy on a congenital rubella patient (rank 5),
+which the encoding rightly does not (rank 82): SUMO has no way to state a
+maternal history, which is the finding that case turns on. Accurate
+encodings of patients with many findings (aplastic anemia with 22, two
+rheumatic fevers with 18 and 19) rank low because every finding also brings
+in conditions that share it. A pneumonia labelled bacterial whose SARS-CoV-2
+test was positive falls from rank 6 to 107 once the organism is encoded,
+since the case reports both infections and the label picks the other. Some
+labels cannot be reached from any reading: a hypereosinophilic syndrome is
+labelled Pruritus from the "itching" in its title, and a carboplatin-induced
+hematuria is labelled from a presentation that stops before the drug is
+given. A report of smoking cessation after a head injury is labelled
+NicotineDependence, and the presentation is the injury. Cavitary lung
+lesions are labelled DentalCaries, two years of backache
+PulmonaryHeartDisease, a femur fracture Poliomyelitis, scalp wounds with
+quadriplegia Depression, a fibroid embolization AcuteKidneyFailure, a
 cerebral vasculitis with cryoglobulins ProstateCancer, a dry cough with
 wheezing MyelodysplasticSyndrome, a diabetes follow-up Pruritus, a
 transfusion during a laparotomy Hematuria, optic nerve hypoplasia
@@ -276,7 +283,7 @@ Proteinuria, and a dental infection spreading into the neck AnginaPectoris,
 from the "angina" of Ludwig's angina. A condition the presentation already
 names (Bell's palsy, osteoarthritis, blindness, rheumatoid arthritis) is a
 finding, not a candidate, so naming it does not rank it. The headline PMC
-figures above were measured before the encodings; a rerun scores these 235
+figures above were measured before the encodings; a rerun scores these 254
 from their encodings.
 
 ### Medication check

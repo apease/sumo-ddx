@@ -43,6 +43,52 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 61-year-old male who had initially presented to the emergency room in October 2018 with complaints of exertional dyspnea and left-sided anginal chest pain for four to five weeks was eventually admitted for the management of acute-on-chronic systolic congestive heart failure and hypertensive urgency."
+    },
+    {
+      "kif": "(attribute DdxPatient Dyspnea)",
+      "status": "present",
+      "sentence": "A 61-year-old male who had initially presented to the emergency room in October 2018 with complaints of exertional dyspnea and left-sided anginal chest pain for four to five weeks was eventually admitted for the management of acute-on-chronic systolic congestive heart failure and hypertensive urgency."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X ChestPain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 61-year-old male who had initially presented to the emergency room in October 2018 with complaints of exertional dyspnea and left-sided anginal chest pain for four to five weeks was eventually admitted for the management of acute-on-chronic systolic congestive heart failure and hypertensive urgency."
+    },
+    {
+      "kif": "(attribute DdxPatient HeartFailure)",
+      "status": "present",
+      "sentence": "A 61-year-old male who had initially presented to the emergency room in October 2018 with complaints of exertional dyspnea and left-sided anginal chest pain for four to five weeks was eventually admitted for the management of acute-on-chronic systolic congestive heart failure and hypertensive urgency."
+    },
+    {
+      "kif": "(attribute DdxPatient HighBloodPressure)",
+      "status": "present",
+      "sentence": "His medical history was significant for essential hypertension, coronary artery disease status post-percutaneous coronary intervention twice with a total of three stent placements (one in right coronary artery in August 2014, two in left anterior descending artery, and obtuse marginal artery in October 2014)."
+    },
+    {
+      "kif": "(attribute DdxPatient Cardiomyopathy)",
+      "status": "present",
+      "sentence": "He was found to have ischemic cardiomyopathy with a left ventricular ejection fraction of 20% with global hypokinesis on echocardiography in October 2018."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X AcuteKidneyInjury) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "During that admission, the patient was also found to have acute kidney injury with a creatinine level of 1.7 mg/dL and a glomerular filtration rate of 40."
+    },
+    {
+      "kif": "(attribute DdxPatient Proteinuria)",
+      "status": "present",
+      "sentence": "Further workup revealed nephrotic range proteinuria (Table 1)."
+    },
+    {
+      "kif": "(attribute DdxPatient Anemia)",
+      "status": "absent",
+      "sentence": "No anemia or hypercalcemia was noted."
+    }
+  ],
   "notes": []
 }

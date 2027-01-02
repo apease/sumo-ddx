@@ -52,6 +52,27 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 52-year-old man with spontaneous pain and swelling in the right tongue region consulted his regular dentist, who referred the patient to our hospital in July 2015."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Pain) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 52-year-old man with spontaneous pain and swelling in the right tongue region consulted his regular dentist, who referred the patient to our hospital in July 2015."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Edema) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "A 52-year-old man with spontaneous pain and swelling in the right tongue region consulted his regular dentist, who referred the patient to our hospital in July 2015."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Ulceration) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "There was an irregular surface and ulceration in the lesion."
+    }
+  ],
   "notes": []
 }

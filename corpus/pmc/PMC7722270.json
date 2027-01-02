@@ -51,6 +51,37 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "This male patient is in his 50s who was admitted for COVID-19 pneumonia."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "He was in his usual state of health until 5 days prior to admission when he developed fever with chills and severe fatigue."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Chills) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He was in his usual state of health until 5 days prior to admission when he developed fever with chills and severe fatigue."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "He was in his usual state of health until 5 days prior to admission when he developed fever with chills and severe fatigue."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypoxemia)",
+      "status": "present",
+      "sentence": "At admission, he was mildly hypoxic (SpO2 of 93% in room air) and laboratory tests showed white blood cell (WBC) of 3.6×103/μL, platelet of 12.3×104/μL, serum creatinine of 1.85 mg/dL, lactic dehydrogenase (LDH) of 39 8IU/L and C-reactive protein (CRP) of 8.31 mg/dL (table 1)."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X SARSCoV2) (located ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "On the second day of admission, SARS-CoV-2 PCR was positive from nasopharyngeal swab specimen."
+    }
+  ],
   "notes": []
 }

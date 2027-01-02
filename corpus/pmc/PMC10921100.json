@@ -44,6 +44,132 @@
     "basis": "title+mesh",
     "reviewed": false
   },
-  "findings": [],
+  "findings": [
+    {
+      "kif": "(attribute DdxPatient Male)",
+      "status": "present",
+      "sentence": "A 70-year-old male was hospitalized at the Unit of Infectious Diseases, Mother Teresa Hospital, Tirana, Albania in a comatose condition."
+    },
+    {
+      "kif": "(attribute DdxPatient Coma)",
+      "status": "present",
+      "sentence": "A 70-year-old male was hospitalized at the Unit of Infectious Diseases, Mother Teresa Hospital, Tirana, Albania in a comatose condition."
+    },
+    {
+      "kif": "(attribute DdxPatient Fever)",
+      "status": "present",
+      "sentence": "He had a seven-day history of fever up to 39-40°C, headache, fatigue, anorexia, vomiting, cough, and myalgia."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Headache) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He had a seven-day history of fever up to 39-40°C, headache, fatigue, anorexia, vomiting, cough, and myalgia."
+    },
+    {
+      "kif": "(attribute DdxPatient Fatigue)",
+      "status": "present",
+      "sentence": "He had a seven-day history of fever up to 39-40°C, headache, fatigue, anorexia, vomiting, cough, and myalgia."
+    },
+    {
+      "kif": "(attribute DdxPatient LossOfAppetite)",
+      "status": "present",
+      "sentence": "He had a seven-day history of fever up to 39-40°C, headache, fatigue, anorexia, vomiting, cough, and myalgia."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Vomiting) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He had a seven-day history of fever up to 39-40°C, headache, fatigue, anorexia, vomiting, cough, and myalgia."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Coughing) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "He had a seven-day history of fever up to 39-40°C, headache, fatigue, anorexia, vomiting, cough, and myalgia."
+    },
+    {
+      "kif": "(attribute DdxPatient Myalgia)",
+      "status": "present",
+      "sentence": "He had a seven-day history of fever up to 39-40°C, headache, fatigue, anorexia, vomiting, cough, and myalgia."
+    },
+    {
+      "kif": "(attribute DdxPatient Hypotension)",
+      "status": "present",
+      "sentence": "On arrival, his temperature was 40.1°C, low blood pressure of 85/55mm Hg, pulse rate of 119/min, the respiration rate of 23/min, and oxygen saturation of 87% on room air."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Hemorrhage) (experiencer ?X DdxPatient)))",
+      "status": "present",
+      "sentence": "General examination of the patient showed scleral hemorrhages, hepatomegaly, splenomegaly, jaundice, and maculopapular rash over the trunk, abdomen, and palms of his hands."
+    },
+    {
+      "kif": "(attribute DdxPatient Hepatomegaly)",
+      "status": "present",
+      "sentence": "General examination of the patient showed scleral hemorrhages, hepatomegaly, splenomegaly, jaundice, and maculopapular rash over the trunk, abdomen, and palms of his hands."
+    },
+    {
+      "kif": "(attribute DdxPatient Splenomegaly)",
+      "status": "present",
+      "sentence": "General examination of the patient showed scleral hemorrhages, hepatomegaly, splenomegaly, jaundice, and maculopapular rash over the trunk, abdomen, and palms of his hands."
+    },
+    {
+      "kif": "(attribute DdxPatient Jaundice)",
+      "status": "present",
+      "sentence": "General examination of the patient showed scleral hemorrhages, hepatomegaly, splenomegaly, jaundice, and maculopapular rash over the trunk, abdomen, and palms of his hands."
+    },
+    {
+      "kif": "(attribute DdxPatient Rash)",
+      "status": "present",
+      "sentence": "General examination of the patient showed scleral hemorrhages, hepatomegaly, splenomegaly, jaundice, and maculopapular rash over the trunk, abdomen, and palms of his hands."
+    },
+    {
+      "kif": "(attribute DdxPatient Proteinuria)",
+      "status": "present",
+      "sentence": "Urinalysis data showed albuminuria (1.98 gr) and microscopic hematuria."
+    },
+    {
+      "kif": "(attribute DdxPatient Hematuria)",
+      "status": "present",
+      "sentence": "Urinalysis data showed albuminuria (1.98 gr) and microscopic hematuria."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Leptospira) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Serological tests of Leptospira, Brucella spp., Leishmania spp, and viral infections such as HIV, hepatitis B and C, CMV, and EBV were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X BrucellaBacterium) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Serological tests of Leptospira, Brucella spp., Leishmania spp, and viral infections such as HIV, hepatitis B and C, CMV, and EBV were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Leishmania) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Serological tests of Leptospira, Brucella spp., Leishmania spp, and viral infections such as HIV, hepatitis B and C, CMV, and EBV were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HIVVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Serological tests of Leptospira, Brucella spp., Leishmania spp, and viral infections such as HIV, hepatitis B and C, CMV, and EBV were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HepatitisBVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Serological tests of Leptospira, Brucella spp., Leishmania spp, and viral infections such as HIV, hepatitis B and C, CMV, and EBV were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X HepatitisCVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Serological tests of Leptospira, Brucella spp., Leishmania spp, and viral infections such as HIV, hepatitis B and C, CMV, and EBV were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X Cytomegalovirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Serological tests of Leptospira, Brucella spp., Leishmania spp, and viral infections such as HIV, hepatitis B and C, CMV, and EBV were negative."
+    },
+    {
+      "kif": "(exists (?X) (and (instance ?X EpsteinBarrVirus) (located ?X DdxPatient)))",
+      "status": "absent",
+      "sentence": "Serological tests of Leptospira, Brucella spp., Leishmania spp, and viral infections such as HIV, hepatitis B and C, CMV, and EBV were negative."
+    }
+  ],
   "notes": []
 }
